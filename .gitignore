@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Raw Harbor trials live in the adjacent benchmark repository.
+artifacts/runs/
+artifacts/validation/
+artifacts/*.jsonl
+artifacts/*.csv
+artifacts/*.png
+artifacts/*.pdf
+
