@@ -114,11 +114,21 @@ def main() -> None:
         "all_proxy",
     ):
         environment.pop(name, None)
-    completed = subprocess.run(command, cwd=args.benchmark_root, env=environment, check=False)
-    metadata["finished_at"] = datetime.now(UTC).isoformat()
-    metadata["returncode"] = completed.returncode
-    (run_dir / "metadata.json").write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
-    raise SystemExit(completed.returncode)
+    returncode = 1
+    try:
+        completed = subprocess.run(command, cwd=args.benchmark_root, env=environment, check=False)
+        returncode = completed.returncode
+        metadata["status"] = "completed" if returncode == 0 else "failed"
+    except KeyboardInterrupt:
+        returncode = 130
+        metadata["status"] = "interrupted"
+    finally:
+        metadata["finished_at"] = datetime.now(UTC).isoformat()
+        metadata["returncode"] = returncode
+        (run_dir / "metadata.json").write_text(
+            json.dumps(metadata, indent=2) + "\n", encoding="utf-8"
+        )
+    raise SystemExit(returncode)
 
 
 if __name__ == "__main__":

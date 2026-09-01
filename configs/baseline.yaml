@@ -1,5 +1,5 @@
 job_name: power-agent-phase1-dev20-k8-t100
-n_concurrent_trials: 32
+n_concurrent_trials: 8
 n_attempts: 8
 quiet: false
 environment_build_timeout_multiplier: 5
@@ -30,7 +30,7 @@ environment:
 agents:
   - name: power_agent.telemetry_terminus:TelemetryTerminus
     model_name: openai/Qwen/Qwen3.6-35B-A3B
-    override_timeout_sec: 7200
+    override_timeout_sec: 14400
     kwargs:
       api_base: "http://109.22.115.83:8000/v1"
       temperature: 1.0
@@ -63,4 +63,3 @@ datasets:
       - distribution-search
       - qemu-alpine-ssh
       - build-pmars
-
