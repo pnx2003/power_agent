@@ -9,6 +9,8 @@
 - Local endpoint check: `http://127.0.0.1:8000/v1`
 - Served model: `Qwen/Qwen3.6-35B-A3B`
 - Server process: SGLang, tensor parallel size 4, deterministic inference enabled
+- Server concurrency: `max_running_requests=8` (restarted from 1 after excluded
+  pilot runs showed single-request queuing could exceed the trajectory timeout)
 - Model context length reported by `/v1/models`: 262144
 - Secrets: `pnx/.env` exists; secret values are not copied into this repository or run metadata
 
@@ -23,6 +25,11 @@ An isolated telemetry request through the Harbor `LiteLLM` path returned:
 - completion IDs: 148
 - completion logprobs: 148
 - completion ID/logprob alignment: yes
+
+After increasing server concurrency, the same isolated path was rechecked before
+the formal run: prompt usage/IDs were 15/15 and completion IDs/logprobs were
+404/404. The model, tokenizer, tensor parallelism, deterministic sampling, and
+exact-logprob server patch were unchanged.
 
 The 3-task x 2-attempt Harbor smoke completed in 19m 18s with 6/6 trials and no
 Harbor exceptions. All six extracted trajectories contained prompt token IDs for
