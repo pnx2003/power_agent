@@ -24,4 +24,10 @@ An isolated telemetry request through the Harbor `LiteLLM` path returned:
 - completion logprobs: 148
 - completion ID/logprob alignment: yes
 
-The 3-task x 2-attempt Harbor smoke is the final gate for multi-turn and AgentBay behavior before the fixed 20-task x 8-attempt run.
+The 3-task x 2-attempt Harbor smoke completed in 19m 18s with 6/6 trials and no
+Harbor exceptions. All six extracted trajectories contained prompt token IDs for
+every turn, and every completion token ID sequence was exactly aligned with its
+logprob sequence. Rewards were 2 passes and 4 failures; reward balance is not a
+telemetry acceptance criterion. See `artifacts/smoke_report.md` for the per-trial
+audit and schema example. This passes the final gate for the fixed 20-task x
+8-attempt run.
