@@ -41,6 +41,7 @@ def main() -> None:
     parser.add_argument("--job-name")
     parser.add_argument("--temperature", type=float)
     parser.add_argument("--attempts", type=int)
+    parser.add_argument("--task", action="append", dest="tasks")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
 
@@ -52,6 +53,12 @@ def main() -> None:
         if args.attempts < 1:
             raise SystemExit("--attempts must be positive")
         config["n_attempts"] = args.attempts
+    if args.tasks:
+        configured = set(config["datasets"][0].get("task_names") or [])
+        unknown = sorted(set(args.tasks) - configured)
+        if unknown:
+            raise SystemExit(f"tasks are not in the configured split: {unknown}")
+        config["datasets"][0]["task_names"] = list(dict.fromkeys(args.tasks))
     stamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
     job_name = args.job_name or f"{config['job_name']}-{stamp}"
     if (args.benchmark_root / "jobs" / job_name).exists():
