@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "power-agent"
+version = "0.2.0"
+description = "Feedback-conditioned distribution shaping for language agents"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24", "PyYAML>=6.0", "httpx>=0.27", "fastapi>=0.110", "uvicorn>=0.30"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+paper = ["matplotlib>=3.7", "pymupdf>=1.24"]
+serving = ["transformers", "sglang"]
+
+[tool.setuptools.packages.find]
+include = ["power_agent*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

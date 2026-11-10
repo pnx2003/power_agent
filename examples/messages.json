@@ -1,0 +1,5 @@
+[
+  {"role":"user","content":"Find the record and update its status using the available API."},
+  {"role":"assistant","tool_calls":[{"id":"call_1","type":"function","function":{"name":"api_fetch","arguments":"{\"path\":\"/records/1\"}"}}]},
+  {"role":"tool","tool_call_id":"call_1","content":"{\"error\":{\"code\":422,\"message\":\"Missing required status field\"}}"}
+]

@@ -1,0 +1,92 @@
+\section{Experiments}
+\label{sec:experiments}
+We evaluate three questions: whether feedback-conditioned sampling improves end-to-end execution, how its components contribute across interfaces, and what generation cost accompanies its gains.
+
+\subsection{Experimental setup}
+\paragraph{Benchmarks and metrics.}
+Terminal-Bench 2.1 evaluates containerized terminal work with executable verifiers \citep{merrill2026terminal}. We use its fixed 89-task roster and report task success. ClawArena-Team evaluates a manager that delegates to a fixed specialist pool under evolving multi-round tasks \citep{xiong2026claw}. Our fixed evaluation contains 40 scenarios and 252 rounds: 19 non-audio scenarios with 121 rounds and 21 audio scenarios with 131 rounds. We report execution success, the fraction of rounds passing their executable checks. SkillsBench evaluates expert tool-use tasks with deterministic verification \citep{li2026skills}; we use an 81-task snapshot and report mean task reward. AutomationBench evaluates business workflows across six domains \citep{shepard2026automation}; we use all 600 public tasks, report mean assertion reward, and separately report full-task success.
+
+\paragraph{Backbones and runtimes.}
+The backbones are Qwen3.5-35B-A3B, Qwen3.6-35B-A3B, and GLM-5.3. Base and \method\ share model weights, task prompts, tool interfaces, execution harness, and environment resources within each backbone comparison. Terminal-Bench retains its task-specific agent and verifier deadlines, with an 80,000-token response cap. ClawArena-Team retains its official manager/worker protocols and 24,000-token role caps. SkillsBench uses the same BenchFlow agent interface, task files, mounted skills, and verifier. AutomationBench uses the API-discovery toolset, a maximum of 50 agent steps, and a 65,536-token reply cap. Sampling uses top-$p=0.95$ and top-$k=20$. Appendix~\ref{app:configuration} provides the fixed controller parameters.
+
+\paragraph{Comparisons.}
+Base evaluates the instruction-tuned checkpoint with fixed decoding ($T=0.6$, zero presence penalty) in the same execution harness used by \method. A static-anchor control retains the $(1.0,0.5)$ anchor of the terminal/orchestration controller without feedback. We also compare with Sentry, Sentinel, and GWA using author implementations adapted to the same benchmark interfaces \citep{ji2026sentry,dubey2026sentinel,shang2026theater}. Their monitoring, recovery prompts, memory, and internal generation procedures are retained. For ClawArena-Team, each method controls only the manager. Primary experiments use a fixed task roster and retain one scored trajectory per task. All scores use the full task roster. For evaluations missing at most five tasks or scenarios, missing outcomes receive zero reward; evaluations with larger gaps remain blank.
+
+\subsection{End-to-end execution}
+\label{sec:main_results}
+\begin{table}[t]
+ \centering
+ \caption{Main results. Terminal-Bench and ClawArena-Team report execution success; SkillsBench and AutomationBench report mean reward. All values are percentages. Rosters contain 89 tasks, 252 rounds, 81 tasks, and 600 tasks, respectively. Blank cells denote pending complete evaluations.}
+ \label{tab:main}
+ \small\setlength{\tabcolsep}{4pt}
+ \resizebox{\linewidth}{!}{\input{tables/main_results}}
+\end{table}
+
+Table~\ref{tab:main} shows consistent ClawArena-Team gains across the three backbones. Qwen3.5 improves from 143 to 161 successful rounds, a gain of 7.14 percentage points. GLM-5.3 improves from 165 to 176 rounds, a gain of 4.37 points, and Qwen3.6 improves from 149 to 154 rounds, a gain of 1.98 points. These comparisons keep the specialist pool fixed within each backbone, locating the intervention at the manager's generation policy.
+
+The completed GLM-5.3 terminal evaluation improves from 38/89 to 42/89 successful tasks, or \GTBBase\% to \GTBOurs\%. Qwen3.5 obtains 33/89 successes. Relative to its completed static-anchor control, which solves 29/89 tasks, feedback conditioning adds four successful tasks. The Qwen3.6 controller solves 33/89 tasks, compared with 31/89 for Base (37.08\% versus 34.83\%). Terminal scores use the full-roster scoring rule defined above.
+
+\paragraph{Business workflow completion.}
+On AutomationBench, \method\ improves mean reward from \QAutoBase\% to \QAutoOurs\%. Full-task successes increase from 36 to 45 out of 600, corresponding to \QAutoBaseSuccess\% and \QAutoOursSuccess\%. Both policies use the same $(0.6,0)$ clean-state anchor, making their difference the feedback-conditioned intervention. The two metrics expose different aspects of execution: the mean assertion score changes by 0.69 points, while nine additional tasks satisfy all their assertions. Appendix~\ref{app:domains} gives the six-domain breakdown. On Qwen3.6, mean reward increases from 35.48\% to 36.68\%, while strict full-task successes decrease from 45 to 39 out of 600. On GLM-5.3, mean reward is 85.99\% for Base and 86.33\% for \method. Mean reward therefore improves across all three backbones in this evaluation.
+
+\paragraph{Skill-based execution.}
+On SkillsBench, Qwen3.5 Base and \method\ obtain \QSkillsBase\% and \QSkillsOurs\% mean reward, with 8/81 and 9/81 full successes, respectively. For GLM-5.3, the base and feedback configurations obtain 15.56\% and 19.75\% mean reward, respectively, with 16/81 full successes for \method. Section~\ref{sec:ablation} examines the components of the Qwen3.5 reference skill controller, and Section~\ref{sec:discussion} relates the cross-interface difference to feedback selection.
+
+\subsection{Recovery baselines and modality breakdown}
+\begin{table}[t]
+ \centering
+ \caption{Qwen3.5 comparison with the static anchor and author recovery systems. ClawArena-Team is reported both on the 121 non-audio rounds and on all 252 rounds. AutomationBench reports mean assertion reward and strict full-task success. Values are percentages.}
+ \label{tab:baselines}
+ \small\setlength{\tabcolsep}{4pt}
+ \resizebox{\linewidth}{!}{\input{tables/baselines}}
+\end{table}
+
+Table~\ref{tab:baselines} compares completed recovery systems. On Terminal-Bench, \method\ solves 33/89 tasks and Sentry solves 29/89, corresponding to 37.08\% and 32.58\% success. On SkillsBench, their mean rewards are \QSkillsOurs\% and 11.09\%, respectively. On ClawArena-Team, \method\ achieves 63.89\% execution success, compared with 59.13\% for Sentry and 61.11\% for Sentinel. On the non-audio subset, it obtains 79/121 successful rounds, compared with 77/121 for the static anchor, 72/121 for Sentry, and 74/121 for Sentinel. The framework-level controls retain their own recovery procedures; \method\ modifies decoding while leaving the task prompt and tools unchanged.
+
+On AutomationBench, Sentinel obtains 22.44\% mean reward and 28/600 full successes. The corresponding values are 28.52\% and 36/600 for the base decoder, and 29.21\% and 45/600 for \method. Sentry obtains 40.29\% mean reward and 55/600 full successes, exceeding \method\ on both AutomationBench metrics. The Sentinel arm uses transfer of its frozen telemetry monitor, as specified in Appendix~\ref{app:baselines}.
+
+\begin{figure}[t]
+ \centering
+ \includegraphics[width=0.9\linewidth]{figures/audio_results.pdf}
+ \caption{ClawArena-Team audio execution success on the same 21 scenarios and 131 rounds. All methods use the same audio-specialist model. \method\ improves over the base decoder for all three backbones.}
+ \label{fig:audio}
+\end{figure}
+
+Figure~\ref{fig:audio} isolates multimodal delegation. Qwen3.5 improves from 74 to 82 successful audio rounds, Qwen3.6 from 80 to 84, and GLM-5.3 from 86 to 92. These are gains of 6.11, 3.05, and 4.58 percentage points. The intervention acts on the manager rather than the audio specialist. Successful execution therefore reflects both the manager's choice of delegation and its integration of the returned information. The full non-audio/audio decomposition is given in Appendix~\ref{app:claw}.
+
+\subsection{Component analysis}
+\label{sec:ablation}
+\begin{table}[t]
+ \centering
+ \caption{Single-component ablations on the Qwen3.5 reference controller. Removing the error or loop trigger leaves the other trigger active. Temperature-only and presence-only variants retain the other parameter at its reference value. All completed cells use the same task roster as the full controller; values are percentages.}
+ \label{tab:ablation}
+ \small\setlength{\tabcolsep}{4pt}
+ \resizebox{\linewidth}{!}{\input{tables/ablations}}
+\end{table}
+
+\paragraph{Error evidence.}
+Removing the error trigger lowers ClawArena-Team execution success from 63.89\% to 58.73\%, a loss of 13 successful rounds. This is the largest decrease among the completed full-suite component removals. It supports using explicit execution feedback to select recovery opportunities.
+
+\paragraph{Temperature and repetition control.}
+On Terminal-Bench, the temperature-only variant solves 22/89 tasks, compared with 33/89 for the full controller. Removing adaptive intensity solves 26/89 tasks, while removing the loop trigger and retaining presence control alone each solve 28/89. On ClawArena-Team, temperature-only and presence-only obtain 60.71\% and 59.92\%, compared with 63.89\% for \method. On SkillsBench, their mean rewards are \SkillsTemperatureOnly\% and \SkillsPresenceOnly\%, compared with \SkillsAblationReference\%. The two channels therefore contribute differently: modifying likelihood contrast and modifying the preference for previously generated tokens are not interchangeable operations.
+
+\paragraph{Adaptive intensity and loop detection.}
+Removing adaptive intensity gives 63.49\% on ClawArena-Team and \SkillsNoAdaptive\% mean reward on SkillsBench. Removing the loop trigger gives 65.87\% and \SkillsNoLoop\%, respectively. The ClawArena-Team split explains the latter aggregate: loop-trigger removal reduces non-audio successes from 79 to 72, but increases audio successes from 82 to 94. The full controller's loop trigger is useful on the non-audio subset and costly on this audio subset. This difference identifies feedback calibration, rather than uniformly stronger exploration, as an important direction for the sampling policy.
+
+\paragraph{Business workflow components.}
+On AutomationBench, removing adaptive intensity, removing the loop trigger, and retaining temperature control alone give \AutoNoAdaptiveFull, \AutoNoLoopFull, and \AutoTemperatureFull\ full successes, respectively, compared with 45 for \method. Their mean rewards are \AutoNoAdaptiveMean\%, \AutoNoLoopMean\%, and \AutoTemperatureMean\%, compared with \QAutoOurs\% for the full controller. Adaptive intensity and recurrence feedback therefore increase the number of fully completed workflows, while their mean partial rewards are slightly below the corresponding removal variants. Temperature control alone reduces both mean reward and full completion relative to the full controller.
+
+\paragraph{Recovery coverage in business workflows.}
+On the completed 600-task AutomationBench evaluation, \AutoUnfinished/600 tasks (\AutoUnfinishedPct\%) exhaust the response budget before closing their thought channel. Recovery is inactive at the cutoff in \AutoUnfinishedInactive\ cases and active in \AutoUnfinishedActive. Empty search results occur in \AutoEmptySearchTasks\ tasks; these are valid tool responses and do not activate the explicit-error trigger. Because recurrence detection compares action--output pairs, varied queries can remain outside the recovery window despite limited progress. These results locate an opportunity for improving feedback coverage and intervention timing. Appendix~\ref{app:auto_diagnostics} gives the completed-run breakdown.
+
+\subsection{Generation cost}
+\label{sec:cost}
+\begin{table}[t]
+ \centering
+ \caption{AutomationBench generation accounting per completed task. Input and output are in thousands of tokens. Generation calls count physical text-generation requests, including auxiliary generations and thought/action continuations; tool calls count executed tool invocations. Runtime records are matched to all 600 selected trajectories, including truncated replies.}
+ \label{tab:cost}
+ \small\setlength{\tabcolsep}{4pt}
+ \resizebox{\linewidth}{!}{\input{tables/cost}}
+\end{table}
+
+The completed Base run uses 639.70k input tokens and 23.35k output tokens per task. Sentry uses 353.30k input tokens, 8.10k output tokens, and 22.23 physical generation requests per task, including its auxiliary generations. The controller uses a constant-size numerical state plus action--output recurrence counts. It introduces no auxiliary model or alternative rollout. Its effect on total cost comes from the trajectory it induces and from phase-separated requests. Table~\ref{tab:cost} reports observed accounting on the completed AutomationBench runs. \method\ uses an average of \QAutoCostOutput k output tokens, \QAutoCostReplies\ logical replies, \QAutoCostCalls\ physical model calls, and 50.16 tool calls per task. The completed Sentinel run uses \SentinelAutoCostOutput k output tokens, \SentinelAutoCostCalls\ physical model calls, and 32.84 tool calls. Model-side input consumption is \QAutoCostInput k and \SentinelAutoCostInput k tokens, respectively. The higher completion rate is therefore accompanied by longer executed workflows in this comparison. Input-token accounting includes repeated context presented across turns and phase continuations; output accounting includes thought tokens generated before a response is truncated. We retain the original task and response limits and report realized consumption separately from those limits.

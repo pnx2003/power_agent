@@ -1,0 +1,358 @@
+{
+  "qwen35|TB2.1|FCD": {
+    "policy": "typed_adaptive_stall",
+    "seed": 111
+  },
+  "qwen36|TB2.1|FCD": {
+    "policy": "main_tb404",
+    "seed": 111
+  },
+  "glm|TB2.1|FCD": {
+    "policy": "typed_adaptive_stall",
+    "seed": 111
+  },
+  "glm|SkillsBench|FCD": {
+    "policy": "typed_adaptive_stall",
+    "seed": 111,
+    "progress_profile": {
+      "errors": true,
+      "loops": true,
+      "window": 2,
+      "temperature": 1.2,
+      "presence": 1.0,
+      "action_mode": "base",
+      "adaptive": true,
+      "always_split": false,
+      "thought_temperature": 1.0,
+      "thought_presence": 0.5,
+      "action_temperature": 1.0,
+      "action_presence": 0.5,
+      "feedback_mode": "expanded",
+      "precision_temperature": 0.8,
+      "precision_presence": 0.25,
+      "component_ablation": ""
+    },
+    "skills509": {
+      "thought_anchor": 0.6,
+      "action_anchor": 0.6,
+      "delta": 0.6,
+      "presence": 0.3,
+      "window": 2,
+      "precision": 0.4,
+      "action_cooling": 0.2
+    }
+  },
+  "qwen35|SkillsBench|FCD": {
+    "policy": "typed_adaptive_stall",
+    "seed": 111,
+    "progress_profile": {
+      "errors": true,
+      "loops": true,
+      "window": 2,
+      "temperature": 1.2,
+      "presence": 1.0,
+      "action_mode": "base",
+      "adaptive": true,
+      "always_split": false,
+      "thought_temperature": 1.0,
+      "thought_presence": 0.5,
+      "action_temperature": 1.0,
+      "action_presence": 0.5,
+      "feedback_mode": "expanded",
+      "precision_temperature": 0.8,
+      "precision_presence": 0.25,
+      "component_ablation": ""
+    },
+    "skills509": {
+      "thought_anchor": 0.6,
+      "action_anchor": 0.6,
+      "delta": 0.6,
+      "presence": 0.3,
+      "window": 2,
+      "precision": 0.4,
+      "action_cooling": 0.2
+    }
+  },
+  "qwen36|SkillsBench|FCD": {
+    "policy": "typed_adaptive_stall",
+    "seed": 111,
+    "progress_profile": {
+      "errors": true,
+      "loops": true,
+      "window": 2,
+      "temperature": 1.2,
+      "presence": 1.0,
+      "action_mode": "base",
+      "adaptive": true,
+      "always_split": false,
+      "thought_temperature": 0.6,
+      "thought_presence": 0.0,
+      "action_temperature": 0.6,
+      "action_presence": 0.0,
+      "feedback_mode": "typed",
+      "precision_temperature": 0.4,
+      "precision_presence": 0.0,
+      "component_ablation": ""
+    },
+    "skills509": {
+      "thought_anchor": 0.6,
+      "action_anchor": 0.6,
+      "delta": 0.25,
+      "presence": 0.75,
+      "window": 2,
+      "precision": 0.4,
+      "action_cooling": 0.0
+    }
+  },
+  "qwen35|ClawAudio|FCD": {
+    "policy": "main_claw404",
+    "seed": 111,
+    "progress_profile": {
+      "errors": true,
+      "loops": true,
+      "window": 2,
+      "temperature": 1.2,
+      "presence": 1.0,
+      "action_mode": "base",
+      "adaptive": true,
+      "always_split": false,
+      "thought_temperature": 1.0,
+      "thought_presence": 0.5,
+      "action_temperature": 1.0,
+      "action_presence": 0.5,
+      "feedback_mode": "expanded",
+      "precision_temperature": 0.8,
+      "precision_presence": 0.25
+    }
+  },
+  "qwen35|ClawNonAudio|FCD": {
+    "policy": "main_claw404",
+    "seed": 111,
+    "progress_profile": {
+      "errors": true,
+      "loops": true,
+      "window": 2,
+      "temperature": 1.2,
+      "presence": 1.0,
+      "action_mode": "base",
+      "adaptive": true,
+      "always_split": false,
+      "thought_temperature": 1.0,
+      "thought_presence": 0.5,
+      "action_temperature": 1.0,
+      "action_presence": 0.5,
+      "feedback_mode": "expanded",
+      "precision_temperature": 0.8,
+      "precision_presence": 0.25
+    }
+  },
+  "qwen35|ClawArena-Team|FCD": {
+    "policy": "main_claw404",
+    "seed": 111,
+    "progress_profile": {
+      "errors": true,
+      "loops": true,
+      "window": 2,
+      "temperature": 1.2,
+      "presence": 1.0,
+      "action_mode": "base",
+      "adaptive": true,
+      "always_split": false,
+      "thought_temperature": 1.0,
+      "thought_presence": 0.5,
+      "action_temperature": 1.0,
+      "action_presence": 0.5,
+      "feedback_mode": "expanded",
+      "precision_temperature": 0.8,
+      "precision_presence": 0.25
+    }
+  },
+  "glm|ClawAudio|FCD": {
+    "policy": "typed_adaptive_stall",
+    "seed": 111,
+    "progress_profile": {
+      "errors": true,
+      "loops": true,
+      "window": 2,
+      "temperature": 1.2,
+      "presence": 1.0,
+      "action_mode": "base",
+      "adaptive": true,
+      "always_split": false,
+      "thought_temperature": 1.0,
+      "thought_presence": 0.5,
+      "action_temperature": 1.0,
+      "action_presence": 0.5,
+      "feedback_mode": "typed",
+      "precision_temperature": 0.8,
+      "precision_presence": 0.25
+    }
+  },
+  "glm|ClawNonAudio|FCD": {
+    "policy": "typed_adaptive_stall",
+    "seed": 111,
+    "progress_profile": {
+      "errors": true,
+      "loops": true,
+      "window": 2,
+      "temperature": 1.2,
+      "presence": 1.0,
+      "action_mode": "base",
+      "adaptive": true,
+      "always_split": false,
+      "thought_temperature": 1.0,
+      "thought_presence": 0.5,
+      "action_temperature": 1.0,
+      "action_presence": 0.5,
+      "feedback_mode": "typed",
+      "precision_temperature": 0.8,
+      "precision_presence": 0.25
+    }
+  },
+  "glm|ClawArena-Team|FCD": {
+    "policy": "typed_adaptive_stall",
+    "seed": 111,
+    "progress_profile": {
+      "errors": true,
+      "loops": true,
+      "window": 2,
+      "temperature": 1.2,
+      "presence": 1.0,
+      "action_mode": "base",
+      "adaptive": true,
+      "always_split": false,
+      "thought_temperature": 1.0,
+      "thought_presence": 0.5,
+      "action_temperature": 1.0,
+      "action_presence": 0.5,
+      "feedback_mode": "typed",
+      "precision_temperature": 0.8,
+      "precision_presence": 0.25
+    }
+  },
+  "qwen36|ClawAudio|FCD": {
+    "policy": "main_claw404",
+    "seed": 111,
+    "progress_profile": {
+      "errors": true,
+      "loops": true,
+      "window": 2,
+      "temperature": 1.2,
+      "presence": 1.0,
+      "action_mode": "base",
+      "adaptive": true,
+      "always_split": false,
+      "thought_temperature": 1.0,
+      "thought_presence": 0.5,
+      "action_temperature": 1.0,
+      "action_presence": 0.5,
+      "feedback_mode": "expanded",
+      "precision_temperature": 0.8,
+      "precision_presence": 0.25,
+      "component_ablation": ""
+    }
+  },
+  "qwen36|ClawNonAudio|FCD": {
+    "policy": "main_claw404",
+    "seed": 111,
+    "progress_profile": {
+      "errors": true,
+      "loops": true,
+      "window": 2,
+      "temperature": 1.2,
+      "presence": 1.0,
+      "action_mode": "base",
+      "adaptive": true,
+      "always_split": false,
+      "thought_temperature": 1.0,
+      "thought_presence": 0.5,
+      "action_temperature": 1.0,
+      "action_presence": 0.5,
+      "feedback_mode": "expanded",
+      "precision_temperature": 0.8,
+      "precision_presence": 0.25,
+      "component_ablation": ""
+    }
+  },
+  "qwen36|ClawArena-Team|FCD": {
+    "policy": "main_claw404",
+    "seed": 111,
+    "progress_profile": {
+      "errors": true,
+      "loops": true,
+      "window": 2,
+      "temperature": 1.2,
+      "presence": 1.0,
+      "action_mode": "base",
+      "adaptive": true,
+      "always_split": false,
+      "thought_temperature": 1.0,
+      "thought_presence": 0.5,
+      "action_temperature": 1.0,
+      "action_presence": 0.5,
+      "feedback_mode": "expanded",
+      "precision_temperature": 0.8,
+      "precision_presence": 0.25,
+      "component_ablation": ""
+    }
+  },
+  "glm|AutomationBench|FCD": {
+    "policy": "auto_typed_balanced_p2468",
+    "seed": 111,
+    "progress_profile": {
+      "errors": false,
+      "loops": false,
+      "adaptive": false,
+      "window": 2,
+      "thought_temperature": 0.6,
+      "action_temperature": 0.6,
+      "thought_presence": 0.0,
+      "action_presence": 0.0,
+      "feedback_mode": "typed",
+      "action_mode": "base"
+    },
+    "automation468": {
+      "delta": 0.3,
+      "presence": 0.2,
+      "window": 2,
+      "repeats": 2,
+      "precision": 0.3,
+      "errors": true,
+      "loops": true,
+      "adaptive": true,
+      "temperature": true,
+      "presence_channel": true,
+      "thought_anchor": 0.9,
+      "action_anchor": 0.4,
+      "thought_presence_anchor": 0.05
+    }
+  },
+  "qwen36|AutomationBench|FCD": {
+    "policy": "auto_typed_balanced_p2468",
+    "seed": 111,
+    "progress_profile": {
+      "errors": false,
+      "loops": false,
+      "adaptive": false,
+      "window": 2,
+      "thought_temperature": 0.6,
+      "action_temperature": 0.6,
+      "thought_presence": 0.0,
+      "action_presence": 0.0,
+      "feedback_mode": "typed",
+      "action_mode": "base"
+    },
+    "automation468": {
+      "delta": 0.45,
+      "presence": 0.25,
+      "window": 2,
+      "repeats": 2,
+      "precision": 0.2,
+      "errors": true,
+      "loops": true,
+      "adaptive": true,
+      "temperature": true,
+      "presence_channel": true
+    }
+  }
+}

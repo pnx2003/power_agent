@@ -1,0 +1,59 @@
+{
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "seed": 111,
+  "status": "full-roster evaluation in progress; separate from published method selection",
+  "recipes": {
+    "original": {
+      "delta": 0.45,
+      "presence": 0.25,
+      "window": 2,
+      "repeats": 2,
+      "precision": 0.2,
+      "errors": true,
+      "loops": true,
+      "adaptive": true,
+      "temperature": true,
+      "presence_channel": true
+    },
+    "precision_mild": {
+      "delta": 0.3,
+      "presence": 0.25,
+      "window": 1,
+      "repeats": 2,
+      "precision": 0.4,
+      "errors": true,
+      "loops": true,
+      "adaptive": true,
+      "temperature": true,
+      "presence_channel": true
+    },
+    "thought_diversity": {
+      "delta": 0.45,
+      "presence": 0.5,
+      "window": 2,
+      "repeats": 2,
+      "precision": 0.4,
+      "errors": true,
+      "loops": true,
+      "adaptive": true,
+      "temperature": true,
+      "presence_channel": true,
+      "thought_presence_anchor": 0.3
+    },
+    "phase_anchor": {
+      "delta": 0.25,
+      "presence": 0.5,
+      "window": 2,
+      "repeats": 2,
+      "precision": 0.4,
+      "errors": true,
+      "loops": true,
+      "adaptive": true,
+      "temperature": true,
+      "presence_channel": true,
+      "thought_anchor": 0.8,
+      "action_anchor": 0.6,
+      "thought_presence_anchor": 0.3
+    }
+  }
+}

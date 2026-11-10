@@ -1,0 +1,82 @@
+\documentclass{article}
+\usepackage[preprint]{neurips_2026}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{graphicx,booktabs,multirow}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{algorithm,algpseudocode}
+\usepackage{enumitem,xcolor,url}
+\usepackage[colorlinks=true,citecolor=blue!55!black,linkcolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+\newcommand{\method}{\textsc{FCD}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\KL}{D_{\mathrm{KL}}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\softmax}{\operatorname{softmax}}
+\newcommand{\range}{\operatorname{range}}
+\newcommand{\blank}{\phantom{00.00}}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem{example}{Example}
+\input{numbers}
+\title{Acting with Sampling:\\Feedback-Conditioned Distribution Shaping for Language Agents}
+\author{Anonymous Authors}
+\begin{document}
+\maketitle
+\begin{abstract}
+A language agent must alternate between exploring a different solution and executing its current plan precisely. These demands change during interaction, yet a fixed decoder applies the same sampling policy after progress, repeated failures, and stalled tool use. We introduce feedback-conditioned decoding (\method), a training-free method that reshapes the model's conditional distribution using public execution feedback. \method\ combines error and repetition signals with a bounded recovery state, broadens thought sampling during recovery, and preserves an execution anchor or applies precision repair to the action channel. We formulate this decoder as a history-dependent exponential tilt of a reference policy and characterize its connection to KL-regularized policy improvement, its phase-wise divergence, and its finite intervention window. On a fixed 40-scenario ClawArena-Team evaluation, execution success increases from \QClawBase\% to \QClawOurs\% for Qwen3.5, from \VClawBase\% to \VClawOurs\% for Qwen3.6, and from \GClawBase\% to \GClawOurs\% for GLM-5.3. On the 600-task public AutomationBench suite, Qwen3.5 completes 45 tasks fully, compared with 36 for the base decoder. Component studies show that feedback selection and the two sampling channels have distinct effects, with trigger utility varying across task modalities. These results support adaptive distribution shaping as a practical mechanism for improving interactive execution without updating model weights.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+A language agent can repeat a failed command with high confidence. It can also identify an appropriate plan and then damage it with an imprecise tool call. These two failures expose different demands on its generation policy: one calls for a different continuation, while the other calls for a more reliable realization of the continuation already chosen. Both occur within a single task, often only a few tool interactions apart. A decoder that is useful before the failure can therefore be poorly suited to the next decision.
+
+Sampling provides a direct way to change an agent's behavior without changing its weights. Recent work on power sampling targets high-probability reasoning trajectories and shows that inference-time sampling can elicit substantial capabilities from a fixed model \citep{karan2026sampling,ji2026scalable}. This perspective shifts attention from what a model knows to how its existing probability mass is used. For an interactive agent, however, the relevant distribution depends on an evolving history of actions and observations. A likely continuation may reflect a productive plan, or it may reproduce the same unproductive action that the environment has just rejected. The value of sharpening or broadening a distribution is consequently tied to the state of the interaction.
+
+We study \emph{feedback-conditioned distribution shaping}: using execution feedback to control how a fixed model distributes probability over its next continuation. Our starting point is a KL-regularized local policy-improvement objective. Its optimizer exponentially tilts a reference policy toward a preferred continuation. We instantiate a tractable family of these tilts through temperature and presence penalties, with coefficients determined by public feedback and generation phase. This yields a probabilistic interpretation of an implementable decoder rather than an additional planning or evaluation model.
+
+The resulting method, feedback-conditioned decoding (\method), maintains a small recovery state outside the model. A failed tool interaction or a repeated action--output pair activates a short recovery window. Repeated visible failures increase its intensity; successful, non-triggering cycles decay it. During recovery, \method\ broadens the thought channel while keeping the action channel at its execution anchor. In deployments with typed precision feedback, parameter or syntax errors instead activate a more concentrated action decoder. Once the recovery window expires, generation returns to the reference configuration. A trajectory is generated and executed once, with the same prompts, tools, and task budgets as its host agent.
+
+This design separates three decisions that fixed sampling conflates: \emph{when} to alter a distribution, \emph{which generation phase} to alter, and \emph{how much} to alter it. It also distinguishes a local decoder from a globally normalized trajectory-power target. Each local modification has a history-dependent normalizer, and each subsequent observation changes the history on which the next distribution is conditioned. We derive the corresponding trajectory likelihood ratio and show how a finite recovery window bounds the number of decisions exposed to an intervention.
+
+Our evaluation uses terminal tasks, subagent orchestration, skill-based tool use, and business API workflows. The completed ClawArena-Team comparisons show higher execution success for all three evaluated backbones. On AutomationBench, the base and \method\ decoders share the same clean-state anchor; \method\ increases full-task success from 6.00\% to 7.50\%. Ablations further separate the effects of error signals, loop signals, adaptive intensity, temperature, and repetition suppression. Their effects depend on the task interface: for example, loop-trigger removal improves the audio subset while reducing non-audio execution success. This motivates treating feedback as part of the sampling policy itself.
+
+Our contributions are threefold:
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=3pt]
+\item A distribution-shaping formulation for interactive generation that connects a practical feedback decoder to local KL-regularized policy improvement.
+\item A lightweight controller that combines public feedback, phase-specific sampling, and a finite recovery window without an additional learned evaluator.
+\item A multi-benchmark evaluation of the fixed method and its components, including cross-backbone orchestration results and complete business-workflow comparisons.
+\end{itemize}
+
+\section{Related Work}
+\label{sec:related}
+\paragraph{Sampling and inference-time reasoning.}
+Power sampling reallocates probability over complete generations using a model's own likelihoods \citep{karan2026sampling}. Scalable autoregressive approximations and particle methods study how to realize such sequence-level targets efficiently \citep{ji2026scalable,azizi2026powersmc}. The relationship between power targets, self-reward RL, and distillation has also been formalized \citep{tomihari2026bridges}. Our focus is the conditional policy used during a live interaction: coefficients respond to observations, and thought and action can receive different interventions. The path normalizers remain part of the induced trajectory law.
+
+\paragraph{Controlling generation distributions.}
+Temperature, nucleus sampling, and typicality-based methods adjust the trade-off between concentration and coverage in text generation \citep{holtzman2020degeneration,meister2023typical}. Context-conditioned temperature selection provides another way to adapt generation to its setting \citep{kong2026room}. \method\ uses errors and stalled execution as online signals and applies its adjustments over a finite number of completed tool cycles. Its probabilistic formulation makes the roles of concentration and token repetition suppression explicit.
+
+\paragraph{Agent feedback and recovery.}
+ReAct interleaves reasoning and environment actions \citep{yao2023react}; Reflexion and Self-Refine use feedback to revise behavior or intermediate outputs \citep{shinn2023reflexion,madaan2023selfrefine}. Sentry detects failures, retrieves recovery lessons, and updates an external playbook \citep{ji2026sentry}. Sentinel combines behavioral monitoring with detection and repair \citep{dubey2026sentinel}. Global Workspace Agents use a cognitive architecture with semantic-diversity-dependent generation \citep{shang2026theater}. We compare against these recovery systems using their author implementations. \method\ operates directly on the decoder: its recovery state controls the next conditional distribution while preserving the host task prompt and tools.
+
+\input{sections/method}
+\input{sections/theory}
+\input{sections/experiments}
+
+\section{Discussion}
+\label{sec:discussion}
+The results distinguish a useful sampling mechanism from a universally optimal sampling configuration. The full controller improves ClawArena-Team execution for all three backbones, while the loop-removal variant performs better on its audio subset. On SkillsBench, the selected feedback configuration improves GLM-5.3 mean reward from 15.56\% to 19.75\%. These differences locate the modeling problem: the controller's observation adapter must distinguish an unproductive recurrence from legitimate repeated work, and its intervention must match the stage that needs correction. The same distribution family can express conservative execution, broader thought search, or precision repair, but the feedback policy determines which is applied.
+
+Our analysis suggests a practical separation between mechanism and calibration. The exponential-tilting family defines how a generation distribution changes; the recovery state defines how visible evidence changes its coefficients. This makes it possible to improve feedback adapters without replacing the language model or introducing another candidate trajectory. It also provides measurable intermediate quantities---intervention rate, recovery length, and local distributional change---that complement task success.
+
+The present study uses fixed benchmark-specific feedback adapters and a primary execution per task. Its remaining empirical questions concern variation across sampling seeds, the accuracy of stagnation signals, and transfer of one controller configuration across interfaces. The method also requires access to decoding controls and a reasoning/action boundary when the two channels are separated. These are natural targets for extending feedback-conditioned sampling to additional agent runtimes.
+
+\section{Conclusion}
+We introduced feedback-conditioned decoding, which reshapes a fixed language model's conditional distribution according to its interaction history. A probabilistic formulation connects temperature and repetition control to exponential tilting and a local KL-regularized objective. A bounded controller turns this formulation into an executable agent policy, allocating exploration to recovery while retaining an action anchor. The completed experiments show improved orchestration success across three backbones and higher full-task success on public business workflows. Component results highlight feedback selection as a central part of the sampling problem, motivating further work on adaptive policies over generation distributions.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\clearpage
+\appendix
+\input{sections/appendix}
+\end{document}
