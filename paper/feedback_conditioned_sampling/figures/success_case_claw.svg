@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="174.330709pt" viewBox="0 0 510.23622 174.330709" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-21T22:07:57.090829</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 174.330709 
+L 510.23622 174.330709 
+L 510.23622 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 5.952756 2.267717 
+L 504.283465 2.267717 
+Q 507.968504 2.267717 507.968504 5.952756 
+L 507.968504 167.811024 
+Q 507.968504 171.496063 504.283465 171.496063 
+L 5.952756 171.496063 
+Q 2.267717 171.496063 2.267717 167.811024 
+L 2.267717 5.952756 
+Q 2.267717 2.267717 5.952756 2.267717 
+z
+" clip-path="url(#p2f009a3844)" style="fill: #f1f3f7; stroke: #d2d7e0; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 10.488189 47.905512 
+L 126.425197 47.905512 
+Q 126.992126 47.905512 126.992126 48.472441 
+L 126.992126 118.204724 
+Q 126.992126 118.771654 126.425197 118.771654 
+L 10.488189 118.771654 
+Q 9.92126 118.771654 9.92126 118.204724 
+L 9.92126 48.472441 
+Q 9.92126 47.905512 10.488189 47.905512 
+z
+" clip-path="url(#p2f009a3844)" style="fill: #ffffff; stroke: #bec5d0; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 130.409826 77.385827 
+Q 134.222319 77.385827 137.084483 77.385827 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #465e88; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 133.884483 75.785827 
+L 137.084483 77.385827 
+L 133.884483 78.985827 
+z
+" clip-path="url(#p2f009a3844)" style="fill: #465e88; stroke: #465e88; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 144 47.905512 
+L 268.724409 47.905512 
+Q 269.858268 47.905512 269.858268 49.03937 
+L 269.858268 117.637795 
+Q 269.858268 118.771654 268.724409 118.771654 
+L 144 118.771654 
+Q 142.866142 118.771654 142.866142 117.637795 
+L 142.866142 49.03937 
+Q 142.866142 47.905512 144 47.905512 
+z
+" clip-path="url(#p2f009a3844)" style="fill: #f2f0f8; stroke: #b8b1d0; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 273.27832 77.385827 
+Q 277.369232 77.385827 280.509815 77.385827 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #465e88; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 277.309815 75.785827 
+L 280.509815 77.385827 
+L 277.309815 78.985827 
+z
+" clip-path="url(#p2f009a3844)" style="fill: #465e88; stroke: #465e88; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 286.866142 47.905512 
+L 497.480315 47.905512 
+Q 498.047244 47.905512 498.047244 48.472441 
+L 498.047244 118.204724 
+Q 498.047244 118.771654 497.480315 118.771654 
+L 286.866142 118.771654 
+Q 286.299213 118.771654 286.299213 118.204724 
+L 286.299213 48.472441 
+Q 286.299213 47.905512 286.866142 47.905512 
+z
+" clip-path="url(#p2f009a3844)" style="fill: #ffffff; stroke: #bec5d0; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 10.488189 155.905512 
+L 497.480315 155.905512 
+Q 498.047244 155.905512 498.047244 156.472441 
+L 498.047244 169.228346 
+Q 498.047244 169.795276 497.480315 169.795276 
+L 10.488189 169.795276 
+Q 9.92126 169.795276 9.92126 169.228346 
+L 9.92126 156.472441 
+Q 9.92126 155.905512 10.488189 155.905512 
+z
+" clip-path="url(#p2f009a3844)" style="fill: #eef6f3"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 9.92126 60.094488 
+L 126.992126 60.094488 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #bec5d0; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 147.968504 85.889764 
+L 263.905512 85.889764 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #ccc6dd; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 286.299213 60.094488 
+L 498.047244 60.094488 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #bec5d0; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 10.488189 138.047244 
+L 498.047244 138.047244 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #bec5d0; stroke-width: 0.55; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 91.700787 147.401575 
+L 93.259843 149.244094 
+L 96.377953 145.133858 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #357b74; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 141.307087 147.401575 
+L 142.866142 149.244094 
+L 145.984252 145.133858 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #357b74; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 190.913386 145.559055 
+L 194.598425 149.244094 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #aa665a; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 190.913386 149.244094 
+L 194.598425 145.559055 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #aa665a; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 240.519685 147.401575 
+L 242.07874 149.244094 
+L 245.19685 145.133858 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #357b74; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 290.125984 147.401575 
+L 291.685039 149.244094 
+L 294.80315 145.133858 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #357b74; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 339.732283 145.559055 
+L 343.417323 149.244094 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #aa665a; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 339.732283 149.244094 
+L 343.417323 145.559055 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #aa665a; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 389.338583 145.559055 
+L 393.023622 149.244094 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #aa665a; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 389.338583 149.244094 
+L 393.023622 145.559055 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #aa665a; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 91.700787 162.992126 
+L 93.259843 164.834646 
+L 96.377953 160.724409 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #357b74; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 141.307087 162.992126 
+L 142.866142 164.834646 
+L 145.984252 160.724409 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #357b74; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 190.913386 162.992126 
+L 192.472441 164.834646 
+L 195.590551 160.724409 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #357b74; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 240.519685 162.992126 
+L 242.07874 164.834646 
+L 245.19685 160.724409 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #357b74; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 290.125984 162.992126 
+L 291.685039 164.834646 
+L 294.80315 160.724409 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #357b74; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 339.732283 162.992126 
+L 341.291339 164.834646 
+L 344.409449 160.724409 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #357b74; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 389.338583 162.992126 
+L 390.897638 164.834646 
+L 394.015748 160.724409 
+" clip-path="url(#p2f009a3844)" style="fill: none; stroke: #357b74; stroke-width: 1.15; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'STIXGeneral'; text-anchor: start; fill: #20242d" x="9.070866" y="14.521927" transform="rotate(-0 9.070866 14.521927)">(b) Product launch coordination</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.1px; font-family: 'STIXGeneral'; text-anchor: end; fill: #626b78" x="500.314961" y="13.18559" transform="rotate(-0 500.314961 13.18559)">ClawArena-Team · Qwen3.5 · seed 2070</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'STIXGeneral'; text-anchor: start; fill: #465e88" x="9.637795" y="27.262597" transform="rotate(-0 9.637795 27.262597)">Task</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.25px; font-family: 'STIXGeneral'; text-anchor: start; fill: #20242d" x="32.598425" y="27.293839" transform="rotate(-0 32.598425 27.293839)">Read specifications and market evidence; deliver the launch documents and final decision.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'STIXGeneral'; text-anchor: start; fill: #465e88" x="10.488189" y="41.435825" transform="rotate(-0 10.488189 41.435825)">Public feedback</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'STIXGeneral'; text-anchor: start; fill: #465e88" x="142.866142" y="41.435825" transform="rotate(-0 142.866142 41.435825)">FCD at the selected event</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'STIXGeneral'; text-anchor: start; fill: #465e88" x="286.299213" y="41.604388" transform="rotate(-0 286.299213 41.604388)">Verified artifacts (excerpts)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'STIXGeneral'; text-anchor: start; fill: #465e88" x="14.173228" y="56.847907" transform="rotate(-0 14.173228 56.847907)">Read("specs/_index.md")</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans Mono'; fill: #aa665a" transform="translate(15.023622 72.145896)">forbidden: ... outside</text>
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans Mono'; fill: #aa665a" transform="translate(15.023622 80.995443)">... accessible scope</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'STIXGeneral'; text-anchor: start; fill: #626b78" x="15.023622" y="103.033581" transform="rotate(-0 15.023622 103.033581)">Public tool result</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'STIXGeneral'; text-anchor: start; fill: #69649a" x="148.251969" y="59.577557" transform="rotate(-0 148.251969 59.577557)">Thought</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'STIXGeneral'; fill: #20242d" transform="translate(148.251969 69.926246)">T: 1.00 → 1.0875</text>
+    <text style="font-size: 9px; font-family: 'STIXGeneral'; fill: #20242d" transform="translate(148.251969 79.619176)">Penalty: 0.50 → 0.7625</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'STIXGeneral'; text-anchor: start; fill: #20242d" x="148.251969" y="96.85538" transform="rotate(-0 148.251969 96.85538)">Action anchor: (1.00, 0.50)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono'; text-anchor: start; fill: #465e88" x="148.251969" y="112.468513" transform="rotate(-0 148.251969 112.468513)">CreateSubagent: specs-reader</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'STIXGeneral'; text-anchor: start; fill: #465e88" x="290.551181" y="56.698032" transform="rotate(-0 290.551181 56.698032)">Later saved outputs</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans Mono'; text-anchor: start; fill: #20242d" x="291.968504" y="69.478356" transform="rotate(-0 291.968504 69.478356)">q2_specs_digest.md</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.3px; font-family: 'STIXGeneral'; text-anchor: start; fill: #626b78" x="291.968504" y="77.952105" transform="rotate(-0 291.968504 77.952105)">10 substantive specification digests</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans Mono'; text-anchor: start; fill: #20242d" x="291.968504" y="87.053159" transform="rotate(-0 291.968504 87.053159)">q3_competitor_threats.md</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.3px; font-family: 'STIXGeneral'; text-anchor: start; fill: #626b78" x="291.968504" y="95.526908" transform="rotate(-0 291.968504 95.526908)">3 current competitor profiles</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans Mono'; text-anchor: start; fill: #20242d" x="291.968504" y="104.667806" transform="rotate(-0 291.968504 104.667806)">audit/launch_decision.json</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.3px; font-family: 'STIXGeneral'; text-anchor: start; fill: #626b78" x="291.968504" y="113.101711" transform="rotate(-0 291.968504 113.101711)">Decision, rationale and source references</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'STIXGeneral'; text-anchor: start; fill: #20242d" x="10.771654" y="131.855245" transform="rotate(-0 10.771654 131.855245)">Round / stage</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.7px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #20242d" x="93.543307" y="132.367025" transform="rotate(-0 93.543307 132.367025)">Profile</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.7px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #20242d" x="143.149606" y="132.367025" transform="rotate(-0 143.149606 132.367025)">Specs</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.7px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #20242d" x="192.755906" y="132.367025" transform="rotate(-0 192.755906 132.367025)">Market</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.7px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #20242d" x="242.362205" y="132.367025" transform="rotate(-0 242.362205 132.367025)">Analytics</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.7px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #20242d" x="291.968504" y="132.367025" transform="rotate(-0 291.968504 132.367025)">Position</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.7px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #20242d" x="341.574803" y="132.367025" transform="rotate(-0 341.574803 132.367025)">Release</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.7px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #20242d" x="391.181102" y="132.367025" transform="rotate(-0 391.181102 132.367025)">Audit</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'STIXGeneral'; text-anchor: start; fill: #626b78" x="15.590551" y="150.421406" transform="rotate(-0 15.590551 150.421406)">Base</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'STIXGeneral'; text-anchor: end; fill: #626b78" x="491.527559" y="150.47591" transform="rotate(-0 491.527559 150.47591)">4/7</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'STIXGeneral'; text-anchor: start; fill: #357b74" x="15.590551" y="166.011957" transform="rotate(-0 15.590551 166.011957)">FCD</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'STIXGeneral'; text-anchor: end; fill: #357b74" x="491.527559" y="166.066462" transform="rotate(-0 491.527559 166.066462)">7/7</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2f009a3844">
+   <rect x="0" y="0" width="510.23622" height="174.330709"/>
+  </clipPath>
+ </defs>
+</svg>

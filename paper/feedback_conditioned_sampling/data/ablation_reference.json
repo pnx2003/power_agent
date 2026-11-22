@@ -1,0 +1,18 @@
+{
+  "qwen35|SkillsBench|FCD": {
+    "model": "qwen35",
+    "benchmark": "SkillsBench",
+    "method": "FCD",
+    "n": 81,
+    "passed": 9,
+    "mean": 0.11558024691358025,
+    "sources": [
+      "/cpfs01/pnx/paper_results/runs/skills_resume_round389_20261027/local/jobs/skillsbench_ablate_error_types_s111"
+    ],
+    "rate": 0.1111111111111111,
+    "observed_n": 81,
+    "missing_as_failure_n": 0,
+    "missing_as_failure_tasks": [],
+    "completion_basis": "observed_full_roster"
+  }
+}

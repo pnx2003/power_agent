@@ -1,0 +1,115 @@
+\section{Feedback-Conditioned Distribution Shaping}
+\label{sec:method}
+We instantiate sampling adaptation as a feedback controller around a frozen model. At each decision, the controller maps completed public tool cycles to sampling parameters and a finite recovery state. The resulting policy depends both on the model's response to its context and on the sampling transformation selected from that context. Adaptation is local to the current task: the controller state is initialized anew for every execution.
+
+\subsection{Interactive generation and the reference policy}
+An agent receives a task $x$ and interacts with an environment. At decision $t$, its history $h_t$ contains the task, previous assistant generations, and public observations. A generation consists of thought tokens $z_t$ followed by an executable action $a_t$. The environment then returns $o_t$, giving
+\begin{equation}
+ p_0(\tau\mid x)
+ =\prod_{t=1}^{H}p_0(z_t\mid h_t)\,p_0(a_t\mid h_t,z_t)\,
+ P(o_t\mid h_t,z_t,a_t).
+ \label{eq:trajectory}
+\end{equation}
+Here $p_0$ denotes the decoder's reference policy, including its reference temperature and presence coefficient. It can differ from the benchmark's standard base decoder; our experiments report both the base decoder and the matched static anchor where complete. The proposed policy changes the two generation factors while keeping the environment, task prompt, tool schema, and stopping budget fixed.
+Under fixed decoding, these conditional distributions already respond to observations through $h_t$. \method\ additionally lets feedback determine the transformation applied to the conditional token distribution. The matched-static comparisons retain the same reference parameters and disable this additional control channel.
+
+\subsection{A tractable family of policy tilts}
+For a fixed token history $h$ and preferred continuation score $A(h,v)$, consider
+\begin{equation}
+ \max_{q\in\Delta(\mathcal V)}
+ \E_{v\sim q}[A(h,v)]-\beta\KL\big(q(\cdot\mid h)\Vert p_0(\cdot\mid h)\big),
+ \qquad \beta>0.
+ \label{eq:kl_objective}
+\end{equation}
+Its optimizer has the exponential form $q^*(v\mid h)\propto p_0(v\mid h)\exp(A(h,v)/\beta)$, a standard distributional view of regularized policy optimization \citep{rafailov2023dpo}. For an agent without an available action-value function, we use a restricted family whose coefficients can be set from execution feedback:
+\begin{equation}
+ q_\phi(v\mid h)
+ =\frac{p_0(v\mid h)^{\alpha(h)}\exp[-\lambda(h)c(v,h)]}{Z_\phi(h)},
+ \quad
+ Z_\phi(h)=\sum_{w\in\mathcal V}p_0(w\mid h)^{\alpha(h)}\exp[-\lambda(h)c(w,h)].
+ \label{eq:tilt}
+\end{equation}
+The coefficient $\alpha$ changes likelihood contrast. Relative to the reference, $\alpha<1$ broadens the distribution and $\alpha>1$ sharpens it. The function $c(v,h)$ is the token-occurrence indicator used by the serving engine's presence penalty; $\lambda$ controls this lexical preference. The two coefficients have distinct moment effects:
+\begin{equation}
+ \frac{\partial}{\partial\alpha}\E_q[\log p_0(v\mid h)]
+ =\operatorname{Var}_q[\log p_0(v\mid h)],\qquad
+ \frac{\partial}{\partial\lambda}\E_q[c(v,h)]
+ =-\operatorname{Var}_q[c(v,h)].
+ \label{eq:sensitivity}
+\end{equation}
+Holding the other coefficient fixed, increasing $\alpha$ favors higher reference likelihood, while increasing $\lambda$ lowers expected token recurrence. Together, these terms represent two different ways to move probability mass. Temperature alone changes relative likelihood contrast, whereas presence control can alter the ranking of previously generated tokens.
+
+Equation~\eqref{eq:tilt} has a direct decoder implementation. Let $\ell_v(h)$ be the model logit and let $(T_0,\rho_0)$ be reference parameters for the current phase. Before truncation,
+\begin{align}
+ p_0(v\mid h)&\propto\exp\big((\ell_v(h)-\rho_0c(v,h))/T_0\big),\\
+ q_\phi(v\mid h)&\propto\exp\big((\ell_v(h)-\rho c(v,h))/T\big).
+\end{align}
+Thus the corresponding coefficients are
+\begin{equation}
+ \alpha(h)=\frac{T_0}{T},\qquad
+ \lambda(h)=\frac{\rho-\rho_0}{T}.
+ \label{eq:implementation}
+\end{equation}
+We use this analytical distribution to characterize the intervention. The implemented decoder applies its ordinary top-$k$ and top-$p$ filters afterward, with identical filter settings across compared policies.
+
+\begin{figure}[t]
+ \centering
+ \includegraphics[width=\linewidth]{figures/method_overview.pdf}
+ \caption{\method\ conditions its generation distribution on public execution feedback. A finite recovery state controls the thought and action channels separately. The model produces one continuation, executes its action, and consumes the resulting observation.}
+ \label{fig:overview}
+\end{figure}
+
+\subsection{Feedback and a finite recovery state}
+\label{sec:state}
+The controller consumes only newly completed action--observation cycles. Its feedback adapter returns an error indicator $e_t^{\mathrm{err}}$, a repetition indicator $e_t^{\mathrm{loop}}$, and, where available, an error type. Error evidence includes explicit tool failures, nonzero execution outcomes, invalid-argument responses, and public assertion failures. Repetition is detected from repeated action--output pairs. The terminal and orchestration adapters count recurring pairs, while the business API adapter uses consecutive recurrences of normalized calls and outputs.
+
+Let $e_t=e_t^{\mathrm{err}}\lor e_t^{\mathrm{loop}}$. The recovery state consists of a remaining window $r_t$, a pressure $u_t\in[0,1]$, and the most recent active error type $\kappa_t$. After processing feedback,
+\begin{align}
+ r_t&=\begin{cases}W,&e_t=1,\\\max(0,r_{t-1}-1),&e_t=0,\end{cases}
+ &
+ u_t&=\begin{cases}\min(1,u_{t-1}+\eta),&e_t=1,\\\gamma u_{t-1},&e_t=0.\end{cases}
+ \label{eq:state}
+\end{align}
+The reference configurations use $W=2$, $\eta=0.35$, and $\gamma=0.5$; the three-seed Qwen3.5 ClawArena-Team main results use $W=3$. A new trigger refreshes the active type; the type is cleared when $r_t=0$. This state is a summary of visible interaction history, not an estimate of the hidden benchmark reward.
+
+A precision-type error indicates that an action's realization needs correction, such as malformed arguments or a syntax error. Other explicit failures and repeated outcomes activate the exploration branch. The terminal and API deployments enable typed precision repair. The Qwen ClawArena-Team configurations and the fixed Qwen3.5 SkillsBench configuration use the exploration branch for detected errors. Appendix~\ref{app:configuration} specifies the configurations for each backbone and benchmark.
+
+\subsection{Allocating exploration between thought and action}
+\label{sec:channels}
+Let $(T_z^0,\rho_z^0)$ and $(T_a^0,\rho_a^0)$ be the thought and action anchors. If $r_t=0$, both channels use their anchors. During exploratory recovery, thought parameters become
+\begin{equation}
+ T_{z,t}=T_z^0+\Delta_Tu_t,\qquad
+ \rho_{z,t}=\rho_z^0+\Delta_\rho u_t,
+ \qquad
+ (T_{a,t},\rho_{a,t})=(T_a^0,\rho_a^0).
+ \label{eq:explore}
+\end{equation}
+The terminal/orchestration configurations use $\Delta_T=0.25$ and $\Delta_\rho=0.75$ from an anchor of $(1.0,0.5)$. The single-run Qwen3.5 business API reference uses $(0.6,0)$ as both anchors, with $\Delta_T=0.45$ and $\Delta_\rho=0.25$. The three-seed Qwen3.5 business API main results instead use thought/action anchors $(0.6,0.3)$ and $(0.6,0)$, with increments $(0.45u,0.5u)$ and coupled recovery. In that configuration, exploratory recovery applies the resulting thought parameters to both channels; precision recovery applies action parameters $(0.4,0)$ to both. Three consecutive API-search-only cycles can also activate a bounded recovery window. Its clean-state thought decoder therefore differs from standard Base.
+
+For typed precision repair, the thought channel retains its anchor and the action channel uses $(T_a^{\mathrm{prec}},\rho_a^{\mathrm{prec}})$, a predefined lower-temperature execution configuration. This reduces the pressure to vary an action whose structure or arguments need correction. The exact values are interface-specific: $(0.8,0.25)$ for the terminal configuration and $(0.2,0)$ for AutomationBench.
+
+These branches expose different ways to allocate sampling adaptation. Exploratory recovery increases the opportunity to sample other reasoning paths; typed precision repair concentrates action generation when available feedback indicates a realization error. Phase-specific and coupled control are deployment choices whose effects we evaluate. Presence control acts at the token level; semantic changes of plan are measured through execution traces and task outcomes.
+
+\begin{algorithm}[t]
+ \caption{Feedback-conditioned decoding (\method)}
+ \label{alg:fcd}
+ \begin{algorithmic}[1]
+ \Require Model logits $\ell_\theta$; task history $h$; anchors; window $W$; task budget
+ \State Initialize pressure $u\gets0$, remaining window $r\gets0$, type $\kappa\gets\varnothing$
+ \While{the agent has not terminated and budget remains}
+   \State Consume each new completed tool cycle once
+   \State $(e,\kappa')\gets\textsc{PublicFeedback}(h)$
+   \State Update $(u,r,\kappa)$ using Eq.~\eqref{eq:state}
+   \State Set thought/action parameters from $r$, $\kappa$, and Eq.~\eqref{eq:explore}
+   \State Sample thought $z\sim q_z(\cdot\mid h)$
+   \State Sample action $a\sim q_a(\cdot\mid h,z)$ using the remaining response budget
+   \State Execute $a$, receive observation $o$, and append $(z,a,o)$ to $h$
+ \EndWhile
+ \State \Return The agent's final artifact and trajectory
+ \end{algorithmic}
+\end{algorithm}
+
+\subsection{Integration with existing agent runtimes}
+\method\ switches decoding parameters at the model's reasoning delimiter. When thought and action use the same parameters, they can be generated in one request. When they differ, the decoder stops at the delimiter and resumes the same token prefix with the action parameters. Both stages share the original response cap. Prefix reuse avoids regenerating the thought, and every emitted token is part of the executed trajectory.
+
+For ClawArena-Team, the intervention applies only to the manager. Worker models, worker sampling policies, and modality support are fixed within each backbone comparison. Audio tasks use a shared Gemma-4-E2B specialist. For terminal and skill tasks, \method\ is inserted at the language-model interface of the existing agent. For AutomationBench, it wraps the same API-discovery agent and uses tool responses already available in the conversation. No additional language model, candidate rollout, or task verifier is called by the controller.

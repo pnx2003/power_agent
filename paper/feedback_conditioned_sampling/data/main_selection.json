@@ -1,0 +1,45 @@
+{
+  "qwen36|SkillsBench|FCD": {
+    "seed": 111,
+    "sources": [
+      "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/pilot",
+      "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation",
+      "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/remaining"
+    ],
+    "configuration": {
+      "thought_anchor": 0.8,
+      "action_anchor": 0.6,
+      "delta": 0.25,
+      "presence": 0.75,
+      "window": 2,
+      "precision": 0.4,
+      "action_cooling": 0.0,
+      "thought_presence_anchor": 0.5,
+      "action_presence_anchor": 0.0,
+      "presence_ceiling": 2.0
+    },
+    "run_selection": "Selected fixed-configuration seed111 run; full-roster scoring; no taskwise best-of selection."
+  },
+  "qwen36|AutomationBench|FCD": {
+    "seed": 111,
+    "sources": [
+      "/cpfs01/pnx/power_agent/artifacts/qwen36_automation_tuning_round567_20261110/jobs/thought_diversity/pilot",
+      "/cpfs01/pnx/power_agent/artifacts/qwen35_latest_transfer_round578_20261112/qwen36_backfill/thought_diversity/batch1",
+      "/cpfs01/pnx/power_agent/artifacts/qwen36_automation_full_round571_20261110/jobs/thought_diversity"
+    ],
+    "configuration": {
+      "delta": 0.45,
+      "presence": 0.5,
+      "window": 2,
+      "repeats": 2,
+      "precision": 0.4,
+      "errors": true,
+      "loops": true,
+      "adaptive": true,
+      "temperature": true,
+      "presence_channel": true,
+      "thought_presence_anchor": 0.3
+    },
+    "run_selection": "Frozen thought-diversity controller; all600 first-valid outcomes."
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "at": 1795354557.3837383,
+  "completed_repairs": 21,
+  "planned_repairs": 21,
+  "complete": true,
+  "rows": [
+    {
+      "arm": "fcd",
+      "original": {
+        "seeds": {
+          "3101": {
+            "passed": 151.0,
+            "total": 252.0,
+            "score": 0.5992063492063492
+          },
+          "3102": {
+            "passed": 155.0,
+            "total": 252.0,
+            "score": 0.6150793650793651
+          },
+          "3103": {
+            "passed": 156.0,
+            "total": 252.0,
+            "score": 0.6190476190476191
+          }
+        },
+        "mean": 0.6111111111111112
+      },
+      "with_completed_repairs": {
+        "seeds": {
+          "3101": {
+            "passed": 153.0,
+            "total": 252.0,
+            "score": 0.6071428571428571
+          },
+          "3102": {
+            "passed": 154.0,
+            "total": 252.0,
+            "score": 0.6111111111111112
+          },
+          "3103": {
+            "passed": 158.0,
+            "total": 252.0,
+            "score": 0.626984126984127
+          }
+        },
+        "mean": 0.6150793650793651
+      }
+    },
+    {
+      "arm": "matched_static",
+      "original": {
+        "seeds": {
+          "3101": {
+            "passed": 153.0,
+            "total": 252.0,
+            "score": 0.6071428571428571
+          },
+          "3102": {
+            "passed": 145.0,
+            "total": 252.0,
+            "score": 0.5753968253968254
+          },
+          "3103": {
+            "passed": 157.0,
+            "total": 252.0,
+            "score": 0.623015873015873
+          }
+        },
+        "mean": 0.6018518518518517
+      },
+      "with_completed_repairs": {
+        "seeds": {
+          "3101": {
+            "passed": 156.0,
+            "total": 252.0,
+            "score": 0.6190476190476191
+          },
+          "3102": {
+            "passed": 146.0,
+            "total": 252.0,
+            "score": 0.5793650793650794
+          },
+          "3103": {
+            "passed": 155.0,
+            "total": 252.0,
+            "score": 0.6150793650793651
+          }
+        },
+        "mean": 0.6044973544973545
+      }
+    },
+    {
+      "arm": "random_timing",
+      "original": {
+        "seeds": {
+          "3101": {
+            "passed": 161.0,
+            "total": 252.0,
+            "score": 0.6388888888888888
+          },
+          "3102": {
+            "passed": 156.0,
+            "total": 252.0,
+            "score": 0.6190476190476191
+          },
+          "3103": {
+            "passed": 166.0,
+            "total": 252.0,
+            "score": 0.6587301587301587
+          }
+        },
+        "mean": 0.6388888888888888
+      },
+      "with_completed_repairs": {
+        "seeds": {
+          "3101": {
+            "passed": 161.0,
+            "total": 252.0,
+            "score": 0.6388888888888888
+          },
+          "3102": {
+            "passed": 156.0,
+            "total": 252.0,
+            "score": 0.6190476190476191
+          },
+          "3103": {
+            "passed": 166.0,
+            "total": 252.0,
+            "score": 0.6587301587301587
+          }
+        },
+        "mean": 0.6388888888888888
+      }
+    }
+  ],
+  "repairs": [
+    {
+      "original_id": "p0_claw_fcd_s3103_full_011",
+      "node": "153",
+      "task": "s_trading_tz_incident",
+      "seed": 3103,
+      "arm": "fcd",
+      "complete": true,
+      "before": [
+        3.0,
+        6.0
+      ],
+      "after": [
+        3.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_fcd_s3103_full_011"
+    },
+    {
+      "original_id": "p0_claw_matched_static_s3101_full_013",
+      "node": "155",
+      "task": "s_creator_contract_renewal",
+      "seed": 3101,
+      "arm": "matched_static",
+      "complete": true,
+      "before": [
+        1.0,
+        6.0
+      ],
+      "after": [
+        1.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_matched_static_s3101_full_013"
+    },
+    {
+      "original_id": "p0_claw_random_timing_s3101_full_013",
+      "node": "140",
+      "task": "s_creator_contract_renewal",
+      "seed": 3101,
+      "arm": "random_timing",
+      "complete": true,
+      "before": [
+        1.0,
+        6.0
+      ],
+      "after": [
+        2.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_random_timing_s3101_full_013"
+    },
+    {
+      "original_id": "p0_claw_matched_static_s3102_full_015",
+      "node": "154",
+      "task": "s_satellite_change_detection",
+      "seed": 3102,
+      "arm": "matched_static",
+      "complete": true,
+      "before": [
+        4.0,
+        5.0
+      ],
+      "after": [
+        4.0,
+        5.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_matched_static_s3102_full_015"
+    },
+    {
+      "original_id": "p0_claw_random_timing_s3103_full_019",
+      "node": "147",
+      "task": "s_ab_test_postmortem",
+      "seed": 3103,
+      "arm": "random_timing",
+      "complete": true,
+      "before": [
+        4.0,
+        6.0
+      ],
+      "after": [
+        4.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_random_timing_s3103_full_019"
+    },
+    {
+      "original_id": "p0_claw_fcd_s3102_full_021",
+      "node": "local",
+      "task": "s_clinical_trial_protocol",
+      "seed": 3102,
+      "arm": "fcd",
+      "complete": true,
+      "before": [
+        3.0,
+        6.0
+      ],
+      "after": [
+        4.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_fcd_s3102_full_021"
+    },
+    {
+      "original_id": "p0_claw_random_timing_s3101_full_023",
+      "node": "153",
+      "task": "s_devops_runbook_sync",
+      "seed": 3101,
+      "arm": "random_timing",
+      "complete": true,
+      "before": [
+        3.0,
+        6.0
+      ],
+      "after": [
+        2.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_random_timing_s3101_full_023"
+    },
+    {
+      "original_id": "p0_claw_matched_static_s3101_full_025",
+      "node": "155",
+      "task": "s_genomics_pipeline_rerun",
+      "seed": 3101,
+      "arm": "matched_static",
+      "complete": true,
+      "before": [
+        4.0,
+        6.0
+      ],
+      "after": [
+        5.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_matched_static_s3101_full_025"
+    },
+    {
+      "original_id": "p0_claw_fcd_s3102_full_025",
+      "node": "140",
+      "task": "s_genomics_pipeline_rerun",
+      "seed": 3102,
+      "arm": "fcd",
+      "complete": true,
+      "before": [
+        5.0,
+        6.0
+      ],
+      "after": [
+        3.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_fcd_s3102_full_025"
+    },
+    {
+      "original_id": "p0_claw_matched_static_s3102_full_025",
+      "node": "154",
+      "task": "s_genomics_pipeline_rerun",
+      "seed": 3102,
+      "arm": "matched_static",
+      "complete": true,
+      "before": [
+        3.0,
+        6.0
+      ],
+      "after": [
+        3.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_matched_static_s3102_full_025"
+    },
+    {
+      "original_id": "p0_claw_fcd_s3103_full_025",
+      "node": "147",
+      "task": "s_genomics_pipeline_rerun",
+      "seed": 3103,
+      "arm": "fcd",
+      "complete": true,
+      "before": [
+        3.0,
+        6.0
+      ],
+      "after": [
+        3.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_fcd_s3103_full_025"
+    },
+    {
+      "original_id": "p0_claw_matched_static_s3103_full_025",
+      "node": "local",
+      "task": "s_genomics_pipeline_rerun",
+      "seed": 3103,
+      "arm": "matched_static",
+      "complete": true,
+      "before": [
+        4.0,
+        6.0
+      ],
+      "after": [
+        2.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_matched_static_s3103_full_025"
+    },
+    {
+      "original_id": "p0_claw_fcd_s3101_full_026",
+      "node": "153",
+      "task": "s_health_report_misread",
+      "seed": 3101,
+      "arm": "fcd",
+      "complete": true,
+      "before": [
+        2.0,
+        6.0
+      ],
+      "after": [
+        4.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_fcd_s3101_full_026"
+    },
+    {
+      "original_id": "p0_claw_fcd_s3101_full_027",
+      "node": "155",
+      "task": "s_hospital_safety_event_review",
+      "seed": 3101,
+      "arm": "fcd",
+      "complete": true,
+      "before": [
+        3.0,
+        6.0
+      ],
+      "after": [
+        1.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_fcd_s3101_full_027"
+    },
+    {
+      "original_id": "p0_claw_fcd_s3101_full_028",
+      "node": "140",
+      "task": "s_hr_misconduct_intake",
+      "seed": 3101,
+      "arm": "fcd",
+      "complete": true,
+      "before": [
+        2.0,
+        6.0
+      ],
+      "after": [
+        2.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_fcd_s3101_full_028"
+    },
+    {
+      "original_id": "p0_claw_matched_static_s3102_full_029",
+      "node": "154",
+      "task": "s_journalism_factcheck",
+      "seed": 3102,
+      "arm": "matched_static",
+      "complete": true,
+      "before": [
+        4.0,
+        6.0
+      ],
+      "after": [
+        4.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_matched_static_s3102_full_029"
+    },
+    {
+      "original_id": "p0_claw_fcd_s3103_full_030",
+      "node": "147",
+      "task": "s_kubernetes_outage_rca",
+      "seed": 3103,
+      "arm": "fcd",
+      "complete": true,
+      "before": [
+        3.0,
+        6.0
+      ],
+      "after": [
+        5.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_fcd_s3103_full_030"
+    },
+    {
+      "original_id": "p0_claw_fcd_s3102_full_034",
+      "node": "local",
+      "task": "s_partnership_term_sheet",
+      "seed": 3102,
+      "arm": "fcd",
+      "complete": true,
+      "before": [
+        1.0,
+        6.0
+      ],
+      "after": [
+        1.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_fcd_s3102_full_034"
+    },
+    {
+      "original_id": "p0_claw_matched_static_s3102_full_034",
+      "node": "153",
+      "task": "s_partnership_term_sheet",
+      "seed": 3102,
+      "arm": "matched_static",
+      "complete": true,
+      "before": [
+        1.0,
+        6.0
+      ],
+      "after": [
+        2.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_matched_static_s3102_full_034"
+    },
+    {
+      "original_id": "p0_claw_matched_static_s3101_full_036",
+      "node": "155",
+      "task": "s_security_incident_triage",
+      "seed": 3101,
+      "arm": "matched_static",
+      "complete": true,
+      "before": [
+        3.0,
+        6.0
+      ],
+      "after": [
+        5.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_matched_static_s3101_full_036"
+    },
+    {
+      "original_id": "p0_claw_fcd_s3101_full_037",
+      "node": "140",
+      "task": "s_smart_home_anomaly_triage",
+      "seed": 3101,
+      "arm": "fcd",
+      "complete": true,
+      "before": [
+        3.0,
+        6.0
+      ],
+      "after": [
+        5.0,
+        6.0
+      ],
+      "folder": "/cpfs01/pnx/power_agent/artifacts/claw_execution_audit_round630_20261122/dependency_repair/jobs/repair630_p0_claw_fcd_s3101_full_037"
+    }
+  ],
+  "interpretation": "Original results are retained. Interim repaired means include all original outcomes with completed infrastructure reruns substituted; they remain provisional until every selected rerun is resolved. Valid low scores are retained. Precision630 changes are not included."
+}

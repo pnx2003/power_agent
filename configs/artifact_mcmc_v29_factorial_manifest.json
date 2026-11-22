@@ -1,0 +1,48 @@
+{
+  "created_at": "2026-09-15T05:39:42.403097+00:00",
+  "version": "2026.09.15.1",
+  "job_name": "artifact-mcmc-power-v29-factorial-8gpu-20260915",
+  "task_names": [
+    "multi-source-data-merger",
+    "crack-7z-hash",
+    "bn-fit-modify",
+    "sanitize-git-repo",
+    "llm-inference-batching-scheduler",
+    "caffe-cifar-10"
+  ],
+  "seeds": [
+    20260915,
+    20260916
+  ],
+  "task_count": 6,
+  "trial_count": 48,
+  "concurrent_trials": 8,
+  "cells": {
+    "single": {
+      "agent_class": "SingleTrajectory",
+      "search_enabled": false,
+      "review_enabled": false
+    },
+    "single_review": {
+      "agent_class": "SingleTrajectoryReview",
+      "search_enabled": false,
+      "review_enabled": true
+    },
+    "mcmc": {
+      "agent_class": "TrajectoryMCMC",
+      "search_enabled": true,
+      "review_enabled": false
+    },
+    "mcmc_review": {
+      "agent_class": "TrajectoryMCMCReview",
+      "search_enabled": true,
+      "review_enabled": true
+    }
+  },
+  "budget": {
+    "sampling_seconds": 13800,
+    "agent_timeout_seconds": 14400,
+    "review_included_in_sampling_budget": true
+  },
+  "interpretation": "Same scaffold 2x2 ablation; historical full2 is only a directional reference. Same caps, with actual tokens and wall time reported separately. Six diagnostic tasks and two seeds are not a full-suite estimate."
+}

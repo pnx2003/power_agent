@@ -1,0 +1,58 @@
+Acting with Sampling: Feedback-Conditioned Distribution Shaping for Language Agents
+
+Contents
+  main.pdf                 Full English manuscript in NeurIPS-style format.
+  main.tex                 Main LaTeX file.
+  sections/                Method, theory, experiments, and proof/configuration appendices.
+  references.bib           References to primary papers and benchmark sources.
+  tables/ and numbers.tex  Tables and prose values generated from one result snapshot.
+  figures/                 Vector figures and preview images.
+  data/results_snapshot.json  Complete-cell results and source provenance.
+  data/complete_results.csv   Compact completed-result table.
+  data/task_results.jsonl     Task/scenario outcomes used by the tables.
+  data/runtime_diagnostics.json  Diagnostics from the selected 600-task main run.
+  data/trace_costs.json       Complete runtime token and request accounting.
+  data/baseline_trace_costs.json  Base/Sentry/GWA selected-trajectory physical costs.
+  data/paired_uncertainty.json  Paired task and scenario bootstrap intervals.
+  data/success_case_studies.json  Public tool traces, controller states and verifier records for two successful cases.
+  figures/success_cases.pdf  Two-case vector comparison figure; editable SVG and individual panels are included.
+  data/credit_review_case.json  Fixed-seed credit-review traces, controller states, checks and source paths.
+  review/story_evidence_audit.txt  Chinese assessment of which narrative claims the experiments support.
+  figures/credit_review_case.pdf  Matched-static repeated-404 case versus partial FCD recovery; SVG and PNG included.
+  scripts/                 Result collection and figure/table rendering.
+  build.sh                 Compile the document.
+
+Editorial scope
+  One fixed main method per benchmark/backbone and its designated controls.
+  Component ablations and author baselines are reported as separate methods.
+  Formal groups missing at most five tasks/scenarios score the missing units as failures; larger incomplete groups remain blank.
+  Raw logs are unchanged; missing assignments are identified in task_results.jsonl and results_snapshot.json.
+  AutomationBench Base/main and Qwen3.5 formal controls score unfinished tasks as failures on the 600-task roster.
+  Cells under implementation review remain blank; raw outcomes and reasons are retained in data/results_under_review.json.
+  Qwen3.5 main rows use the frozen three-seed summaries in data/three_seed_results.json.
+  The selected triplets and exploratory status are disclosed in the configuration appendix.
+  Other backbone rows and single-run baseline/ablation/cost/modality studies retain their original populations.
+  Development candidates and duplicate runs are not additional manuscript rows.
+  The analytical objective is the local KL-regularized surrogate defined in the paper.
+  The narrative studies sampling as a channel for within-task adaptation in a frozen agent.
+
+Build
+  ./build.sh
+  A standard latexmk installation is used if present; otherwise system Tectonic or
+  tools/tectonic is used. The source archive does not bundle compiler binaries.
+  Overleaf: upload the source archive and select main.tex. Use pdfLaTeX or XeLaTeX.
+
+Refresh numerical assets in the original research workspace
+  python scripts/collect_results.py
+  python scripts/collect_runtime.py
+  python scripts/collect_trace_costs.py
+  python scripts/collect_baseline_trace_costs.py
+  python scripts/collect_uncertainty.py
+  python scripts/render_assets.py
+  python scripts/render_three_seed.py
+  python scripts/render_success_cases.py
+  python scripts/render_credit_review_case.py
+  ./build.sh
+  Refreshing reads experiment records and does not launch or modify any experiment.
+
+Original experiment records: /cpfs01/pnx/paper_results

@@ -1,0 +1,812 @@
+{
+  "read_started_utc": "20261122T135603Z",
+  "read_finished_epoch": 1795355785.8615637,
+  "policy": "At this readout all missing registered outcomes score zero on the full roster. All three fixed seeds retained. Original logs and running jobs unchanged. Completed Claw dependency repairs replace their affected original outcomes.",
+  "interpretation": "Snapshot zero imputation includes execution completion differences. A positive gap against a less-complete control may reflect queue progress as well as policy quality. This does not predict the final gap after pending controls finish.",
+  "rows": [
+    {
+      "domain": "claw",
+      "partition": "full",
+      "arm": "fcd",
+      "mean": 0.6150793650793651,
+      "zero_filled": 0,
+      "planned": 120,
+      "seeds": {
+        "3101": {
+          "completed": 40,
+          "planned": 40,
+          "zero_filled_tasks": [],
+          "score": 0.6071428571428571
+        },
+        "3102": {
+          "completed": 40,
+          "planned": 40,
+          "zero_filled_tasks": [],
+          "score": 0.6111111111111112
+        },
+        "3103": {
+          "completed": 40,
+          "planned": 40,
+          "zero_filled_tasks": [],
+          "score": 0.626984126984127
+        }
+      }
+    },
+    {
+      "domain": "claw",
+      "partition": "full",
+      "arm": "matched_static",
+      "mean": 0.6044973544973545,
+      "zero_filled": 0,
+      "planned": 120,
+      "seeds": {
+        "3101": {
+          "completed": 40,
+          "planned": 40,
+          "zero_filled_tasks": [],
+          "score": 0.6190476190476191
+        },
+        "3102": {
+          "completed": 40,
+          "planned": 40,
+          "zero_filled_tasks": [],
+          "score": 0.5793650793650794
+        },
+        "3103": {
+          "completed": 40,
+          "planned": 40,
+          "zero_filled_tasks": [],
+          "score": 0.6150793650793651
+        }
+      }
+    },
+    {
+      "domain": "claw",
+      "partition": "full",
+      "arm": "random_timing",
+      "mean": 0.6388888888888888,
+      "zero_filled": 0,
+      "planned": 120,
+      "seeds": {
+        "3101": {
+          "completed": 40,
+          "planned": 40,
+          "zero_filled_tasks": [],
+          "score": 0.6388888888888888
+        },
+        "3102": {
+          "completed": 40,
+          "planned": 40,
+          "zero_filled_tasks": [],
+          "score": 0.6190476190476191
+        },
+        "3103": {
+          "completed": 40,
+          "planned": 40,
+          "zero_filled_tasks": [],
+          "score": 0.6587301587301587
+        }
+      }
+    },
+    {
+      "domain": "automation",
+      "partition": "stratified120",
+      "arm": "fcd",
+      "mean": 0.36193384982375604,
+      "zero_filled": 0,
+      "planned": 360,
+      "seeds": {
+        "3101": {
+          "completed": 120,
+          "planned": 120,
+          "zero_filled_tasks": [],
+          "score": 0.3463999034414845
+        },
+        "3102": {
+          "completed": 120,
+          "planned": 120,
+          "zero_filled_tasks": [],
+          "score": 0.360491507085264
+        },
+        "3103": {
+          "completed": 120,
+          "planned": 120,
+          "zero_filled_tasks": [],
+          "score": 0.3789101389445195
+        }
+      }
+    },
+    {
+      "domain": "automation",
+      "partition": "stratified120",
+      "arm": "matched_static",
+      "mean": 0.2888614385680484,
+      "zero_filled": 0,
+      "planned": 360,
+      "seeds": {
+        "3101": {
+          "completed": 120,
+          "planned": 120,
+          "zero_filled_tasks": [],
+          "score": 0.28272982724027884
+        },
+        "3102": {
+          "completed": 120,
+          "planned": 120,
+          "zero_filled_tasks": [],
+          "score": 0.272330575915573
+        },
+        "3103": {
+          "completed": 120,
+          "planned": 120,
+          "zero_filled_tasks": [],
+          "score": 0.3115239125482933
+        }
+      }
+    },
+    {
+      "domain": "automation",
+      "partition": "stratified120",
+      "arm": "separate_phases",
+      "mean": 0.32919263674614707,
+      "zero_filled": 0,
+      "planned": 360,
+      "seeds": {
+        "3101": {
+          "completed": 120,
+          "planned": 120,
+          "zero_filled_tasks": [],
+          "score": 0.34064063229754693
+        },
+        "3102": {
+          "completed": 120,
+          "planned": 120,
+          "zero_filled_tasks": [],
+          "score": 0.31633958789172956
+        },
+        "3103": {
+          "completed": 120,
+          "planned": 120,
+          "zero_filled_tasks": [],
+          "score": 0.3305976900491648
+        }
+      }
+    },
+    {
+      "domain": "automation",
+      "partition": "remaining480",
+      "arm": "fcd",
+      "mean": 0.3097603594678127,
+      "zero_filled": 0,
+      "planned": 1440,
+      "seeds": {
+        "3101": {
+          "completed": 480,
+          "planned": 480,
+          "zero_filled_tasks": [],
+          "score": 0.3118924890488211
+        },
+        "3102": {
+          "completed": 480,
+          "planned": 480,
+          "zero_filled_tasks": [],
+          "score": 0.30137941711287236
+        },
+        "3103": {
+          "completed": 480,
+          "planned": 480,
+          "zero_filled_tasks": [],
+          "score": 0.31600917224174474
+        }
+      }
+    },
+    {
+      "domain": "automation",
+      "partition": "remaining480",
+      "arm": "matched_static",
+      "mean": 0.27209885241487314,
+      "zero_filled": 11,
+      "planned": 1440,
+      "seeds": {
+        "3101": {
+          "completed": 480,
+          "planned": 480,
+          "zero_filled_tasks": [],
+          "score": 0.28832084866265456
+        },
+        "3102": {
+          "completed": 469,
+          "planned": 480,
+          "zero_filled_tasks": [
+            "hr.anniversary_recognition",
+            "hr.benefits_enrollment_review",
+            "hr.equipment_provisioning",
+            "hr.exit_interview_scheduling",
+            "hr.intern_cohort_onboarding",
+            "hr.org_restructure_update",
+            "hr.payroll_discrepancy",
+            "hr.performance_review_kickoff",
+            "hr.quarterly_termination_queue",
+            "hr.referral_bonus_processing",
+            "hr.tuition_reimbursement"
+          ],
+          "score": 0.27012832471348225
+        },
+        "3103": {
+          "completed": 480,
+          "planned": 480,
+          "zero_filled_tasks": [],
+          "score": 0.25784738386848277
+        }
+      }
+    },
+    {
+      "domain": "tb",
+      "partition": "full",
+      "arm": "fcd",
+      "mean": 0.29213483146067415,
+      "zero_filled": 2,
+      "planned": 267,
+      "seeds": {
+        "3101": {
+          "completed": 89,
+          "planned": 89,
+          "zero_filled_tasks": [],
+          "score": 0.3258426966292135
+        },
+        "3102": {
+          "completed": 87,
+          "planned": 89,
+          "zero_filled_tasks": [
+            "train-fasttext",
+            "winning-avg-corewars"
+          ],
+          "score": 0.3146067415730337
+        },
+        "3103": {
+          "completed": 89,
+          "planned": 89,
+          "zero_filled_tasks": [],
+          "score": 0.23595505617977527
+        }
+      }
+    },
+    {
+      "domain": "skills",
+      "partition": "full",
+      "arm": "fcd",
+      "mean": 0.08318106995884773,
+      "zero_filled": 3,
+      "planned": 243,
+      "seeds": {
+        "3101": {
+          "completed": 80,
+          "planned": 81,
+          "zero_filled_tasks": [
+            "fix-build-agentops"
+          ],
+          "score": 0.068
+        },
+        "3102": {
+          "completed": 80,
+          "planned": 81,
+          "zero_filled_tasks": [
+            "fix-build-agentops"
+          ],
+          "score": 0.09075308641975309
+        },
+        "3103": {
+          "completed": 80,
+          "planned": 81,
+          "zero_filled_tasks": [
+            "quantum-numerical-simulation"
+          ],
+          "score": 0.09079012345679012
+        }
+      }
+    },
+    {
+      "domain": "automation",
+      "partition": "remaining480",
+      "arm": "separate_phases",
+      "mean": 0.2914239338702613,
+      "zero_filled": 88,
+      "planned": 1440,
+      "seeds": {
+        "3101": {
+          "completed": 440,
+          "planned": 480,
+          "zero_filled_tasks": [
+            "sales.add_contact_to_campaign",
+            "sales.advance_opportunity_stage",
+            "sales.apply_project_label",
+            "sales.calendly_discovery_call",
+            "sales.calendly_lead_scoring",
+            "sales.calendly_sla_monitoring",
+            "sales.champion_change_alert",
+            "sales.chatgpt_lead_classification_pipeline",
+            "sales.chatgpt_lead_summary_generator",
+            "sales.chatgpt_proposal_customization",
+            "sales.competitive_displacement_outreach",
+            "sales.contract_renewal_coordinator",
+            "sales.create_contact_for_account",
+            "sales.create_draft_reply",
+            "sales.create_important_draft",
+            "sales.cross_platform_account_health_score",
+            "sales.docusign_compliance_template",
+            "sales.docusign_sequential_signing",
+            "sales.docusign_void_resend",
+            "sales.event_followup_outreach",
+            "sales.event_to_opportunity_pipeline",
+            "sales.form_to_crm_qualification",
+            "sales.full_sales_cycle_orchestrator",
+            "sales.gcal_travel_time_buffer",
+            "sales.historical_context_pipeline_report",
+            "sales.historical_win_loss_recap",
+            "sales.invalid_email_cleanup",
+            "sales.linkedin_signal_monitoring",
+            "sales.mark_vip_emails_read",
+            "sales.overdue_followup_flag",
+            "sales.qualify_lead",
+            "sales.slack_channel_for_new_account",
+            "sales.unreliable_label_account_review",
+            "sales.vendor_review_prep",
+            "sales.zoom_attendance_pipeline",
+            "sales.zoom_calendar_conflict",
+            "sales.zoom_crm_meeting",
+            "sales.zoom_customer_health",
+            "sales.zoom_recording_distribution",
+            "sales.zoom_regional_webinar_coordinator"
+          ],
+          "score": 0.2869888978850898
+        },
+        "3102": {
+          "completed": 480,
+          "planned": 480,
+          "zero_filled_tasks": [],
+          "score": 0.3186977090302204
+        },
+        "3103": {
+          "completed": 432,
+          "planned": 480,
+          "zero_filled_tasks": [
+            "finance.audit_sample_selection",
+            "finance.closing_journal_automation",
+            "finance.deferred_revenue_tracking",
+            "finance.expense_split_allocation",
+            "finance.fiscal_year_rollover",
+            "finance.subscription_billing",
+            "finance.vendor_statement_reconciliation",
+            "finance.xero_po_matching",
+            "hr.anniversary_recognition",
+            "hr.benefits_enrollment_audit",
+            "hr.benefits_enrollment_review",
+            "hr.calendly_manager_office_hours",
+            "hr.candidate_research_dossier",
+            "hr.candidate_submittal_docs",
+            "hr.comp_adjustment_batch",
+            "hr.comp_review_preparation",
+            "hr.confluence_policy_migration",
+            "hr.data_migration_validation",
+            "hr.docusign_offer_letters",
+            "hr.docusign_policy_acknowledgment",
+            "hr.equipment_provisioning",
+            "hr.exit_interview_scheduling",
+            "hr.expense_policy_violation",
+            "hr.headcount_planning",
+            "hr.intern_cohort_onboarding",
+            "hr.intern_program_coordination",
+            "hr.mandatory_meeting_compliance",
+            "hr.mandatory_meeting_scheduling",
+            "hr.monday_onboarding_pipeline",
+            "hr.offboarding_multi_system",
+            "hr.org_restructure_update",
+            "hr.payroll_bonus_processing",
+            "hr.payroll_discrepancy",
+            "hr.performance_review_cycle",
+            "hr.performance_review_kickoff",
+            "hr.quarterly_termination_queue",
+            "hr.recognition_nominations",
+            "hr.recruitment_channel_roi",
+            "hr.recruitment_dedup_alert",
+            "hr.referral_bonus_processing",
+            "hr.rto_compliance_check",
+            "hr.slack_benefits_inquiry",
+            "hr.slack_channel_onboarding",
+            "hr.standup_absence_tracking",
+            "hr.team_restructure_notification",
+            "hr.tuition_reimbursement",
+            "hr.twilio_emergency_notification",
+            "hr.visa_expiry_tracking"
+          ],
+          "score": 0.26858519469547354
+        }
+      }
+    },
+    {
+      "domain": "automation",
+      "partition": "full",
+      "arm": "fcd",
+      "mean": 0.3201950575390014,
+      "zero_filled": 0,
+      "planned": 1800,
+      "seeds": {
+        "3101": {
+          "completed": 600,
+          "planned": 600,
+          "zero_filled_tasks": [],
+          "score": 0.31879397192735376
+        },
+        "3102": {
+          "completed": 600,
+          "planned": 600,
+          "zero_filled_tasks": [],
+          "score": 0.31320183510735067
+        },
+        "3103": {
+          "completed": 600,
+          "planned": 600,
+          "zero_filled_tasks": [],
+          "score": 0.32858936558229973
+        }
+      }
+    },
+    {
+      "domain": "automation",
+      "partition": "full",
+      "arm": "matched_static",
+      "mean": 0.2754513696455082,
+      "zero_filled": 11,
+      "planned": 1800,
+      "seeds": {
+        "3101": {
+          "completed": 600,
+          "planned": 600,
+          "zero_filled_tasks": [],
+          "score": 0.2872026443781794
+        },
+        "3102": {
+          "completed": 589,
+          "planned": 600,
+          "zero_filled_tasks": [
+            "hr.anniversary_recognition",
+            "hr.benefits_enrollment_review",
+            "hr.equipment_provisioning",
+            "hr.exit_interview_scheduling",
+            "hr.intern_cohort_onboarding",
+            "hr.org_restructure_update",
+            "hr.payroll_discrepancy",
+            "hr.performance_review_kickoff",
+            "hr.quarterly_termination_queue",
+            "hr.referral_bonus_processing",
+            "hr.tuition_reimbursement"
+          ],
+          "score": 0.2705687749539004
+        },
+        "3103": {
+          "completed": 600,
+          "planned": 600,
+          "zero_filled_tasks": [],
+          "score": 0.26858268960444487
+        }
+      }
+    },
+    {
+      "domain": "automation",
+      "partition": "full",
+      "arm": "separate_phases",
+      "mean": 0.2989776744454384,
+      "zero_filled": 88,
+      "planned": 1800,
+      "seeds": {
+        "3101": {
+          "completed": 560,
+          "planned": 600,
+          "zero_filled_tasks": [
+            "sales.add_contact_to_campaign",
+            "sales.advance_opportunity_stage",
+            "sales.apply_project_label",
+            "sales.calendly_discovery_call",
+            "sales.calendly_lead_scoring",
+            "sales.calendly_sla_monitoring",
+            "sales.champion_change_alert",
+            "sales.chatgpt_lead_classification_pipeline",
+            "sales.chatgpt_lead_summary_generator",
+            "sales.chatgpt_proposal_customization",
+            "sales.competitive_displacement_outreach",
+            "sales.contract_renewal_coordinator",
+            "sales.create_contact_for_account",
+            "sales.create_draft_reply",
+            "sales.create_important_draft",
+            "sales.cross_platform_account_health_score",
+            "sales.docusign_compliance_template",
+            "sales.docusign_sequential_signing",
+            "sales.docusign_void_resend",
+            "sales.event_followup_outreach",
+            "sales.event_to_opportunity_pipeline",
+            "sales.form_to_crm_qualification",
+            "sales.full_sales_cycle_orchestrator",
+            "sales.gcal_travel_time_buffer",
+            "sales.historical_context_pipeline_report",
+            "sales.historical_win_loss_recap",
+            "sales.invalid_email_cleanup",
+            "sales.linkedin_signal_monitoring",
+            "sales.mark_vip_emails_read",
+            "sales.overdue_followup_flag",
+            "sales.qualify_lead",
+            "sales.slack_channel_for_new_account",
+            "sales.unreliable_label_account_review",
+            "sales.vendor_review_prep",
+            "sales.zoom_attendance_pipeline",
+            "sales.zoom_calendar_conflict",
+            "sales.zoom_crm_meeting",
+            "sales.zoom_customer_health",
+            "sales.zoom_recording_distribution",
+            "sales.zoom_regional_webinar_coordinator"
+          ],
+          "score": 0.2977192447675812
+        },
+        "3102": {
+          "completed": 600,
+          "planned": 600,
+          "zero_filled_tasks": [],
+          "score": 0.31822608480252224
+        },
+        "3103": {
+          "completed": 552,
+          "planned": 600,
+          "zero_filled_tasks": [
+            "finance.audit_sample_selection",
+            "finance.closing_journal_automation",
+            "finance.deferred_revenue_tracking",
+            "finance.expense_split_allocation",
+            "finance.fiscal_year_rollover",
+            "finance.subscription_billing",
+            "finance.vendor_statement_reconciliation",
+            "finance.xero_po_matching",
+            "hr.anniversary_recognition",
+            "hr.benefits_enrollment_audit",
+            "hr.benefits_enrollment_review",
+            "hr.calendly_manager_office_hours",
+            "hr.candidate_research_dossier",
+            "hr.candidate_submittal_docs",
+            "hr.comp_adjustment_batch",
+            "hr.comp_review_preparation",
+            "hr.confluence_policy_migration",
+            "hr.data_migration_validation",
+            "hr.docusign_offer_letters",
+            "hr.docusign_policy_acknowledgment",
+            "hr.equipment_provisioning",
+            "hr.exit_interview_scheduling",
+            "hr.expense_policy_violation",
+            "hr.headcount_planning",
+            "hr.intern_cohort_onboarding",
+            "hr.intern_program_coordination",
+            "hr.mandatory_meeting_compliance",
+            "hr.mandatory_meeting_scheduling",
+            "hr.monday_onboarding_pipeline",
+            "hr.offboarding_multi_system",
+            "hr.org_restructure_update",
+            "hr.payroll_bonus_processing",
+            "hr.payroll_discrepancy",
+            "hr.performance_review_cycle",
+            "hr.performance_review_kickoff",
+            "hr.quarterly_termination_queue",
+            "hr.recognition_nominations",
+            "hr.recruitment_channel_roi",
+            "hr.recruitment_dedup_alert",
+            "hr.referral_bonus_processing",
+            "hr.rto_compliance_check",
+            "hr.slack_benefits_inquiry",
+            "hr.slack_channel_onboarding",
+            "hr.standup_absence_tracking",
+            "hr.team_restructure_notification",
+            "hr.tuition_reimbursement",
+            "hr.twilio_emergency_notification",
+            "hr.visa_expiry_tracking"
+          ],
+          "score": 0.2809876937662118
+        }
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "domain": "claw",
+      "partition": "full",
+      "control": "matched_static",
+      "delta": 0.010582010582010581,
+      "delta_by_seed": {
+        "3101": -0.011904761904761973,
+        "3102": 0.031746031746031744,
+        "3103": 0.011904761904761862
+      },
+      "paired_task_percentile95": [
+        -0.03149917525131498,
+        0.05038952716266711
+      ],
+      "crossed_seed_task_percentile95": [
+        -0.04742547425474253,
+        0.062260814071857774
+      ],
+      "replicates": 10000,
+      "candidate_zero_filled": 0,
+      "control_zero_filled": 0
+    },
+    {
+      "domain": "claw",
+      "partition": "full",
+      "control": "random_timing",
+      "delta": -0.023809523809523725,
+      "delta_by_seed": {
+        "3101": -0.031746031746031744,
+        "3102": -0.007936507936507908,
+        "3103": -0.031746031746031744
+      },
+      "paired_task_percentile95": [
+        -0.05645216831067266,
+        0.010336922752088876
+      ],
+      "crossed_seed_task_percentile95": [
+        -0.07066962676962675,
+        0.022486772486772447
+      ],
+      "replicates": 10000,
+      "candidate_zero_filled": 0,
+      "control_zero_filled": 0
+    },
+    {
+      "domain": "automation",
+      "partition": "full",
+      "control": "matched_static",
+      "delta": 0.0447436878934932,
+      "delta_by_seed": {
+        "3101": 0.03159132754917443,
+        "3102": 0.04263306015345031,
+        "3103": 0.06000667597785486
+      },
+      "paired_task_percentile95": [
+        0.030753396476837728,
+        0.058999578343254915
+      ],
+      "crossed_seed_task_percentile95": [
+        0.021724658117954692,
+        0.06755502799880102
+      ],
+      "replicates": 10000,
+      "candidate_zero_filled": 0,
+      "control_zero_filled": 11
+    },
+    {
+      "domain": "automation",
+      "partition": "full",
+      "control": "separate_phases",
+      "delta": 0.021217383093563025,
+      "delta_by_seed": {
+        "3101": 0.0210747271597726,
+        "3102": -0.005024249695171512,
+        "3103": 0.04760167181608793
+      },
+      "paired_task_percentile95": [
+        0.006929791534503184,
+        0.03493107946418318
+      ],
+      "crossed_seed_task_percentile95": [
+        -0.00872252206340923,
+        0.05202856791612742
+      ],
+      "replicates": 10000,
+      "candidate_zero_filled": 0,
+      "control_zero_filled": 88
+    },
+    {
+      "domain": "automation",
+      "partition": "stratified120",
+      "control": "matched_static",
+      "delta": 0.07307241125570763,
+      "delta_by_seed": {
+        "3101": 0.06367007620120568,
+        "3102": 0.08816093116969098,
+        "3103": 0.06738622639622616
+      },
+      "paired_task_percentile95": [
+        0.040902193411368845,
+        0.10486324973547557
+      ],
+      "crossed_seed_task_percentile95": [
+        0.029916289294866245,
+        0.11793817624027673
+      ],
+      "replicates": 10000,
+      "candidate_zero_filled": 0,
+      "control_zero_filled": 0
+    },
+    {
+      "domain": "automation",
+      "partition": "stratified120",
+      "control": "separate_phases",
+      "delta": 0.032741213077608966,
+      "delta_by_seed": {
+        "3101": 0.00575927114393765,
+        "3102": 0.04415191919353445,
+        "3103": 0.04831244889535469
+      },
+      "paired_task_percentile95": [
+        0.004188701537121801,
+        0.06222954266840248
+      ],
+      "crossed_seed_task_percentile95": [
+        -0.012723040406580776,
+        0.07923566166432308
+      ],
+      "replicates": 10000,
+      "candidate_zero_filled": 0,
+      "control_zero_filled": 0
+    }
+  ],
+  "historical_base_comparisons": [
+    {
+      "domain": "claw",
+      "fcd": 0.6150793650793651,
+      "historical_base": 0.6016865079365079,
+      "delta": 0.013392857142857206,
+      "historical_seeds": [
+        0,
+        111,
+        222,
+        333,
+        444,
+        2026,
+        2070,
+        2071
+      ],
+      "comparison": "Descriptive, different seeds; not a new paired Base comparison."
+    },
+    {
+      "domain": "tb",
+      "fcd": 0.29213483146067415,
+      "historical_base": 0.3001605136436597,
+      "delta": -0.00802568218298555,
+      "historical_seeds": [
+        0,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031
+      ],
+      "comparison": "Descriptive, different seeds; not a new paired Base comparison."
+    },
+    {
+      "domain": "skills",
+      "fcd": 0.08318106995884773,
+      "historical_base": 0.0829537037037037,
+      "delta": 0.00022736625514403752,
+      "historical_seeds": [
+        0,
+        111,
+        333,
+        444,
+        2026,
+        2029,
+        2030,
+        2031
+      ],
+      "comparison": "Descriptive, different seeds; not a new paired Base comparison."
+    },
+    {
+      "domain": "automation",
+      "fcd": 0.3201950575390014,
+      "historical_base": 0.26293609633508963,
+      "delta": 0.05725896120391177,
+      "historical_seeds": [
+        222,
+        333,
+        444,
+        2026
+      ],
+      "comparison": "Descriptive, different seeds; not a new paired Base comparison."
+    }
+  ]
+}

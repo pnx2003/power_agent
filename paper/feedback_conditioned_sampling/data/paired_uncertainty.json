@@ -1,0 +1,137 @@
+{
+  "method": "Paired nonparametric percentile bootstrap on fixed selected trajectories; task resampling, scenario clustering forClaw micro-averaged round success. These intervals quantify variation over benchmark tasks, not independent sampling-seed variation.",
+  "results": [
+    {
+      "model": "qwen35",
+      "benchmark": "TB2.1",
+      "n": 89,
+      "delta": 0.0449438202247191,
+      "lower": -0.0449438202247191,
+      "upper": 0.1348314606741573,
+      "replicates": 5000,
+      "seed": 111,
+      "unit": "task success"
+    },
+    {
+      "model": "qwen35",
+      "benchmark": "ClawArena-Team",
+      "n": 40,
+      "delta": 0.07142857142857142,
+      "lower": 0.003983668500600772,
+      "upper": 0.1417004048582996,
+      "replicates": 5000,
+      "seed": 111,
+      "unit": "scenario-clustered round success"
+    },
+    {
+      "model": "qwen35",
+      "benchmark": "SkillsBench",
+      "n": 81,
+      "delta": 0.017839506172839508,
+      "lower": -0.03771604938271605,
+      "upper": 0.07463117283950615,
+      "replicates": 5000,
+      "seed": 111,
+      "unit": "task mean reward"
+    },
+    {
+      "model": "qwen35",
+      "benchmark": "AutomationBench",
+      "n": 600,
+      "delta": 0.006907884569208895,
+      "lower": -0.015708415931506986,
+      "upper": 0.029132370991864314,
+      "replicates": 5000,
+      "seed": 111,
+      "unit": "task mean reward"
+    },
+    {
+      "model": "qwen36",
+      "benchmark": "TB2.1",
+      "n": 89,
+      "delta": 0.02247191011235955,
+      "lower": -0.056179775280898875,
+      "upper": 0.10112359550561797,
+      "replicates": 5000,
+      "seed": 111,
+      "unit": "task success"
+    },
+    {
+      "model": "qwen36",
+      "benchmark": "ClawArena-Team",
+      "n": 40,
+      "delta": 0.01984126984126984,
+      "lower": -0.047244094488188976,
+      "upper": 0.08764940239043825,
+      "replicates": 5000,
+      "seed": 111,
+      "unit": "scenario-clustered round success"
+    },
+    {
+      "model": "qwen36",
+      "benchmark": "SkillsBench",
+      "n": 81,
+      "delta": 0.02725925925925926,
+      "lower": -0.04292654320987653,
+      "upper": 0.09491358024691358,
+      "replicates": 5000,
+      "seed": 111,
+      "unit": "task mean reward"
+    },
+    {
+      "model": "qwen36",
+      "benchmark": "AutomationBench",
+      "n": 600,
+      "delta": 0.03239389219923557,
+      "lower": 0.006857960677791056,
+      "upper": 0.05844234907474806,
+      "replicates": 5000,
+      "seed": 111,
+      "unit": "task mean reward"
+    },
+    {
+      "model": "glm",
+      "benchmark": "TB2.1",
+      "n": 89,
+      "delta": 0.0449438202247191,
+      "lower": -0.056179775280898875,
+      "upper": 0.14606741573033707,
+      "replicates": 5000,
+      "seed": 111,
+      "unit": "task success"
+    },
+    {
+      "model": "glm",
+      "benchmark": "ClawArena-Team",
+      "n": 40,
+      "delta": 0.04365079365079365,
+      "lower": -0.01606587640886125,
+      "upper": 0.10041094611002134,
+      "replicates": 5000,
+      "seed": 111,
+      "unit": "scenario-clustered round success"
+    },
+    {
+      "model": "glm",
+      "benchmark": "SkillsBench",
+      "n": 81,
+      "delta": 0.04197530864197531,
+      "lower": -0.037037037037037035,
+      "upper": 0.12345679012345678,
+      "replicates": 5000,
+      "seed": 111,
+      "unit": "task mean reward"
+    },
+    {
+      "model": "glm",
+      "benchmark": "AutomationBench",
+      "n": 600,
+      "delta": 0.0034228907485071756,
+      "lower": -0.01053288930459158,
+      "upper": 0.017014613515938613,
+      "replicates": 5000,
+      "seed": 111,
+      "unit": "task mean reward"
+    }
+  ]
+}

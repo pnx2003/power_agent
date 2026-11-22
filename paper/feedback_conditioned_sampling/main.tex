@@ -1,0 +1,88 @@
+\documentclass{article}
+\usepackage[preprint]{neurips_2026}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{graphicx,booktabs,multirow}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{algorithm,algpseudocode}
+\usepackage{enumitem,xcolor,url}
+\usepackage[colorlinks=true,citecolor=blue!55!black,linkcolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+\newcommand{\method}{\textsc{FCD}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\KL}{D_{\mathrm{KL}}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\softmax}{\operatorname{softmax}}
+\newcommand{\range}{\operatorname{range}}
+\newcommand{\blank}{\phantom{00.00}}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem{example}{Example}
+\input{numbers}
+\input{numbers_three_seed}
+\title{Acting with Sampling:\\Feedback-Conditioned Distribution Shaping for Language Agents}
+\author{Anonymous Authors}
+\begin{document}
+\maketitle
+\begin{abstract}
+A language agent's weights can remain frozen while its behavior must adapt throughout execution. Can this adaptation operate directly through sampling? We study feedback-conditioned distribution shaping, in which public execution outcomes control how a fixed model's next-token distribution is sampled. Our training-free instantiation, feedback-conditioned decoding (\method), converts errors and repeated outcomes into temporary changes in temperature and presence penalties. A bounded recovery state controls their intensity, duration, and allocation across thought and action. We characterize the induced policy as a history-dependent exponential tilt, with phase-wise and trajectory-level divergence identities. Across terminal tasks, subagent orchestration, skill-based execution, and business workflows, the evaluated configurations improve over the standard base decoder for three backbones. On the 600-task public AutomationBench suite, Qwen3.5 mean reward increases from \QThreeAutoBase\% to \QThreeAutoOurs\%, averaged over three seeds. Component studies show that explicit errors and recurrence signals have different utility across interfaces, making feedback selection part of the sampling problem. The comparisons include benchmark-specific static anchors and exploratory seed selection; they evaluate the complete configurations. These results support sampling as a practical channel for within-task adaptation and motivate better policies for controlling it.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+An agent's weights may be fixed at deployment, but the behavior required for successful execution changes as the task unfolds. Each tool interaction supplies new evidence about whether the current route is useful. A productive continuation may warrant sustained execution; repeated rejection may warrant trying a different route. The resulting adaptation problem concerns how the agent uses its available behaviors in light of evidence acquired during the task.
+
+Recent work approaches this problem through different parts of the agent policy. Reflexion converts feedback into reflective memory \citep{shinn2023reflexion}; Training-Free GRPO distills comparisons among rollouts into an evolving experiential context \citep{cai2025trainingfree}; and Just-In-Time RL retrieves experience to estimate action advantages and adjust output logits \citep{li2026jitrl}. In parallel, power sampling shows that changing how a model's probability mass is used can elicit reasoning capabilities without updating its weights \citep{karan2026sampling,ji2026scalable}. Together, these perspectives motivate a question: \emph{how much adaptation can be achieved by controlling sampling during the interaction itself?}
+
+Interactive execution provides a distinctive source of information for such control. Model likelihood expresses a preference over continuations, while tool outcomes provide evidence about their effectiveness in the current environment. The two can diverge: a familiar continuation can remain unproductive after repeated failures. Even with fixed decoding parameters, a model's conditional distribution already changes with its history. We investigate an additional, explicit channel in which execution feedback also changes the rule used to sample that distribution. The direction, strength, and duration of distribution shaping become decisions conditioned on the interaction.
+
+We study \emph{feedback-conditioned distribution shaping} through a deliberately lightweight instantiation, feedback-conditioned decoding (\method). It uses public errors and repeated action--output pairs to activate a short recovery window. Repeated triggering evidence increases recovery pressure; non-triggering cycles decay it. Temperature and presence penalties then reshape generation, with either phase-specific or coupled control of thought and action. Deployments with typed precision feedback can use concentrated action sampling for malformed arguments or syntax. When the window expires, sampling returns to its reference configuration. The controller uses the current executed history, without estimating action advantages, accumulating a cross-task experience library, or generating candidate rollouts.
+
+This design turns sampling into a reversible channel for within-task adaptation. We formulate its local changes as history-dependent exponential tilts and characterize where and for how long they alter the induced trajectory distribution. The KL-regularized characterization describes the preference implemented by the decoder; task utility is evaluated empirically. Each visited history retains its own normalizer, distinguishing this interactive policy from a globally normalized trajectory-power target.
+
+We evaluate terminal tasks, subagent orchestration, skill-based tool use, and business API workflows with three backbones. The evaluated configurations improve over the standard base decoder across these interfaces. On AutomationBench, Qwen3.5 mean reward increases from \QThreeAutoBase\% to \QThreeAutoOurs\% over three seeds. These comparisons assess the complete configurations, including changes to clean-state anchors in some deployments. Component studies show that removing explicit-error feedback reduces performance across interfaces, while removing recurrence feedback helps the audio subset of the orchestration benchmark. The evidence supports feedback-conditioned sampling as a practical adaptation mechanism and identifies feedback calibration as a substantive part of its design. Selected execution traces illustrate its behavior alongside the aggregate comparisons.
+
+Our contributions are threefold:
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=3pt]
+\item A formulation of within-task sampling adaptation that connects public execution feedback to history-dependent distribution shaping and characterizes the induced local and trajectory distributions.
+\item A lightweight, training-free controller that implements temporary and reversible sampling changes through a bounded recovery state, without an additional evaluator or candidate rollout.
+\item An empirical study across four interfaces and three backbones, with static-anchor comparisons, component analyses, execution traces, and generation accounting that identify the benefits and limits of the evaluated configurations.
+\end{itemize}
+
+\section{Related Work}
+\label{sec:related}
+\paragraph{Sampling and inference-time reasoning.}
+Power sampling reallocates probability over complete generations using a model's own likelihoods \citep{karan2026sampling}. Scalable autoregressive approximations and particle methods study how to realize such sequence-level targets efficiently \citep{ji2026scalable,azizi2026powersmc}. The relationship between power targets, self-reward RL, and distillation has also been formalized \citep{tomihari2026bridges}. Our focus is the conditional policy used during a live interaction: coefficients respond to observations, and thought and action can receive different interventions. The path normalizers remain part of the induced trajectory law.
+
+\paragraph{Controlling generation distributions.}
+Temperature, nucleus sampling, and typicality-based methods adjust the trade-off between concentration and coverage in text generation \citep{holtzman2020degeneration,meister2023typical}. Context-conditioned temperature selection provides another way to adapt generation to its setting \citep{kong2026room}. \method\ uses errors and stalled execution as online signals and applies its adjustments over a finite number of completed tool cycles. Its probabilistic formulation makes the roles of concentration and token repetition suppression explicit.
+
+\paragraph{Adaptation without weight updates.}
+Training-Free GRPO uses groups of rewarded rollouts to refine experiential context over multiple learning epochs \citep{cai2025trainingfree}. Just-In-Time RL retrieves stored trajectories, estimates action advantages, and modifies output logits through a KL-regularized update \citep{li2026jitrl}. These methods establish context and output distributions as adaptation mechanisms. \method\ studies a more restricted setting: public feedback from the current execution controls a small family of sampling transformations over a finite window. It requires neither an advantage estimate nor a cross-task memory. Its variational characterization concerns the induced decoder preference; it does not identify the feedback heuristic with a task-return advantage.
+
+\paragraph{Agent feedback and recovery.}
+ReAct interleaves reasoning and environment actions \citep{yao2023react}; Reflexion and Self-Refine use feedback to revise behavior or intermediate outputs \citep{shinn2023reflexion,madaan2023selfrefine}. Sentry detects failures, retrieves recovery lessons, and updates an external playbook \citep{ji2026sentry}. Sentinel combines behavioral monitoring with detection and repair \citep{dubey2026sentinel}. Global Workspace Agents use a cognitive architecture with semantic-diversity-dependent generation \citep{shang2026theater}. We compare against these recovery systems using their author implementations. \method\ operates directly on the decoder: its recovery state controls the next conditional distribution while preserving the host task prompt and tools.
+
+\input{sections/method}
+\input{sections/theory}
+\input{sections/experiments}
+
+\section{Discussion}
+\label{sec:discussion}
+The experiments support feedback-conditioned sampling as a practical channel for within-task adaptation. The same frozen model, prompt, and tool interface can produce different execution outcomes when a controller changes how its conditional distribution is sampled. Here adaptation consists of temporary, reversible changes to the sampling policy during a task. The recovery state resets with each execution; the study concerns immediate behavioral control rather than acquired cross-task skills.
+
+The results also distinguish the usefulness of the overall configuration from the contribution of feedback conditioning alone. Some clean-state anchors differ from standard Base. On the single-run ClawArena-Team comparison, the static anchor reaches 64.29\% and FCD 63.89\%, so the gain over Base cannot be attributed entirely to recovery. The three-seed AutomationBench comparison likewise includes a different clean-state thought presence penalty. Explicit-error ablations support the relevance of feedback, but they do not establish that the current trigger timing is optimal. A complete matched-anchor comparison would more directly isolate the additional control channel.
+
+Feedback selection and phase allocation remain interface-dependent. Removing the loop trigger reduces non-audio orchestration performance while improving the audio subset. Shared phase parameters perform differently across the evaluated tasks, and the AutomationBench main configuration uses coupled recovery. These observations motivate treating the feedback adapter and the allocation of sampling changes as parts of the policy being studied. The selected execution traces illustrate alternative routes, including partial recovery, without isolating the causal effect of an individual intervention.
+
+The original Qwen3.5 triplets were selected after inspecting completed evaluations, and their intervals are exploratory (Appendix~\ref{app:three_seed}); component studies retain single-run evaluations. Terminal-Bench's Qwen3.5 interval includes zero. Remaining questions include independently fixed seeds, matched static and constant-exploration controls, realized-budget comparisons, and transfer of one controller across interfaces. The theoretical results characterize distributional change and its intervention window; empirical task outcomes determine whether that change is useful.
+
+\section{Conclusion}
+We studied sampling as a channel for within-task adaptation in frozen language agents. Feedback-conditioned decoding uses public execution outcomes to control temporary, reversible changes to the generation distribution. Its probabilistic formulation characterizes the induced policy, while experiments show improved execution for the evaluated configurations across four interfaces and three backbones. Component results reveal that the choice of feedback and its use during recovery are consequential and interface-dependent. These findings motivate treating the sampling rule as an explicit component of an agent's adaptive policy.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\clearpage
+\appendix
+\input{sections/appendix}
+\end{document}

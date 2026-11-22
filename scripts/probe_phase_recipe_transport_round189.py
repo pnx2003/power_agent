@@ -1,0 +1,173 @@
+"""Native two-stage HTTP path; offline qualification or a registered real probe."""
+import argparse
+import asyncio
+from datetime import datetime, timezone
+import json
+import math
+import os
+from pathlib import Path
+import sys
+
+import httpx
+from dotenv import load_dotenv
+
+ROOT = Path('/cpfs01/pnx/power_agent')
+sys.path[:0] = [str(ROOT), '/cpfs01/pnx/terminal-bench-2-1']
+from power_agent.phase_recipe_round188 import PhaseRecipeAgent
+from scripts.audit_phase_recipe_round188 import audit_phase_reply
+from scripts.shared_endpoint_actor_reservations import acquire, release, process_live
+
+APIS = ['http://127.0.0.1:18610/v1', 'http://109.22.128.148:18600/v1']
+PROMPT = ('Return exactly this JSON object and no other answer text: '
+          '{"analysis":"ready","plan":"finish","commands":[],"task_complete":true}. '
+          'No commands or external information are needed.')
+CAP = 1024
+
+
+def save(dest, name, data):
+    path = dest/name
+    temporary = path.with_suffix('.tmp')
+    temporary.write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n')
+    temporary.replace(path)
+
+
+def primary_settled():
+    path = ROOT/'artifacts/tb21_queue_qwen35_sampling_confirmation_round171_20261016.json'
+    queue = json.loads(path.read_text())
+    return (queue['phase'] == 'terminal' and not process_live(queue['pid'])
+            and all(not process_live(row.get('pid')) for row in queue['rows']))
+
+
+async def run(dest, *, offline=False, wait_primary=False):
+    dest.mkdir(parents=True, exist_ok=True)
+    if (dest/'registration.json').exists():
+        raise RuntimeError('Already registered. Inspect existing attempt; do not replay model calls.')
+    for filename in ['phase_recipe_round188.py', 'code_recipe_sampling_round157.py']:
+        assert (ROOT/'power_agent'/filename).read_bytes() == (
+            ROOT/'artifacts/phase_recipe_round188_20261016/source'/filename).read_bytes()
+    assert (ROOT/'scripts/audit_phase_recipe_round188.py').read_bytes() == (
+        ROOT/'artifacts/phase_recipe_round188_20261016/source/audit_phase_recipe_round188.py').read_bytes()
+    save(dest, 'registration.json', dict(at=datetime.now(timezone.utc).isoformat(), offline=offline,
+        endpoints=APIS, arms=['phase_recipe', 'split_general_control'], prompt=PROMPT,
+        max_new_tokens_per_reply=CAP, model_reply_limit=80000, max_stage_requests_without_retries=8,
+        retries='Original transport permits up to3 HTTP attempts per stage; every attempt recorded.',
+        max_returned_tokens=4*CAP, all_results_retained=True, formal_task_calls=0,
+        environment_calls=0, task_gain_proven=False,
+        scope='Transport qualification only. Require naturally sampled boundary on each endpoint/arm for two-stage qualification. No task-efficacy conclusion.'))
+    if not offline:
+        if not wait_primary and not primary_settled():
+            raise RuntimeError('Current confirmation still live. Use --wait-primary or wait for terminal queue.')
+        while not primary_settled():
+            save(dest, 'state.json', dict(phase='waiting_primary', pid=os.getpid(),
+                at=datetime.now(timezone.utc).isoformat(), actual_model_calls=0))
+            await asyncio.sleep(45)
+    load_dotenv('/cpfs01/pnx/terminal-bench-2-1/pnx/.env')
+    manifest = json.loads((ROOT/'artifacts/tb21_manifest_qwen35_two_endpoint_sampling_round162_20261016.json').read_text())
+    row = next(row for row in manifest['rows'] if row['arm'] == 'code_recipe')
+    config = json.loads(Path(row['configuration']).read_text())
+    costs = dict(requests=0, responses=0, known_input_tokens=0, known_output_tokens=0)
+    records = []
+    claim = None
+    try:
+        for endpoint_index, api in enumerate(APIS):
+            if not offline:
+                while claim is None:
+                    claim = acquire(api, 1, 'phase-recipe-transport-round189', 'recipe-transport')
+                    if claim is None:
+                        await asyncio.sleep(3)
+            arms = ['phase_recipe', 'split_general_control']
+            if endpoint_index % 2:
+                arms.reverse()
+            for arm in arms:
+                kwargs = dict(config['agent']['kwargs'])
+                kwargs.update(api_base=api, experiment_arm=arm)
+                agent = PhaseRecipeAgent(model_name=config['agent']['model_name'], logs_dir=dest, **kwargs)
+                model = agent._llm
+                wire, requests = [], {}
+
+                def append(event):
+                    with (dest/'physical_rpc.jsonl').open('a') as stream:
+                        stream.write(json.dumps(dict(endpoint=api, arm=arm, offline=offline, **event))+'\n')
+
+                async def before(request):
+                    costs['requests'] += 1
+                    serial = costs['requests']
+                    request.extensions['phase_probe_serial'] = serial
+                    payload = json.loads(request.content)
+                    requests[serial] = payload
+                    append(dict(event='request', serial=serial, payload=payload))
+                    save(dest, 'state.json', dict(phase='running', offline=offline, costs=costs, records=records))
+
+                async def after(response):
+                    await response.aread()
+                    serial = response.request.extensions['phase_probe_serial']
+                    data = response.json()
+                    costs['responses'] += 1
+                    append(dict(event='response', serial=serial, status=response.status_code, response=data))
+                    if response.is_success:
+                        meta = data['meta_info']
+                        costs['known_input_tokens'] += meta['prompt_tokens']
+                        costs['known_output_tokens'] += meta['completion_tokens']
+                        wire.append(dict(payload=requests[serial], response=data))
+
+                pieces = None
+                if offline:
+                    thought = model.tokenizer.encode('Ready.', add_special_tokens=False).ids+[248069]
+                    answer = model.tokenizer.encode('{"analysis":"ready","plan":"finish","commands":[],"task_complete":true}', add_special_tokens=False).ids+[248046]
+                    pieces = iter([thought, answer])
+
+                async def mock(request):
+                    payload = json.loads(request.content)
+                    ids = next(pieces)
+                    return httpx.Response(200, json=dict(meta_info=dict(prompt_tokens=len(payload['input_ids']),
+                        completion_tokens=len(ids), cached_tokens=0, finish_reason=dict(type='stop'),
+                        output_token_logprobs=[[math.log(.6), i, None] for i in ids],
+                        output_top_logprobs=[[[math.log(.6), i, None], [math.log(.36), (i+1001)%200000, None],
+                                             [math.log(.04), (i+2003)%200000, None]] for i in ids])))
+
+                await model._client.aclose()
+                async with httpx.AsyncClient(trust_env=False, timeout=300.,
+                        transport=httpx.MockTransport(mock) if offline else None,
+                        event_hooks=dict(request=[before], response=[after])) as client:
+                    model._client = client
+                    charged_before = model.returned_budget.used
+                    response = await model.continue_action_response(prompt=PROMPT, message_history=[],
+                        prefix_token_ids=[], prefix_proposal_logprobs=[], prefix_base_logprobs=[],
+                        max_new_tokens=CAP, sampling_temperature=.6, seed=2026106101)
+                dual = response.extra['dual_logprobs']
+                published = dict(completion_token_ids=response.completion_token_ids,
+                    base_logprobs=dual['base_logprobs'], proposal_logprobs=dual['proposal_logprobs'])
+                audit = audit_phase_reply(wire, published, reply_cap=CAP, action_code=arm=='phase_recipe',
+                    role_stops=model.stop_token_ids)
+                assert audit['consistent'], audit
+                assert model.returned_budget.used-charged_before == len(response.completion_token_ids)
+                records.append(dict(endpoint=api, arm=arm, audit=audit, stages=model.phase_records,
+                    charged_tokens=model.returned_budget.used-charged_before,
+                    generation_status=response.extra['generation_status'], **published))
+                save(dest, 'state.json', dict(phase='running', offline=offline, costs=costs, records=records))
+            if claim:
+                release(claim['token'])
+                claim = None
+        result = dict(at=datetime.now(timezone.utc).isoformat(), complete=True, offline=offline,
+            transport_qualified=not offline and all(len(r['stages'])==2 for r in records),
+            all_wire_audits_consistent=True, costs=costs, records=records,
+            actual_model_calls=0 if offline else costs['requests'], formal_task_calls=0,
+            environment_calls=0, task_gain_proven=False)
+        save(dest, 'result.json', result)
+        save(dest, 'state.json', dict(phase='terminal', offline=offline, costs=costs))
+        print(json.dumps({k:v for k,v in result.items() if k!='records'}), flush=True)
+    except BaseException as error:
+        save(dest, 'state.json', dict(phase='error', offline=offline, error=repr(error), costs=costs, records=records))
+        raise
+    finally:
+        if claim:
+            release(claim['token'])
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--offline', action='store_true')
+    parser.add_argument('--wait-primary', action='store_true')
+    parser.add_argument('--dest', type=Path, required=True)
+    args = parser.parse_args()
+    asyncio.run(run(args.dest, offline=args.offline, wait_primary=args.wait_primary))

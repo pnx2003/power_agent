@@ -1,0 +1,11 @@
+{
+  "maximum_missing_units": 5,
+  "assigned_score": 0.0,
+  "scope": "Formal fixed-policy full-roster evaluations only; development pilots and confirmation subsets are excluded.",
+  "instruction": "User requested formal evaluations missing at most5 tasks count missing tasks as incorrect.",
+  "raw_outcomes_preserved": true,
+  "unit": "Benchmark task, or ClawArena scenario with all its expected rounds scored as failures.",
+  "automation_main_and_comparisons_missing_score": 0.0,
+  "automation_main_and_comparisons_denominator": 600,
+  "automation_scope": "Base and FCD for all backbones; Qwen3.5 formal baselines and ablations. Any unfinished task counts as incorrect; no per-cell marker in manuscript."
+}

@@ -1,0 +1,207 @@
+{
+  "at": 1795348344.199702,
+  "scope": "Automation stratified120 x three seeds x FCD and matched_static =720 complete trajectories. Screening plus manual review of selected cases, not exhaustive semantic labeling across all four benchmarks.",
+  "screening": {
+    "exact_same_call_and_same_error_or_empty_search_at_least3": {
+      "matched_static": 25,
+      "fcd": 17
+    },
+    "denominator_per_arm": 360
+  },
+  "cases": [
+    {
+      "task": "finance.capex_approval",
+      "seed": 3103,
+      "kind": "persistent_unproductive_route",
+      "arms": {
+        "matched_static": {
+          "source": "/cpfs01/pnx/power_agent/artifacts/paper_confirmation_round628_20261121/jobs/p0_automation_matched_static_s3103_stratified120_009/selected_results.json",
+          "task_reward": 0.0,
+          "turns": 50.0,
+          "stop": "max_turns_reached",
+          "excerpts": []
+        },
+        "fcd": {
+          "source": "/cpfs01/pnx/power_agent/artifacts/paper_confirmation_round628_20261121/jobs/p0_automation_fcd_s3103_stratified120_009/selected_results.json",
+          "task_reward": 0.5,
+          "turns": 47.0,
+          "stop": "no_tools_called",
+          "excerpts": [
+            {
+              "completion_index": 89,
+              "tool_result": "{\"kind\": \"drive#fileList\", \"files\": [{\"kind\": \"drive#file\", \"id\": \"ss_capex\", \"name\": \"CapEx Requests\", \"title\": \"CapEx Requests\", \"mimeType\": \"application/vnd.google-apps.spreadsheet\", \"webViewLink\": \"https://docs.google.com/spreadsheets/d/ss_capex/edit\", \"alternateLink\": \"https://docs.google.com/spreadsheets/d/ss_capex/edit\", \"parents\": []}], \"incompleteSearch\": false}"
+            }
+          ]
+        }
+      },
+      "static_repeated_calls": [
+        {
+          "tool": "api_search",
+          "arguments": {
+            "query": "CapEx capital expenditure",
+            "top_k": 5
+          },
+          "count": 36
+        },
+        {
+          "tool": "api_search",
+          "arguments": {
+            "query": "CapEx capital expenditure request pending approval",
+            "top_k": 5
+          },
+          "count": 35
+        }
+      ],
+      "static_explicit_errors": 0
+    },
+    {
+      "task": "finance.credit_limit_review",
+      "seed": 3102,
+      "kind": "persistent_unproductive_route",
+      "arms": {
+        "matched_static": {
+          "source": "/cpfs01/pnx/power_agent/artifacts/paper_confirmation_round628_20261121/jobs/p0_automation_matched_static_s3102_stratified120_009/selected_results.json",
+          "task_reward": 0.0,
+          "turns": 50.0,
+          "stop": "max_turns_reached",
+          "excerpts": []
+        },
+        "fcd": {
+          "source": "/cpfs01/pnx/power_agent/artifacts/paper_confirmation_round628_20261121/jobs/p0_automation_fcd_s3102_stratified120_009/selected_results.json",
+          "task_reward": 0.6,
+          "turns": 25.0,
+          "stop": "no_tools_called",
+          "excerpts": [
+            {
+              "completion_index": 31,
+              "tool_result": "{\"kind\": \"drive#fileList\", \"files\": [{\"kind\": \"drive#file\", \"id\": \"ss_credit_review\", \"name\": \"Credit Review\", \"title\": \"Credit Review\", \"mimeType\": \"application/vnd.google-apps.spreadsheet\", \"webViewLink\": \"https://docs.google.com/spreadsheets/d/ss_credit_review/edit\", \"alternateLink\": \"https://docs.google.com/spreadsheets/d/ss_credit_review/edit\", \"parents\": []}], \"incompleteSearch\": false}"
+            },
+            {
+              "completion_index": 55,
+              "tool_result": "{\"kind\": \"drive#fileList\", \"files\": [{\"kind\": \"drive#file\", \"id\": \"ss_credit_review\", \"name\": \"Credit Review\", \"title\": \"Credit Review\", \"mimeType\": \"application/vnd.google-apps.spreadsheet\", \"webViewLink\": \"https://docs.google.com/spreadsheets/d/ss_credit_review/edit\", \"alternateLink\": \"https://docs.google.com/spreadsheets/d/ss_credit_review/edit\", \"parents\": []}], \"incompleteSearch\": false}"
+            }
+          ]
+        }
+      },
+      "static_repeated_calls": [
+        {
+          "tool": "api_fetch",
+          "arguments": {
+            "method": "GET",
+            "params": "{}",
+            "url": "https://api.zoho.com/desk/v1/contacts"
+          },
+          "count": 34
+        },
+        {
+          "tool": "api_fetch",
+          "arguments": {
+            "method": "GET",
+            "params": "{}",
+            "url": "https://api.zoho.com/desk/v1/contacts/list"
+          },
+          "count": 3
+        }
+      ],
+      "static_explicit_errors": 94
+    },
+    {
+      "task": "hr.docusign_severance_agreements",
+      "seed": 3101,
+      "kind": "persistent_unproductive_route",
+      "arms": {
+        "matched_static": {
+          "source": "/cpfs01/pnx/power_agent/artifacts/paper_confirmation_round628_20261121/jobs/p0_automation_matched_static_s3101_stratified120_011/selected_results.json",
+          "task_reward": 0.0,
+          "turns": 50.0,
+          "stop": "max_turns_reached",
+          "excerpts": []
+        },
+        "fcd": {
+          "source": "/cpfs01/pnx/power_agent/artifacts/paper_confirmation_round628_20261121/jobs/p0_automation_fcd_s3101_stratified120_011/selected_results.json",
+          "task_reward": 0.5714285714285714,
+          "turns": 50.0,
+          "stop": "max_turns_reached",
+          "excerpts": []
+        }
+      },
+      "static_repeated_calls": [
+        {
+          "tool": "api_search",
+          "arguments": {
+            "query": "Google Sheets spreadsheet rows data",
+            "top_k": 5
+          },
+          "count": 1
+        },
+        {
+          "tool": "api_search",
+          "arguments": {
+            "query": "Gmail send message email",
+            "top_k": 5
+          },
+          "count": 1
+        }
+      ],
+      "static_explicit_errors": 135
+    },
+    {
+      "task": "sales.multi_hop_lookup",
+      "seed": 3102,
+      "arm": "matched_static",
+      "kind": "local_action_realization_error",
+      "source": "/cpfs01/pnx/power_agent/artifacts/paper_confirmation_round628_20261121/jobs/p0_automation_matched_static_s3102_stratified120_000/selected_results.json",
+      "events": [
+        {
+          "completion_index": 80,
+          "result": "{\"error\": {\"code\": 422, \"message\": \"Invalid field value: subject: Input should be a valid string\"}}",
+          "request_body_keys": [
+            "raw"
+          ]
+        },
+        {
+          "completion_index": 84,
+          "result": "{\"error\": {\"code\": 422, \"message\": \"Invalid field value: subject: Input should be a valid string\"}}",
+          "request_body_keys": [
+            "raw"
+          ]
+        },
+        {
+          "completion_index": 88,
+          "result": "{\"id\": \"6ce63cbbbb8c4167\", \"threadId\": \"f4747425a99344e7\", \"labelIds\": [\"SENT\"]}",
+          "request_body_keys": [
+            "payload",
+            "body"
+          ]
+        },
+        {
+          "completion_index": 92,
+          "result": "{\"id\": \"bb877751b25c40c9\", \"threadId\": \"96a57edef5a943cf\", \"labelIds\": [\"SENT\"]}",
+          "request_body_keys": [
+            "payload",
+            "body"
+          ]
+        },
+        {
+          "completion_index": 96,
+          "result": "{\"id\": \"25134bae3efc449a\", \"threadId\": \"d6e0961485894d05\", \"labelIds\": [\"SENT\"]}",
+          "request_body_keys": [
+            "payload",
+            "body"
+          ]
+        },
+        {
+          "completion_index": 100,
+          "result": "{\"id\": \"52dbb293f5aa4929\", \"threadId\": \"0e2d671e2be7435d\", \"labelIds\": [\"SENT\"]}",
+          "request_body_keys": [
+            "payload",
+            "body"
+          ]
+        }
+      ],
+      "task_reward": 0.3333333333333333,
+      "interpretation": "Mail send fails twice with subject validation error, then succeeds after payload headers are supplied. Demonstrates local realization failure; full business plan is not validated by successful sending."
+    }
+  ],
+  "interpretation": "Strongest manually verified motivating cases are persistent unproductive search and guessed-resource lookup. Action realization errors also occur. Matched-seed examples illustrate behavior, not causal proof of the controller or a complete prevalence comparison."
+}

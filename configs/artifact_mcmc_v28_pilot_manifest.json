@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-09-14T12:47:13.221073+00:00",
+  "version": "2026.09.14.2",
+  "task_count": 6,
+  "trials_per_task": 2,
+  "seeds_per_setting": 1,
+  "task_names": [
+    "bn-fit-modify",
+    "caffe-cifar-10",
+    "llm-inference-batching-scheduler",
+    "sanitize-git-repo",
+    "multi-source-data-merger",
+    "crack-7z-hash"
+  ],
+  "interpretation": "Paired pilot: review-only versus review plus exploration/budget changes. Not a full-suite estimate; the two exploration changes are not isolated.",
+  "jobs": {
+    "review": {
+      "name": "artifact-mcmc-power-v28-review-pilot-20260914",
+      "config": "/cpfs01/pnx/power_agent/configs/artifact_mcmc_v28_review_pilot.json",
+      "recent_cut_probability": 0.9,
+      "proposal_budget_fraction": 0.4
+    },
+    "explore": {
+      "name": "artifact-mcmc-power-v28-explore-pilot-20260914",
+      "config": "/cpfs01/pnx/power_agent/configs/artifact_mcmc_v28_explore_pilot.json",
+      "recent_cut_probability": 0.5,
+      "proposal_budget_fraction": 0.25
+    }
+  }
+}

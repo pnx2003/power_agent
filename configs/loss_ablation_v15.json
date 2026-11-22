@@ -1,0 +1,31 @@
+{
+  "job_name": "tb21-loss-ablation-v15-20260908-api",
+  "environment_template": "configs/cumulative_mcmc_v14_bug_rerun.json",
+  "environment_overrides": {"force_api_mcp": true},
+  "historical_comparison": "/tmp/tb_comparison_20260908.json",
+  "task_root": "/cpfs01/pnx/terminal-bench-2-1/tasks",
+  "tasks": [
+    "portfolio-optimization",
+    "build-pmars",
+    "caffe-cifar-10",
+    "llm-inference-batching-scheduler",
+    "bn-fit-modify",
+    "rstan-to-pystan"
+  ],
+  "arms": ["mcmc_busy", "mcmc", "ordinary_t05", "ordinary_t1"],
+  "concurrency": 2,
+  "sampling_seed": 20260908,
+  "model_name": "openai/Qwen/Qwen3.6-35B-A3B",
+  "api_base": "http://127.0.0.1:8000/v1",
+  "tokenizer_path": "/cpfs01/pnx/models/Qwen/Qwen3.6-35B-A3B",
+  "agent_timeout_sec": 14400,
+  "sampling_budget_sec": 13800,
+  "sampling_boundary_reserve_sec": 120,
+  "max_turns": 1000000,
+  "max_tokens": 80000,
+  "request_timeout_sec": 3600,
+  "block_size": 4,
+  "mcmc_steps": 2,
+  "fixed_alpha": 2.0,
+  "proposal_temperature": 0.5
+}

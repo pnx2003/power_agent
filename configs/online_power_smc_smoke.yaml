@@ -1,0 +1,51 @@
+job_name: online-power-smc-smoke
+n_concurrent_trials: 3
+n_attempts: 1
+quiet: false
+environment_build_timeout_multiplier: 5
+retry:
+  max_retries: 0
+artifacts: []
+environment:
+  import_path: "pnx.agentbay_env:AgentBayEnvironment"
+  kwargs:
+    image_id: "imgc-0a8urjagvd7gimsm3"
+    policy_id: "mpg-04poml0tun4ybnp3k"
+    registry_mirror: "https://docker.1panel.live"
+    shared_vm: false
+    pull_timeout_sec: 7200
+    pull_progress_interval_sec: 60
+    pull_stall_timeout_sec: 0
+    pull_max_attempts: 3
+    session_create_serialize: true
+    session_create_lock_path: /tmp/power-agent-session-create.lock
+    session_create_max_attempts: 120
+    capture_pane_max_lines: 2000
+    capture_pane_max_bytes: 50000
+    mcp_max_inflight: 1
+agents:
+  - name: power_agent.online_power_smc:OnlinePowerSMCTerminus
+    model_name: openai/Qwen/Qwen3.6-35B-A3B
+    override_timeout_sec: 14400
+    kwargs:
+      api_base: "http://109.22.115.83:8000/v1"
+      temperature: 0.5
+      max_turns: 20
+      record_terminal_session: false
+      collect_rollout_details: true
+      enable_summarize: false
+      mode: fixed_power_smc
+      particle_count: 4
+      lookahead_horizon: 2
+      fixed_alpha: 1.01
+      adaptive_alpha_candidates: [1.001, 1.002, 1.005, 1.01, 1.02, 1.03, 1.05]
+      adaptive_ess_target: 0.6
+      resample_ess_threshold: 0.5
+      score_mode: turn_normalized
+      sampling_seed: 20260902
+      llm_kwargs:
+        max_tokens: 8192
+        tokenizer_path: /cpfs01/pnx/models/Qwen/Qwen3.6-35B-A3B
+datasets:
+  - path: /cpfs01/pnx/terminal-bench-2-1/tasks
+    task_names: [path-tracing, constraints-scheduling, raman-fitting]

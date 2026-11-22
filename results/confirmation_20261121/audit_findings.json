@@ -1,0 +1,47 @@
+{
+  "at": 1795334134.4127362,
+  "execution_fault": {
+    "description": "Remote Claw runtime lacked ripgrep; official Grep failed.",
+    "hosts_fixed": [
+      "153",
+      "155",
+      "140",
+      "154",
+      "147"
+    ],
+    "affected_jobs": 21,
+    "arms": {
+      "fcd": 10,
+      "matched_static": 8,
+      "random_timing": 3
+    },
+    "fixed": true,
+    "official_tool_verified": true,
+    "reruns": "Six independent queues running; original sampling configuration retained; original outcomes preserved."
+  },
+  "scoring": {
+    "complete_scenario_runs": 360,
+    "rounds_per_seed": 252,
+    "mismatches": []
+  },
+  "controller_observation": {
+    "scope_error_next_replies": 707,
+    "old_behavior": "Scope failures trigger exploratory thought temperature increases.",
+    "new_variant": "claw_precision630 keeps thought anchors and applies configured precision action parameters; 3 tests and frozen-gateway integration passed. Not applied to the infrastructure reruns.",
+    "performance_improvement_unproven": true
+  },
+  "comparison": {
+    "static_control": "T1/presence0.5",
+    "historical_base": "T0.6/presence0",
+    "identical_comparison": false
+  },
+  "evidence": [
+    "dependency_repair.json",
+    "official_grep_verification.json",
+    "scoring_and_scope_evidence.json",
+    "trace_summary.json",
+    "precision_gateway_probe/result.json",
+    "dependency_repair/registration.json",
+    "dependency_repair/results.json"
+  ]
+}

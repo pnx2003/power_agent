@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "qwen35|ClawArena-Team|Static anchor": [
+      "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/jobs/static_claw_missing"
+    ],
+    "qwen35|ClawArena-Team|GWA": [
+      "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/jobs/gwa_claw_missing"
+    ],
+    "qwen35|TB2.1|Sentinel": [
+      "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/jobs/sentinel_tb_full"
+    ],
+    "qwen35|TB2.1|shared phase parameters": [
+      "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/jobs/shared_phase_parameters_tb_full"
+    ],
+    "qwen35|TB2.1|untyped error recovery": [
+      "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/jobs/untyped_error_recovery_tb_full"
+    ],
+    "qwen35|SkillsBench|shared phase parameters": [
+      "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/jobs/shared_phase_parameters_skills_full"
+    ],
+    "qwen35|ClawArena-Team|shared phase parameters": [
+      "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/jobs/shared_phase_parameters_claw_full"
+    ],
+    "qwen35|SkillsBench|untyped error recovery": [
+      "/cpfs01/pnx/paper_results/runs/skills_resume_round389_20261027/local/jobs/skillsbench_ablate_error_types_s111"
+    ]
+  },
+  "equivalent_cells": {
+    "qwen35|AutomationBench|Static anchor": "qwen35|AutomationBench|Base",
+    "qwen35|ClawArena-Team|untyped error recovery": "qwen35|ClawArena-Team|FCD",
+    "qwen35|ClawAudio|untyped error recovery": "qwen35|ClawAudio|FCD",
+    "qwen35|ClawNonAudio|untyped error recovery": "qwen35|ClawNonAudio|FCD"
+  },
+  "queue": "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/registration.json"
+}

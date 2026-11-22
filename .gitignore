@@ -4,6 +4,34 @@ __pycache__/
 .ruff_cache/
 .venv/
 
+# Local services, dependencies, datasets, and raw experiment runs.
+.venvs/
+.runtime/
+.autors/
+.argus_subagents/
+third_party/
+data/
+artifacts/
+logs/
+*.log
+*.log.gz
+.env
+.env.*
+*.pem
+*.key
+
+# Manuscript sources, figures, and compact data are tracked explicitly.
+!paper/feedback_conditioned_sampling/data/
+!paper/feedback_conditioned_sampling/data/**
+paper/**/tools/
+paper/**/review/
+*.aux
+*.blg
+*.fls
+*.fdb_latexmk
+*.out
+*.synctex.gz
+
 # Raw Harbor trials live in the adjacent benchmark repository.
 artifacts/runs/
 artifacts/validation/
@@ -11,4 +39,3 @@ artifacts/*.jsonl
 artifacts/*.csv
 artifacts/*.png
 artifacts/*.pdf
-

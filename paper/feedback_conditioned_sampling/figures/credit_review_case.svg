@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="195.590551pt" viewBox="0 0 510.23622 195.590551" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-22T19:58:42.328205</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 195.590551 
+L 510.23622 195.590551 
+L 510.23622 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 5.952756 2.267717 
+L 504.283465 2.267717 
+Q 507.968504 2.267717 507.968504 5.952756 
+L 507.968504 189.070866 
+Q 507.968504 192.755906 504.283465 192.755906 
+L 5.952756 192.755906 
+Q 2.267717 192.755906 2.267717 189.070866 
+L 2.267717 5.952756 
+Q 2.267717 2.267717 5.952756 2.267717 
+z
+" clip-path="url(#p48868d01a2)" style="fill: #f1f3f7; stroke: #d2d7e0; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 10.488189 48.755906 
+L 156.755906 48.755906 
+Q 157.322835 48.755906 157.322835 49.322835 
+L 157.322835 146.834646 
+Q 157.322835 147.401575 156.755906 147.401575 
+L 10.488189 147.401575 
+Q 9.92126 147.401575 9.92126 146.834646 
+L 9.92126 49.322835 
+Q 9.92126 48.755906 10.488189 48.755906 
+z
+" clip-path="url(#p48868d01a2)" style="fill: #ffffff; stroke: #bec5d0; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 16.440945 109.133858 
+L 150.80315 109.133858 
+Q 151.653543 109.133858 151.653543 109.984252 
+L 151.653543 124.724409 
+Q 151.653543 125.574803 150.80315 125.574803 
+L 16.440945 125.574803 
+Q 15.590551 125.574803 15.590551 124.724409 
+L 15.590551 109.984252 
+Q 15.590551 109.133858 16.440945 109.133858 
+z
+" clip-path="url(#p48868d01a2)" style="fill: #fbf0ed; stroke: #d8b5ab; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 174.897638 48.755906 
+L 276.377953 48.755906 
+Q 276.944882 48.755906 276.944882 49.322835 
+L 276.944882 146.834646 
+Q 276.944882 147.401575 276.377953 147.401575 
+L 174.897638 147.401575 
+Q 174.330709 147.401575 174.330709 146.834646 
+L 174.330709 49.322835 
+Q 174.330709 48.755906 174.897638 48.755906 
+z
+" clip-path="url(#p48868d01a2)" style="fill: #ffffff; stroke: #bec5d0; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 285.448819 48.755906 
+L 386.929134 48.755906 
+Q 387.496063 48.755906 387.496063 49.322835 
+L 387.496063 146.834646 
+Q 387.496063 147.401575 386.929134 147.401575 
+L 285.448819 147.401575 
+Q 284.88189 147.401575 284.88189 146.834646 
+L 284.88189 49.322835 
+Q 284.88189 48.755906 285.448819 48.755906 
+z
+" clip-path="url(#p48868d01a2)" style="fill: #ffffff; stroke: #bec5d0; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 396 48.755906 
+L 497.480315 48.755906 
+Q 498.047244 48.755906 498.047244 49.322835 
+L 498.047244 146.834646 
+Q 498.047244 147.401575 497.480315 147.401575 
+L 396 147.401575 
+Q 395.433071 147.401575 395.433071 146.834646 
+L 395.433071 49.322835 
+Q 395.433071 48.755906 396 48.755906 
+z
+" clip-path="url(#p48868d01a2)" style="fill: #ffffff; stroke: #bec5d0; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 279.514887 99.212598 
+Q 280.914127 99.212598 281.363038 99.212598 
+" clip-path="url(#p48868d01a2)" style="fill: none; stroke: #465e88; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 278.163038 97.612598 
+L 281.363038 99.212598 
+L 278.163038 100.812598 
+z
+" clip-path="url(#p48868d01a2)" style="fill: #465e88; stroke: #465e88; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 390.066068 99.212598 
+Q 391.465308 99.212598 391.91422 99.212598 
+" clip-path="url(#p48868d01a2)" style="fill: none; stroke: #465e88; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 388.71422 97.612598 
+L 391.91422 99.212598 
+L 388.71422 100.812598 
+z
+" clip-path="url(#p48868d01a2)" style="fill: #465e88; stroke: #465e88; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 10.488189 152.503937 
+L 156.755906 152.503937 
+Q 157.322835 152.503937 157.322835 153.070866 
+L 157.322835 167.811024 
+Q 157.322835 168.377953 156.755906 168.377953 
+L 10.488189 168.377953 
+Q 9.92126 168.377953 9.92126 167.811024 
+L 9.92126 153.070866 
+Q 9.92126 152.503937 10.488189 152.503937 
+z
+" clip-path="url(#p48868d01a2)" style="fill: #ffffff; stroke: #bec5d0; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 174.897638 152.503937 
+L 497.480315 152.503937 
+Q 498.047244 152.503937 498.047244 153.070866 
+L 498.047244 167.811024 
+Q 498.047244 168.377953 497.480315 168.377953 
+L 174.897638 168.377953 
+Q 174.330709 168.377953 174.330709 167.811024 
+L 174.330709 153.070866 
+Q 174.330709 152.503937 174.897638 152.503937 
+z
+" clip-path="url(#p48868d01a2)" style="fill: #eef6f3; stroke: #bec5d0; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 9.92126 60.944882 
+L 157.322835 60.944882 
+" clip-path="url(#p48868d01a2)" style="fill: none; stroke: #bec5d0; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 174.330709 60.944882 
+L 276.944882 60.944882 
+" clip-path="url(#p48868d01a2)" style="fill: none; stroke: #bec5d0; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 284.88189 60.944882 
+L 387.496063 60.944882 
+" clip-path="url(#p48868d01a2)" style="fill: none; stroke: #bec5d0; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 395.433071 60.944882 
+L 498.047244 60.944882 
+" clip-path="url(#p48868d01a2)" style="fill: none; stroke: #bec5d0; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'STIXGeneral'; text-anchor: start; fill: #20242d" x="9.070866" y="14.521927" transform="rotate(-0 9.070866 14.521927)">Credit-limit review</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.1px; font-family: 'STIXGeneral'; text-anchor: end; fill: #626b78" x="500.314961" y="13.18559" transform="rotate(-0 500.314961 13.18559)">AutomationBench · Qwen3.5 · seed 3102</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'STIXGeneral'; text-anchor: start; fill: #465e88" x="9.92126" y="27.262597" transform="rotate(-0 9.92126 27.262597)">Task</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.1px; font-family: 'STIXGeneral'; text-anchor: start; fill: #20242d" x="32.598425" y="27.191394" transform="rotate(-0 32.598425 27.191394)">Review customer credit limits; update the sheet and email the credit committee.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'STIXGeneral'; text-anchor: start; fill: #626b78" x="10.488189" y="42.425719" transform="rotate(-0 10.488189 42.425719)">Matched static: persistent failure</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'STIXGeneral'; text-anchor: start; fill: #465e88" x="174.897638" y="42.425719" transform="rotate(-0 174.897638 42.425719)">FCD: a different resource-discovery route</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'STIXGeneral'; text-anchor: start; fill: #465e88" x="14.173228" y="57.680426" transform="rotate(-0 14.173228 57.680426)">Same request, same public failure</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans Mono'; fill: #20242d" transform="translate(15.590551 71.88503)">GET api.zoho.com</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans Mono'; fill: #20242d" transform="translate(15.590551 81.200342)">    /desk/v1/contacts</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans Mono'; text-anchor: start; fill: #aa665a" x="15.590551" y="97.473356" transform="rotate(-0 15.590551 97.473356)">404: Unknown API URL</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #aa665a" x="83.622047" y="119.861737" transform="rotate(-0 83.622047 119.861737)">Identical failed call × 34</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #626b78" transform="translate(15.590551 135.563709)">Guessed sheet IDs also return</text>
+    <text style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #626b78" transform="translate(15.590551 144.557944)">“not found”.</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'STIXGeneral'; text-anchor: start; fill: #465e88" x="178.582677" y="57.538801" transform="rotate(-0 178.582677 57.538801)">Discover the actual file</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'STIXGeneral'; text-anchor: start; fill: #465e88" x="289.133858" y="57.538801" transform="rotate(-0 289.133858 57.538801)">Read the task data</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'STIXGeneral'; text-anchor: start; fill: #465e88" x="399.685039" y="57.538801" transform="rotate(-0 399.685039 57.538801)">Execute the workflow</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans Mono'; text-anchor: start; fill: #20242d" x="179.716535" y="72.429361" transform="rotate(-0 179.716535 72.429361)">GET /drive/v3/files</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'STIXGeneral'; fill: #20242d" transform="translate(179.716535 89.710746)">Query names containing</text>
+    <text style="font-size: 8.5px; font-family: 'STIXGeneral'; fill: #20242d" transform="translate(179.716535 98.820024)">“Credit” or “credit limit”.</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'STIXGeneral'; text-anchor: start; fill: #357b74" x="179.716535" y="119.604452" transform="rotate(-0 179.716535 119.604452)">Credit Review</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.3px; font-family: 'DejaVu Sans Mono'; text-anchor: start; fill: #357b74" x="179.716535" y="131.405127" transform="rotate(-0 179.716535 131.405127)">id: ss_credit_review</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans Mono'; fill: #20242d" transform="translate(290.267717 72.276329)">GET /spreadsheets/</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans Mono'; fill: #20242d" transform="translate(290.267717 80.892994)">ss_credit_review</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #20242d" transform="translate(290.267717 101.264497)">Read customer-credit rows</text>
+    <text style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #20242d" transform="translate(290.267717 110.258731)">through /values/.</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.5px; font-family: 'STIXGeneral'; text-anchor: start; fill: #357b74" x="290.267717" y="131.380038" transform="rotate(-0 290.267717 131.380038)">Use a discovered resource.</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.8px; font-family: 'STIXGeneral'; fill: #357b74" transform="translate(400.818898 72.624298)">Sheet update recorded;</text>
+    <text style="font-size: 8.8px; font-family: 'STIXGeneral'; fill: #357b74" transform="translate(400.818898 82.046829)">committee email: SENT.</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #626b78" transform="translate(400.818898 102.681819)">Some required notification</text>
+    <text style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #626b78" transform="translate(400.818898 111.676054)">content remains incorrect.</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'STIXGeneral'; text-anchor: start; fill: #357b74" x="400.818898" y="131.861022" transform="rotate(-0 400.818898 131.861022)">Partial success</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.8px; font-family: 'STIXGeneral'; text-anchor: start; fill: #626b78" x="15.023622" y="162.766031" transform="rotate(-0 15.023622 162.766031)">50 turns · cutoff</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'STIXGeneral'; text-anchor: end; fill: #626b78" x="152.220472" y="162.542789" transform="rotate(-0 152.220472 162.542789)">0/5 checks</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.8px; font-family: 'STIXGeneral'; text-anchor: start; fill: #357b74" x="179.433071" y="162.810031" transform="rotate(-0 179.433071 162.810031)">25 turns · ended with a final response</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'STIXGeneral'; text-anchor: end; fill: #357b74" x="492.944882" y="162.542789" transform="rotate(-0 492.944882 162.542789)">3/5 checks</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.4px; font-family: 'STIXGeneral'; text-anchor: start; fill: #626b78" x="12.188976" y="181.484969" transform="rotate(-0 12.188976 181.484969)">Recorded paired executions; selected steps are abbreviated. The comparison does not isolate an individual intervention.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p48868d01a2">
+   <rect x="0" y="0" width="510.23622" height="195.590551"/>
+  </clipPath>
+ </defs>
+</svg>

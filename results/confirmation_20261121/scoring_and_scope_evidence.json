@@ -1,0 +1,137 @@
+{
+  "at": 1795334134.406209,
+  "complete_scored_scenarios": 360,
+  "incomplete_run_directories_excluded": 0,
+  "report_metadata_mismatches": [],
+  "verified_missing_rg_jobs": [
+    "p0_claw_fcd_s3103_full_011",
+    "p0_claw_matched_static_s3101_full_013",
+    "p0_claw_random_timing_s3101_full_013",
+    "p0_claw_matched_static_s3102_full_015",
+    "p0_claw_random_timing_s3103_full_019",
+    "p0_claw_fcd_s3102_full_021",
+    "p0_claw_random_timing_s3101_full_023",
+    "p0_claw_matched_static_s3101_full_025",
+    "p0_claw_fcd_s3102_full_025",
+    "p0_claw_matched_static_s3102_full_025",
+    "p0_claw_fcd_s3103_full_025",
+    "p0_claw_matched_static_s3103_full_025",
+    "p0_claw_fcd_s3101_full_026",
+    "p0_claw_fcd_s3101_full_027",
+    "p0_claw_fcd_s3101_full_028",
+    "p0_claw_matched_static_s3102_full_029",
+    "p0_claw_fcd_s3103_full_030",
+    "p0_claw_fcd_s3102_full_034",
+    "p0_claw_matched_static_s3102_full_034",
+    "p0_claw_matched_static_s3101_full_036",
+    "p0_claw_fcd_s3101_full_037"
+  ],
+  "scope_error_next_replies": 707,
+  "scope_error_examples": [
+    {
+      "job": "p0_claw_fcd_s3101_full_000",
+      "at": "2026-11-21T14:25:42.662818+00:00",
+      "plan": {
+        "thought_parameters": {
+          "temperature": 1.175,
+          "presence_penalty": 1.025,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "action_parameters": {
+          "temperature": 1.0,
+          "presence_penalty": 0.5,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "thought_stage": "recovery_thought",
+        "action_stage": "recovery_action_base",
+        "split": true,
+        "state": {
+          "public_error": true,
+          "original_public_error": true,
+          "detected_error_kind": "runtime",
+          "active_error_kind": "runtime",
+          "repeated_action_output": false,
+          "occurrences": 1,
+          "active": true,
+          "pressure": 0.7,
+          "remaining": 3,
+          "public_turn": 4
+        },
+        "observed_new_public_cycle": true,
+        "verifier_feedback_used": false
+      }
+    },
+    {
+      "job": "p0_claw_fcd_s3101_full_000",
+      "at": "2026-11-21T14:26:19.565117+00:00",
+      "plan": {
+        "thought_parameters": {
+          "temperature": 1.13125,
+          "presence_penalty": 0.8937499999999999,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "action_parameters": {
+          "temperature": 1.0,
+          "presence_penalty": 0.5,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "thought_stage": "recovery_thought",
+        "action_stage": "recovery_action_base",
+        "split": true,
+        "state": {
+          "public_error": true,
+          "original_public_error": true,
+          "detected_error_kind": "runtime",
+          "active_error_kind": "runtime",
+          "repeated_action_output": false,
+          "occurrences": 1,
+          "active": true,
+          "pressure": 0.5249999999999999,
+          "remaining": 3,
+          "public_turn": 7
+        },
+        "observed_new_public_cycle": true,
+        "verifier_feedback_used": false
+      }
+    },
+    {
+      "job": "p0_claw_fcd_s3101_full_000",
+      "at": "2026-11-21T14:27:22.010409+00:00",
+      "plan": {
+        "thought_parameters": {
+          "temperature": 1.2078125,
+          "presence_penalty": 1.1234375,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "action_parameters": {
+          "temperature": 1.0,
+          "presence_penalty": 0.5,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "thought_stage": "recovery_thought",
+        "action_stage": "recovery_action_base",
+        "split": true,
+        "state": {
+          "public_error": true,
+          "original_public_error": true,
+          "detected_error_kind": "runtime",
+          "active_error_kind": "runtime",
+          "repeated_action_output": false,
+          "occurrences": 1,
+          "active": true,
+          "pressure": 0.8312499999999999,
+          "remaining": 3,
+          "public_turn": 11
+        },
+        "observed_new_public_cycle": true,
+        "verifier_feedback_used": false
+      }
+    }
+  ]
+}

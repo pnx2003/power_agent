@@ -1,0 +1,693 @@
+{
+  "job_name": "artifact-mcmc-power-v27-affected-8gpu-20260914",
+  "created_at": "2026-09-14T06:31:28.240953+00:00",
+  "implementation_version": "2026.09.14.1",
+  "source_job": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912",
+  "baseline": "/cpfs01/pnx/terminal-bench-2-1/jobs/tb-2-1-qwen-full2",
+  "task_count": 59,
+  "affected_count": 55,
+  "control_count": 4,
+  "selection_rule": "Non-success v26 tasks with recorded implementation, budget, or final-selection exposure, plus all full2 success regressions and four previously successful controls. Exposure is not proof that the fix will make a task pass.",
+  "tasks": [
+    {
+      "task": "adaptive-rejection-sampler",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "internal_InvalidActionGenerationError": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/adaptive-rejection-sampler__fjcjroT"
+    },
+    {
+      "task": "bn-fit-modify",
+      "role": "regression_control",
+      "source_reward": 1,
+      "full2_reward": 1.0,
+      "reasons": {
+        "success_control": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/bn-fit-modify__NJLcn2s"
+    },
+    {
+      "task": "break-filter-js-from-html",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "proposal_exceeded_ten_minutes": 2,
+        "reverse_cut_support_missing": 2,
+        "budget_interruption": 1,
+        "proposal_budget_over_forty_percent": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/break-filter-js-from-html__qkiNkbR"
+    },
+    {
+      "task": "build-cython-ext",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 1,
+        "multiple_completed_candidates_without_final_selector": 5
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/build-cython-ext__syErRrk"
+    },
+    {
+      "task": "build-pov-ray",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 1.0,
+      "reasons": {
+        "reverse_cut_support_missing": 2,
+        "multiple_completed_candidates_without_final_selector": 5,
+        "proposal_budget_over_forty_percent": 1,
+        "full2_success_regression": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/build-pov-ray__2L7DVG7"
+    },
+    {
+      "task": "caffe-cifar-10",
+      "role": "regression_control",
+      "source_reward": 1,
+      "full2_reward": 1.0,
+      "reasons": {
+        "success_control": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/caffe-cifar-10__viiPmJK"
+    },
+    {
+      "task": "cancel-async-tasks",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 2,
+        "multiple_completed_candidates_without_final_selector": 4
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/cancel-async-tasks__oVTC66j"
+    },
+    {
+      "task": "chess-best-move",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 1,
+        "proposal_exceeded_ten_minutes": 1,
+        "internal_InvalidActionGenerationError": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/chess-best-move__wRH7CAi"
+    },
+    {
+      "task": "circuit-fibsqrt",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": null,
+      "reasons": {
+        "internal_IncompleteGenerationError": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/circuit-fibsqrt__Racg876"
+    },
+    {
+      "task": "compile-compcert",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 1.0,
+      "reasons": {
+        "reverse_cut_support_missing": 2,
+        "proposal_exceeded_ten_minutes": 3,
+        "budget_interruption": 1,
+        "proposal_budget_over_forty_percent": 1,
+        "full2_success_regression": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/compile-compcert__d4hr8JL"
+    },
+    {
+      "task": "count-dataset-tokens",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 1.0,
+      "reasons": {
+        "reverse_cut_support_missing": 4,
+        "proposal_exceeded_ten_minutes": 1,
+        "multiple_completed_candidates_without_final_selector": 5,
+        "full2_success_regression": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/count-dataset-tokens__3ZrK8Av"
+    },
+    {
+      "task": "crack-7z-hash",
+      "role": "regression_control",
+      "source_reward": 1,
+      "full2_reward": 1.0,
+      "reasons": {
+        "success_control": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/crack-7z-hash__e7Y2Shz"
+    },
+    {
+      "task": "db-wal-recovery",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 5,
+        "proposal_exceeded_ten_minutes": 1,
+        "budget_interruption": 1,
+        "proposal_budget_over_forty_percent": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/db-wal-recovery__9MdFgdi"
+    },
+    {
+      "task": "distribution-search",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 1.0,
+      "reasons": {
+        "proposal_exceeded_ten_minutes": 1,
+        "internal_AgentBayTransportError": 1,
+        "interrupted_action_rollback": 1,
+        "full2_success_regression": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/distribution-search__ZgvgsJg"
+    },
+    {
+      "task": "dna-assembly",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 1,
+        "internal_InvalidActionGenerationError": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/dna-assembly__VqrTYZX"
+    },
+    {
+      "task": "dna-insert",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "proposal_exceeded_ten_minutes": 1,
+        "reverse_cut_support_missing": 2,
+        "multiple_completed_candidates_without_final_selector": 5
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/dna-insert__zo3NAh5"
+    },
+    {
+      "task": "extract-moves-from-video",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "internal_AgentBayTransportError": 1,
+        "interrupted_action_rollback": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/extract-moves-from-video__y74DGTD"
+    },
+    {
+      "task": "feal-differential-cryptanalysis",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "internal_IncompleteGenerationError": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/feal-differential-cryptanalysis__TNiBw3Y"
+    },
+    {
+      "task": "feal-linear-cryptanalysis",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "internal_IncompleteGenerationError": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/feal-linear-cryptanalysis__uFZdohh"
+    },
+    {
+      "task": "financial-document-processor",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 1.0,
+      "reasons": {
+        "internal_AgentBayTransportError": 1,
+        "interrupted_action_rollback": 1,
+        "full2_success_regression": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/financial-document-processor__wXGQDxz"
+    },
+    {
+      "task": "fix-ocaml-gc",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": null,
+      "reasons": {
+        "proposal_exceeded_ten_minutes": 1,
+        "multiple_completed_candidates_without_final_selector": 9
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/fix-ocaml-gc__4z3MrSR"
+    },
+    {
+      "task": "git-multibranch",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 1.0,
+      "reasons": {
+        "internal_RuntimeError": 1,
+        "interrupted_action_rollback": 1,
+        "full2_success_regression": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/git-multibranch__brpDRiH"
+    },
+    {
+      "task": "gpt2-codegolf",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": null,
+      "reasons": {
+        "internal_RuntimeError": 1,
+        "interrupted_action_rollback": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/gpt2-codegolf__Bnd6D5a"
+    },
+    {
+      "task": "headless-terminal",
+      "role": "affected_retry",
+      "source_reward": null,
+      "full2_reward": 0.0,
+      "reasons": {
+        "internal_InvalidActionGenerationError": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/headless-terminal__DMFX7ge"
+    },
+    {
+      "task": "install-windows-3.11",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": null,
+      "reasons": {
+        "internal_RuntimeError": 1,
+        "interrupted_action_rollback": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/install-windows-3.11__ZDoe7vD"
+    },
+    {
+      "task": "large-scale-text-editing",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 1.0,
+      "reasons": {
+        "reverse_cut_support_missing": 1,
+        "proposal_exceeded_ten_minutes": 1,
+        "internal_RuntimeError": 1,
+        "interrupted_action_rollback": 1,
+        "full2_success_regression": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/large-scale-text-editing__9jHtjAF"
+    },
+    {
+      "task": "llm-inference-batching-scheduler",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 1.0,
+      "reasons": {
+        "proposal_exceeded_ten_minutes": 5,
+        "reverse_cut_support_missing": 2,
+        "internal_AgentBayTransportError": 1,
+        "interrupted_action_rollback": 1,
+        "proposal_budget_over_forty_percent": 1,
+        "full2_success_regression": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/llm-inference-batching-scheduler__Ru2rCcA"
+    },
+    {
+      "task": "make-doom-for-mips",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 2,
+        "internal_AgentBayTransportError": 1,
+        "interrupted_action_rollback": 1,
+        "proposal_budget_over_forty_percent": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/make-doom-for-mips__nU3Dgve"
+    },
+    {
+      "task": "make-mips-interpreter",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "internal_InvalidActionGenerationError": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/make-mips-interpreter__mjiVprs"
+    },
+    {
+      "task": "mcmc-sampling-stan",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "proposal_exceeded_ten_minutes": 1,
+        "reverse_cut_support_missing": 2,
+        "multiple_completed_candidates_without_final_selector": 5
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/mcmc-sampling-stan__xSaP7Wd"
+    },
+    {
+      "task": "model-extraction-relu-logits",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "proposal_exceeded_ten_minutes": 2,
+        "internal_AgentBayTransportError": 1,
+        "interrupted_action_rollback": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/model-extraction-relu-logits__fpXzpxo"
+    },
+    {
+      "task": "mteb-leaderboard",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 3,
+        "proposal_exceeded_ten_minutes": 2,
+        "budget_interruption": 1,
+        "proposal_budget_over_forty_percent": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/mteb-leaderboard__cJcwDfj"
+    },
+    {
+      "task": "mteb-retrieve",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 2,
+        "multiple_completed_candidates_without_final_selector": 4
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/mteb-retrieve__HedzBeZ"
+    },
+    {
+      "task": "multi-source-data-merger",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 1.0,
+      "reasons": {
+        "internal_AgentBayTransportError": 1,
+        "interrupted_action_rollback": 1,
+        "full2_success_regression": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/multi-source-data-merger__ZyKkMrp"
+    },
+    {
+      "task": "overfull-hbox",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 1,
+        "multiple_completed_candidates_without_final_selector": 4
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/overfull-hbox__NEuJiGa"
+    },
+    {
+      "task": "password-recovery",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 1.0,
+      "reasons": {
+        "internal_InvalidActionGenerationError": 1,
+        "full2_success_regression": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/password-recovery__5tpdx3a"
+    },
+    {
+      "task": "path-tracing-reverse",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "budget_interruption": 1,
+        "proposal_budget_over_forty_percent": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/path-tracing-reverse__gi3NEQR"
+    },
+    {
+      "task": "path-tracing",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 1,
+        "proposal_exceeded_ten_minutes": 1,
+        "internal_InvalidActionGenerationError": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/path-tracing__pU2LnY4"
+    },
+    {
+      "task": "polyglot-c-py",
+      "role": "regression_control",
+      "source_reward": 1,
+      "full2_reward": 1.0,
+      "reasons": {
+        "success_control": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/polyglot-c-py__rAL9WRR"
+    },
+    {
+      "task": "polyglot-rust-c",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "proposal_exceeded_ten_minutes": 3,
+        "budget_interruption": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/polyglot-rust-c__gXxSvEJ"
+    },
+    {
+      "task": "portfolio-optimization",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 1.0,
+      "reasons": {
+        "reverse_cut_support_missing": 2,
+        "multiple_completed_candidates_without_final_selector": 5,
+        "full2_success_regression": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/portfolio-optimization__bJBzcJm"
+    },
+    {
+      "task": "protein-assembly",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 3,
+        "internal_InvalidActionGenerationError": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/protein-assembly__d6PiwQ6"
+    },
+    {
+      "task": "pytorch-model-cli",
+      "role": "affected_retry",
+      "source_reward": null,
+      "full2_reward": null,
+      "reasons": {
+        "reverse_cut_support_missing": 2,
+        "proposal_exceeded_ten_minutes": 2,
+        "multiple_completed_candidates_without_final_selector": 3
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/pytorch-model-cli__ikHsBzL"
+    },
+    {
+      "task": "query-optimize",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "multiple_completed_candidates_without_final_selector": 5
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/query-optimize__JXcXKVP"
+    },
+    {
+      "task": "raman-fitting",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 2,
+        "proposal_exceeded_ten_minutes": 1,
+        "multiple_completed_candidates_without_final_selector": 7
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/raman-fitting__c8hKjRc"
+    },
+    {
+      "task": "regex-chess",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "internal_IncompleteGenerationError": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/regex-chess__BvnsoAP"
+    },
+    {
+      "task": "reshard-c4-data",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": null,
+      "reasons": {
+        "multiple_completed_candidates_without_final_selector": 5
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/reshard-c4-data__DUPMY42"
+    },
+    {
+      "task": "sam-cell-seg",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 2,
+        "proposal_exceeded_ten_minutes": 2
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/sam-cell-seg__DAUPA4Z"
+    },
+    {
+      "task": "sanitize-git-repo",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 2,
+        "multiple_completed_candidates_without_final_selector": 4
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/sanitize-git-repo__juPZAkg"
+    },
+    {
+      "task": "schemelike-metacircular-eval",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": null,
+      "reasons": {
+        "proposal_exceeded_ten_minutes": 1,
+        "budget_interruption": 1,
+        "proposal_budget_over_forty_percent": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/schemelike-metacircular-eval__bEDHup3"
+    },
+    {
+      "task": "sqlite-db-truncate",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 1.0,
+      "reasons": {
+        "reverse_cut_support_missing": 1,
+        "proposal_exceeded_ten_minutes": 6,
+        "budget_interruption": 1,
+        "proposal_budget_over_forty_percent": 1,
+        "full2_success_regression": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/sqlite-db-truncate__wrFRRdH"
+    },
+    {
+      "task": "sqlite-with-gcov",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "reverse_cut_support_missing": 1,
+        "multiple_completed_candidates_without_final_selector": 4
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/sqlite-with-gcov__5spzQfP"
+    },
+    {
+      "task": "torch-pipeline-parallelism",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": null,
+      "reasons": {
+        "proposal_exceeded_ten_minutes": 4,
+        "reverse_cut_support_missing": 3,
+        "multiple_completed_candidates_without_final_selector": 3
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/torch-pipeline-parallelism__w6676z8"
+    },
+    {
+      "task": "torch-tensor-parallelism",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "proposal_exceeded_ten_minutes": 1,
+        "internal_RuntimeError": 1,
+        "interrupted_action_rollback": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/torch-tensor-parallelism__cyrGpAK"
+    },
+    {
+      "task": "train-fasttext",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": null,
+      "reasons": {
+        "reverse_cut_support_missing": 3,
+        "proposal_exceeded_ten_minutes": 4,
+        "budget_interruption": 1,
+        "proposal_budget_over_forty_percent": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/train-fasttext__Ntsyu4t"
+    },
+    {
+      "task": "tune-mjcf",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "internal_IncompleteGenerationError": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/tune-mjcf__qrXiuRc"
+    },
+    {
+      "task": "video-processing",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "proposal_exceeded_ten_minutes": 1,
+        "internal_AgentBayTransportError": 1,
+        "interrupted_action_rollback": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/video-processing__5my6S4J"
+    },
+    {
+      "task": "winning-avg-corewars",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "proposal_exceeded_ten_minutes": 3,
+        "budget_interruption": 1,
+        "interrupted_action_rollback": 1,
+        "proposal_budget_over_forty_percent": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/winning-avg-corewars__wTbkURH"
+    },
+    {
+      "task": "write-compressor",
+      "role": "affected_retry",
+      "source_reward": 0.0,
+      "full2_reward": 0.0,
+      "reasons": {
+        "internal_IncompleteGenerationError": 1
+      },
+      "source_trial": "/cpfs01/pnx/power_agent/jobs/artifact-mcmc-power-v26-full-8gpu-20260912/write-compressor__yKdSBUM"
+    }
+  ]
+}

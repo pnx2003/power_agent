@@ -1,0 +1,37 @@
+{
+  "registered_at": 1795270989.3242145,
+  "seeds": [
+    3101,
+    3102,
+    3103
+  ],
+  "hosts": [
+    "http://109.22.128.153:18600",
+    "http://109.22.128.155:18600",
+    "http://109.22.128.140:18600",
+    "http://109.22.128.154:18600",
+    "http://109.22.128.147:18600",
+    "http://127.0.0.1:18610"
+  ],
+  "duration_hours": 12,
+  "task_slots_per_host": 8,
+  "native_server_cap_per_host": 12,
+  "priorities": {
+    "0": "Claw full 3-seed FCD/static/random timing; Automation stratified120 3-seed FCD/static/separate phases",
+    "1": "Complete Automation FCD/static full600 on the same seeds",
+    "2": "Independent full-roster FCD confirmation on Terminal and Skills",
+    "3": "Complete Automation separate-phase control to full600"
+  },
+  "no_new_base": true,
+  "historical_base": "/cpfs01/pnx/power_agent/artifacts/method_recovery_round627_20261121/base_reference.json",
+  "static_control": "Retain each method clean-state thought/action anchors, turn off all feedback recovery; this differs from standard Base.",
+  "primary_contrasts": [
+    "Claw FCD minus matched static",
+    "Claw FCD minus random timing",
+    "Automation FCD minus matched static",
+    "Automation coupled minus separate phases"
+  ],
+  "inference": "Use all three fixed seeds. Paired task/scenario bootstrap and crossed seed/task sensitivity; scenarios remain clusters and rounds retain micro weights. Historical Base comparisons are descriptive and unpaired.",
+  "scoring": "First valid outcome retained, including zero. Infrastructure retries only. Never select seed triplets or tasks by observed reward. No incomplete cohort called a full-suite score.",
+  "stopping": "At 12h stop admission and terminate this campaign owned workers; retain incomplete artifacts, exclude unfinished outcomes. Leave shared model/audio/asset services running."
+}

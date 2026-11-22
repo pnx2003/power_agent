@@ -1,0 +1,29 @@
+{
+  "branch": "publish/fcd-20261122",
+  "target": "https://github.com/pnx2003/power_agent",
+  "included": [
+    "Python package",
+    "research scripts and configurations",
+    "tests",
+    "current FCD manuscript and editable figure assets",
+    "compact manuscript data and fixed-seed confirmation summaries"
+  ],
+  "excluded": [
+    "model weights",
+    "virtual environments and runtime caches",
+    "third-party checkouts",
+    "benchmark datasets",
+    "raw experiment directories",
+    "logs",
+    "compiler binaries",
+    "paper review previews"
+  ],
+  "file_count_before_manifest": 2244,
+  "total_bytes_before_manifest": 22389953,
+  "validation": {
+    "selected_tests_passed": 21,
+    "credential_token_scan_matches": 0,
+    "largest_file_bytes": 5132424
+  },
+  "portability": "Cluster experiment launchers require local benchmark repositories, services, and path adaptation. Published summaries do not contain the full raw run inputs."
+}
