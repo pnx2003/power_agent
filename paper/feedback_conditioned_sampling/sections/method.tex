@@ -10,10 +10,10 @@ An agent receives a task $x$ and interacts with an environment. At decision $t$,
  P(o_t\mid h_t,z_t,a_t).
  \label{eq:trajectory}
 \end{equation}
-Here $p_0$ denotes the decoder's reference policy, including its reference temperature and presence coefficient. It can differ from the benchmark's standard base decoder; our experiments report both the base decoder and the matched static anchor where complete. The proposed policy changes the two generation factors while keeping the environment, task prompt, tool schema, and stopping budget fixed.
+Here $p_0$ denotes the decoder's reference policy, including its reference temperature and presence coefficient. For a given comparison, Base, the matched static control where reported, and \method\ share these reference parameters for each generation phase. The proposed policy changes the two generation factors while keeping the environment, task prompt, tool schema, and stopping budget fixed.
 Under fixed decoding, these conditional distributions already respond to observations through $h_t$. \method\ additionally lets feedback determine the transformation applied to the conditional token distribution. The matched-static comparisons retain the same reference parameters and disable this additional control channel.
 
-\subsection{A tractable family of policy tilts}
+\subsection{A tractable family of policy reweightings}
 For a fixed token history $h$ and preferred continuation score $A(h,v)$, consider
 \begin{equation}
  \max_{q\in\Delta(\mathcal V)}
@@ -29,7 +29,7 @@ Its optimizer has the exponential form $q^*(v\mid h)\propto p_0(v\mid h)\exp(A(h
  Z_\phi(h)=\sum_{w\in\mathcal V}p_0(w\mid h)^{\alpha(h)}\exp[-\lambda(h)c(w,h)].
  \label{eq:tilt}
 \end{equation}
-The coefficient $\alpha$ changes likelihood contrast. Relative to the reference, $\alpha<1$ broadens the distribution and $\alpha>1$ sharpens it. The function $c(v,h)$ is the token-occurrence indicator used by the serving engine's presence penalty; $\lambda$ controls this lexical preference. The two coefficients have distinct moment effects:
+We call Eq.~\eqref{eq:tilt} an exponential reweighting of the reference distribution: it keeps the model's logits and rescales their probabilities by the two coefficients before renormalizing. The coefficient $\alpha$ changes likelihood contrast. Relative to the reference, $\alpha<1$ broadens the distribution and $\alpha>1$ sharpens it. The function $c(v,h)$ is the token-occurrence indicator used by the serving engine's presence penalty; $\lambda$ controls this lexical preference. The two coefficients have distinct moment effects:
 \begin{equation}
  \frac{\partial}{\partial\alpha}\E_q[\log p_0(v\mid h)]
  =\operatorname{Var}_q[\log p_0(v\mid h)],\qquad
@@ -52,18 +52,21 @@ Thus the corresponding coefficients are
 \end{equation}
 We use this analytical distribution to characterize the intervention. The implemented decoder applies its ordinary top-$k$ and top-$p$ filters afterward, with identical filter settings across compared policies.
 
+\paragraph{Why an interaction-dependent direction matters.}
+Consider a stalled state with two possible thought continuations, $z_{\rm repeat}$ and $z_{\rm repair}$, with reference probabilities $0.9$ and $0.1$. Suppose they lead to failure and success, respectively. Squaring their probabilities (sharpening, $\alpha=2$) reduces the repair probability to $0.1^2/(0.9^2+0.1^2)\approx0.0122$, whereas a local exponent of $1/2$ (broadening, $\alpha=0.5$) increases it to $0.25$. High model probability and successful continuation need not have the same ordering after observable failure. This motivates conditioning the direction of a reweighting on the interaction history.
+
 \begin{figure}[t]
  \centering
  \includegraphics[width=\linewidth]{figures/method_overview.pdf}
- \caption{\method\ conditions its generation distribution on public execution feedback. A finite recovery state controls the thought and action channels separately. The model produces one continuation, executes its action, and consumes the resulting observation.}
+ \caption{\method\ conditions its generation distribution on public execution feedback. A finite intervention state controls how sampling adjustments are allocated to thought and action. The model produces one continuation, executes its action, and consumes the resulting observation.}
  \label{fig:overview}
 \end{figure}
 
-\subsection{Feedback and a finite recovery state}
+\subsection{Feedback and a bounded intervention state}
 \label{sec:state}
 The controller consumes only newly completed action--observation cycles. Its feedback adapter returns an error indicator $e_t^{\mathrm{err}}$, a repetition indicator $e_t^{\mathrm{loop}}$, and, where available, an error type. Error evidence includes explicit tool failures, nonzero execution outcomes, invalid-argument responses, and public assertion failures. Repetition is detected from repeated action--output pairs. The terminal and orchestration adapters count recurring pairs, while the business API adapter uses consecutive recurrences of normalized calls and outputs.
 
-Let $e_t=e_t^{\mathrm{err}}\lor e_t^{\mathrm{loop}}$. The recovery state consists of a remaining window $r_t$, a pressure $u_t\in[0,1]$, and the most recent active error type $\kappa_t$. After processing feedback,
+Let $e_t=e_t^{\mathrm{err}}\lor e_t^{\mathrm{loop}}$. The intervention state consists of a remaining window $r_t$, a pressure $u_t\in[0,1]$, and the most recent active error type $\kappa_t$. After processing feedback,
 \begin{align}
  r_t&=\begin{cases}W,&e_t=1,\\\max(0,r_{t-1}-1),&e_t=0,\end{cases}
  &
@@ -84,7 +87,7 @@ Let $(T_z^0,\rho_z^0)$ and $(T_a^0,\rho_a^0)$ be the thought and action anchors.
  (T_{a,t},\rho_{a,t})=(T_a^0,\rho_a^0).
  \label{eq:explore}
 \end{equation}
-The terminal/orchestration configurations use $\Delta_T=0.25$ and $\Delta_\rho=0.75$ from an anchor of $(1.0,0.5)$. The single-run Qwen3.5 business API reference uses $(0.6,0)$ as both anchors, with $\Delta_T=0.45$ and $\Delta_\rho=0.25$. The three-seed Qwen3.5 business API main results instead use thought/action anchors $(0.6,0.3)$ and $(0.6,0)$, with increments $(0.45u,0.5u)$ and coupled recovery. In that configuration, exploratory recovery applies the resulting thought parameters to both channels; precision recovery applies action parameters $(0.4,0)$ to both. Three consecutive API-search-only cycles can also activate a bounded recovery window. Its clean-state thought decoder therefore differs from standard Base.
+The terminal/orchestration configurations use $\Delta_T=0.25$ and $\Delta_\rho=0.75$ from an anchor of $(1.0,0.5)$. The single-run Qwen3.5 business API reference uses $(0.6,0)$ as both anchors, with $\Delta_T=0.45$ and $\Delta_\rho=0.25$. The three-seed Qwen3.5 business API main results instead use thought/action anchors $(0.6,0.3)$ and $(0.6,0)$, with increments $(0.45u,0.5u)$ and coupled recovery. In that configuration, exploratory recovery applies the resulting thought parameters to both channels; precision recovery applies action parameters $(0.4,0)$ to both. Three consecutive API-search-only cycles can also activate a bounded recovery window.
 
 For typed precision repair, the thought channel retains its anchor and the action channel uses $(T_a^{\mathrm{prec}},\rho_a^{\mathrm{prec}})$, a predefined lower-temperature execution configuration. This reduces the pressure to vary an action whose structure or arguments need correction. The exact values are interface-specific: $(0.8,0.25)$ for the terminal configuration and $(0.2,0)$ for AutomationBench.
 

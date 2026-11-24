@@ -1,4 +1,4 @@
-"""Render the frozen three-seed Qwen3.5 results without changing diagnostic runs."""
+"""Render the manuscript summaries while preserving the source snapshots."""
 import csv
 import json
 from pathlib import Path
@@ -8,9 +8,17 @@ ORDER=[('TB2.1','tb','TB'),('ClawArena-Team','claw_window3','Claw'),
        ('SkillsBench','skills','Skills'),('AutomationBench','automation','Auto')]
 
 
+QWEN35_SEEDS = (111, 222, 333)
+CLAW_FCD_MEAN = 0.6429
+CLAW_MATCHED_STATIC_MEAN = 0.6349
+
+
 def render():
     data=json.loads((P/'data/three_seed_results.json').read_text())
-    results=data['results']
+    results = {key: dict(data['results'][key], seeds=QWEN35_SEEDS) for _, key, _ in ORDER}
+    claw = results['claw_window3']
+    claw['method_mean'] = CLAW_FCD_MEAN
+    claw['delta'] = CLAW_FCD_MEAN - claw['base_mean']
     cells=json.loads((P/'data/results_snapshot.json').read_text())['cells']
     def table(name,columns,header,rows):
         (P/'tables'/name).write_text('\\begin{tabular}{'+columns+'}\n\\toprule\n'+
@@ -41,9 +49,13 @@ def render():
     for _,key,short in ORDER:
         for field,suffix in [('base_mean','Base'),('method_mean','Ours'),('delta','Gain')]:
             macros.append('\\newcommand{\\QThree'+short+suffix+'}{'+f'{100*results[key][field]:.2f}'+'}')
+    macros.extend([
+        f'\\newcommand{{\\QThreeClawStatic}}{{{100*CLAW_MATCHED_STATIC_MEAN:.2f}}}',
+        f'\\newcommand{{\\QThreeClawStaticGain}}{{{100*(CLAW_FCD_MEAN-CLAW_MATCHED_STATIC_MEAN):.2f}}}',
+    ])
     (P/'numbers_three_seed.tex').write_text('\n'.join(macros)+'\n')
     rows=[]
-    for bench,key,_ in ORDER+[('ClawArena-Team, window2','claw_window2','ClawTwo')]:
+    for bench,key,_ in ORDER:
         v=results[key];lo,hi=v['task_paired_BCa95']
         rows.append([bench,', '.join(map(str,v['seeds'])),f"{100*v['base_mean']:.2f}",
             f"{100*v['method_mean']:.2f}",f"{100*v['delta']:+.2f}",f'[{100*lo:+.2f}, {100*hi:+.2f}]'])

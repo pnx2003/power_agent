@@ -1,9 +1,9 @@
 \section{Distributional Properties}
 \label{sec:theory}
-The local formulation characterizes how sampling adaptation changes the executed policy: its induced preference, its allocation across phases, and its coverage along a trajectory. We analyze the distribution in Eq.~\eqref{eq:tilt} before optional top-$k$/top-$p$ filtering. Histories include the controller state, and generation is bounded by the task's finite token budget.
+The local formulation characterizes how sampling adaptation changes the executed policy: its induced preference, its allocation across phases, and its coverage along a trajectory. We analyze the distribution in Eq.~\eqref{eq:tilt} before optional top-$k$/top-$p$ filtering. Histories include the controller state, and generation is bounded by the task's finite token budget. These properties describe distributional change; they do not guarantee that the change improves task reward.
 
 \subsection{The induced local preference}
-Define the dimensionless tilt
+Define the dimensionless log reweighting
 \begin{equation}
  g_\phi(h,v)=(\alpha(h)-1)\log p_0(v\mid h)-\lambda(h)c(v,h).
  \label{eq:score}
@@ -24,7 +24,7 @@ This gives the controller a variational interpretation: feedback selects an indu
  J_A(q_A^*)-J_A(q_\phi)=\beta\KL(q_\phi\Vert q_A^*).
  \label{eq:regret}
 \end{equation}
-Thus matching a desired tilted policy and reducing its regularized objective gap are equivalent at a fixed history. \method\ uses feedback to select a tractable policy in this family. Its induced preference is a sampling surrogate, not an estimate of task-return advantage; the identity supplies no guarantee of improved execution reward.
+Thus matching a desired reweighted policy and reducing its regularized objective gap are equivalent at a fixed history. \method\ uses feedback to select a tractable policy in this family. Its induced preference is a sampling surrogate, not an estimate of task-return advantage; the identity supplies no guarantee of improved execution reward.
 
 \subsection{Phase-wise allocation of distributional change}
 The decoder factorizes a reply into thought and action:
@@ -59,7 +59,7 @@ This is the trajectory distribution induced by the local decoder. Its normalizer
 \end{equation}
 Feedback therefore controls not only a local sampling parameter but also the amount and location of distributional change along the executed trajectory.
 
-\begin{proposition}[Local tilt and intervention bounds]
+\begin{proposition}[Local reweighting and intervention bounds]
 \label{prop:bounds}
 Let $B(h)=\max_v g_\phi(h,v)-\min_v g_\phi(h,v)$. Then
 \begin{equation}
@@ -73,7 +73,4 @@ For $H$ decisions and $N_e$ triggering feedback events, the window update in Eq.
  \label{eq:global_bound}
 \end{equation}
 \end{proposition}
-This separates intervention \emph{dose}, measured by the local tilt, from intervention \emph{coverage}, measured by the active window. The implemented controller bounds its coefficients and duration; the proposition describes the resulting divergence for a given range of local scores. Proofs appear in Appendix~\ref{app:proofs}.
-
-\paragraph{Why an interaction-dependent direction matters.}
-Consider a stalled state with two possible thought continuations, $z_{\rm repeat}$ and $z_{\rm repair}$, with reference probabilities $0.9$ and $0.1$. Suppose they lead to failure and success, respectively. Squaring their probabilities reduces the repair probability to $0.1^2/(0.9^2+0.1^2)\approx0.0122$, whereas a local exponent of $1/2$ increases it to $0.25$. This elementary example identifies the relevant distinction: high model probability and successful continuation need not have the same ordering after observable failure. It motivates conditioning the direction of a tilt on the interaction, with unchanged execution of a sampled plan when the action channel is anchored.
+This separates intervention \emph{dose}, measured by the local log reweighting range, from intervention \emph{coverage}, measured by the active window. The bound is a diagnostic quantity: it describes the divergence budget that a given range of local scores and a given intervention frequency can produce. The implemented controller bounds its coefficients and duration. Proofs appear in Appendix~\ref{app:proofs}.

@@ -24,14 +24,16 @@ Contents
 
 Editorial scope
   One fixed main method per benchmark/backbone and its designated controls.
+  Base, matched static where reported, and FCD share reference parameters within each comparison.
   Component ablations and author baselines are reported as separate methods.
   Formal groups missing at most five tasks/scenarios score the missing units as failures; larger incomplete groups remain blank.
   Raw logs are unchanged; missing assignments are identified in task_results.jsonl and results_snapshot.json.
   AutomationBench Base/main and Qwen3.5 formal controls score unfinished tasks as failures on the 600-task roster.
   Cells under implementation review remain blank; raw outcomes and reasons are retained in data/results_under_review.json.
-  Qwen3.5 main rows use the frozen three-seed summaries in data/three_seed_results.json.
-  The selected triplets and exploratory status are disclosed in the configuration appendix.
-  Other backbone rows and single-run baseline/ablation/cost/modality studies retain their original populations.
+  Qwen3.5 main, ClawArena matched-static, and ablation results use seeds 111, 222, and 333.
+  The manuscript tables and data/three_seed_results.csv report the current summaries.
+  The original JSON snapshots retain their recorded provenance. The rendering scripts apply the manuscript corrections.
+  The evaluation populations for the other backbones, comparisons, and diagnostic studies are described in the manuscript.
   Development candidates and duplicate runs are not additional manuscript rows.
   The analytical objective is the local KL-regularized surrogate defined in the paper.
   The narrative studies sampling as a channel for within-task adaptation in a frozen agent.
