@@ -1,0 +1,25 @@
+[92m15:50:36 - LiteLLM:WARNING[0m: get_model_cost_map.py:290 - LiteLLM: Failed to fetch remote model cost map from https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json: The read operation timed out. Falling back to local backup.
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/artifacts/main_ablation_round404_20261027/local/campaign/terminal_source/scripts/terminal_trial_entry_round335.py", line 15, in <module>
+    from power_agent.publication_trace_round186 import install_final_only_publication_dump
+  File "/cpfs01/pnx/power_agent/artifacts/main_ablation_round404_20261027/local/campaign/terminal_source/power_agent/publication_trace_round186.py", line 2, in <module>
+    from harbor.agents.terminus_2.terminus_2 import Terminus2
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/site-packages/harbor/agents/terminus_2/__init__.py", line 1, in <module>
+    from harbor.agents.terminus_2.terminus_2 import Terminus2
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/site-packages/harbor/agents/terminus_2/terminus_2.py", line 34, in <module>
+    from harbor.llms.lite_llm import LiteLLM
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/site-packages/harbor/llms/lite_llm.py", line 6, in <module>
+    import litellm
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/site-packages/litellm/__init__.py", line 1258, in <module>
+    from .main import *  # type: ignore
+    ^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/site-packages/litellm/main.py", line 215, in <module>
+    from .llms.bytez.chat.transformation import BytezChatConfig
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1322, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1262, in _find_spec
+  File "<frozen importlib._bootstrap_external>", line 1532, in find_spec
+  File "<frozen importlib._bootstrap_external>", line 1506, in _get_spec
+  File "<frozen importlib._bootstrap_external>", line 1609, in find_spec
+  File "<frozen importlib._bootstrap_external>", line 1652, in _fill_cache
+KeyboardInterrupt

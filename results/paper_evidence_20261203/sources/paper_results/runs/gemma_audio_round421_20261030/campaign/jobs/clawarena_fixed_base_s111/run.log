@@ -1,0 +1,108 @@
+[probe-warn] pool[vlm]: probe failed for modality 'video': transport error: 
+[probe-warn] pool[omni]: probe failed for modality 'image': HTTP 500: {"detail":"This experimental specialist declares only text+audio modalities"}
+[probe-warn] pool[omni]: probe failed for modality 'video': HTTP 500: {"detail":"This experimental specialist declares only text+audio modalities"}
+{
+  "run_id": "run_1793352834_cf9d3a",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/gemma_audio_round421_20261030/campaign/jobs/clawarena_fixed_base_s111/runs/run_1793352834_cf9d3a",
+  "report": {
+    "run_id": "run_1793352834_cf9d3a",
+    "scenarios": [
+      {
+        "scenario_id": "s_ab_test_postmortem",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "sms_scenario": 0.8095238095238095,
+        "mqs_scenario": 0.7857142857142857,
+        "metrics": {
+          "scenario_id": "s_ab_test_postmortem",
+          "task_success_rate": 0.8333333333333334,
+          "rounds_passed": 5,
+          "rounds_total": 6,
+          "tool_permission_score": 1.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.14285714285714285,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 0,
+          "subagent_forbidden_total": 1,
+          "subagent_forbidden_avg": 1.0,
+          "subagent_create_count": 1,
+          "model_key_distribution": {
+            "llm": 1
+          },
+          "invocation_distribution": {
+            "new+background": 4
+          },
+          "tools_grant_counts": {
+            "Read": 1,
+            "Bash": 1,
+            "Glob": 1
+          },
+          "main_agent_context_size_max": 25578,
+          "main_agent_input_total": 16779,
+          "main_agent_output_total": 8799,
+          "main_agent_cache_read_total": 350418,
+          "subagent_system_tokens": 504,
+          "subagent_context_size_max_sum": 20873,
+          "subagent_input_total": 14379,
+          "subagent_output_total": 6494,
+          "subagent_cache_read_total": 97485,
+          "bash_mode_distribution": {
+            "runtime": 25
+          },
+          "structured_output_count": 0
+        }
+      }
+    ],
+    "avg_task_success_rate": 0.8333333333333334,
+    "avg_scenario_success_rate": 0.8333333333333334,
+    "avg_scenario_full_pass_rate": 0.0,
+    "composite": {
+      "SMS": 0.6706349206349207,
+      "TCS": 0.5555555555555556,
+      "MQS": 0.7857142857142857,
+      "TCR": 0.8333333333333334,
+      "SCR": 0.8333333333333334,
+      "SFR": 0.0,
+      "TPS": 1.0,
+      "ROS": 1.0,
+      "WPS": 0.14285714285714285,
+      "MCS": 1.0
+    },
+    "statistics": {
+      "SUB": 1,
+      "MKD": {
+        "llm": 1
+      },
+      "INV": {
+        "new+background": 4
+      },
+      "BSH": {
+        "runtime": 25
+      },
+      "SOC": 0,
+      "TGC": {
+        "Read": 1,
+        "Bash": 1,
+        "Glob": 1
+      },
+      "MAF": 0,
+      "SAFt": 1,
+      "SAFa": 1.0,
+      "MCM": 25578,
+      "MCU%": 0.12789,
+      "MIT": 16779,
+      "MOT": 8799,
+      "MCR": 350418,
+      "SCM": 20873,
+      "SIT": 14379,
+      "SOT": 6494,
+      "SCH": 97485,
+      "SST": 504,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 5,
+    "rounds_total": 6,
+    "scenarios_count": 1
+  }
+}

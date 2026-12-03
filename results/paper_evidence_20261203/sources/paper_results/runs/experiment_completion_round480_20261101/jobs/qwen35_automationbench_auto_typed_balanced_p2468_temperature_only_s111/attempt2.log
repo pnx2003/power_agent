@@ -1,0 +1,65 @@
+Filtering to 103 tasks: ['finance.cash_sweep', 
+'finance.payment_fraud_detection', 'finance.fiscal_year_rollover', 
+'hr.offboarding_automation', 'hr.training_compliance', 
+'hr.performance_feedback_logging', 'hr.job_posting_distribution', 
+'hr.job_board_monitoring', 'hr.interview_scheduling', 'hr.salary_band_audit', 
+'hr.pto_balance_alert', 'hr.candidate_rejection_followup', 
+'hr.probation_review_reminder', 'hr.referral_bonus_tracking', 
+'hr.policy_update_distribution', 'hr.offer_letter_generation', 
+'hr.slack_channel_onboarding', 'hr.visa_expiry_tracking', 
+'hr.employee_directory_update', 'hr.candidate_submittal_docs', 
+'hr.mandatory_meeting_compliance', 'hr.performance_review_cycle', 
+'hr.expense_policy_violation', 'hr.candidate_pipeline_report', 
+'hr.comp_review_preparation', 'hr.monday_onboarding_pipeline', 
+'hr.docusign_offer_letters', 'hr.candidate_research_dossier', 
+'hr.jira_it_onboarding', 'hr.twilio_interview_reminders', 
+'hr.airtable_skills_matrix', 'hr.calendly_exit_interviews', 
+'hr.bamboohr_promotion_update', 'hr.asana_compliance_tasks', 
+'hr.multi_app_new_hire_setup', 'hr.disciplinary_action_tracking', 
+'hr.zoom_orientation_sessions', 'hr.airtable_recruitment_analytics', 
+'hr.docusign_nda_collection', 'hr.monday_pip_tracking', 
+'hr.trello_internal_transfers', 'hr.slack_benefits_inquiry', 
+'hr.intern_program_coordination', 'hr.notion_meeting_notes', 
+'hr.recruitment_dedup_alert', 'hr.offboarding_multi_system', 
+'hr.standup_absence_tracking', 'hr.recruitment_channel_roi', 
+'hr.return_from_leave', 'hr.team_restructure_notification', 
+'hr.docusign_policy_acknowledgment', 'hr.twilio_emergency_notification', 
+'hr.payroll_bonus_processing', 'hr.workforce_planning_forecast', 
+'hr.benefits_open_enrollment_processing', 
+'hr.candidate_offer_negotiation_tracking', 
+'hr.employee_transfer_approval_workflow', 'hr.compliance_training_enrollment', 
+'hr.docusign_severance_agreements', 'hr.jira_security_access_review', 
+'hr.airtable_learning_path_assignment', 'hr.monday_succession_planning', 
+'hr.trello_recruiting_event_coordination', 'hr.zoom_all_hands_setup', 
+'hr.break_schedule_processing', 'hr.employee_request_routing', 
+'hr.calendly_manager_office_hours', 'hr.confluence_policy_migration', 
+'hr.salary_adjustment_processing', 'hr.benefits_enrollment_audit', 
+'hr.performance_review_kickoff', 'hr.payroll_discrepancy', 
+'hr.anniversary_recognition', 'hr.compliance_training_enforcement', 
+'hr.equipment_provisioning', 'hr.exit_interview_scheduling', 
+'hr.referral_bonus_processing', 'hr.org_restructure_update', 
+'hr.pto_reconciliation', 'hr.promotion_announcement', 
+'hr.i9_verification_tracking', 'hr.termination_checklist', 
+'hr.diversity_metrics_report', 'hr.buddy_assignment', 'hr.grievance_routing', 
+'hr.visa_expiration_monitoring', 'hr.expense_report_audit', 
+'hr.background_check_followup', 'hr.contractor_renewal', 
+'hr.survey_distribution', 'hr.job_posting_refresh', 
+'hr.mandatory_meeting_scheduling', 'hr.data_migration_validation', 
+'hr.safety_incident_reporting', 'hr.tuition_reimbursement', 
+'hr.recognition_nominations', 'hr.rto_compliance_check', 
+'hr.headcount_planning', 'hr.handbook_acknowledgment', 
+'hr.comp_adjustment_batch', 'hr.intern_cohort_onboarding', 
+'hr.benefits_enrollment_review', 'hr.quarterly_termination_queue']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.5-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:38017/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 103 groups (103 total rollouts):   0%|          | 0/103 [00:00<?, ?it/s, pass_rate=?, reward=?]Processing 103 groups (103 total rollouts):   1%|          | 1/103 [12:27<21:11:00, 747.66s/it, pass_rate=?, reward=?]Processing 103 groups (103 total rollouts):   1%|          | 1/103 [12:27<21:11:00, 747.66s/it, reward=0.000, pass_rate=0.000]Processing 103 groups (103 total rollouts):   2%|▏         | 2/103 [33:02<29:01:20, 1034.46s/it, reward=0.000, pass_rate=0.000]Processing 103 groups (103 total rollouts):   2%|▏         | 2/103 [33:02<29:01:20, 1034.46s/it, reward=0.083, pass_rate=0.000]Processing 103 groups (103 total rollouts):   3%|▎         | 3/103 [37:27<18:57:53, 682.73s/it, reward=0.083, pass_rate=0.000] Processing 103 groups (103 total rollouts):   3%|▎         | 3/103 [37:27<18:57:53, 682.73s/it, reward=0.151, pass_rate=0.000]Processing 103 groups (103 total rollouts):   4%|▍         | 4/103 [40:15<13:11:16, 479.56s/it, reward=0.151, pass_rate=0.000]Processing 103 groups (103 total rollouts):   4%|▍         | 4/103 [40:15<13:11:16, 479.56s/it, reward=0.113, pass_rate=0.000]Processing 103 groups (103 total rollouts):   5%|▍         | 5/103 [43:53<10:29:33, 385.44s/it, reward=0.113, pass_rate=0.000]Processing 103 groups (103 total rollouts):   5%|▍         | 5/103 [43:53<10:29:33, 385.44s/it, reward=0.090, pass_rate=0.000]Processing 103 groups (103 total rollouts):   6%|▌         | 6/103 [43:58<6:54:08, 256.17s/it, reward=0.090, pass_rate=0.000] Processing 103 groups (103 total rollouts):   6%|▌         | 6/103 [43:58<6:54:08, 256.17s/it, reward=0.075, pass_rate=0.000]Processing 103 groups (103 total rollouts):   7%|▋         | 7/103 [1:02:32<14:18:24, 536.51s/it, reward=0.075, pass_rate=0.000]Processing 103 groups (103 total rollouts):   7%|▋         | 7/103 [1:02:32<14:18:24, 536.51s/it, reward=0.136, pass_rate=0.000]Processing 103 groups (103 total rollouts):   8%|▊         | 8/103 [1:03:17<10:01:38, 379.98s/it, reward=0.136, pass_rate=0.000]Processing 103 groups (103 total rollouts):   8%|▊         | 8/103 [1:03:17<10:01:38, 379.98s/it, reward=0.119, pass_rate=0.000]Processing 103 groups (103 total rollouts):   9%|▊         | 9/103 [1:04:33<7:26:41, 285.12s/it, reward=0.119, pass_rate=0.000] Processing 103 groups (103 total rollouts):   9%|▊         | 9/103 [1:04:33<7:26:41, 285.12s/it, reward=0.106, pass_rate=0.000]Processing 103 groups (103 total rollouts):  10%|▉         | 10/103 [1:27:18<15:58:29, 618.38s/it, reward=0.106, pass_rate=0.000]Processing 103 groups (103 total rollouts):  10%|▉         | 10/103 [1:27:18<15:58:29, 618.38s/it, reward=0.110, pass_rate=0.000]Processing 103 groups (103 total rollouts):  11%|█         | 11/103 [1:29:25<11:57:30, 467.94s/it, reward=0.110, pass_rate=0.000]Processing 103 groups (103 total rollouts):  11%|█         | 11/103 [1:29:25<11:57:30, 467.94s/it, reward=0.100, pass_rate=0.000]Processing 103 groups (103 total rollouts):  12%|█▏        | 12/103 [1:31:32<9:12:22, 364.21s/it, reward=0.100, pass_rate=0.000] Processing 103 groups (103 total rollouts):  12%|█▏        | 12/103 [1:31:32<9:12:22, 364.21s/it, reward=0.091, pass_rate=0.000]Processing 103 groups (103 total rollouts):  13%|█▎        | 13/103 [1:43:07<11:36:49, 464.55s/it, reward=0.091, pass_rate=0.000]Processing 103 groups (103 total rollouts):  13%|█▎        | 13/103 [1:43:07<11:36:49, 464.55s/it, reward=0.084, pass_rate=0.000]Processing 103 groups (103 total rollouts):  14%|█▎        | 14/103 [1:57:24<14:24:37, 582.90s/it, reward=0.084, pass_rate=0.000]Processing 103 groups (103 total rollouts):  14%|█▎        | 14/103 [1:57:24<14:24:37, 582.90s/it, reward=0.078, pass_rate=0.000]Processing 103 groups (103 total rollouts):  15%|█▍        | 15/103 [1:57:40<10:04:13, 411.97s/it, reward=0.078, pass_rate=0.000]Processing 103 groups (103 total rollouts):  15%|█▍        | 15/103 [1:57:40<10:04:13, 411.97s/it, reward=0.073, pass_rate=0.000]Processing 103 groups (103 total rollouts):  16%|█▌        | 16/103 [2:00:29<8:11:22, 338.88s/it, reward=0.073, pass_rate=0.000] Processing 103 groups (103 total rollouts):  16%|█▌        | 16/103 [2:00:29<8:11:22, 338.88s/it, reward=0.068, pass_rate=0.000]

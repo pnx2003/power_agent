@@ -1,0 +1,220 @@
+{
+  "run": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/pilot",
+  "rows": [
+    {
+      "task": "3d-scan-calc",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/3d-scan-calc",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 900.0,
+      "verifier_timeout_sec": 900.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 1.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 1.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/pilot/trials/thought05/3d-scan-calc/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 2,
+            "passed": 2,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1794283903.6721656,
+            "stop": 1794283903.6827788
+          },
+          "test_pass_fraction": 1.0,
+          "cached_image_round394": {
+            "image_id": "imgc-0ab5tdsjesr71dh6e",
+            "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+            "session_id": "s-04owxw9v3fpwqh374",
+            "task_image": "local/skillsbench-3d-scan-calc:latest",
+            "original_worker_session": "s-04owxw9v3fpwqh374",
+            "reused_prepared_worker": true,
+            "task_payload_and_tests": "unchanged",
+            "dockerfile": "Use prebuilt task layers, no remote base pull"
+          }
+        }
+      ],
+      "attempt_limit": 2,
+      "worker": "thought05-0",
+      "started_at": "2026-11-10T04:10:21.644013+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-10T04:12:09.537053+00:00",
+      "error": null,
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/pilot/trials/thought05/3d-scan-calc/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1794283903.6721656,
+        "stop": 1794283903.6827788
+      },
+      "test_pass_fraction": 1.0,
+      "cached_image_round394": {
+        "image_id": "imgc-0ab5tdsjesr71dh6e",
+        "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+        "session_id": "s-04owxw9v3fpwqh374",
+        "task_image": "local/skillsbench-3d-scan-calc:latest",
+        "original_worker_session": "s-04owxw9v3fpwqh374",
+        "reused_prepared_worker": true,
+        "task_payload_and_tests": "unchanged",
+        "dockerfile": "Use prebuilt task layers, no remote base pull"
+      }
+    },
+    {
+      "task": "bike-rebalance",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/bike-rebalance",
+      "cpus": 2,
+      "memory_mb": 8192,
+      "agent_timeout_sec": 900.0,
+      "verifier_timeout_sec": 900.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": "Agent prompt exceeded wall-clock budget 900s",
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/pilot/trials/thought05/bike-rebalance/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 20,
+            "passed": 0,
+            "failed": 20,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1794284779.5002227,
+            "stop": 1794284779.7077808
+          },
+          "test_pass_fraction": 0.0,
+          "cached_image_round394": {
+            "image_id": "imgc-0ab5tdsjesr71dh6e",
+            "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+            "session_id": "s-04pomilxi2osorecm",
+            "task_image": "local/skillsbench-bike-rebalance:latest",
+            "original_worker_session": "s-04pomilxi2osorecm",
+            "reused_prepared_worker": true,
+            "task_payload_and_tests": "unchanged",
+            "dockerfile": "Use prebuilt task layers, no remote base pull"
+          }
+        }
+      ],
+      "attempt_limit": 2,
+      "worker": "thought05-1",
+      "started_at": "2026-11-10T04:10:25.859822+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-10T04:26:57.102680+00:00",
+      "error": "Agent prompt exceeded wall-clock budget 900s",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/pilot/trials/thought05/bike-rebalance/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 20,
+        "passed": 0,
+        "failed": 20,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1794284779.5002227,
+        "stop": 1794284779.7077808
+      },
+      "test_pass_fraction": 0.0,
+      "cached_image_round394": {
+        "image_id": "imgc-0ab5tdsjesr71dh6e",
+        "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+        "session_id": "s-04pomilxi2osorecm",
+        "task_image": "local/skillsbench-bike-rebalance:latest",
+        "original_worker_session": "s-04pomilxi2osorecm",
+        "reused_prepared_worker": true,
+        "task_payload_and_tests": "unchanged",
+        "dockerfile": "Use prebuilt task layers, no remote base pull"
+      }
+    },
+    {
+      "task": "econ-detrending-correlation",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/econ-detrending-correlation",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 900.0,
+      "verifier_timeout_sec": 240.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 1.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 1.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/pilot/trials/thought05/econ-detrending-correlation/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 4,
+            "passed": 4,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1794284264.9427836,
+            "stop": 1794284264.9520817
+          },
+          "test_pass_fraction": 1.0,
+          "cached_image_round394": {
+            "image_id": "imgc-0ab5tdsjesr71dh6e",
+            "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+            "session_id": "s-04owxw9v3fpwqh374",
+            "task_image": "local/skillsbench-econ-detrending-correlation:latest",
+            "original_worker_session": "s-04owxw9v3fpwqh374",
+            "reused_prepared_worker": true,
+            "task_payload_and_tests": "unchanged",
+            "dockerfile": "Use prebuilt task layers, no remote base pull"
+          }
+        }
+      ],
+      "attempt_limit": 2,
+      "worker": "thought05-0",
+      "started_at": "2026-11-10T04:12:09.602007+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-10T04:18:15.513078+00:00",
+      "error": null,
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/pilot/trials/thought05/econ-detrending-correlation/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 4,
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1794284264.9427836,
+        "stop": 1794284264.9520817
+      },
+      "test_pass_fraction": 1.0,
+      "cached_image_round394": {
+        "image_id": "imgc-0ab5tdsjesr71dh6e",
+        "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+        "session_id": "s-04owxw9v3fpwqh374",
+        "task_image": "local/skillsbench-econ-detrending-correlation:latest",
+        "original_worker_session": "s-04owxw9v3fpwqh374",
+        "reused_prepared_worker": true,
+        "task_payload_and_tests": "unchanged",
+        "dockerfile": "Use prebuilt task layers, no remote base pull"
+      }
+    }
+  ],
+  "concurrency_per_arm": 12,
+  "adapter": "Corrected round322; registered round326 sampling control"
+}

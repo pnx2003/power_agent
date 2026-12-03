@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_parallel_ablation_round500.py", line 7, in <module>
+    exec(compile(s,str(ROOT/'scripts/run_completion_job_round480.py'),'exec'))
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 93, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 34, in main
+    if g.poll() is not None:raise RuntimeError('Gateway exited: '+str(folder/'gateway.log'))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Gateway exited: /cpfs01/pnx/power_agent/artifacts/automation_ablations_round499_20261102/jobs/untyped_error_recovery/gateway.log

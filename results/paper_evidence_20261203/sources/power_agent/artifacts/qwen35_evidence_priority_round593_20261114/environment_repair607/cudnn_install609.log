@@ -1,0 +1,7 @@
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple/
+Collecting nvidia-cudnn-cu12==9.16.0.29
+  Downloading nvidia_cudnn_cu12-9.16.0.29-py3-none-manylinux_2_27_x86_64.whl (647.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 647.7/647.7 MB 2.9 MB/s  0:02:58
+Installing collected packages: nvidia-cudnn-cu12
+Successfully installed nvidia-cudnn-cu12-9.16.0.29
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.

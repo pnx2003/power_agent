@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/activate_skillsbench_capacity_round314.py", line 82, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/activate_skillsbench_capacity_round314.py", line 55, in main
+    snapshot()
+  File "/cpfs01/pnx/power_agent/scripts/snapshot_skillsbench_gateway_history_round313.py", line 13, in snapshot
+    request=json.loads(path.with_name(path.name.replace('.response.json','.request.json')).read_text())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/json/decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+Recovered reply task from subsequent history: 9adf4e9b2f8549b9bf3d009b362af07b.response.json
+{"responses": 1281, "conversations": 18, "cached_tool_call_ids": 1462, "bytes": 860301}
+{"phase": "active", "gateway_pid": 1080359, "controller_pid": 1080683}

@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_automation_round567.py", line 17, in <module>
+    exec(compile(source, str(R/'scripts/run_completion_job_round480.py'), 'exec'),
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 93, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 34, in main
+    if g.poll() is not None:raise RuntimeError('Gateway exited: '+str(folder/'gateway.log'))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Gateway exited: /cpfs01/pnx/power_agent/artifacts/qwen36_automation_tuning_round567_20261110/jobs/thought_diversity/pilot/gateway.log
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_automation_round567.py", line 17, in <module>
+    exec(compile(source, str(R/'scripts/run_completion_job_round480.py'), 'exec'),
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 93, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 34, in main
+    if g.poll() is not None:raise RuntimeError('Gateway exited: '+str(folder/'gateway.log'))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Gateway exited: /cpfs01/pnx/power_agent/artifacts/qwen36_automation_tuning_round567_20261110/jobs/thought_diversity/pilot/gateway.log

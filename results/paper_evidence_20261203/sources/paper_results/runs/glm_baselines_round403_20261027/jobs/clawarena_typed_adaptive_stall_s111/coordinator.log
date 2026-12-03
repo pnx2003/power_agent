@@ -1,0 +1,33 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_baselines_round402.py", line 138, in gateway
+    return helper.claw_job(folder,dict(job,scenario_concurrency=job['concurrency']),env,{})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_research_supplement_round326.py", line 281, in claw_job
+    write(D/'progress.json',status)
+  File "/cpfs01/pnx/power_agent/scripts/run_research_supplement_round326.py", line 38, in write
+    temp.replace(path)
+  File "/usr/lib/python3.12/pathlib.py", line 1378, in replace
+    os.replace(self, target)
+FileNotFoundError: [Errno 2] No such file or directory: '/cpfs01/pnx/power_agent/artifacts/glm_baselines_round403_20261027/progress.tmp' -> '/cpfs01/pnx/power_agent/artifacts/glm_baselines_round403_20261027/progress.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/queue_glm_benchmarks_round403.py", line 171, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/queue_glm_benchmarks_round403.py", line 138, in main
+    if args.job:return run_job(args.job)
+                       ^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/queue_glm_benchmarks_round403.py", line 128, in run_job
+    result=(common.terminal if job['benchmark']=='terminalbench' else common.gateway)(job,folder)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_baselines_round402.py", line 150, in gateway
+    child.terminate();child.wait(timeout=30)
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2045, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['/tmp/power-agent-paper-env401/bin/python', '/cpfs01/pnx/power_agent/scripts/glm_gateway_round403.py']' timed out after 30 seconds

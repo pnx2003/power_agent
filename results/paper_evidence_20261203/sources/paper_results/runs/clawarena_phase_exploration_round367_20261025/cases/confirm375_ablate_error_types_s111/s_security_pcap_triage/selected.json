@@ -1,0 +1,10 @@
+{
+  "at": "2026-10-25T11:37:48.220471+00:00",
+  "scenario": "s_security_pcap_triage",
+  "valid": true,
+  "metadata_path": "/cpfs01/pnx/power_agent/artifacts/clawarena_phase_exploration_round367_20261025/cases/confirm375_ablate_error_types_s111/s_security_pcap_triage/attempt1/runs/run_1792927878_836a7d/s_security_pcap_triage/metadata.json",
+  "rounds": 6,
+  "passed": 6,
+  "mqs": 1.0,
+  "first_valid": true
+}

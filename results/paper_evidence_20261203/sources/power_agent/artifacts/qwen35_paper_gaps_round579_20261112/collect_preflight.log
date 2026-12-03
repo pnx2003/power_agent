@@ -1,0 +1,94 @@
+COMPLETE_CELLS 91 PENDING_CELLS 13
+qwen35|TB2.1|Base 29 89 32.584 {}
+qwen35|TB2.1|FCD 33 89 37.079 {}
+qwen35|TB2.1|Static anchor 29 89 32.584 {}
+qwen36|TB2.1|Base 31 89 34.831 {}
+qwen36|TB2.1|FCD 33 89 37.079 {}
+glm|TB2.1|Base 38 89 42.697 {}
+glm|SkillsBench|Base 12 81 15.556 {}
+glm|TB2.1|FCD 42 89 47.191 {}
+glm|SkillsBench|FCD 16 81 19.753 {}
+qwen35|SkillsBench|Base 8 81 11.091 {}
+qwen35|SkillsBench|FCD 9 81 12.875 {}
+qwen35|SkillsBench|Static anchor 8 81 11.091 {}
+qwen36|SkillsBench|Base 7 81 9.027 {}
+qwen36|SkillsBench|FCD 8 81 11.753 {}
+qwen35|ClawAudio|Base 74 131 56.489 {}
+qwen35|ClawNonAudio|Base 69 121 57.025 {}
+qwen35|ClawArena-Team|Base 143 252 56.746 {}
+qwen35|ClawAudio|FCD 82 131 62.595 {}
+qwen35|ClawNonAudio|FCD 79 121 65.289 {}
+qwen35|ClawArena-Team|FCD 161 252 63.889 {}
+qwen35|ClawNonAudio|Static anchor 77 121 63.636 {}
+glm|ClawAudio|Base 86 131 65.649 {}
+glm|ClawNonAudio|Base 79 121 65.289 {}
+glm|ClawArena-Team|Base 165 252 65.476 {}
+glm|ClawAudio|FCD 92 131 70.229 {}
+glm|ClawNonAudio|FCD 84 121 69.421 {}
+glm|ClawArena-Team|FCD 176 252 69.841 {}
+qwen36|ClawAudio|Base 80 131 61.069 {}
+qwen36|ClawNonAudio|Base 69 121 57.025 {}
+qwen36|ClawArena-Team|Base 149 252 59.127 {}
+qwen36|ClawAudio|FCD 84 131 64.122 {}
+qwen36|ClawNonAudio|FCD 70 121 57.851 {}
+qwen36|ClawArena-Team|FCD 154 252 61.111 {}
+qwen35|AutomationBench|Base 36 600 28.516 {}
+qwen35|AutomationBench|FCD 45 600 29.207 {'input_tokens': 593728.8233333334, 'output_tokens': 8130.205, 'num_tool_calls': 50.156666666666666, 'num_model_calls': 26.61}
+glm|AutomationBench|Base 322 600 85.992 {'input_tokens': 410332.815, 'output_tokens': 12232.558333333332, 'num_tool_calls': 35.29666666666667, 'num_model_calls': 18.808333333333334}
+glm|AutomationBench|FCD 316 600 86.334 {'input_tokens': 413981.5133333333, 'output_tokens': 12705.283333333333, 'num_tool_calls': 35.24, 'num_model_calls': 18.886666666666667}
+qwen36|AutomationBench|Base 45 600 35.484 {'input_tokens': 391685.50666666665, 'output_tokens': 8659.78, 'num_tool_calls': 40.02, 'num_model_calls': 21.668333333333333}
+qwen36|AutomationBench|FCD 50 600 38.724 {'input_tokens': 416909.12666666665, 'output_tokens': 8932.73, 'num_tool_calls': 39.736666666666665, 'num_model_calls': 22.075}
+qwen35|SkillsBench|Sentry 8 81 11.089 {}
+qwen35|TB2.1|Sentry 29 89 32.584 {}
+qwen35|ClawAudio|Sentry 77 131 58.779 {}
+qwen35|ClawNonAudio|Sentry 72 121 59.504 {}
+qwen35|ClawArena-Team|Sentry 149 252 59.127 {}
+qwen35|AutomationBench|Sentry 55 600 40.292 {}
+qwen35|SkillsBench|Sentinel 1 81 2.336 {}
+qwen35|ClawAudio|Sentinel 80 131 61.069 {}
+qwen35|ClawNonAudio|Sentinel 74 121 61.157 {}
+qwen35|ClawArena-Team|Sentinel 154 252 61.111 {}
+qwen35|AutomationBench|Sentinel 28 600 22.441 {'input_tokens': 219059.27, 'output_tokens': 4891.483333333334, 'num_tool_calls': 32.83833333333333, 'num_model_calls': 16.616666666666667}
+qwen35|SkillsBench|GWA 2 81 4.052 {}
+qwen35|TB2.1|GWA 20 89 22.472 {}
+qwen35|ClawNonAudio|GWA 57 121 47.107 {}
+qwen35|AutomationBench|GWA 3 600 7.487 {'input_tokens': 875591.4783333334, 'output_tokens': 13283.145, 'num_tool_calls': 13.871666666666666, 'num_model_calls': 11.908333333333333}
+qwen35|TB2.1|w/o loop trigger 28 89 31.461 {}
+qwen35|ClawAudio|w/o loop trigger 94 131 71.756 {}
+qwen35|ClawNonAudio|w/o loop trigger 72 121 59.504 {}
+qwen35|ClawArena-Team|w/o loop trigger 166 252 65.873 {}
+qwen35|SkillsBench|w/o loop trigger 5 81 7.66 {}
+qwen35|AutomationBench|w/o loop trigger 28 600 29.266 {'input_tokens': 608594.7883333333, 'output_tokens': 8318.538333333334, 'num_tool_calls': 50.495, 'num_model_calls': 27.153333333333332}
+qwen35|TB2.1|w/o error trigger 19 89 21.348 {}
+qwen35|ClawAudio|w/o error trigger 79 131 60.305 {}
+qwen35|ClawNonAudio|w/o error trigger 69 121 57.025 {}
+qwen35|ClawArena-Team|w/o error trigger 148 252 58.73 {}
+qwen35|SkillsBench|w/o error trigger 4 81 6.281 {}
+qwen35|AutomationBench|w/o error trigger 27 600 25.647 {'input_tokens': 633832.0083333333, 'output_tokens': 8124.206666666667, 'num_tool_calls': 51.79, 'num_model_calls': 27.393333333333334}
+qwen35|TB2.1|w/o adaptive strength 26 89 29.213 {}
+qwen35|ClawAudio|w/o adaptive strength 89 131 67.939 {}
+qwen35|ClawNonAudio|w/o adaptive strength 71 121 58.678 {}
+qwen35|ClawArena-Team|w/o adaptive strength 160 252 63.492 {}
+qwen35|SkillsBench|w/o adaptive strength 4 81 6.485 {}
+qwen35|AutomationBench|w/o adaptive strength 32 600 29.653 {'input_tokens': 616217.2516666667, 'output_tokens': 9305.906666666666, 'num_tool_calls': 50.846666666666664, 'num_model_calls': 27.415}
+qwen35|TB2.1|temperature only 22 89 24.719 {}
+qwen35|ClawAudio|temperature only 79 131 60.305 {}
+qwen35|ClawNonAudio|temperature only 74 121 61.157 {}
+qwen35|ClawArena-Team|temperature only 153 252 60.714 {}
+qwen35|SkillsBench|temperature only 4 81 6.511 {}
+qwen35|AutomationBench|temperature only 35 600 28.384 {'input_tokens': 629391.06, 'output_tokens': 8103.45, 'num_tool_calls': 53.13, 'num_model_calls': 27.735}
+qwen35|TB2.1|presence only 28 89 31.461 {}
+qwen35|ClawAudio|presence only 84 131 64.122 {}
+qwen35|ClawNonAudio|presence only 67 121 55.372 {}
+qwen35|ClawArena-Team|presence only 151 252 59.921 {}
+qwen35|SkillsBench|presence only 5 81 8.804 {}
+qwen35|AutomationBench|presence only 34 600 26.619 {'input_tokens': 631118.98, 'output_tokens': 7978.746666666667, 'num_tool_calls': 50.971666666666664, 'num_model_calls': 27.488333333333333}
+qwen35|AutomationBench|shared phase parameters 34 600 27.902 {'input_tokens': 630153.0066666667, 'output_tokens': 8399.253333333334, 'num_tool_calls': 51.468333333333334, 'num_model_calls': 27.68}
+qwen35|SkillsBench|untyped error recovery 9 81 11.558 {}
+qwen35|AutomationBench|untyped error recovery 33 600 29.026 {'input_tokens': 650935.4466666667, 'output_tokens': 8642.413333333334, 'num_tool_calls': 51.77333333333333, 'num_model_calls': 27.515}
+qwen35|AutomationBench|Static anchor 36 600 28.516 {}
+qwen35|ClawArena-Team|untyped error recovery 161 252 63.889 {}
+qwen35|ClawAudio|untyped error recovery 82 131 62.595 {}
+qwen35|ClawNonAudio|untyped error recovery 79 121 65.289 {}
+DOMAINS [{"domain": "sales", "Base": {"n": 100, "mean": 0.2816555666555666, "passed": 6}, "FCD": {"n": 100, "mean": 0.29689313464313466, "passed": 7}}, {"domain": "marketing", "Base": {"n": 100, "mean": 0.2967727275615955, "passed": 3}, "FCD": {"n": 100, "mean": 0.3025303508267905, "passed": 5}}, {"domain": "operations", "Base": {"n": 100, "mean": 0.4613528751949804, "passed": 17}, "FCD": {"n": 100, "mean": 0.43850399682017327, "passed": 16}}, {"domain": "support", "Base": {"n": 100, "mean": 0.42096379555455266, "passed": 4}, "FCD": {"n": 100, "mean": 0.4033203456474058, "passed": 7}}, {"domain": "finance", "Base": {"n": 100, "mean": 0.15913492063492063, "passed": 3}, "FCD": {"n": 100, "mean": 0.20344841269841268, "passed": 8}}, {"domain": "hr", "Base": {"n": 100, "mean": 0.09107142857142858, "passed": 3}, "FCD": {"n": 100, "mean": 0.10770238095238095, "passed": 2}}]
+PAIRED [{"model": "qwen35", "benchmark": "ClawArena-Team", "n": 40, "wins": 19, "losses": 11, "ties": 10}, {"model": "qwen35", "benchmark": "ClawAudio", "n": 21, "wins": 10, "losses": 8, "ties": 3}, {"model": "qwen35", "benchmark": "AutomationBench", "n": 600, "wins": 139, "losses": 123, "ties": 338}, {"model": "qwen36", "benchmark": "ClawArena-Team", "n": 40, "wins": 15, "losses": 13, "ties": 12}, {"model": "qwen36", "benchmark": "ClawAudio", "n": 21, "wins": 9, "losses": 5, "ties": 7}, {"model": "qwen36", "benchmark": "AutomationBench", "n": 600, "wins": 183, "losses": 139, "ties": 278}, {"model": "glm", "benchmark": "ClawArena-Team", "n": 40, "wins": 15, "losses": 8, "ties": 17}, {"model": "glm", "benchmark": "ClawAudio", "n": 21, "wins": 8, "losses": 5, "ties": 8}, {"model": "glm", "benchmark": "AutomationBench", "n": 600, "wins": 81, "losses": 86, "ties": 433}]

@@ -1,0 +1,99 @@
+Filtering to 4 tasks: ['finance.payment_reconciliation', 
+'finance.qb_recurring_journal', 'finance.intercompany_balance_recon', 
+'hr.survey_distribution']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.5-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:38021/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 4 groups (4 total rollouts):   0%|          | 0/4 [00:00<?, ?it/s, pass_rate=?, reward=?][retry] chat/empty-response: attempt 5/40 after empty-response — sleeping ~16s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 6/40 after empty-response — sleeping ~32s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 7/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 5/40 after empty-response — sleeping ~16s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 5/40 after empty-response — sleeping ~16s (a run can legitimately stall for minutes here; it is retrying, not hung)
+Processing 4 groups (4 total rollouts):  25%|██▌       | 1/4 [03:28<10:25, 208.45s/it, pass_rate=?, reward=?]Processing 4 groups (4 total rollouts):  25%|██▌       | 1/4 [03:28<10:25, 208.45s/it, reward=0.250, pass_rate=0.000][retry] chat/empty-response: attempt 6/40 after empty-response — sleeping ~32s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 6/40 after empty-response — sleeping ~32s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 8/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 7/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 7/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 9/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 8/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 8/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 10/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 9/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 9/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 11/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 10/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+Processing 4 groups (4 total rollouts):  50%|█████     | 2/4 [07:33<07:40, 230.23s/it, reward=0.250, pass_rate=0.000]Processing 4 groups (4 total rollouts):  50%|█████     | 2/4 [07:33<07:40, 230.23s/it, reward=0.339, pass_rate=0.000][retry] chat/empty-response: attempt 12/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 11/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 13/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 12/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 13/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 14/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 5/40 after empty-response — sleeping ~16s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 6/40 after empty-response — sleeping ~32s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 7/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 15/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 8/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 16/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 17/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 9/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 18/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 10/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 19/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+Processing 4 groups (4 total rollouts):  75%|███████▌  | 3/4 [17:43<06:43, 403.62s/it, reward=0.339, pass_rate=0.000]Processing 4 groups (4 total rollouts):  75%|███████▌  | 3/4 [17:43<06:43, 403.62s/it, reward=0.317, pass_rate=0.000][retry] chat/empty-response: attempt 20/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 21/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 22/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 23/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 24/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 25/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 26/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 27/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 28/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 29/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 30/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 31/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 32/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 33/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 34/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 35/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 36/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 37/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 38/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat/empty-response: attempt 39/40 after empty-response — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+Aborted rollout due to EmptyModelResponseError('Model returned no content and did not call any tools')
+Processing 4 groups (4 total rollouts): 100%|██████████| 4/4 [40:36<00:00, 786.23s/it, reward=0.317, pass_rate=0.000]Processing 4 groups (4 total rollouts): 100%|██████████| 4/4 [40:36<00:00, 786.23s/it, reward=0.363, pass_rate=0.000]
+                                  Token Usage                                   
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━┓
+┃ Task                              ┃  Tokens ┃                  In/Out ┃ Cost ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━┩
+│ 1. finance.payment_reconciliation │ 504,102 │ 492,909 in / 11,193 out │  N/A │
+│ 2. finance.qb_recurring_journal   │ 848,725 │  838,938 in / 9,787 out │  N/A │
+│ 3.                                │ 428,618 │  419,176 in / 9,442 out │  N/A │
+│ finance.intercompany_balance_rec… │         │                         │      │
+│ 4. hr.survey_distribution         │ 865,554 │ 851,466 in / 14,088 out │  N/A │
+└───────────────────────────────────┴─────────┴─────────────────────────┴──────┘
+Use --input-cost and --output-cost to specify pricing
+
+Total: 2,646,999 (2,602,489 in / 44,510 out)
+Estimated cost: N/A
+
+─────────────────────────────────── Results ────────────────────────────────────
+Average score (partial credit): 36%
+Pass rate (100% only): 0%
+  Task 1 (finance.payment_reconciliation): FAIL
+  Task 2 (finance.qb_recurring_journal): FAIL
+  Task 3 (finance.intercompany_balance_recon): FAIL
+  Task 4 (hr.survey_distribution): FAIL
+
+Results exported to: 
+/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/jobs/q
+wen35_automationbench_gwa_author_s111/attempt5.json
+Processing 4 groups (4 total rollouts): 100%|██████████| 4/4 [40:37<00:00, 609.37s/it, reward=0.363, pass_rate=0.000]

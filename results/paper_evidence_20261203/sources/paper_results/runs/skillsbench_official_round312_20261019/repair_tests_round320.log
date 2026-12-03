@@ -1,0 +1,6 @@
+.........[2026-10-20 18:03:15] WARNING base_events.py:1982: Executing <Task finished name='Task-63' coro=<GatewayHistoryTests.test_reply_history_survives_litellm_round_trip_for_both_arms() done, defined at /cpfs01/pnx/power_agent/tests/test_skillsbench_gateway_history_round311.py:83> result=None created at /usr/lib/python3.12/asyncio/runners.py:100> took 0.137 seconds
+.......
+----------------------------------------------------------------------
+Ran 16 tests in 0.171s
+
+OK

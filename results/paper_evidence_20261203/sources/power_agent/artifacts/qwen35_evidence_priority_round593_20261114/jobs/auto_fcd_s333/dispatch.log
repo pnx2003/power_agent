@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_priority_job_round593.py", line 12, in <module>
+    exec(compile(source,str(R/'scripts'/runner),'exec'),dict(__name__='__main__',__file__=str(R/'scripts'/runner)))
+  File "/cpfs01/pnx/power_agent/scripts/run_experiment_job_round509.py", line 55, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_experiment_job_round509.py", line 54, in main
+    exec(compile(s,str(R/'scripts/run_completion_job_round480.py'),'exec'),{'__name__':'__main__','__file__':str(R/'scripts/run_completion_job_round480.py')})
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 94, in <module>
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 35, in main
+    try:
+         
+RuntimeError: Gateway exited: /cpfs01/pnx/power_agent/artifacts/qwen35_evidence_priority_round593_20261114/jobs/auto_fcd_s333/gateway.log

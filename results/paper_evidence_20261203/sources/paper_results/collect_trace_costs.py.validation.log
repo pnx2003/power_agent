@@ -1,0 +1,42 @@
+{
+  "FCD": {
+    "n": 600,
+    "logical_replies": 15966,
+    "non_model_controller_replies": 0,
+    "physical_calls": 21843,
+    "physical_per_task": {
+      "input_tokens": 904762.8833333333,
+      "output_tokens": 17926.671666666665
+    },
+    "logical_per_task": {
+      "input_tokens": 628510.96,
+      "output_tokens": 17926.671666666665
+    },
+    "official_export_per_task": {
+      "input_tokens": 593728.8233333334,
+      "output_tokens": 8130.205,
+      "num_tool_calls": 50.156666666666666,
+      "num_model_calls": 26.61
+    }
+  },
+  "Sentinel": {
+    "n": 600,
+    "logical_replies": 9651,
+    "non_model_controller_replies": 319,
+    "physical_calls": 9651,
+    "physical_per_task": {
+      "input_tokens": 228190.68166666667,
+      "output_tokens": 5297.93
+    },
+    "logical_per_task": {
+      "input_tokens": 228190.68166666667,
+      "output_tokens": 5297.93
+    },
+    "official_export_per_task": {
+      "input_tokens": 219059.27,
+      "output_tokens": 4891.483333333334,
+      "num_tool_calls": 32.83833333333333,
+      "num_model_calls": 16.616666666666667
+    }
+  }
+}

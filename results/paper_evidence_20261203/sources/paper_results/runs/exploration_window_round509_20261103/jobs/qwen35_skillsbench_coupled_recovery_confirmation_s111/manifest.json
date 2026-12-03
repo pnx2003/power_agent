@@ -1,0 +1,2185 @@
+{
+  "run": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111",
+  "rows": [
+    {
+      "task": "flink-query",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/flink-query",
+      "cpus": 4,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 1800.0,
+      "verifier_timeout_sec": 600.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt1",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt2",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt3",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt4",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt5",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt6",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt7",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt8",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": "Docker compose command failed for environment flink-query. Command: docker compose --project-name flink-query__3be54932 --project-directory /tmp/benchflow-task-r6_ghw2g/flink-query/environment -f /tmp/skillsbench-official/env/lib/python3.13/site-packages/benchflow/sandbox/_compose_files/docker-compose-base.yaml -f /tmp/skillsbench-official/env/lib/python3.13/site-packages/benchflow/sandbox/_compose_files/docker-compose-build.yaml build. Return code: 1. Stdout:  Image flink-query__3be54932-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 1.24kB done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 2.14kB done\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/ubuntu:24.04\n#3 DONE 0.0s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 71B done\n#4 DONE 0.0s\n\n#5 [ 1/18] FROM docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55\n#5 resolve docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55 0.0s done\n#5 DONE 0.0s\n\n#6 [internal] load build context\n#6 transferring context: 576.59kB done\n#6 DONE 0.0s\n\n#7 [ 3/18] RUN printf 'Acquire::Retries \"5\";\\nAcquire::http::Timeout \"60\";\\nAcquire::https::Timeout \"60\";\\n' > /etc/apt/apt.conf.d/80-retry-round398 && find /etc/apt -type f ( -name '*.list' -o -name '*.sources' ) -exec sed -i -e 's|https://deb.debian.org/debian|http://deb.debian.org/debian|g' -e 's|https://security.debian.org|http://security.debian.org|g' -e 's|https://archive.ubuntu.com|http://archive.ubuntu.com|g' -e 's|https://security.ubuntu.com|http://security.ubuntu.com|g' {} +\n#7 CACHED\n\n#8 [ 4/18] RUN apt-get update && apt-get install -y --no-install-recommends     git curl ca-certificates build-essential vim unzip wget     openjdk-17-jdk-headless     maven  && rm -rf /var/lib/apt/lists/*\n#8 CACHED\n\n#9 [ 5/18] COPY workspace /app/workspace\n#9 CACHED\n\n#10 [ 2/18] COPY .skillsbench-ca-round405.crt /etc/ssl/certs/ca-certificates.crt\n#10 CACHED\n\n#11 [ 6/18] WORKDIR /app/workspace\n#11 CACHED\n\n#12 [ 7/18] RUN wget http://dlcdn.apache.org/flink/flink-1.20.3/flink-1.20.3-bin-scala_2.12.tgz\n#12 0.328 --2026-11-05 10:07:57--  http://dlcdn.apache.org/flink/flink-1.20.3/flink-1.20.3-bin-scala_2.12.tgz\n#12 0.328 Connecting to 172.17.0.1:18831... connected.\n#12 0.328 Proxy request sent, awaiting response... \n#12 CANCELED\nfailed to solve: Canceled: context canceled\n\n. Stderr: None. ",
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt9",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt10",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt11",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt12",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt13",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt14",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt15",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt16",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt17",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": "Docker compose command failed for environment flink-query. Command: docker compose --project-name flink-query__7465cca2 --project-directory /tmp/benchflow-task-abzs3p2v/flink-query/environment -f /tmp/skillsbench-official/env/lib/python3.13/site-packages/benchflow/sandbox/_compose_files/docker-compose-base.yaml -f /tmp/skillsbench-official/env/lib/python3.13/site-packages/benchflow/sandbox/_compose_files/docker-compose-build.yaml build. Return code: 1. Stdout:  Image flink-query__7465cca2-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 1.24kB done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 2.14kB done\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/ubuntu:24.04\n#3 DONE 0.0s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 71B done\n#4 DONE 0.0s\n\n#5 [ 1/18] FROM docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55\n#5 resolve docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55 done\n#5 DONE 0.0s\n\n#6 [internal] load build context\n#6 transferring context: 3.31kB done\n#6 DONE 0.0s\n\n#7 [ 3/18] RUN printf 'Acquire::Retries \"5\";\\nAcquire::http::Timeout \"60\";\\nAcquire::https::Timeout \"60\";\\n' > /etc/apt/apt.conf.d/80-retry-round398 && find /etc/apt -type f ( -name '*.list' -o -name '*.sources' ) -exec sed -i -e 's|https://deb.debian.org/debian|http://deb.debian.org/debian|g' -e 's|https://security.debian.org|http://security.debian.org|g' -e 's|https://archive.ubuntu.com|http://archive.ubuntu.com|g' -e 's|https://security.ubuntu.com|http://security.ubuntu.com|g' {} +\n#7 CACHED\n\n#8 [ 4/18] RUN apt-get update && apt-get install -y --no-install-recommends     git curl ca-certificates build-essential vim unzip wget     openjdk-17-jdk-headless     maven  && rm -rf /var/lib/apt/lists/*\n#8 CACHED\n\n#9 [ 5/18] COPY workspace /app/workspace\n#9 CACHED\n\n#10 [ 2/18] COPY .skillsbench-ca-round405.crt /etc/ssl/certs/ca-certificates.crt\n#10 CACHED\n\n#11 [ 6/18] WORKDIR /app/workspace\n#11 CACHED\n\n#12 [ 7/18] RUN wget http://dlcdn.apache.org/flink/flink-1.20.3/flink-1.20.3-bin-scala_2.12.tgz\n#12 0.159 --2026-11-05 15:10:34--  http://dlcdn.apache.org/flink/flink-1.20.3/flink-1.20.3-bin-scala_2.12.tgz\n#12 0.159 Connecting to 172.17.0.1:18831... connected.\n#12 0.159 Proxy request sent, awaiting response... \n#12 CANCELED\nfailed to solve: Canceled: context canceled\n\n. Stderr: None. ",
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt18",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt19",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt20",
+          "process_exit": "host_wallclock_timeout",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt21",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 3,
+            "passed": 2,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793904261.446995,
+            "stop": 1793904729.79899
+          },
+          "test_pass_fraction": 0.6666666666666666
+        }
+      ],
+      "attempt_limit": 22,
+      "worker": "thought05-10",
+      "started_at": "2026-11-05T18:25:01.541659+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T18:52:37.571808+00:00",
+      "error": null,
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/flink-query/attempt21",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 3,
+        "passed": 2,
+        "failed": 1,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793904261.446995,
+        "stop": 1793904729.79899
+      },
+      "test_pass_fraction": 0.6666666666666666
+    },
+    {
+      "task": "dapt-intrusion-detection",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/dapt-intrusion-detection",
+      "cpus": 1,
+      "memory_mb": 2048,
+      "agent_timeout_sec": 600.0,
+      "verifier_timeout_sec": 600.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/dapt-intrusion-detection/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 14,
+            "passed": 10,
+            "failed": 4,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793860890.445992,
+            "stop": 1793860890.4974785
+          },
+          "test_pass_fraction": 0.7142857142857143,
+          "cached_image_round394": {
+            "image_id": "imgc-0ab5tdsjesr71dh6e",
+            "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+            "session_id": "s-04pomkj50vguq385a",
+            "task_image": "local/skillsbench-dapt-intrusion-detection:latest",
+            "original_worker_session": "s-04pomkj50vguq385a",
+            "reused_prepared_worker": true,
+            "task_payload_and_tests": "unchanged",
+            "dockerfile": "Use prebuilt task layers, no remote base pull"
+          }
+        }
+      ],
+      "attempt_limit": 2,
+      "error": null,
+      "worker": "thought05-0",
+      "started_at": "2026-11-05T06:34:54.745151+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T06:42:06.102229+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/dapt-intrusion-detection/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 14,
+        "passed": 10,
+        "failed": 4,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793860890.445992,
+        "stop": 1793860890.4974785
+      },
+      "test_pass_fraction": 0.7142857142857143,
+      "cached_image_round394": {
+        "image_id": "imgc-0ab5tdsjesr71dh6e",
+        "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+        "session_id": "s-04pomkj50vguq385a",
+        "task_image": "local/skillsbench-dapt-intrusion-detection:latest",
+        "original_worker_session": "s-04pomkj50vguq385a",
+        "reused_prepared_worker": true,
+        "task_payload_and_tests": "unchanged",
+        "dockerfile": "Use prebuilt task layers, no remote base pull"
+      }
+    },
+    {
+      "task": "sec-financial-report",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/sec-financial-report",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 900.0,
+      "verifier_timeout_sec": 900.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/sec-financial-report/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 2,
+            "passed": 1,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793861715.5908961,
+            "stop": 1793861715.6167946
+          },
+          "test_pass_fraction": 0.5
+        }
+      ],
+      "attempt_limit": 2,
+      "error": null,
+      "worker": "thought05-11",
+      "started_at": "2026-11-05T06:38:24.360129+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T06:55:38.771580+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/sec-financial-report/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 2,
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793861715.5908961,
+        "stop": 1793861715.6167946
+      },
+      "test_pass_fraction": 0.5
+    },
+    {
+      "task": "simpo-code-reproduction",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/simpo-code-reproduction",
+      "cpus": 1,
+      "memory_mb": 2048,
+      "agent_timeout_sec": 1800.0,
+      "verifier_timeout_sec": 900.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": "Agent prompt exceeded wall-clock budget 1800s",
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/simpo-code-reproduction/attempt1",
+          "process_exit": "0",
+          "test_summary": null,
+          "test_pass_fraction": null
+        }
+      ],
+      "attempt_limit": 2,
+      "error": "Agent prompt exceeded wall-clock budget 1800s",
+      "worker": "thought05-2",
+      "started_at": "2026-11-05T06:35:59.166026+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T07:24:27.186196+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/simpo-code-reproduction/attempt1",
+      "process_exit": "0",
+      "test_summary": null,
+      "test_pass_fraction": null
+    },
+    {
+      "task": "manufacturing-codebook-normalization",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/manufacturing-codebook-normalization",
+      "cpus": 2,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 1800.0,
+      "verifier_timeout_sec": 300.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": false,
+          "reward": null,
+          "error": "verifier timed out after 300.0s",
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/manufacturing-codebook-normalization/attempt1",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/manufacturing-codebook-normalization/attempt2",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 16,
+            "passed": 10,
+            "failed": 6,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793866717.711183,
+            "stop": 1793866719.115209
+          },
+          "test_pass_fraction": 0.625
+        }
+      ],
+      "attempt_limit": 2,
+      "error": null,
+      "worker": "thought05-1",
+      "started_at": "2026-11-05T06:36:27.612230+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T08:19:17.469566+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/manufacturing-codebook-normalization/attempt2",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 16,
+        "passed": 10,
+        "failed": 6,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793866717.711183,
+        "stop": 1793866719.115209
+      },
+      "test_pass_fraction": 0.625
+    },
+    {
+      "task": "court-form-filling",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/court-form-filling",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 1800.0,
+      "verifier_timeout_sec": 600.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/court-form-filling/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 5,
+            "passed": 1,
+            "failed": 2,
+            "skipped": 2,
+            "pending": 0,
+            "other": 0,
+            "start": 1793861010.576154,
+            "stop": 1793861010.9910982
+          },
+          "test_pass_fraction": 0.2,
+          "cached_image_round394": {
+            "image_id": "imgc-0ab5tdsjesr71dh6e",
+            "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+            "session_id": "s-04pomkj293l13rhmi",
+            "task_image": "local/skillsbench-court-form-filling:latest",
+            "original_worker_session": "s-04pomkj293l13rhmi",
+            "reused_prepared_worker": true,
+            "task_payload_and_tests": "unchanged",
+            "dockerfile": "Use prebuilt task layers, no remote base pull"
+          }
+        }
+      ],
+      "attempt_limit": 2,
+      "error": null,
+      "worker": "thought05-4",
+      "started_at": "2026-11-05T06:36:56.604810+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T06:43:57.365986+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/court-form-filling/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 5,
+        "passed": 1,
+        "failed": 2,
+        "skipped": 2,
+        "pending": 0,
+        "other": 0,
+        "start": 1793861010.576154,
+        "stop": 1793861010.9910982
+      },
+      "test_pass_fraction": 0.2,
+      "cached_image_round394": {
+        "image_id": "imgc-0ab5tdsjesr71dh6e",
+        "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+        "session_id": "s-04pomkj293l13rhmi",
+        "task_image": "local/skillsbench-court-form-filling:latest",
+        "original_worker_session": "s-04pomkj293l13rhmi",
+        "reused_prepared_worker": true,
+        "task_payload_and_tests": "unchanged",
+        "dockerfile": "Use prebuilt task layers, no remote base pull"
+      }
+    },
+    {
+      "task": "protein-expression-analysis",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/protein-expression-analysis",
+      "cpus": 2,
+      "memory_mb": 8192,
+      "agent_timeout_sec": 1800.0,
+      "verifier_timeout_sec": 1800.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/protein-expression-analysis/attempt1",
+          "process_exit": "0",
+          "test_summary": null,
+          "test_pass_fraction": null
+        }
+      ],
+      "attempt_limit": 2,
+      "error": null,
+      "worker": "thought05-0",
+      "started_at": "2026-11-05T06:42:06.161690+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T06:59:20.968501+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/protein-expression-analysis/attempt1",
+      "process_exit": "0",
+      "test_summary": null,
+      "test_pass_fraction": null
+    },
+    {
+      "task": "exceltable-in-ppt",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/exceltable-in-ppt",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 900.0,
+      "verifier_timeout_sec": 900.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 1.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 1.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/exceltable-in-ppt/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 8,
+            "passed": 8,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793861519.8542418,
+            "stop": 1793861521.1725543
+          },
+          "test_pass_fraction": 1.0,
+          "cached_image_round394": {
+            "image_id": "imgc-0ab5tdsjesr71dh6e",
+            "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+            "session_id": "s-04pomkj293l13rhmi",
+            "task_image": "local/skillsbench-exceltable-in-ppt:latest",
+            "original_worker_session": "s-04pomkj293l13rhmi",
+            "reused_prepared_worker": true,
+            "task_payload_and_tests": "unchanged",
+            "dockerfile": "Use prebuilt task layers, no remote base pull"
+          }
+        }
+      ],
+      "attempt_limit": 2,
+      "error": null,
+      "worker": "thought05-4",
+      "started_at": "2026-11-05T06:43:57.436961+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T06:52:38.470658+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/exceltable-in-ppt/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 8,
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793861519.8542418,
+        "stop": 1793861521.1725543
+      },
+      "test_pass_fraction": 1.0,
+      "cached_image_round394": {
+        "image_id": "imgc-0ab5tdsjesr71dh6e",
+        "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+        "session_id": "s-04pomkj293l13rhmi",
+        "task_image": "local/skillsbench-exceltable-in-ppt:latest",
+        "original_worker_session": "s-04pomkj293l13rhmi",
+        "reused_prepared_worker": true,
+        "task_payload_and_tests": "unchanged",
+        "dockerfile": "Use prebuilt task layers, no remote base pull"
+      }
+    },
+    {
+      "task": "pddl-airport-planning",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/pddl-airport-planning",
+      "cpus": 1,
+      "memory_mb": 2048,
+      "agent_timeout_sec": 600.0,
+      "verifier_timeout_sec": 600.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": "Agent prompt exceeded wall-clock budget 600s",
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pddl-airport-planning/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 2,
+            "passed": 0,
+            "failed": 2,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793862900.1175609,
+            "stop": 1793862902.7820373
+          },
+          "test_pass_fraction": 0.0
+        }
+      ],
+      "attempt_limit": 2,
+      "error": "Agent prompt exceeded wall-clock budget 600s",
+      "worker": "thought05-6",
+      "started_at": "2026-11-05T06:45:56.560591+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T07:15:39.940593+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pddl-airport-planning/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 2,
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793862900.1175609,
+        "stop": 1793862902.7820373
+      },
+      "test_pass_fraction": 0.0
+    },
+    {
+      "task": "offer-letter-generator",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/offer-letter-generator",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 900.0,
+      "verifier_timeout_sec": 900.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/offer-letter-generator/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 4,
+            "passed": 2,
+            "failed": 2,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793861835.6079874,
+            "stop": 1793861835.8015356
+          },
+          "test_pass_fraction": 0.5
+        }
+      ],
+      "attempt_limit": 2,
+      "error": null,
+      "worker": "thought05-8",
+      "started_at": "2026-11-05T06:47:32.633914+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T06:58:04.676933+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/offer-letter-generator/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 4,
+        "passed": 2,
+        "failed": 2,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793861835.6079874,
+        "stop": 1793861835.8015356
+      },
+      "test_pass_fraction": 0.5
+    },
+    {
+      "task": "econ-detrending-correlation",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/econ-detrending-correlation",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 900.0,
+      "verifier_timeout_sec": 240.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 1.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 1.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/econ-detrending-correlation/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 4,
+            "passed": 4,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793861960.9946876,
+            "stop": 1793861961.006752
+          },
+          "test_pass_fraction": 1.0,
+          "cached_image_round394": {
+            "image_id": "imgc-0ab5tdsjesr71dh6e",
+            "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+            "session_id": "s-04pomim8inmksi1ep",
+            "task_image": "local/skillsbench-econ-detrending-correlation:latest",
+            "original_worker_session": "s-04pomim8inmksi1ep",
+            "reused_prepared_worker": true,
+            "task_payload_and_tests": "unchanged",
+            "dockerfile": "Use prebuilt task layers, no remote base pull"
+          }
+        }
+      ],
+      "attempt_limit": 2,
+      "error": null,
+      "worker": "thought05-7",
+      "started_at": "2026-11-05T06:48:02.971326+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T06:59:56.708655+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/econ-detrending-correlation/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 4,
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793861960.9946876,
+        "stop": 1793861961.006752
+      },
+      "test_pass_fraction": 1.0,
+      "cached_image_round394": {
+        "image_id": "imgc-0ab5tdsjesr71dh6e",
+        "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+        "session_id": "s-04pomim8inmksi1ep",
+        "task_image": "local/skillsbench-econ-detrending-correlation:latest",
+        "original_worker_session": "s-04pomim8inmksi1ep",
+        "reused_prepared_worker": true,
+        "task_payload_and_tests": "unchanged",
+        "dockerfile": "Use prebuilt task layers, no remote base pull"
+      }
+    },
+    {
+      "task": "energy-unit-commitment",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/energy-unit-commitment",
+      "cpus": 2,
+      "memory_mb": 8192,
+      "agent_timeout_sec": 900.0,
+      "verifier_timeout_sec": 900.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": "Agent prompt exceeded wall-clock budget 900s",
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/energy-unit-commitment/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 14,
+            "passed": 0,
+            "failed": 14,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793862515.8334587,
+            "stop": 1793862517.015201
+          },
+          "test_pass_fraction": 0.0,
+          "cached_image_round394": {
+            "image_id": "imgc-0ab5tdsjesr71dh6e",
+            "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+            "session_id": "s-04pomilp48fu6nd0f",
+            "task_image": "local/skillsbench-energy-unit-commitment:latest",
+            "original_worker_session": "s-04pomilp48fu6nd0f",
+            "reused_prepared_worker": true,
+            "task_payload_and_tests": "unchanged",
+            "dockerfile": "Use prebuilt task layers, no remote base pull"
+          }
+        }
+      ],
+      "attempt_limit": 2,
+      "error": "Agent prompt exceeded wall-clock budget 900s",
+      "worker": "thought05-9",
+      "started_at": "2026-11-05T06:50:20.526155+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T07:09:26.514471+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/energy-unit-commitment/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 14,
+        "passed": 0,
+        "failed": 14,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793862515.8334587,
+        "stop": 1793862517.015201
+      },
+      "test_pass_fraction": 0.0,
+      "cached_image_round394": {
+        "image_id": "imgc-0ab5tdsjesr71dh6e",
+        "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+        "session_id": "s-04pomilp48fu6nd0f",
+        "task_image": "local/skillsbench-energy-unit-commitment:latest",
+        "original_worker_session": "s-04pomilp48fu6nd0f",
+        "reused_prepared_worker": true,
+        "task_payload_and_tests": "unchanged",
+        "dockerfile": "Use prebuilt task layers, no remote base pull"
+      }
+    },
+    {
+      "task": "manufacturing-equipment-maintenance",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/manufacturing-equipment-maintenance",
+      "cpus": 2,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 1800.0,
+      "verifier_timeout_sec": 300.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/manufacturing-equipment-maintenance/attempt1",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/manufacturing-equipment-maintenance/attempt2",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/manufacturing-equipment-maintenance/attempt3",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/manufacturing-equipment-maintenance/attempt4",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": "Command timed out after 900 seconds",
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/manufacturing-equipment-maintenance/attempt5",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/manufacturing-equipment-maintenance/attempt6",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 7,
+            "passed": 3,
+            "failed": 4,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793873078.7967117,
+            "stop": 1793873080.1706467
+          },
+          "test_pass_fraction": 0.42857142857142855
+        }
+      ],
+      "attempt_limit": 6,
+      "error": null,
+      "worker": "thought05-3",
+      "started_at": "2026-11-05T08:37:55.092178+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T10:05:02.593819+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/manufacturing-equipment-maintenance/attempt6",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 7,
+        "passed": 3,
+        "failed": 4,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793873078.7967117,
+        "stop": 1793873080.1706467
+      },
+      "test_pass_fraction": 0.42857142857142855
+    },
+    {
+      "task": "llm-prefix-cache-replay",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/llm-prefix-cache-replay",
+      "cpus": 1,
+      "memory_mb": 2048,
+      "agent_timeout_sec": 900.0,
+      "verifier_timeout_sec": 300.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/llm-prefix-cache-replay/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 6,
+            "passed": 2,
+            "failed": 4,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793861848.8634138,
+            "stop": 1793861848.9491322
+          },
+          "test_pass_fraction": 0.3333333333333333
+        }
+      ],
+      "attempt_limit": 2,
+      "error": null,
+      "worker": "thought05-4",
+      "started_at": "2026-11-05T06:52:38.537760+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T06:57:54.374772+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/llm-prefix-cache-replay/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 6,
+        "passed": 2,
+        "failed": 4,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793861848.8634138,
+        "stop": 1793861848.9491322
+      },
+      "test_pass_fraction": 0.3333333333333333
+    },
+    {
+      "task": "shock-analysis-demand",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/shock-analysis-demand",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 1800.0,
+      "verifier_timeout_sec": 240.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": "Agent prompt exceeded wall-clock budget 1800s",
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/shock-analysis-demand/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 5,
+            "passed": 2,
+            "failed": 3,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793865309.9889238,
+            "stop": 1793865310.320373
+          },
+          "test_pass_fraction": 0.4
+        }
+      ],
+      "attempt_limit": 2,
+      "error": "Agent prompt exceeded wall-clock budget 1800s",
+      "worker": "thought05-11",
+      "started_at": "2026-11-05T06:55:38.848434+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T07:55:29.667265+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/shock-analysis-demand/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 5,
+        "passed": 2,
+        "failed": 3,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793865309.9889238,
+        "stop": 1793865310.320373
+      },
+      "test_pass_fraction": 0.4
+    },
+    {
+      "task": "video-silence-remover",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/video-silence-remover",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 3600.0,
+      "verifier_timeout_sec": 240.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/video-silence-remover/attempt1",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/video-silence-remover/attempt2",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/video-silence-remover/attempt3",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/video-silence-remover/attempt4",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/video-silence-remover/attempt5",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 9,
+            "passed": 4,
+            "failed": 5,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793867825.0630145,
+            "stop": 1793867827.5977516
+          },
+          "test_pass_fraction": 0.4444444444444444
+        }
+      ],
+      "attempt_limit": 6,
+      "error": null,
+      "worker": "thought05-3",
+      "started_at": "2026-11-05T08:19:20.749182+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T08:37:31.411428+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/video-silence-remover/attempt5",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 9,
+        "passed": 4,
+        "failed": 5,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793867825.0630145,
+        "stop": 1793867827.5977516
+      },
+      "test_pass_fraction": 0.4444444444444444
+    },
+    {
+      "task": "powerlifting-coef-calc",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/powerlifting-coef-calc",
+      "cpus": 1,
+      "memory_mb": 2048,
+      "agent_timeout_sec": 600.0,
+      "verifier_timeout_sec": 600.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/powerlifting-coef-calc/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 11,
+            "passed": 8,
+            "failed": 3,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793863738.2664351,
+            "stop": 1793863738.8863854
+          },
+          "test_pass_fraction": 0.7272727272727273
+        }
+      ],
+      "attempt_limit": 2,
+      "error": null,
+      "worker": "thought05-8",
+      "started_at": "2026-11-05T06:58:04.801945+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T07:29:23.802375+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/powerlifting-coef-calc/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 11,
+        "passed": 8,
+        "failed": 3,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793863738.2664351,
+        "stop": 1793863738.8863854
+      },
+      "test_pass_fraction": 0.7272727272727273
+    },
+    {
+      "task": "shock-analysis-supply",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/shock-analysis-supply",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 2700.0,
+      "verifier_timeout_sec": 1350.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": "Agent prompt exceeded wall-clock budget 2700s",
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/shock-analysis-supply/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 9,
+            "passed": 1,
+            "failed": 8,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793865688.19502,
+            "stop": 1793865688.8179755
+          },
+          "test_pass_fraction": 0.1111111111111111
+        }
+      ],
+      "attempt_limit": 2,
+      "error": "Agent prompt exceeded wall-clock budget 2700s",
+      "worker": "thought05-0",
+      "started_at": "2026-11-05T06:59:21.032842+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T08:01:54.380325+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/shock-analysis-supply/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 9,
+        "passed": 1,
+        "failed": 8,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793865688.19502,
+        "stop": 1793865688.8179755
+      },
+      "test_pass_fraction": 0.1111111111111111
+    },
+    {
+      "task": "drone-planning-control",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/drone-planning-control",
+      "cpus": 1,
+      "memory_mb": 2048,
+      "agent_timeout_sec": 1800.0,
+      "verifier_timeout_sec": 600.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": "Agent prompt exceeded wall-clock budget 1800s",
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/drone-planning-control/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 5,
+            "passed": 3,
+            "failed": 2,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793863287.439679,
+            "stop": 1793863288.2090378
+          },
+          "test_pass_fraction": 0.6,
+          "cached_image_round394": {
+            "image_id": "imgc-0ab5tdsjesr71dh6e",
+            "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+            "session_id": "s-04pomilp487y27319",
+            "task_image": "local/skillsbench-drone-planning-control:latest",
+            "original_worker_session": "s-04pomilp487y27319",
+            "reused_prepared_worker": true,
+            "task_payload_and_tests": "unchanged",
+            "dockerfile": "Use prebuilt task layers, no remote base pull"
+          }
+        }
+      ],
+      "attempt_limit": 2,
+      "error": "Agent prompt exceeded wall-clock budget 1800s",
+      "worker": "thought05-3",
+      "started_at": "2026-11-05T06:37:36.119677+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T07:21:52.681193+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/drone-planning-control/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 5,
+        "passed": 3,
+        "failed": 2,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793863287.439679,
+        "stop": 1793863288.2090378
+      },
+      "test_pass_fraction": 0.6,
+      "cached_image_round394": {
+        "image_id": "imgc-0ab5tdsjesr71dh6e",
+        "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+        "session_id": "s-04pomilp487y27319",
+        "task_image": "local/skillsbench-drone-planning-control:latest",
+        "original_worker_session": "s-04pomilp487y27319",
+        "reused_prepared_worker": true,
+        "task_payload_and_tests": "unchanged",
+        "dockerfile": "Use prebuilt task layers, no remote base pull"
+      }
+    },
+    {
+      "task": "lab-unit-harmonization",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/lab-unit-harmonization",
+      "cpus": 2,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 1800.0,
+      "verifier_timeout_sec": 1800.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.312,
+      "attempts": [
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/lab-unit-harmonization/attempt1",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/lab-unit-harmonization/attempt2",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/lab-unit-harmonization/attempt3",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/lab-unit-harmonization/attempt4",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": true,
+          "reward": 0.312,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/lab-unit-harmonization/attempt5",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 48,
+            "passed": 15,
+            "failed": 33,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "flaky": 0,
+            "suites": 1,
+            "start": 1793867551479,
+            "stop": 1793867554481,
+            "duration": 3002
+          },
+          "test_pass_fraction": 0.3125
+        }
+      ],
+      "attempt_limit": 6,
+      "error": null,
+      "worker": "thought05-4",
+      "started_at": "2026-11-05T08:19:43.250210+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T08:32:58.336383+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/lab-unit-harmonization/attempt5",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 48,
+        "passed": 15,
+        "failed": 33,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "flaky": 0,
+        "suites": 1,
+        "start": 1793867551479,
+        "stop": 1793867554481,
+        "duration": 3002
+      },
+      "test_pass_fraction": 0.3125
+    },
+    {
+      "task": "mario-coin-counting",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/mario-coin-counting",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 900.0,
+      "verifier_timeout_sec": 900.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/mario-coin-counting/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 3,
+            "passed": 2,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793863957.4351134,
+            "stop": 1793863959.4393277
+          },
+          "test_pass_fraction": 0.6666666666666666
+        }
+      ],
+      "attempt_limit": 2,
+      "error": null,
+      "worker": "thought05-9",
+      "started_at": "2026-11-05T07:09:26.853185+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T07:33:07.985870+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/mario-coin-counting/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 3,
+        "passed": 2,
+        "failed": 1,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793863957.4351134,
+        "stop": 1793863959.4393277
+      },
+      "test_pass_fraction": 0.6666666666666666
+    },
+    {
+      "task": "pdf-excel-diff",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/pdf-excel-diff",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 3600.0,
+      "verifier_timeout_sec": 240.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 1.0,
+      "attempts": [
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt1",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt2",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt3",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt4",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt5",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt6",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt7",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt8",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt9",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt10",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt11",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt12",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt13",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt14",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt15",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt16",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt17",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt18",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt19",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt20",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt21",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt22",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt23",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt24",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt25",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt26",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt27",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt28",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt29",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt30",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt31",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt32",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": true,
+          "reward": 1.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt33",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 11,
+            "passed": 11,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793867502.4574444,
+            "stop": 1793867502.4848466
+          },
+          "test_pass_fraction": 1.0
+        }
+      ],
+      "attempt_limit": 34,
+      "error": null,
+      "worker": "thought05-11",
+      "started_at": "2026-11-05T08:14:02.005047+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T08:32:21.718982+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/pdf-excel-diff/attempt33",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 11,
+        "passed": 11,
+        "failed": 0,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793867502.4574444,
+        "stop": 1793867502.4848466
+      },
+      "test_pass_fraction": 1.0
+    },
+    {
+      "task": "paratransit-routing",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/paratransit-routing",
+      "cpus": 2,
+      "memory_mb": 8192,
+      "agent_timeout_sec": 900.0,
+      "verifier_timeout_sec": 900.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt1",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt2",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt3",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt4",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt5",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt6",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt7",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt8",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt9",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt10",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt11",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt12",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt13",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt14",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt15",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt16",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt17",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt18",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt19",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt20",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt21",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt22",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt23",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 7,
+            "passed": 4,
+            "failed": 3,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793902708.5960543,
+            "stop": 1793903009.1488585
+          },
+          "test_pass_fraction": 0.5714285714285714
+        }
+      ],
+      "attempt_limit": 24,
+      "error": null,
+      "worker": "thought05-10",
+      "started_at": "2026-11-05T18:08:30.374264+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T18:23:58.715848+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/paratransit-routing/attempt23",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 7,
+        "passed": 4,
+        "failed": 3,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793902708.5960543,
+        "stop": 1793903009.1488585
+      },
+      "test_pass_fraction": 0.5714285714285714
+    },
+    {
+      "task": "software-dependency-audit",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/software-dependency-audit",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 900.0,
+      "verifier_timeout_sec": 240.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/software-dependency-audit/attempt1",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/software-dependency-audit/attempt2",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/software-dependency-audit/attempt3",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/software-dependency-audit/attempt4",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/software-dependency-audit/attempt5",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/software-dependency-audit/attempt6",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/software-dependency-audit/attempt7",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/software-dependency-audit/attempt8",
+          "process_exit": "75",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": "Agent prompt exceeded wall-clock budget 900s",
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/software-dependency-audit/attempt9",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 4,
+            "passed": 0,
+            "failed": 4,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1793878298.7021396,
+            "stop": 1793878298.738222
+          },
+          "test_pass_fraction": 0.0
+        }
+      ],
+      "attempt_limit": 10,
+      "error": "Agent prompt exceeded wall-clock budget 900s",
+      "worker": "thought05-2",
+      "started_at": "2026-11-05T10:57:23.393124+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-05T11:32:08.773181+00:00",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111/trials/thought05/software-dependency-audit/attempt9",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 4,
+        "passed": 0,
+        "failed": 4,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1793878298.7021396,
+        "stop": 1793878298.738222
+      },
+      "test_pass_fraction": 0.0
+    }
+  ],
+  "concurrency_per_arm": 12,
+  "adapter": "Corrected round322; registered round326 sampling control"
+}

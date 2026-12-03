@@ -1,0 +1,3 @@
+{"model": "qwen36", "benchmark": "SkillsBench", "method": "FCD", "task": "3d-scan-calc", "score": 1.0, "source": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/pilot/manifest.json"}
+{"model": "qwen36", "benchmark": "SkillsBench", "method": "FCD", "task": "bike-rebalance", "score": 0.0, "source": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/pilot/manifest.json"}
+{"model": "qwen36", "benchmark": "SkillsBench", "method": "FCD", "task": "econ-detrending-correlation", "score": 1.0, "source": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/pilot/manifest.json"}

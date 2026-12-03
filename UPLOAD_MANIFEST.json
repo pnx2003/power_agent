@@ -6,7 +6,8 @@
     "research scripts and configurations",
     "tests",
     "current FCD manuscript and editable figure assets",
-    "compact manuscript data and fixed-seed confirmation summaries"
+    "compact manuscript data and fixed-seed confirmation summaries",
+    "manuscript-linked execution logs, compact raw score/manifests and source-indexed task outcomes (results/paper_evidence_20261203)"
   ],
   "excluded": [
     "model weights",
@@ -14,9 +15,9 @@
     "third-party checkouts",
     "benchmark datasets",
     "raw experiment directories",
-    "logs",
     "compiler binaries",
-    "paper review previews"
+    "paper review previews",
+    "model-serving/gateway request logs and complete interaction trajectories"
   ],
   "file_count_before_manifest": 2244,
   "total_bytes_before_manifest": 22389953,
@@ -25,5 +26,12 @@
     "credential_token_scan_matches": 0,
     "largest_file_bytes": 5132424
   },
-  "portability": "Cluster experiment launchers require local benchmark repositories, services, and path adaptation. Published summaries do not contain the full raw run inputs."
+  "portability": "Cluster experiment launchers require local benchmark repositories, services, and path adaptation. Published summaries do not contain the full raw run inputs.",
+  "updated_utc": "2026-12-03T06:52:39.102661+00:00",
+  "additional_evidence": {
+    "original_logs": 1503,
+    "compact_results_and_metadata": 275,
+    "credential_redactions": 0,
+    "copied_bytes": 92683155
+  }
 }

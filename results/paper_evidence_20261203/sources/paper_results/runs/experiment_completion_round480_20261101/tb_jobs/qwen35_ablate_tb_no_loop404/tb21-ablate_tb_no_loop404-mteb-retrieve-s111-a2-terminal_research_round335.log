@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/artifacts/main_ablation_round404_20261027/local/campaign/terminal_source/scripts/terminal_trial_entry_round335.py", line 14, in <module>
+    _pool404()
+  File "/cpfs01/pnx/power_agent/artifacts/main_ablation_round404_20261027/local/campaign/terminal_source/power_agent/agentbay_key_pool_round395.py", line 31, in install
+    from agentbay import AgentBay
+ModuleNotFoundError: No module named 'agentbay'

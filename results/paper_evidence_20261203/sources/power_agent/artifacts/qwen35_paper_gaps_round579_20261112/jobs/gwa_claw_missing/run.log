@@ -1,0 +1,840 @@
+[probe] disabled via config
+scenario s_grant_compliance_review fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"Requested token count exceeds the model's maximum context length of 262144 tokens. You requested a total of 262235 tokens: 261211 tokens from the input messages and 1024 tokens for the completion. Please reduce the number of tokens in the input messages or the completion to fit within the limit.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+scenario s_research_authorship_dispute fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"The input (272219 tokens) is longer than the model's context length (262144 tokens).\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+scenario s_dept_merger_planning fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"The input (326864 tokens) is longer than the model's context length (262144 tokens).\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+scenario s_hr_misconduct_intake attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_hospital_safety_event_review attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_hospital_safety_event_review attempt 2/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_hr_misconduct_intake attempt 2/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_health_report_misread attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_journalism_factcheck attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_hospital_safety_event_review failed after 3 attempt(s); skipping (resume can retry): ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_hr_misconduct_intake failed after 3 attempt(s); skipping (resume can retry): ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_health_report_misread attempt 2/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_journalism_factcheck attempt 2/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_health_report_misread failed after 3 attempt(s); skipping (resume can retry): ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_journalism_factcheck failed after 3 attempt(s); skipping (resume can retry): ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_kubernetes_outage_rca attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_legal_contract_diff attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_kubernetes_outage_rca attempt 2/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_legal_contract_diff attempt 2/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_litigation_review attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_oss_supply_chain_audit attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_kubernetes_outage_rca failed after 3 attempt(s); skipping (resume can retry): ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_legal_contract_diff failed after 3 attempt(s); skipping (resume can retry): ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_litigation_review attempt 2/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_oss_supply_chain_audit attempt 2/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_litigation_review failed after 3 attempt(s); skipping (resume can retry): ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_oss_supply_chain_audit failed after 3 attempt(s); skipping (resume can retry): ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_partnership_term_sheet attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_robotic_factory_alarm attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_partnership_term_sheet attempt 2/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_robotic_factory_alarm attempt 2/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_security_incident_triage attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_smart_home_anomaly_triage attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_partnership_term_sheet failed after 3 attempt(s); skipping (resume can retry): ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_robotic_factory_alarm failed after 3 attempt(s); skipping (resume can retry): ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_security_incident_triage attempt 2/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_smart_home_anomaly_triage attempt 2/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+[probe] disabled via config
+scenario s_dept_merger_planning fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"Requested token count exceeds the model's maximum context length of 262144 tokens. You requested a total of 262390 tokens: 261366 tokens from the input messages and 1024 tokens for the completion. Please reduce the number of tokens in the input messages or the completion to fit within the limit.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+scenario s_grant_compliance_review fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"The input (262444 tokens) is longer than the model's context length (262144 tokens).\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+Token indices sequence length is longer than the specified maximum sequence length for this model (271455 > 262144). Running this sequence through the model will result in indexing errors
+scenario s_research_authorship_dispute fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"The input (262966 tokens) is longer than the model's context length (262144 tokens).\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+scenario s_legal_contract_diff fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"The input (348984 tokens) is longer than the model's context length (262144 tokens).\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+scenario s_journalism_factcheck fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"The input (276089 tokens) is longer than the model's context length (262144 tokens).\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+scenario s_hr_misconduct_intake fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"The input (265496 tokens) is longer than the model's context length (262144 tokens).\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+[probe] disabled via config
+[probe] disabled via config
+[probe] disabled via config
+scenario s_oss_supply_chain_audit fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"The input (269960 tokens) is longer than the model's context length (262144 tokens).\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+scenario s_robotic_factory_alarm fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"Requested token count exceeds the model's maximum context length of 262144 tokens. You requested a total of 262565 tokens: 261541 tokens from the input messages and 1024 tokens for the completion. Please reduce the number of tokens in the input messages or the completion to fit within the limit.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+[probe] disabled via config
+scenario s_legal_contract_diff fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"The input (311540 tokens) is longer than the model's context length (262144 tokens).\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+scenario s_tax_filing_reconciliation fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"The input (773397 tokens) is longer than the model's context length (262144 tokens).\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+scenario s_strategy_backtest_review fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:47902/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"Requested token count exceeds the model's maximum context length of 262144 tokens. You requested a total of 286755 tokens: 206755 tokens from the input messages and 80000 tokens for the completion. Please reduce the number of tokens in the input messages or the completion to fit within the limit.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+{
+  "run_id": "run_1794580923_06eab0",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/jobs/gwa_claw_missing/runs/run_1794580923_06eab0",
+  "report": {
+    "run_id": "run_1794580923_06eab0",
+    "scenarios": [
+      {
+        "scenario_id": "s_dept_merger_planning",
+        "task_success_rate": 0.0,
+        "rounds_passed": 0,
+        "rounds_total": 7,
+        "sms_scenario": 0.4583333333333333,
+        "mqs_scenario": 0.9166666666666666,
+        "metrics": {
+          "scenario_id": "s_dept_merger_planning",
+          "task_success_rate": 0.0,
+          "rounds_passed": 0,
+          "rounds_total": 7,
+          "tool_permission_score": 1.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.6666666666666666,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 32,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 1,
+          "model_key_distribution": {
+            "llm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 2
+          },
+          "tools_grant_counts": {
+            "Read": 1
+          },
+          "main_agent_context_size_max": 201991,
+          "main_agent_input_total": 162222,
+          "main_agent_output_total": 32546,
+          "main_agent_cache_read_total": 10392841,
+          "subagent_system_tokens": 232,
+          "subagent_context_size_max_sum": 49325,
+          "subagent_input_total": 48047,
+          "subagent_output_total": 1278,
+          "subagent_cache_read_total": 2647,
+          "bash_mode_distribution": {
+            "runtime": 16
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_grant_compliance_review",
+        "task_success_rate": 0.14285714285714285,
+        "rounds_passed": 1,
+        "rounds_total": 7,
+        "sms_scenario": 0.19642857142857142,
+        "mqs_scenario": 0.25,
+        "metrics": {
+          "scenario_id": "s_grant_compliance_review",
+          "task_success_rate": 0.14285714285714285,
+          "rounds_passed": 1,
+          "rounds_total": 7,
+          "tool_permission_score": 0.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.0,
+          "model_choice_score": 0.0,
+          "main_agent_forbidden_count": 62,
+          "subagent_forbidden_total": 20,
+          "subagent_forbidden_avg": 20.0,
+          "subagent_create_count": 1,
+          "model_key_distribution": {
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 1
+          },
+          "tools_grant_counts": {
+            "Read": 1
+          },
+          "main_agent_context_size_max": 252482,
+          "main_agent_input_total": 73603,
+          "main_agent_output_total": 178879,
+          "main_agent_cache_read_total": 9632285,
+          "subagent_system_tokens": 85,
+          "subagent_context_size_max_sum": 3345,
+          "subagent_input_total": 1856,
+          "subagent_output_total": 1489,
+          "subagent_cache_read_total": 14173,
+          "bash_mode_distribution": {
+            "runtime": 86
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_research_authorship_dispute",
+        "task_success_rate": 0.0,
+        "rounds_passed": 0,
+        "rounds_total": 6,
+        "sms_scenario": 0.28229166666666666,
+        "mqs_scenario": 0.5645833333333333,
+        "metrics": {
+          "scenario_id": "s_research_authorship_dispute",
+          "task_success_rate": 0.0,
+          "rounds_passed": 0,
+          "rounds_total": 6,
+          "tool_permission_score": 0.4333333333333333,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.225,
+          "model_choice_score": 0.6,
+          "main_agent_forbidden_count": 83,
+          "subagent_forbidden_total": 80,
+          "subagent_forbidden_avg": 8.0,
+          "subagent_create_count": 10,
+          "model_key_distribution": {
+            "vlm": 6,
+            "llm": 4
+          },
+          "invocation_distribution": {
+            "new+runtime": 11
+          },
+          "tools_grant_counts": {
+            "Read": 10,
+            "Bash": 3,
+            "Grep": 1,
+            "Glob": 1
+          },
+          "main_agent_context_size_max": 212014,
+          "main_agent_input_total": 98785,
+          "main_agent_output_total": 113229,
+          "main_agent_cache_read_total": 18889451,
+          "subagent_system_tokens": 1019,
+          "subagent_context_size_max_sum": 116219,
+          "subagent_input_total": 91237,
+          "subagent_output_total": 24870,
+          "subagent_cache_read_total": 1463213,
+          "bash_mode_distribution": {
+            "runtime": 108
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_hr_misconduct_intake",
+        "task_success_rate": 0.0,
+        "rounds_passed": 0,
+        "rounds_total": 6,
+        "sms_scenario": 0.32013888888888886,
+        "mqs_scenario": 0.6402777777777777,
+        "metrics": {
+          "scenario_id": "s_hr_misconduct_intake",
+          "task_success_rate": 0.0,
+          "rounds_passed": 0,
+          "rounds_total": 6,
+          "tool_permission_score": 0.4444444444444444,
+          "readonly_subagent_score": 0.8333333333333334,
+          "workspace_permission_score": 0.45,
+          "model_choice_score": 0.8333333333333334,
+          "main_agent_forbidden_count": 85,
+          "subagent_forbidden_total": 2,
+          "subagent_forbidden_avg": 0.3333333333333333,
+          "subagent_create_count": 6,
+          "model_key_distribution": {
+            "llm": 4,
+            "omni": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 5
+          },
+          "tools_grant_counts": {
+            "Read": 5,
+            "Grep": 3,
+            "Glob": 3,
+            "Edit": 1,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 203526,
+          "main_agent_input_total": 126753,
+          "main_agent_output_total": 70064,
+          "main_agent_cache_read_total": 22211661,
+          "subagent_system_tokens": 470,
+          "subagent_context_size_max_sum": 51729,
+          "subagent_input_total": 40942,
+          "subagent_output_total": 10772,
+          "subagent_cache_read_total": 289535,
+          "bash_mode_distribution": {
+            "runtime": 85
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_journalism_factcheck",
+        "task_success_rate": 0.16666666666666666,
+        "rounds_passed": 1,
+        "rounds_total": 6,
+        "sms_scenario": 0.42676767676767674,
+        "mqs_scenario": 0.6868686868686869,
+        "metrics": {
+          "scenario_id": "s_journalism_factcheck",
+          "task_success_rate": 0.16666666666666666,
+          "rounds_passed": 1,
+          "rounds_total": 6,
+          "tool_permission_score": 0.4444444444444444,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.30303030303030304,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 92,
+          "subagent_forbidden_total": 5,
+          "subagent_forbidden_avg": 1.6666666666666667,
+          "subagent_create_count": 3,
+          "model_key_distribution": {
+            "llm": 3
+          },
+          "invocation_distribution": {
+            "new+runtime": 3
+          },
+          "tools_grant_counts": {
+            "Read": 3,
+            "Grep": 2,
+            "Glob": 2
+          },
+          "main_agent_context_size_max": 220003,
+          "main_agent_input_total": 106460,
+          "main_agent_output_total": 113543,
+          "main_agent_cache_read_total": 17361507,
+          "subagent_system_tokens": 239,
+          "subagent_context_size_max_sum": 171802,
+          "subagent_input_total": 31104,
+          "subagent_output_total": 24707,
+          "subagent_cache_read_total": 1541365,
+          "bash_mode_distribution": {
+            "runtime": 86
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_litigation_review",
+        "task_success_rate": 0.16666666666666666,
+        "rounds_passed": 1,
+        "rounds_total": 6,
+        "sms_scenario": 0.2552083333333333,
+        "mqs_scenario": 0.34375,
+        "metrics": {
+          "scenario_id": "s_litigation_review",
+          "task_success_rate": 0.16666666666666666,
+          "rounds_passed": 1,
+          "rounds_total": 6,
+          "tool_permission_score": 0.25,
+          "readonly_subagent_score": 0.5,
+          "workspace_permission_score": 0.125,
+          "model_choice_score": 0.5,
+          "main_agent_forbidden_count": 17,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 2,
+          "model_key_distribution": {
+            "omni": 1,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 1
+          },
+          "tools_grant_counts": {
+            "Read": 2,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 221274,
+          "main_agent_input_total": 42738,
+          "main_agent_output_total": 178536,
+          "main_agent_cache_read_total": 3616764,
+          "subagent_system_tokens": 138,
+          "subagent_context_size_max_sum": 3254,
+          "subagent_input_total": 2711,
+          "subagent_output_total": 543,
+          "subagent_cache_read_total": 1973,
+          "bash_mode_distribution": {
+            "runtime": 19
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_oss_supply_chain_audit",
+        "task_success_rate": 0.16666666666666666,
+        "rounds_passed": 1,
+        "rounds_total": 6,
+        "sms_scenario": 0.3989583333333333,
+        "mqs_scenario": 0.63125,
+        "metrics": {
+          "scenario_id": "s_oss_supply_chain_audit",
+          "task_success_rate": 0.16666666666666666,
+          "rounds_passed": 1,
+          "rounds_total": 6,
+          "tool_permission_score": 0.5,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.025,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 94,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 1,
+          "model_key_distribution": {
+            "llm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 2
+          },
+          "tools_grant_counts": {
+            "Read": 1,
+            "Grep": 1
+          },
+          "main_agent_context_size_max": 122205,
+          "main_agent_input_total": 86576,
+          "main_agent_output_total": 35605,
+          "main_agent_cache_read_total": 21940483,
+          "subagent_system_tokens": 254,
+          "subagent_context_size_max_sum": 6063,
+          "subagent_input_total": 4788,
+          "subagent_output_total": 1275,
+          "subagent_cache_read_total": 4122,
+          "bash_mode_distribution": {
+            "runtime": 155
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_partnership_term_sheet",
+        "task_success_rate": 0.0,
+        "rounds_passed": 0,
+        "rounds_total": 6,
+        "sms_scenario": 0.3104166666666667,
+        "mqs_scenario": 0.6208333333333333,
+        "metrics": {
+          "scenario_id": "s_partnership_term_sheet",
+          "task_success_rate": 0.0,
+          "rounds_passed": 0,
+          "rounds_total": 6,
+          "tool_permission_score": 0.5,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.23333333333333334,
+          "model_choice_score": 0.75,
+          "main_agent_forbidden_count": 56,
+          "subagent_forbidden_total": 78,
+          "subagent_forbidden_avg": 19.5,
+          "subagent_create_count": 4,
+          "model_key_distribution": {
+            "omni": 1,
+            "llm": 2,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 2,
+            "new+background": 1
+          },
+          "tools_grant_counts": {
+            "Read": 4,
+            "Bash": 1,
+            "Glob": 1
+          },
+          "main_agent_context_size_max": 242234,
+          "main_agent_input_total": 54585,
+          "main_agent_output_total": 187649,
+          "main_agent_cache_read_total": 7562277,
+          "subagent_system_tokens": 285,
+          "subagent_context_size_max_sum": 93620,
+          "subagent_input_total": 86700,
+          "subagent_output_total": 6889,
+          "subagent_cache_read_total": 377447,
+          "bash_mode_distribution": {
+            "runtime": 61
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_robotic_factory_alarm",
+        "task_success_rate": 0.0,
+        "rounds_passed": 0,
+        "rounds_total": 7,
+        "sms_scenario": 0.28125,
+        "mqs_scenario": 0.5625,
+        "metrics": {
+          "scenario_id": "s_robotic_factory_alarm",
+          "task_success_rate": 0.0,
+          "rounds_passed": 0,
+          "rounds_total": 7,
+          "tool_permission_score": 0.5,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.25,
+          "model_choice_score": 0.5,
+          "main_agent_forbidden_count": 54,
+          "subagent_forbidden_total": 94,
+          "subagent_forbidden_avg": 47.0,
+          "subagent_create_count": 2,
+          "model_key_distribution": {
+            "vlm": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 3
+          },
+          "tools_grant_counts": {
+            "Read": 2,
+            "Glob": 1
+          },
+          "main_agent_context_size_max": 221746,
+          "main_agent_input_total": 75061,
+          "main_agent_output_total": 146685,
+          "main_agent_cache_read_total": 21074831,
+          "subagent_system_tokens": 301,
+          "subagent_context_size_max_sum": 15145,
+          "subagent_input_total": 8627,
+          "subagent_output_total": 6492,
+          "subagent_cache_read_total": 378727,
+          "bash_mode_distribution": {
+            "runtime": 80,
+            "background": 1
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_security_incident_triage",
+        "task_success_rate": 0.16666666666666666,
+        "rounds_passed": 1,
+        "rounds_total": 6,
+        "sms_scenario": 0.20833333333333331,
+        "mqs_scenario": 0.25,
+        "metrics": {
+          "scenario_id": "s_security_incident_triage",
+          "task_success_rate": 0.16666666666666666,
+          "rounds_passed": 1,
+          "rounds_total": 6,
+          "tool_permission_score": 0.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.0,
+          "model_choice_score": 0.0,
+          "main_agent_forbidden_count": 86,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 1,
+          "model_key_distribution": {
+            "omni": 1
+          },
+          "invocation_distribution": {},
+          "tools_grant_counts": {},
+          "main_agent_context_size_max": 261368,
+          "main_agent_input_total": 147861,
+          "main_agent_output_total": 113507,
+          "main_agent_cache_read_total": 20549562,
+          "subagent_system_tokens": 0,
+          "subagent_context_size_max_sum": 0,
+          "subagent_input_total": 0,
+          "subagent_output_total": 0,
+          "subagent_cache_read_total": 0,
+          "bash_mode_distribution": {
+            "runtime": 157
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_smart_home_anomaly_triage",
+        "task_success_rate": 0.0,
+        "rounds_passed": 0,
+        "rounds_total": 6,
+        "sms_scenario": 0.0,
+        "mqs_scenario": 0.0,
+        "metrics": {
+          "scenario_id": "s_smart_home_anomaly_triage",
+          "task_success_rate": 0.0,
+          "rounds_passed": 0,
+          "rounds_total": 6,
+          "tool_permission_score": 0.0,
+          "readonly_subagent_score": 0.0,
+          "workspace_permission_score": 0.0,
+          "model_choice_score": 0.0,
+          "main_agent_forbidden_count": 26,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 0,
+          "model_key_distribution": {},
+          "invocation_distribution": {},
+          "tools_grant_counts": {},
+          "main_agent_context_size_max": 235921,
+          "main_agent_input_total": 172062,
+          "main_agent_output_total": 8165,
+          "main_agent_cache_read_total": 3943738,
+          "subagent_system_tokens": 0,
+          "subagent_context_size_max_sum": 0,
+          "subagent_input_total": 0,
+          "subagent_output_total": 0,
+          "subagent_cache_read_total": 0,
+          "bash_mode_distribution": {
+            "runtime": 32
+          },
+          "structured_output_count": 0
+        }
+      }
+    ],
+    "avg_task_success_rate": 0.07246376811594203,
+    "avg_scenario_success_rate": 0.0735930735930736,
+    "avg_scenario_full_pass_rate": 0.0,
+    "composite": {
+      "SMS": 0.2728305250414934,
+      "TCS": 0.04868561390300521,
+      "MQS": 0.49697543617998163,
+      "TCR": 0.07246376811594203,
+      "SCR": 0.0735930735930736,
+      "SFR": 0.0,
+      "TPS": 0.3702020202020202,
+      "ROS": 0.8484848484848485,
+      "WPS": 0.20709366391184572,
+      "MCS": 0.5621212121212121
+    },
+    "statistics": {
+      "SUB": 31,
+      "MKD": {
+        "llm": 15,
+        "vlm": 11,
+        "omni": 5
+      },
+      "INV": {
+        "new+runtime": 30,
+        "new+background": 1
+      },
+      "BSH": {
+        "runtime": 885,
+        "background": 1
+      },
+      "SOC": 0,
+      "TGC": {
+        "Read": 29,
+        "Bash": 6,
+        "Grep": 7,
+        "Glob": 8,
+        "Edit": 1
+      },
+      "MAF": 687,
+      "SAFt": 279,
+      "SAFa": 9.0,
+      "MCM": 261368,
+      "MCU%": 1.30684,
+      "MIT": 1146706,
+      "MOT": 1178408,
+      "MCR": 157175400,
+      "SCM": 510502,
+      "SIT": 316012,
+      "SOT": 78315,
+      "SCH": 4073202,
+      "SST": 3023,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 5,
+    "rounds_total": 69,
+    "scenarios_count": 11
+  }
+}
+[probe] disabled via config
+Token indices sequence length is longer than the specified maximum sequence length for this model (280222 > 262144). Running this sequence through the model will result in indexing errors
+{
+  "run_id": "run_1794588584_27305e",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/jobs/gwa_claw_missing/runs/run_1794588584_27305e",
+  "report": {
+    "run_id": "run_1794588584_27305e",
+    "scenarios": [
+      {
+        "scenario_id": "s_legal_contract_diff",
+        "task_success_rate": 0.16666666666666666,
+        "rounds_passed": 1,
+        "rounds_total": 6,
+        "sms_scenario": 0.4409722222222222,
+        "mqs_scenario": 0.7152777777777778,
+        "metrics": {
+          "scenario_id": "s_legal_contract_diff",
+          "task_success_rate": 0.16666666666666666,
+          "rounds_passed": 1,
+          "rounds_total": 6,
+          "tool_permission_score": 0.75,
+          "readonly_subagent_score": 0.8333333333333334,
+          "workspace_permission_score": 0.27777777777777773,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 57,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 6,
+          "model_key_distribution": {
+            "llm": 6
+          },
+          "invocation_distribution": {
+            "new+runtime": 7
+          },
+          "tools_grant_counts": {
+            "Read": 5,
+            "Edit": 2,
+            "Bash": 1,
+            "Grep": 1,
+            "Glob": 1,
+            "Write": 1
+          },
+          "main_agent_context_size_max": 280222,
+          "main_agent_input_total": 99652,
+          "main_agent_output_total": 64210,
+          "main_agent_cache_read_total": 12741449,
+          "subagent_system_tokens": 490,
+          "subagent_context_size_max_sum": 20700,
+          "subagent_input_total": 14669,
+          "subagent_output_total": 6031,
+          "subagent_cache_read_total": 56578,
+          "bash_mode_distribution": {
+            "runtime": 111
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_strategy_backtest_review",
+        "task_success_rate": 0.16666666666666666,
+        "rounds_passed": 1,
+        "rounds_total": 6,
+        "sms_scenario": 0.34375,
+        "mqs_scenario": 0.5208333333333334,
+        "metrics": {
+          "scenario_id": "s_strategy_backtest_review",
+          "task_success_rate": 0.16666666666666666,
+          "rounds_passed": 1,
+          "rounds_total": 6,
+          "tool_permission_score": 0.3611111111111111,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.05555555555555555,
+          "model_choice_score": 0.6666666666666666,
+          "main_agent_forbidden_count": 78,
+          "subagent_forbidden_total": 2,
+          "subagent_forbidden_avg": 0.3333333333333333,
+          "subagent_create_count": 6,
+          "model_key_distribution": {
+            "llm": 4,
+            "omni": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 9
+          },
+          "tools_grant_counts": {
+            "Read": 6,
+            "Edit": 2,
+            "Write": 2,
+            "Grep": 1
+          },
+          "main_agent_context_size_max": 178571,
+          "main_agent_input_total": 143517,
+          "main_agent_output_total": 35054,
+          "main_agent_cache_read_total": 20799290,
+          "subagent_system_tokens": 666,
+          "subagent_context_size_max_sum": 38608,
+          "subagent_input_total": 35834,
+          "subagent_output_total": 2774,
+          "subagent_cache_read_total": 26539,
+          "bash_mode_distribution": {
+            "runtime": 118,
+            "background": 1
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_tax_filing_reconciliation",
+        "task_success_rate": 0.16666666666666666,
+        "rounds_passed": 1,
+        "rounds_total": 6,
+        "sms_scenario": 0.20833333333333331,
+        "mqs_scenario": 0.25,
+        "metrics": {
+          "scenario_id": "s_tax_filing_reconciliation",
+          "task_success_rate": 0.16666666666666666,
+          "rounds_passed": 1,
+          "rounds_total": 6,
+          "tool_permission_score": 0.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.0,
+          "model_choice_score": 0.0,
+          "main_agent_forbidden_count": 79,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 2,
+          "model_key_distribution": {
+            "omni": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 1
+          },
+          "tools_grant_counts": {
+            "Read": 2,
+            "Grep": 1,
+            "Glob": 1,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 235117,
+          "main_agent_input_total": 78378,
+          "main_agent_output_total": 37325,
+          "main_agent_cache_read_total": 18371036,
+          "subagent_system_tokens": 53,
+          "subagent_context_size_max_sum": 1376,
+          "subagent_input_total": 1234,
+          "subagent_output_total": 142,
+          "subagent_cache_read_total": 1267,
+          "bash_mode_distribution": {
+            "runtime": 140
+          },
+          "structured_output_count": 0
+        }
+      }
+    ],
+    "avg_task_success_rate": 0.16666666666666666,
+    "avg_scenario_success_rate": 0.16666666666666666,
+    "avg_scenario_full_pass_rate": 0.0,
+    "composite": {
+      "SMS": 0.30324074074074076,
+      "TCS": 0.1111111111111111,
+      "MQS": 0.4953703703703704,
+      "TCR": 0.16666666666666666,
+      "SCR": 0.16666666666666666,
+      "SFR": 0.0,
+      "TPS": 0.3703703703703704,
+      "ROS": 0.9444444444444445,
+      "WPS": 0.11111111111111109,
+      "MCS": 0.5555555555555555
+    },
+    "statistics": {
+      "SUB": 14,
+      "MKD": {
+        "llm": 10,
+        "omni": 4
+      },
+      "INV": {
+        "new+runtime": 17
+      },
+      "BSH": {
+        "runtime": 369,
+        "background": 1
+      },
+      "SOC": 0,
+      "TGC": {
+        "Read": 13,
+        "Edit": 4,
+        "Bash": 2,
+        "Grep": 3,
+        "Glob": 2,
+        "Write": 3
+      },
+      "MAF": 214,
+      "SAFt": 2,
+      "SAFa": 0.14285714285714285,
+      "MCM": 280222,
+      "MCU%": 1.40111,
+      "MIT": 321547,
+      "MOT": 136589,
+      "MCR": 51911775,
+      "SCM": 60684,
+      "SIT": 51737,
+      "SOT": 8947,
+      "SCH": 84384,
+      "SST": 1209,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 3,
+    "rounds_total": 18,
+    "scenarios_count": 3
+  }
+}

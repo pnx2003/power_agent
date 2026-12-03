@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_parallel_ablation_round500.py", line 7, in <module>
+    exec(compile(s,str(ROOT/'scripts/run_completion_job_round480.py'),'exec'))
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 93, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 43, in main
+    else:run_auto(job,folder,env)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 90, in run_auto
+    if len(tasks)==1 and not selected:raise RuntimeError('Official author smoke failed; full run not launched')
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Official author smoke failed; full run not launched

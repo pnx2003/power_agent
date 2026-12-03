@@ -1,0 +1,10 @@
+{
+  "at": "2026-10-25T11:31:43.252033+00:00",
+  "scenario": "s_ml_rl_policy_review",
+  "valid": true,
+  "metadata_path": "/cpfs01/pnx/power_agent/artifacts/clawarena_phase_exploration_round367_20261025/cases/confirm375_ablate_error_types_s111/s_ml_rl_policy_review/attempt1/runs/run_1792927783_be2d7d/s_ml_rl_policy_review/metadata.json",
+  "rounds": 8,
+  "passed": 6,
+  "mqs": 0.8229166666666666,
+  "first_valid": true
+}

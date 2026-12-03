@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/activate_skillsbench_backends_round319.py", line 85, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/activate_skillsbench_backends_round319.py", line 51, in main
+    else:raise RuntimeError('Gateway did not drain; preserve original service')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Gateway did not drain; preserve original service

@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_repair_round458.py", line 33, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_repair_round458.py", line 26, in main
+    result=(common.terminal if job['benchmark']=='terminalbench' else common.gateway)(job,folder)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_baselines_round402.py", line 132, in gateway
+    if child.poll() is not None:raise RuntimeError('Gateway exited; inspect gateway.log')
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Gateway exited; inspect gateway.log
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_repair_round458.py", line 33, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_repair_round458.py", line 26, in main
+    result=(common.terminal if job['benchmark']=='terminalbench' else common.gateway)(job,folder)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_baselines_round402.py", line 132, in gateway
+    if child.poll() is not None:raise RuntimeError('Gateway exited; inspect gateway.log')
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Gateway exited; inspect gateway.log

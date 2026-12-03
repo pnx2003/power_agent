@@ -1,0 +1,29 @@
+{
+  "id": "11_clawarena_fixed_explore_s111",
+  "benchmark": "clawarena",
+  "policy": "fixed_explore",
+  "seed": 111,
+  "scope": "full",
+  "tasks": [
+    "s_board_governance_pack",
+    "s_climate_simulation_audit",
+    "s_clinical_trial_audit",
+    "s_creator_contract_renewal",
+    "s_dept_merger_planning",
+    "s_finance_options_pricing",
+    "s_fund_due_diligence",
+    "s_grant_compliance_review",
+    "s_ml_rl_policy_review",
+    "s_observability_incident",
+    "s_product_launch_warroom",
+    "s_radiology_case_review",
+    "s_release_audit_giant",
+    "s_research_authorship_dispute",
+    "s_research_digest_xl",
+    "s_satellite_change_detection",
+    "s_security_pcap_triage",
+    "s_trading_tz_incident",
+    "s_ui_redesign_review"
+  ],
+  "phase": "queued"
+}

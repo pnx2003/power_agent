@@ -1,0 +1,48 @@
+Filtering to 6 tasks: ['sales.multi_hop_lookup', 
+'marketing.social_engagement_response', 'operations.asana_fire_drill', 
+'support.zendesk_sf_case_sync', 'finance.invoice_email_extract', 
+'hr.offboarding_automation']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.5-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:29400/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 6 groups (6 total rollouts):   0%|          | 0/6 [00:00<?, ?it/s, pass_rate=?, reward=?]Processing 6 groups (6 total rollouts):  17%|█▋        | 1/6 [00:34<02:53, 34.62s/it, pass_rate=?, reward=?]Processing 6 groups (6 total rollouts):  17%|█▋        | 1/6 [00:34<02:53, 34.62s/it, reward=0.308, pass_rate=0.000]Processing 6 groups (6 total rollouts):  33%|███▎      | 2/6 [01:09<02:18, 34.55s/it, reward=0.308, pass_rate=0.000]Processing 6 groups (6 total rollouts):  33%|███▎      | 2/6 [01:09<02:18, 34.55s/it, reward=0.554, pass_rate=0.000]Processing 6 groups (6 total rollouts):  50%|█████     | 3/6 [01:34<01:30, 30.31s/it, reward=0.554, pass_rate=0.000]Processing 6 groups (6 total rollouts):  50%|█████     | 3/6 [01:34<01:30, 30.31s/it, reward=0.569, pass_rate=0.000]Processing 6 groups (6 total rollouts):  67%|██████▋   | 4/6 [02:19<01:12, 36.02s/it, reward=0.569, pass_rate=0.000]Processing 6 groups (6 total rollouts):  67%|██████▋   | 4/6 [02:19<01:12, 36.02s/it, reward=0.427, pass_rate=0.000]Processing 6 groups (6 total rollouts):  83%|████████▎ | 5/6 [08:05<02:27, 147.98s/it, reward=0.427, pass_rate=0.000]Processing 6 groups (6 total rollouts):  83%|████████▎ | 5/6 [08:05<02:27, 147.98s/it, reward=0.342, pass_rate=0.000]Processing 6 groups (6 total rollouts): 100%|██████████| 6/6 [15:48<00:00, 255.06s/it, reward=0.342, pass_rate=0.000]Processing 6 groups (6 total rollouts): 100%|██████████| 6/6 [15:48<00:00, 255.06s/it, reward=0.340, pass_rate=0.000]
+                                  Token Usage                                   
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━┓
+┃ Task                              ┃  Tokens ┃                  In/Out ┃ Cost ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━┩
+│ 1. sales.multi_hop_lookup         │ 672,584 │ 660,915 in / 11,669 out │  N/A │
+│ 2.                                │  30,234 │   27,898 in / 2,336 out │  N/A │
+│ marketing.social_engagement_resp… │         │                         │      │
+│ 3. operations.asana_fire_drill    │ 268,531 │  262,961 in / 5,570 out │  N/A │
+│ 4. support.zendesk_sf_case_sync   │ 331,934 │  323,128 in / 8,806 out │  N/A │
+│ 5. finance.invoice_email_extract  │ 825,015 │ 813,264 in / 11,751 out │  N/A │
+│ 6. hr.offboarding_automation      │ 372,600 │  368,546 in / 4,054 out │  N/A │
+└───────────────────────────────────┴─────────┴─────────────────────────┴──────┘
+Use --input-cost and --output-cost to specify pricing
+
+Total: 2,500,898 (2,456,712 in / 44,186 out)
+Estimated cost: N/A
+
+─────────────────────────────────── Results ────────────────────────────────────
+Average score (partial credit): 34%
+Pass rate (100% only): 0%
+  Task 1 (sales.multi_hop_lookup): FAIL
+  Task 2 (marketing.social_engagement_response): FAIL
+  Task 3 (operations.asana_fire_drill): FAIL
+  Task 4 (support.zendesk_sf_case_sync): FAIL
+  Task 5 (finance.invoice_email_extract): FAIL
+  Task 6 (hr.offboarding_automation): FAIL
+
+Results exported to: 
+/cpfs01/pnx/power_agent/artifacts/automationbench_round439_20261031/base/smoke.j
+son
+Processing 6 groups (6 total rollouts): 100%|██████████| 6/6 [15:50<00:00, 158.35s/it, reward=0.340, pass_rate=0.000]

@@ -1,0 +1,10 @@
+{
+  "at": "2026-10-25T11:39:49.607253+00:00",
+  "scenario": "s_satellite_change_detection",
+  "valid": true,
+  "metadata_path": "/cpfs01/pnx/power_agent/artifacts/clawarena_phase_exploration_round367_20261025/cases/confirm375_ablate_error_types_s111/s_satellite_change_detection/attempt1/runs/run_1792927909_d3d73a/s_satellite_change_detection/metadata.json",
+  "rounds": 5,
+  "passed": 4,
+  "mqs": 0.41666666666666663,
+  "first_valid": true
+}

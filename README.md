@@ -10,6 +10,8 @@ Research code and manuscript for **Acting with Sampling: Feedback-Conditioned Di
 - [`paper/feedback_conditioned_sampling/main.pdf`](paper/feedback_conditioned_sampling/main.pdf): current manuscript, with LaTeX sources, editable figures, rendering scripts, and compact result data alongside it.
 - [`results/confirmation_20261121/`](results/confirmation_20261121/): fixed-seed confirmation protocol, zero-filled readout, Claw dependency-repair results, and trajectory evidence.
 
+- [`results/paper_evidence_20261203/`](results/paper_evidence_20261203/): execution logs, compact scorer outputs and manifests, and source-indexed manuscript outcomes.
+
 ## Local setup
 
 Use Python 3.11 or newer:
@@ -31,7 +33,7 @@ The package dependencies cover the offline analysis utilities. Live benchmark ex
 - `scripts/analyze_zero_fill_round631.py`: full-roster readout with unfinished tasks scored as zero.
 - `power_agent/claw_precision_round630.py`: experimental error adapter; it was not used in the reported dependency-repair runs.
 
-The experiment scripts read the original `artifacts/` layout, which is intentionally not uploaded. Published result snapshots are copied under `results/`; they do not replace the raw inputs needed to rerun an analysis or experiment.
+The experiment scripts read the original `artifacts/` layout, which is intentionally not uploaded. Published result snapshots, selected execution logs, and compact score/manifests are copied under `results/`; full interaction trajectories remain outside this repository. These records do not replace all raw inputs needed to rerun an analysis or experiment.
 
 ## Manuscript
 

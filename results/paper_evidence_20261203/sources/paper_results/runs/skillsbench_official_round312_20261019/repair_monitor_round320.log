@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/repair_skillsbench_failures_round320.py", line 78, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/repair_skillsbench_failures_round320.py", line 74, in main
+    raise RuntimeError('Pilot failed; keep bulk admission closed and inspect repair_pilot_failed_round320.json')
+RuntimeError: Pilot failed; keep bulk admission closed and inspect repair_pilot_failed_round320.json
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/repair_skillsbench_failures_round320.py", line 78, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/repair_skillsbench_failures_round320.py", line 74, in main
+    raise RuntimeError('Pilot failed; keep bulk admission closed and inspect repair_pilot_failed_round320.json')
+RuntimeError: Pilot failed; keep bulk admission closed and inspect repair_pilot_failed_round320.json
+Both official pilots passed environment setup and repeated model inference; bulk released
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/repair_skillsbench_failures_round320.py", line 79, in <module>
+    
+  File "/cpfs01/pnx/power_agent/scripts/repair_skillsbench_failures_round320.py", line 77, in main
+    time.sleep(10)
+^^^^^^^^^^^^^^^^^^^
+RuntimeError: Retry controller exited before pilot verification

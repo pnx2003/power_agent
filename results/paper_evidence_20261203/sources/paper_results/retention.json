@@ -1,0 +1,351 @@
+{
+  "at": 1794652990.116389,
+  "paper_families": [
+    "automation_ablations_round499_20261102",
+    "automation_tune_round488_20261102",
+    "automationbench_full_candidate_round470_20261101",
+    "automationbench_round439_20261031",
+    "automationbench_search_round468_20261101",
+    "clawarena_phase_exploration_round367_20261025",
+    "completion_rebalance_round433_20261031",
+    "eight_node_round428_20261030",
+    "experiment_completion_round480_20261101",
+    "exploration_window_round509_20261103",
+    "gemma_audio_round421_20261030",
+    "glm53_terminal_round393_20261027",
+    "glm_baselines_round403_20261027",
+    "glm_extension_round423_20261030",
+    "main_ablation_round404_20261027",
+    "main_method_research_round445_20261031",
+    "main_timeout_recovery_round451_20261031",
+    "mixed_audio_round422_20261030",
+    "original_benchmarks_finish_round542_20261107",
+    "paper_baselines_round402_20261027",
+    "paper_skills_round458_20261101",
+    "progress_confirmation_round375_20261025",
+    "progress_exploration_round355_20261025",
+    "qwen35_matched_skills_round514_20261105",
+    "qwen35_paper_completion_round552_20261108",
+    "qwen36_end_to_end_repair_round556_20261109",
+    "qwen36_parallel_round555_20261109",
+    "qwen36_runtime_repair_round554_20261109",
+    "qwen36_tb21_rerun_round557_20261109",
+    "research_supplement_round326_20261021",
+    "sentinel_audit_round459_20261101",
+    "sentry_tb_repair_round476_20261101",
+    "skills_resume_round389_20261027",
+    "skillsbench_method_rerun_round322_20261020",
+    "skillsbench_official_round312_20261019",
+    "stall_baselines_round379_20261025"
+  ],
+  "active_and_infrastructure_families": [
+    "agentbay_key_pool_round395",
+    "clawarena_team_env_round305",
+    "exploration_window_round509_20261103",
+    "gemma_audio_round421_20261030",
+    "local_qwen35_switch_round544_20261107",
+    "progress_confirmation_round375_20261025",
+    "qwen35_paper_completion_round552_20261108",
+    "qwen36_end_to_end_repair_round556_20261109",
+    "qwen36_finish_repair_round526_20261106",
+    "qwen36_runtime_repair_round554_20261109",
+    "qwen36_skills_phase_round560_20261110",
+    "qwen_gemma_rebalance_round478_20261101",
+    "skills_image_audit_round524_20261105",
+    "skills_image_switch_round430_20261030",
+    "skills_task_payloads_round410",
+    "skillsbench_official_round312_20261019",
+    "qwen35_sentry_current_setting_round589_20261113",
+    "qwen35_matched_static_claw_round590_20261113",
+    "qwen35_claw_auto_followup_round591_20261113",
+    "qwen35_remote_only_round592_20261114",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_evidence_priority_round593_20261114"
+  ],
+  "records": [
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/automation_ablations_round499_20261102",
+      "central": "/cpfs01/pnx/paper_results/runs/automation_ablations_round499_20261102",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/automation_tune_round488_20261102",
+      "central": "/cpfs01/pnx/paper_results/runs/automation_tune_round488_20261102",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/automationbench_full_candidate_round470_20261101",
+      "central": "/cpfs01/pnx/paper_results/runs/automationbench_full_candidate_round470_20261101",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/automationbench_round439_20261031",
+      "central": "/cpfs01/pnx/paper_results/runs/automationbench_round439_20261031",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/automationbench_search_round468_20261101",
+      "central": "/cpfs01/pnx/paper_results/runs/automationbench_search_round468_20261101",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/clawarena_phase_exploration_round367_20261025",
+      "central": "/cpfs01/pnx/paper_results/runs/clawarena_phase_exploration_round367_20261025",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031",
+      "central": "/cpfs01/pnx/paper_results/runs/completion_rebalance_round433_20261031",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/eight_node_round428_20261030",
+      "central": "/cpfs01/pnx/paper_results/runs/eight_node_round428_20261030",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101",
+      "central": "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103",
+      "central": "/cpfs01/pnx/paper_results/runs/exploration_window_round509_20261103",
+      "mode": "live_link"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/gemma_audio_round421_20261030",
+      "central": "/cpfs01/pnx/paper_results/runs/gemma_audio_round421_20261030",
+      "mode": "live_link"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/glm53_terminal_round393_20261027",
+      "central": "/cpfs01/pnx/paper_results/runs/glm53_terminal_round393_20261027",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/glm_baselines_round403_20261027",
+      "central": "/cpfs01/pnx/paper_results/runs/glm_baselines_round403_20261027",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/glm_extension_round423_20261030",
+      "central": "/cpfs01/pnx/paper_results/runs/glm_extension_round423_20261030",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/main_ablation_round404_20261027",
+      "central": "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/main_method_research_round445_20261031",
+      "central": "/cpfs01/pnx/paper_results/runs/main_method_research_round445_20261031",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/main_timeout_recovery_round451_20261031",
+      "central": "/cpfs01/pnx/paper_results/runs/main_timeout_recovery_round451_20261031",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/mixed_audio_round422_20261030",
+      "central": "/cpfs01/pnx/paper_results/runs/mixed_audio_round422_20261030",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/original_benchmarks_finish_round542_20261107",
+      "central": "/cpfs01/pnx/paper_results/runs/original_benchmarks_finish_round542_20261107",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/paper_baselines_round402_20261027",
+      "central": "/cpfs01/pnx/paper_results/runs/paper_baselines_round402_20261027",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/paper_skills_round458_20261101",
+      "central": "/cpfs01/pnx/paper_results/runs/paper_skills_round458_20261101",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/progress_confirmation_round375_20261025",
+      "central": "/cpfs01/pnx/paper_results/runs/progress_confirmation_round375_20261025",
+      "mode": "live_link"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/progress_exploration_round355_20261025",
+      "central": "/cpfs01/pnx/paper_results/runs/progress_exploration_round355_20261025",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/qwen35_matched_skills_round514_20261105",
+      "central": "/cpfs01/pnx/paper_results/runs/qwen35_matched_skills_round514_20261105",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_completion_round552_20261108",
+      "central": "/cpfs01/pnx/paper_results/runs/qwen35_paper_completion_round552_20261108",
+      "mode": "live_link"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/qwen36_end_to_end_repair_round556_20261109",
+      "central": "/cpfs01/pnx/paper_results/runs/qwen36_end_to_end_repair_round556_20261109",
+      "mode": "live_link"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/qwen36_parallel_round555_20261109",
+      "central": "/cpfs01/pnx/paper_results/runs/qwen36_parallel_round555_20261109",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/qwen36_runtime_repair_round554_20261109",
+      "central": "/cpfs01/pnx/paper_results/runs/qwen36_runtime_repair_round554_20261109",
+      "mode": "live_link"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/qwen36_tb21_rerun_round557_20261109",
+      "central": "/cpfs01/pnx/paper_results/runs/qwen36_tb21_rerun_round557_20261109",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/research_supplement_round326_20261021",
+      "central": "/cpfs01/pnx/paper_results/runs/research_supplement_round326_20261021",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/sentinel_audit_round459_20261101",
+      "central": "/cpfs01/pnx/paper_results/runs/sentinel_audit_round459_20261101",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/sentry_tb_repair_round476_20261101",
+      "central": "/cpfs01/pnx/paper_results/runs/sentry_tb_repair_round476_20261101",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/skills_resume_round389_20261027",
+      "central": "/cpfs01/pnx/paper_results/runs/skills_resume_round389_20261027",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/skillsbench_method_rerun_round322_20261020",
+      "central": "/cpfs01/pnx/paper_results/runs/skillsbench_method_rerun_round322_20261020",
+      "mode": "moved"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/skillsbench_official_round312_20261019",
+      "central": "/cpfs01/pnx/paper_results/runs/skillsbench_official_round312_20261019",
+      "mode": "live_link"
+    },
+    {
+      "original": "/cpfs01/pnx/power_agent/artifacts/stall_baselines_round379_20261025",
+      "central": "/cpfs01/pnx/paper_results/runs/stall_baselines_round379_20261025",
+      "mode": "moved"
+    }
+  ],
+  "protected_families": [
+    "agentbay_key_pool_round395",
+    "automation_ablations_round499_20261102",
+    "automation_tune_round488_20261102",
+    "automationbench_full_candidate_round470_20261101",
+    "automationbench_round439_20261031",
+    "automationbench_search_round468_20261101",
+    "clawarena_phase_exploration_round367_20261025",
+    "clawarena_team_env_round305",
+    "clawarena_team_paired_round314_20261019",
+    "completion_rebalance_round433_20261031",
+    "eight_node_round428_20261030",
+    "experiment_completion_round480_20261101",
+    "exploration_window_round509_20261103",
+    "gemma_audio_round421_20261030",
+    "glm53_terminal_round393_20261027",
+    "glm_baselines_round403_20261027",
+    "glm_extension_round423_20261030",
+    "local_qwen35_switch_round544_20261107",
+    "main_ablation_round404_20261027",
+    "main_method_research_round445_20261031",
+    "main_timeout_recovery_round451_20261031",
+    "mixed_audio_round422_20261030",
+    "original_benchmarks_finish_round542_20261107",
+    "paper_baselines_round402_20261027",
+    "paper_skills_round458_20261101",
+    "progress_confirmation_round375_20261025",
+    "progress_exploration_round355_20261025",
+    "qwen35_matched_skills_round514_20261105",
+    "qwen35_paper_completion_round552_20261108",
+    "qwen36_end_to_end_repair_round556_20261109",
+    "qwen36_finish_repair_round526_20261106",
+    "qwen36_parallel_round555_20261109",
+    "qwen36_runtime_repair_round554_20261109",
+    "qwen36_skills_phase_round560_20261110",
+    "qwen36_tb21_rerun_round557_20261109",
+    "qwen_gemma_rebalance_round478_20261101",
+    "research_supplement_round326_20261021",
+    "sentinel_audit_round459_20261101",
+    "sentry_tb_repair_round476_20261101",
+    "skills_image_audit_round524_20261105",
+    "skills_image_switch_round430_20261030",
+    "skills_mainline_scale_round461_20261101",
+    "skills_resume_round389_20261027",
+    "skills_task_payloads_round410",
+    "skillsbench_method_rerun_round322_20261020",
+    "skillsbench_official_round312_20261019",
+    "stall_baselines_round379_20261025",
+    "automation_throughput_repair_round581_20261113",
+    "sentinel_terminal_repair_round582_20261113",
+    "remote_capacity_round583_20261113",
+    "qwen35_ephemeral_pool_round584_20261113",
+    "qwen35_role_pool_round585_20261113",
+    "tb_missing_archive_repair_round586_20261113",
+    "automation_distributed_round587_20261113",
+    "infrastructure_repair_round588_20261113",
+    "automation_same_task_audit_round588_20261113",
+    "tb_verifier_cache_round535_20261106",
+    "mteb_verifier_cache_round543_20261107",
+    "hybrid_missing_refill_round302_20261018",
+    "terminal_bench_image_relay_tarball_fix1_round128_20261016",
+    "qwen35_sentry_current_setting_round589_20261113",
+    "qwen35_matched_static_claw_round590_20261113",
+    "qwen35_claw_auto_followup_round591_20261113",
+    "qwen35_remote_only_round592_20261114",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_evidence_priority_round593_20261114"
+  ],
+  "active_runtime_paths": [
+    "/cpfs01/pnx/paper_results/runs/research_supplement_round326_20261021/assets/runtime",
+    "/cpfs01/pnx/power_agent/artifacts/qwen36_remote_skills_round559_20261110",
+    "/cpfs01/pnx/power_agent/artifacts/glm_joint_tuning_round505_20261103/skills/assets/runtime",
+    "/cpfs01/pnx/power_agent/artifacts/local_qwen36_tp4_round569_20261110",
+    "/cpfs01/pnx/power_agent/artifacts/skillsbench_official_round310_20261019",
+    "/cpfs01/pnx/power_agent/artifacts/skillsbench_official_round312_20261019",
+    "/cpfs01/pnx/power_agent/artifacts/glm_joint_tuning_round505_20261103/skills/assets",
+    "/cpfs01/pnx/power_agent/artifacts/local_qwen36_tp8_round574_20261112",
+    "/cpfs01/pnx/power_agent/artifacts/skills_environment_repair_round575_20261112",
+    "/cpfs01/pnx/power_agent/artifacts/qwen36_remote_pool_round576_20261112",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_latest_transfer_round578_20261112",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_remote_takeover_round580_20261113",
+    "/cpfs01/pnx/power_agent/artifacts/automation_throughput_repair_round581_20261113",
+    "/cpfs01/pnx/power_agent/artifacts/sentinel_terminal_repair_round582_20261113",
+    "/cpfs01/pnx/power_agent/artifacts/remote_capacity_round583_20261113",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_ephemeral_pool_round584_20261113",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_role_pool_round585_20261113",
+    "/cpfs01/pnx/power_agent/artifacts/tb_missing_archive_repair_round586_20261113",
+    "/cpfs01/pnx/power_agent/artifacts/automation_distributed_round587_20261113",
+    "/cpfs01/pnx/power_agent/artifacts/infrastructure_repair_round588_20261113",
+    "/cpfs01/pnx/power_agent/artifacts/automation_same_task_audit_round588_20261113",
+    "/cpfs01/pnx/power_agent/artifacts/tb_verifier_cache_round535_20261106",
+    "/cpfs01/pnx/power_agent/artifacts/mteb_verifier_cache_round543_20261107",
+    "/cpfs01/pnx/power_agent/artifacts/hybrid_missing_refill_round302_20261018",
+    "/cpfs01/pnx/power_agent/artifacts/terminal_bench_image_relay_tarball_fix1_round128_20261016",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_sentry_current_setting_round589_20261113",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_matched_static_claw_round590_20261113",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_claw_auto_followup_round591_20261113",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_remote_only_round592_20261114",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_evidence_priority_round593_20261114",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_evidence_priority_round593_20261114/skills_reproduction594",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_evidence_priority_round593_20261114/claw_protocol595",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_evidence_priority_round593_20261114/claw_final_repeat596",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_evidence_priority_round593_20261114/claw_base597",
+    "/cpfs01/pnx/power_agent/artifacts/qwen35_evidence_priority_round593_20261114/skills_followup598"
+  ]
+}

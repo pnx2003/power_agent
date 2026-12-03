@@ -1,0 +1,114 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_gap_job_round579.py", line 61, in <module>
+    main()
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_gap_job_round579.py", line 39, in main
+    result = common.terminal(job, folder)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_baselines_round402.py", line 89, in terminal
+    else:job['preloaded_image_tasks']=json.loads((ROOT/'artifacts/tb_image_probe_round396.json').read_text())['coverage']['covered']
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1029, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/cpfs01/pnx/power_agent/artifacts/tb_image_probe_round396.json'
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable

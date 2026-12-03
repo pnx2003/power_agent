@@ -1,0 +1,451 @@
+{
+  "run": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation",
+  "rows": [
+    {
+      "task": "adaptive-cruise-control",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/adaptive-cruise-control",
+      "cpus": 1,
+      "memory_mb": 2048,
+      "agent_timeout_sec": 1800.0,
+      "verifier_timeout_sec": 1800.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": "Agent prompt exceeded wall-clock budget 1800s",
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/adaptive-cruise-control/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 12,
+            "passed": 7,
+            "failed": 5,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1794286814.8962615,
+            "stop": 1794286816.6008015
+          },
+          "test_pass_fraction": 0.5833333333333334,
+          "cached_image_round394": {
+            "image_id": "imgc-0ab5tdsjesr71dh6e",
+            "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+            "session_id": "s-04pomimmg1p548rkm",
+            "task_image": "local/skillsbench-adaptive-cruise-control:latest",
+            "original_worker_session": "s-04pomimmg1p548rkm",
+            "reused_prepared_worker": true,
+            "task_payload_and_tests": "unchanged",
+            "dockerfile": "Use prebuilt task layers, no remote base pull"
+          }
+        }
+      ],
+      "attempt_limit": 2,
+      "worker": "thought05-1",
+      "started_at": "2026-11-10T04:29:18.167247+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-10T05:00:54.166008+00:00",
+      "error": "Agent prompt exceeded wall-clock budget 1800s",
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/adaptive-cruise-control/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 12,
+        "passed": 7,
+        "failed": 5,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1794286814.8962615,
+        "stop": 1794286816.6008015
+      },
+      "test_pass_fraction": 0.5833333333333334,
+      "cached_image_round394": {
+        "image_id": "imgc-0ab5tdsjesr71dh6e",
+        "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+        "session_id": "s-04pomimmg1p548rkm",
+        "task_image": "local/skillsbench-adaptive-cruise-control:latest",
+        "original_worker_session": "s-04pomimmg1p548rkm",
+        "reused_prepared_worker": true,
+        "task_payload_and_tests": "unchanged",
+        "dockerfile": "Use prebuilt task layers, no remote base pull"
+      }
+    },
+    {
+      "task": "data-to-d3",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/data-to-d3",
+      "cpus": 2,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 1800.0,
+      "verifier_timeout_sec": 240.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/data-to-d3/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 15,
+            "passed": 8,
+            "failed": 7,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "flaky": 0,
+            "suites": 1,
+            "start": 1794285240086,
+            "stop": 1794285295635,
+            "duration": 55549
+          },
+          "test_pass_fraction": 0.5333333333333333,
+          "cached_image_round394": {
+            "image_id": "imgc-0ab5tdsjesr71dh6e",
+            "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+            "session_id": "s-04owxw9v3fpwqh37k",
+            "task_image": "local/skillsbench-data-to-d3:latest",
+            "original_worker_session": "s-04owxw9v3fpwqh37k",
+            "reused_prepared_worker": true,
+            "task_payload_and_tests": "unchanged",
+            "dockerfile": "Use prebuilt task layers, no remote base pull"
+          }
+        }
+      ],
+      "attempt_limit": 2,
+      "worker": "thought05-2",
+      "started_at": "2026-11-10T04:29:18.298554+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-10T04:35:28.265241+00:00",
+      "error": null,
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/data-to-d3/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 15,
+        "passed": 8,
+        "failed": 7,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "flaky": 0,
+        "suites": 1,
+        "start": 1794285240086,
+        "stop": 1794285295635,
+        "duration": 55549
+      },
+      "test_pass_fraction": 0.5333333333333333,
+      "cached_image_round394": {
+        "image_id": "imgc-0ab5tdsjesr71dh6e",
+        "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+        "session_id": "s-04owxw9v3fpwqh37k",
+        "task_image": "local/skillsbench-data-to-d3:latest",
+        "original_worker_session": "s-04owxw9v3fpwqh37k",
+        "reused_prepared_worker": true,
+        "task_payload_and_tests": "unchanged",
+        "dockerfile": "Use prebuilt task layers, no remote base pull"
+      }
+    },
+    {
+      "task": "glm-lake-mendota",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/glm-lake-mendota",
+      "cpus": 2,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 3600.0,
+      "verifier_timeout_sec": 600.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 1.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 1.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/glm-lake-mendota/attempt1",
+          "process_exit": "0",
+          "test_summary": null,
+          "test_pass_fraction": null,
+          "cached_image_round394": {
+            "image_id": "imgc-0ab5tdsjesr71dh6e",
+            "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+            "session_id": "s-04owxwb0o2167br12",
+            "task_image": "local/skillsbench-glm-lake-mendota:latest",
+            "original_worker_session": "s-04owxwb0o2167br12",
+            "reused_prepared_worker": true,
+            "task_payload_and_tests": "unchanged",
+            "dockerfile": "Use prebuilt task layers, no remote base pull"
+          }
+        }
+      ],
+      "attempt_limit": 2,
+      "worker": "thought05-0",
+      "started_at": "2026-11-10T04:29:18.321914+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-10T05:01:35.078609+00:00",
+      "error": null,
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/glm-lake-mendota/attempt1",
+      "process_exit": "0",
+      "test_summary": null,
+      "test_pass_fraction": null,
+      "cached_image_round394": {
+        "image_id": "imgc-0ab5tdsjesr71dh6e",
+        "selected_image_id": "imgc-0ab5tdsjesr71dh6e",
+        "session_id": "s-04owxwb0o2167br12",
+        "task_image": "local/skillsbench-glm-lake-mendota:latest",
+        "original_worker_session": "s-04owxwb0o2167br12",
+        "reused_prepared_worker": true,
+        "task_payload_and_tests": "unchanged",
+        "dockerfile": "Use prebuilt task layers, no remote base pull"
+      }
+    },
+    {
+      "task": "manufacturing-codebook-normalization",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/manufacturing-codebook-normalization",
+      "cpus": 2,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 1800.0,
+      "verifier_timeout_sec": 300.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/manufacturing-codebook-normalization/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 16,
+            "passed": 13,
+            "failed": 3,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1794286009.7257807,
+            "stop": 1794286011.1790311
+          },
+          "test_pass_fraction": 0.8125
+        }
+      ],
+      "attempt_limit": 2,
+      "worker": "thought05-3",
+      "started_at": "2026-11-10T04:29:19.472101+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-10T04:47:12.455043+00:00",
+      "error": null,
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/manufacturing-codebook-normalization/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 16,
+        "passed": 13,
+        "failed": 3,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1794286009.7257807,
+        "stop": 1794286011.1790311
+      },
+      "test_pass_fraction": 0.8125
+    },
+    {
+      "task": "pdf-excel-diff",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/pdf-excel-diff",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 3600.0,
+      "verifier_timeout_sec": 240.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/pdf-excel-diff/attempt1",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/pdf-excel-diff/attempt2",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/pdf-excel-diff/attempt3",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/pdf-excel-diff/attempt4",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/pdf-excel-diff/attempt5",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/pdf-excel-diff/attempt6",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/pdf-excel-diff/attempt7",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/pdf-excel-diff/attempt8",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/pdf-excel-diff/attempt9",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": false,
+          "reward": null,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/pdf-excel-diff/attempt10",
+          "process_exit": "1",
+          "test_summary": null,
+          "test_pass_fraction": null
+        },
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/pdf-excel-diff/attempt11",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 11,
+            "passed": 8,
+            "failed": 3,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1794286705.5603764,
+            "stop": 1794286705.5927773
+          },
+          "test_pass_fraction": 0.7272727272727273
+        }
+      ],
+      "attempt_limit": 12,
+      "worker": "thought05-5",
+      "started_at": "2026-11-10T04:46:18.163647+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-10T04:59:03.872068+00:00",
+      "error": null,
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/pdf-excel-diff/attempt11",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 11,
+        "passed": 8,
+        "failed": 3,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1794286705.5603764,
+        "stop": 1794286705.5927773
+      },
+      "test_pass_fraction": 0.7272727272727273
+    },
+    {
+      "task": "weighted-gdp-calc",
+      "task_path": "/cpfs01/pnx/skillsbench/tasks/weighted-gdp-calc",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "agent_timeout_sec": 900.0,
+      "verifier_timeout_sec": 900.0,
+      "arm": "thought05",
+      "phase": "terminal",
+      "valid": true,
+      "reward": 0.0,
+      "attempts": [
+        {
+          "valid": true,
+          "reward": 0.0,
+          "error": null,
+          "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/weighted-gdp-calc/attempt1",
+          "process_exit": "0",
+          "test_summary": {
+            "tests": 27,
+            "passed": 15,
+            "failed": 12,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1794285943.2794116,
+            "stop": 1794285947.9060984
+          },
+          "test_pass_fraction": 0.5555555555555556
+        }
+      ],
+      "attempt_limit": 2,
+      "worker": "thought05-5",
+      "started_at": "2026-11-10T04:32:06.612429+00:00",
+      "execution_stage": "task_container_running",
+      "finished_at": "2026-11-10T04:46:18.077548+00:00",
+      "error": null,
+      "attempt_directory": "/cpfs01/pnx/power_agent/artifacts/qwen36_skills_phase_round560_20261110/mild_fcd/confirmation/trials/thought05/weighted-gdp-calc/attempt1",
+      "process_exit": "0",
+      "test_summary": {
+        "tests": 27,
+        "passed": 15,
+        "failed": 12,
+        "skipped": 0,
+        "pending": 0,
+        "other": 0,
+        "start": 1794285943.2794116,
+        "stop": 1794285947.9060984
+      },
+      "test_pass_fraction": 0.5555555555555556
+    }
+  ],
+  "concurrency_per_arm": 12,
+  "adapter": "Corrected round322; registered round326 sampling control"
+}

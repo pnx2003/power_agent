@@ -1,0 +1,1642 @@
+{
+  "at": 1794300279.8389878,
+  "cells": {
+    "qwen35|TB2.1|Base": {
+      "model": "qwen35",
+      "benchmark": "TB2.1",
+      "method": "Base",
+      "n": 89,
+      "passed": 29,
+      "mean": 0.3258426966292135,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/local/campaign/jobs/terminalbench_fixed_base_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/tb_jobs/qwen35_fixed_base"
+      ],
+      "rate": 0.3258426966292135,
+      "observed_n": 87,
+      "missing_as_failure_n": 2,
+      "missing_as_failure_tasks": [
+        "torch-pipeline-parallelism",
+        "torch-tensor-parallelism"
+      ],
+      "completion_basis": "missing_as_failure"
+    },
+    "qwen35|TB2.1|FCD": {
+      "model": "qwen35",
+      "benchmark": "TB2.1",
+      "method": "FCD",
+      "n": 89,
+      "passed": 33,
+      "mean": 0.3707865168539326,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/progress_exploration_round355_20261025/jobs/38_typed_adaptive_stall_s111"
+      ],
+      "rate": 0.3707865168539326,
+      "observed_n": 89,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|TB2.1|Static anchor": {
+      "model": "qwen35",
+      "benchmark": "TB2.1",
+      "method": "Static anchor",
+      "n": 89,
+      "passed": 29,
+      "mean": 0.3258426966292135,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/research_supplement_round326_20261021/official_scoring_round372/jobs/53_terminalbench_fixed_explore_s111"
+      ],
+      "rate": 0.3258426966292135,
+      "observed_n": 89,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen36|TB2.1|Base": {
+      "model": "qwen36",
+      "benchmark": "TB2.1",
+      "method": "Base",
+      "n": 89,
+      "passed": 31,
+      "mean": 0.34831460674157305,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/qwen36_tb21_rerun_round557_20261109/jobs/base"
+      ],
+      "rate": 0.34831460674157305,
+      "observed_n": 89,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen36|TB2.1|FCD": {
+      "model": "qwen36",
+      "benchmark": "TB2.1",
+      "method": "FCD",
+      "n": 89,
+      "passed": 33,
+      "mean": 0.3707865168539326,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/qwen36_tb21_rerun_round557_20261109/jobs/fcd"
+      ],
+      "rate": 0.3707865168539326,
+      "observed_n": 89,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "glm|TB2.1|Base": {
+      "model": "glm",
+      "benchmark": "TB2.1",
+      "method": "Base",
+      "n": 89,
+      "passed": 38,
+      "mean": 0.42696629213483145,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/glm_baselines_round403_20261027/jobs/terminalbench_fixed_base_s111"
+      ],
+      "rate": 0.42696629213483145,
+      "observed_n": 89,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "glm|SkillsBench|Base": {
+      "model": "glm",
+      "benchmark": "SkillsBench",
+      "method": "Base",
+      "n": 81,
+      "passed": 12,
+      "mean": 0.15555555555555556,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/glm_baselines_round403_20261027/jobs/skillsbench_fixed_base_s111"
+      ],
+      "rate": 0.14814814814814814,
+      "observed_n": 81,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "glm|TB2.1|FCD": {
+      "model": "glm",
+      "benchmark": "TB2.1",
+      "method": "FCD",
+      "n": 89,
+      "passed": 42,
+      "mean": 0.47191011235955055,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/glm_baselines_round403_20261027/jobs/terminalbench_typed_adaptive_stall_s111"
+      ],
+      "rate": 0.47191011235955055,
+      "observed_n": 89,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "glm|SkillsBench|FCD": {
+      "model": "glm",
+      "benchmark": "SkillsBench",
+      "method": "FCD",
+      "n": 81,
+      "passed": 16,
+      "mean": 0.19753086419753085,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/exploration_window_round509_20261103/jobs/glm_skillsbench_coupled_recovery_pilot_s111",
+        "/cpfs01/pnx/paper_results/runs/exploration_window_round509_20261103/jobs/glm_skillsbench_coupled_recovery_confirmation_s111",
+        "/cpfs01/pnx/paper_results/runs/exploration_window_round509_20261103/jobs/glm_skillsbench_coupled_recovery_remaining_s111"
+      ],
+      "rate": 0.19753086419753085,
+      "observed_n": 81,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|SkillsBench|Base": {
+      "model": "qwen35",
+      "benchmark": "SkillsBench",
+      "method": "Base",
+      "n": 81,
+      "passed": 8,
+      "mean": 0.11091358024691358,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/skillsbench_official_round312_20261019",
+        "/cpfs01/pnx/paper_results/runs/research_supplement_round326_20261021/jobs/03_skillsbench_fixed_base_s111",
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/local/campaign/jobs/skillsbench_fixed_base_s111"
+      ],
+      "rate": 0.09876543209876543,
+      "observed_n": 80,
+      "missing_as_failure_n": 1,
+      "missing_as_failure_tasks": [
+        "latex-formula-extraction"
+      ],
+      "completion_basis": "missing_as_failure"
+    },
+    "qwen35|SkillsBench|FCD": {
+      "model": "qwen35",
+      "benchmark": "SkillsBench",
+      "method": "FCD",
+      "n": 81,
+      "passed": 9,
+      "mean": 0.12875308641975308,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_pilot_s111",
+        "/cpfs01/pnx/paper_results/runs/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_confirmation_s111",
+        "/cpfs01/pnx/paper_results/runs/exploration_window_round509_20261103/jobs/qwen35_skillsbench_coupled_recovery_remaining_s111"
+      ],
+      "rate": 0.1111111111111111,
+      "observed_n": 81,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|SkillsBench|Static anchor": {
+      "model": "qwen35",
+      "benchmark": "SkillsBench",
+      "method": "Static anchor",
+      "n": 81,
+      "passed": 8,
+      "mean": 0.11091358024691358,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/skillsbench_official_round312_20261019",
+        "/cpfs01/pnx/paper_results/runs/research_supplement_round326_20261021/jobs/03_skillsbench_fixed_base_s111",
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/local/campaign/jobs/skillsbench_fixed_base_s111"
+      ],
+      "matched_anchor": {
+        "temperature": 0.6,
+        "presence": 0.0
+      },
+      "reuses_base": true,
+      "rate": 0.09876543209876543,
+      "observed_n": 80,
+      "missing_as_failure_n": 1,
+      "missing_as_failure_tasks": [
+        "latex-formula-extraction"
+      ],
+      "completion_basis": "missing_as_failure"
+    },
+    "qwen36|SkillsBench|Base": {
+      "model": "qwen36",
+      "benchmark": "SkillsBench",
+      "method": "Base",
+      "n": 81,
+      "passed": 7,
+      "mean": 0.0902716049382716,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/exploration_window_round509_20261103/jobs/qwen36_skillsbench_base_full_s111"
+      ],
+      "rate": 0.08641975308641975,
+      "observed_n": 81,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen36|SkillsBench|FCD": {
+      "model": "qwen36",
+      "benchmark": "SkillsBench",
+      "method": "FCD",
+      "n": 81,
+      "passed": 4,
+      "mean": 0.04938271604938271,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/qwen36_end_to_end_repair_round556_20261109/diagnostic",
+        "/cpfs01/pnx/paper_results/runs/qwen36_end_to_end_repair_round556_20261109/full81"
+      ],
+      "rate": 0.04938271604938271,
+      "observed_n": 81,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawAudio|Base": {
+      "model": "qwen35",
+      "benchmark": "ClawAudio",
+      "method": "Base",
+      "n": 21,
+      "passed": 74,
+      "mean": 0.5648854961832062,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_fixed_base_s111"
+      ],
+      "rounds": 131,
+      "rate": 0.5648854961832062,
+      "observed_n": 21,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawNonAudio|Base": {
+      "model": "qwen35",
+      "benchmark": "ClawNonAudio",
+      "method": "Base",
+      "n": 19,
+      "passed": 69,
+      "mean": 0.5702479338842975,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/research_supplement_round326_20261021/jobs/01_clawarena_fixed_base_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_fixed_base_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.5702479338842975,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawArena-Team|Base": {
+      "model": "qwen35",
+      "benchmark": "ClawArena-Team",
+      "method": "Base",
+      "n": 40,
+      "passed": 143,
+      "mean": 0.5674603174603174,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/research_supplement_round326_20261021/jobs/01_clawarena_fixed_base_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_fixed_base_s111"
+      ],
+      "rounds": 252,
+      "rate": 0.5674603174603174,
+      "observed_n": 40,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawAudio|FCD": {
+      "model": "qwen35",
+      "benchmark": "ClawAudio",
+      "method": "FCD",
+      "n": 21,
+      "passed": 82,
+      "mean": 0.6259541984732825,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_main_claw404_s111"
+      ],
+      "rounds": 131,
+      "rate": 0.6259541984732825,
+      "observed_n": 21,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawNonAudio|FCD": {
+      "model": "qwen35",
+      "benchmark": "ClawNonAudio",
+      "method": "FCD",
+      "n": 19,
+      "passed": 79,
+      "mean": 0.6528925619834711,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/clawarena_phase_exploration_round367_20261025/cases/confirm375_ablate_error_types_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_main_claw404_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.6528925619834711,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawArena-Team|FCD": {
+      "model": "qwen35",
+      "benchmark": "ClawArena-Team",
+      "method": "FCD",
+      "n": 40,
+      "passed": 161,
+      "mean": 0.6388888888888888,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/clawarena_phase_exploration_round367_20261025/cases/confirm375_ablate_error_types_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_main_claw404_s111"
+      ],
+      "rounds": 252,
+      "rate": 0.6388888888888888,
+      "observed_n": 40,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawNonAudio|Static anchor": {
+      "model": "qwen35",
+      "benchmark": "ClawNonAudio",
+      "method": "Static anchor",
+      "n": 19,
+      "passed": 77,
+      "mean": 0.6363636363636364,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/research_supplement_round326_20261021/jobs/11_clawarena_fixed_explore_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_fixed_explore_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.6363636363636364,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "glm|ClawAudio|Base": {
+      "model": "glm",
+      "benchmark": "ClawAudio",
+      "method": "Base",
+      "n": 21,
+      "passed": 86,
+      "mean": 0.6564885496183206,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/glm_clawarena_audio_fixed_base_s111"
+      ],
+      "rounds": 131,
+      "rate": 0.6564885496183206,
+      "observed_n": 21,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "glm|ClawNonAudio|Base": {
+      "model": "glm",
+      "benchmark": "ClawNonAudio",
+      "method": "Base",
+      "n": 19,
+      "passed": 79,
+      "mean": 0.6528925619834711,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/glm_baselines_round403_20261027/jobs/clawarena_fixed_base_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/glm_clawarena_audio_fixed_base_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.6528925619834711,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "glm|ClawArena-Team|Base": {
+      "model": "glm",
+      "benchmark": "ClawArena-Team",
+      "method": "Base",
+      "n": 40,
+      "passed": 165,
+      "mean": 0.6547619047619048,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/glm_baselines_round403_20261027/jobs/clawarena_fixed_base_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/glm_clawarena_audio_fixed_base_s111"
+      ],
+      "rounds": 252,
+      "rate": 0.6547619047619048,
+      "observed_n": 40,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "glm|ClawAudio|FCD": {
+      "model": "glm",
+      "benchmark": "ClawAudio",
+      "method": "FCD",
+      "n": 21,
+      "passed": 92,
+      "mean": 0.7022900763358778,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/glm_clawarena_audio_typed_adaptive_stall_s111"
+      ],
+      "rounds": 131,
+      "rate": 0.7022900763358778,
+      "observed_n": 21,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "glm|ClawNonAudio|FCD": {
+      "model": "glm",
+      "benchmark": "ClawNonAudio",
+      "method": "FCD",
+      "n": 19,
+      "passed": 84,
+      "mean": 0.6942148760330579,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/glm_baselines_round403_20261027/jobs/clawarena_typed_adaptive_stall_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/glm_clawarena_audio_typed_adaptive_stall_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.6942148760330579,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "glm|ClawArena-Team|FCD": {
+      "model": "glm",
+      "benchmark": "ClawArena-Team",
+      "method": "FCD",
+      "n": 40,
+      "passed": 176,
+      "mean": 0.6984126984126984,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/glm_baselines_round403_20261027/jobs/clawarena_typed_adaptive_stall_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/glm_clawarena_audio_typed_adaptive_stall_s111"
+      ],
+      "rounds": 252,
+      "rate": 0.6984126984126984,
+      "observed_n": 40,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen36|ClawAudio|Base": {
+      "model": "qwen36",
+      "benchmark": "ClawAudio",
+      "method": "Base",
+      "n": 21,
+      "passed": 80,
+      "mean": 0.6106870229007634,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen36_clawarena_audio_fixed_base_s111"
+      ],
+      "rounds": 131,
+      "rate": 0.6106870229007634,
+      "observed_n": 21,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen36|ClawNonAudio|Base": {
+      "model": "qwen36",
+      "benchmark": "ClawNonAudio",
+      "method": "Base",
+      "n": 19,
+      "passed": 69,
+      "mean": 0.5702479338842975,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_timeout_recovery_round451_20261031/qwen36_claw/jobs/clawarena_fixed_base_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen36_clawarena_audio_fixed_base_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.5702479338842975,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen36|ClawArena-Team|Base": {
+      "model": "qwen36",
+      "benchmark": "ClawArena-Team",
+      "method": "Base",
+      "n": 40,
+      "passed": 149,
+      "mean": 0.5912698412698413,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_timeout_recovery_round451_20261031/qwen36_claw/jobs/clawarena_fixed_base_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen36_clawarena_audio_fixed_base_s111"
+      ],
+      "rounds": 252,
+      "rate": 0.5912698412698413,
+      "observed_n": 40,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen36|ClawAudio|FCD": {
+      "model": "qwen36",
+      "benchmark": "ClawAudio",
+      "method": "FCD",
+      "n": 21,
+      "passed": 84,
+      "mean": 0.6412213740458015,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen36_clawarena_audio_main_claw404_s111"
+      ],
+      "rounds": 131,
+      "rate": 0.6412213740458015,
+      "observed_n": 21,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen36|ClawNonAudio|FCD": {
+      "model": "qwen36",
+      "benchmark": "ClawNonAudio",
+      "method": "FCD",
+      "n": 19,
+      "passed": 70,
+      "mean": 0.5785123966942148,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_timeout_recovery_round451_20261031/qwen36_claw/jobs/clawarena_main_claw404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen36_clawarena_audio_main_claw404_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.5785123966942148,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen36|ClawArena-Team|FCD": {
+      "model": "qwen36",
+      "benchmark": "ClawArena-Team",
+      "method": "FCD",
+      "n": 40,
+      "passed": 154,
+      "mean": 0.6111111111111112,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_timeout_recovery_round451_20261031/qwen36_claw/jobs/clawarena_main_claw404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen36_clawarena_audio_main_claw404_s111"
+      ],
+      "rounds": 252,
+      "rate": 0.6111111111111112,
+      "observed_n": 40,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|AutomationBench|Base": {
+      "model": "qwen35",
+      "benchmark": "AutomationBench",
+      "method": "Base",
+      "n": 600,
+      "passed": 36,
+      "mean": 0.2851585523621741,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/automationbench_round439_20261031/base"
+      ],
+      "rate": 0.06,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 639702.1,
+        "output_tokens": 23350.591666666667,
+        "num_physical_calls": 27.16,
+        "num_tool_calls": 50.223333333333336,
+        "num_logical_replies": 27.141666666666666
+      },
+      "official_export_cost": {},
+      "cost_basis": "All physical RPCs, including auxiliary generations and failures, matched to selected task generation intervals;600 task coverage and logical call coverage verified; physical retries included."
+    },
+    "qwen35|AutomationBench|FCD": {
+      "model": "qwen35",
+      "benchmark": "AutomationBench",
+      "method": "FCD",
+      "n": 600,
+      "passed": 45,
+      "mean": 0.292066436931383,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/automationbench_full_candidate_round470_20261101/selected_results.json"
+      ],
+      "rate": 0.075,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 904762.8833333333,
+        "output_tokens": 17926.671666666665,
+        "num_tool_calls": 50.156666666666666,
+        "num_model_calls": 26.61,
+        "num_physical_calls": 36.405,
+        "num_logical_replies": 26.61
+      },
+      "official_export_cost": {
+        "input_tokens": 593728.8233333334,
+        "output_tokens": 8130.205,
+        "num_tool_calls": 50.156666666666666,
+        "num_model_calls": 26.61
+      },
+      "cost_basis": "Selected first-valid task generation intervals; complete runtime trace coverage; all generated tokens and phase-continuation inputs counted."
+    },
+    "glm|AutomationBench|Base": {
+      "model": "glm",
+      "benchmark": "AutomationBench",
+      "method": "Base",
+      "n": 600,
+      "passed": 322,
+      "mean": 0.8599167413498127,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/glm_automationbench_fixed_base_s111_native"
+      ],
+      "rate": 0.5366666666666666,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 410332.815,
+        "output_tokens": 12232.558333333332,
+        "num_tool_calls": 35.29666666666667,
+        "num_model_calls": 18.808333333333334
+      }
+    },
+    "glm|AutomationBench|FCD": {
+      "model": "glm",
+      "benchmark": "AutomationBench",
+      "method": "FCD",
+      "n": 600,
+      "passed": 316,
+      "mean": 0.8633396320983197,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/exploration_window_round509_20261103/jobs/glm_automationbench_reason09_action04_pilot_s111",
+        "/cpfs01/pnx/paper_results/runs/exploration_window_round509_20261103/jobs/glm_automationbench_reason09_action04_confirmation_s111",
+        "/cpfs01/pnx/paper_results/runs/exploration_window_round509_20261103/jobs/glm_automationbench_reason09_action04_remaining_s111"
+      ],
+      "rate": 0.5266666666666666,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 413981.5133333333,
+        "output_tokens": 12705.283333333333,
+        "num_tool_calls": 35.24,
+        "num_model_calls": 18.886666666666667
+      }
+    },
+    "qwen36|AutomationBench|Base": {
+      "model": "qwen36",
+      "benchmark": "AutomationBench",
+      "method": "Base",
+      "n": 600,
+      "passed": 45,
+      "mean": 0.35484346054214505,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/exploration_window_round509_20261103/jobs/qwen36_automationbench_base_full_s111"
+      ],
+      "rate": 0.075,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 391685.50666666665,
+        "output_tokens": 8659.78,
+        "num_tool_calls": 40.02,
+        "num_model_calls": 21.668333333333333
+      }
+    },
+    "qwen36|AutomationBench|FCD": {
+      "model": "qwen36",
+      "benchmark": "AutomationBench",
+      "method": "FCD",
+      "n": 600,
+      "passed": 39,
+      "mean": 0.36679913435308314,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/exploration_window_round509_20261103/jobs/qwen36_automationbench_main_full_s111"
+      ],
+      "rate": 0.065,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 434471.89,
+        "output_tokens": 9499.735,
+        "num_tool_calls": 40.70166666666667,
+        "num_model_calls": 22.59
+      }
+    },
+    "qwen35|SkillsBench|Sentry": {
+      "model": "qwen35",
+      "benchmark": "SkillsBench",
+      "method": "Sentry",
+      "n": 81,
+      "passed": 8,
+      "mean": 0.11088888888888888,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/paper_skills_round458_20261101/baseline/jobs/skillsbench_sentry_author_stream0",
+        "/cpfs01/pnx/paper_results/runs/paper_skills_round458_20261101/baseline/jobs/skillsbench_sentry_author_stream1"
+      ],
+      "rate": 0.09876543209876543,
+      "observed_n": 79,
+      "missing_as_failure_n": 2,
+      "missing_as_failure_tasks": [
+        "fix-build-google-auto",
+        "seismic-phase-picking"
+      ],
+      "completion_basis": "missing_as_failure"
+    },
+    "qwen35|TB2.1|Sentry": {
+      "model": "qwen35",
+      "benchmark": "TB2.1",
+      "method": "Sentry",
+      "n": 89,
+      "passed": 29,
+      "mean": 0.3258426966292135,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/sentry_tb_repair_round476_20261101/stream0",
+        "/cpfs01/pnx/paper_results/runs/sentry_tb_repair_round476_20261101/stream1"
+      ],
+      "rate": 0.3258426966292135,
+      "observed_n": 86,
+      "missing_as_failure_n": 3,
+      "missing_as_failure_tasks": [
+        "mteb-retrieve",
+        "pytorch-model-recovery",
+        "torch-tensor-parallelism"
+      ],
+      "completion_basis": "missing_as_failure"
+    },
+    "qwen35|ClawAudio|Sentry": {
+      "model": "qwen35",
+      "benchmark": "ClawAudio",
+      "method": "Sentry",
+      "n": 21,
+      "passed": 77,
+      "mean": 0.5877862595419847,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_sentry_author_s111"
+      ],
+      "rounds": 131,
+      "rate": 0.5877862595419847,
+      "observed_n": 21,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawNonAudio|Sentry": {
+      "model": "qwen35",
+      "benchmark": "ClawNonAudio",
+      "method": "Sentry",
+      "n": 19,
+      "passed": 72,
+      "mean": 0.5950413223140496,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/paper_skills_round458_20261101/baseline/jobs/clawarena_sentry_author_stream0",
+        "/cpfs01/pnx/paper_results/runs/paper_skills_round458_20261101/baseline/jobs/clawarena_sentry_author_stream1",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_sentry_author_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.5950413223140496,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawArena-Team|Sentry": {
+      "model": "qwen35",
+      "benchmark": "ClawArena-Team",
+      "method": "Sentry",
+      "n": 40,
+      "passed": 149,
+      "mean": 0.5912698412698413,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/paper_skills_round458_20261101/baseline/jobs/clawarena_sentry_author_stream0",
+        "/cpfs01/pnx/paper_results/runs/paper_skills_round458_20261101/baseline/jobs/clawarena_sentry_author_stream1",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_sentry_author_s111"
+      ],
+      "rounds": 252,
+      "rate": 0.5912698412698413,
+      "observed_n": 40,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|AutomationBench|Sentry": {
+      "model": "qwen35",
+      "benchmark": "AutomationBench",
+      "method": "Sentry",
+      "n": 600,
+      "passed": 55,
+      "mean": 0.40291622789326376,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_automationbench_sentry_author_s111"
+      ],
+      "rate": 0.09166666666666666,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 353299.6016666667,
+        "output_tokens": 8096.498333333333,
+        "num_physical_calls": 22.235,
+        "num_tool_calls": 32.54666666666667,
+        "num_logical_replies": 18.01
+      },
+      "official_export_cost": {
+        "input_tokens": 291737.2266666667,
+        "output_tokens": 6475.3966666666665,
+        "num_tool_calls": 32.54666666666667,
+        "num_model_calls": 18.01
+      },
+      "cost_basis": "All physical RPCs, including auxiliary generations and failures, matched to selected task generation intervals;600 task coverage and logical call coverage verified; physical retries included."
+    },
+    "qwen35|SkillsBench|Sentinel": {
+      "model": "qwen35",
+      "benchmark": "SkillsBench",
+      "method": "Sentinel",
+      "n": 81,
+      "passed": 1,
+      "mean": 0.023358024691358028,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/paper_skills_round458_20261101/baseline/jobs/skillsbench_sentinel_author"
+      ],
+      "rate": 0.012345679012345678,
+      "observed_n": 81,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawAudio|Sentinel": {
+      "model": "qwen35",
+      "benchmark": "ClawAudio",
+      "method": "Sentinel",
+      "n": 21,
+      "passed": 80,
+      "mean": 0.6106870229007634,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_sentinel_author_s111"
+      ],
+      "rounds": 131,
+      "rate": 0.6106870229007634,
+      "observed_n": 21,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawNonAudio|Sentinel": {
+      "model": "qwen35",
+      "benchmark": "ClawNonAudio",
+      "method": "Sentinel",
+      "n": 19,
+      "passed": 74,
+      "mean": 0.6115702479338843,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/sentinel_audit_round459_20261101/sentinel_full",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_sentinel_author_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.6115702479338843,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawArena-Team|Sentinel": {
+      "model": "qwen35",
+      "benchmark": "ClawArena-Team",
+      "method": "Sentinel",
+      "n": 40,
+      "passed": 154,
+      "mean": 0.6111111111111112,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/sentinel_audit_round459_20261101/sentinel_full",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_sentinel_author_s111"
+      ],
+      "rounds": 252,
+      "rate": 0.6111111111111112,
+      "observed_n": 40,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|AutomationBench|Sentinel": {
+      "model": "qwen35",
+      "benchmark": "AutomationBench",
+      "method": "Sentinel",
+      "n": 600,
+      "passed": 28,
+      "mean": 0.22441194897166544,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_automationbench_sentinel_author_s111"
+      ],
+      "rate": 0.04666666666666667,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 228190.68166666667,
+        "output_tokens": 5297.93,
+        "num_tool_calls": 32.83833333333333,
+        "num_model_calls": 16.616666666666667,
+        "num_physical_calls": 16.085,
+        "num_logical_replies": 16.085
+      },
+      "official_export_cost": {
+        "input_tokens": 219059.27,
+        "output_tokens": 4891.483333333334,
+        "num_tool_calls": 32.83833333333333,
+        "num_model_calls": 16.616666666666667
+      },
+      "cost_basis": "Selected first-valid task generation intervals; complete runtime trace coverage; all generated tokens and phase-continuation inputs counted."
+    },
+    "qwen35|SkillsBench|GWA": {
+      "model": "qwen35",
+      "benchmark": "SkillsBench",
+      "method": "GWA",
+      "n": 81,
+      "passed": 2,
+      "mean": 0.040518518518518516,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/paper_skills_round458_20261101/baseline/jobs/skillsbench_gwa_author"
+      ],
+      "rate": 0.024691358024691357,
+      "observed_n": 79,
+      "missing_as_failure_n": 2,
+      "missing_as_failure_tasks": [
+        "fix-build-google-auto",
+        "multilingual-video-dubbing"
+      ],
+      "completion_basis": "missing_as_failure"
+    },
+    "qwen35|TB2.1|GWA": {
+      "model": "qwen35",
+      "benchmark": "TB2.1",
+      "method": "GWA",
+      "n": 89,
+      "passed": 20,
+      "mean": 0.2247191011235955,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/paper_skills_round458_20261101/baseline/jobs/terminalbench_gwa_author",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/tb_jobs/qwen35_gwa_author"
+      ],
+      "rate": 0.2247191011235955,
+      "observed_n": 85,
+      "missing_as_failure_n": 4,
+      "missing_as_failure_tasks": [
+        "mteb-retrieve",
+        "pytorch-model-recovery",
+        "torch-pipeline-parallelism",
+        "torch-tensor-parallelism"
+      ],
+      "completion_basis": "missing_as_failure"
+    },
+    "qwen35|ClawNonAudio|GWA": {
+      "model": "qwen35",
+      "benchmark": "ClawNonAudio",
+      "method": "GWA",
+      "n": 19,
+      "passed": 57,
+      "mean": 0.47107438016528924,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/paper_skills_round458_20261101/baseline/jobs/clawarena_gwa_author",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_gwa_author_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.47107438016528924,
+      "observed_n": 16,
+      "missing_as_failure_n": 3,
+      "missing_as_failure_tasks": [
+        "s_dept_merger_planning",
+        "s_grant_compliance_review",
+        "s_research_authorship_dispute"
+      ],
+      "completion_basis": "missing_as_failure"
+    },
+    "qwen35|AutomationBench|GWA": {
+      "model": "qwen35",
+      "benchmark": "AutomationBench",
+      "method": "GWA",
+      "n": 600,
+      "passed": 3,
+      "mean": 0.07486692872957357,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_automationbench_gwa_author_s111"
+      ],
+      "rate": 0.005,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 1413296.97,
+        "output_tokens": 24670.416666666668,
+        "num_tool_calls": 13.871666666666666,
+        "num_model_calls": 11.908333333333333,
+        "num_physical_calls": 121.16666666666667,
+        "num_logical_replies": 11.908333333333333
+      },
+      "official_export_cost": {
+        "input_tokens": 875591.4783333334,
+        "output_tokens": 13283.145,
+        "num_tool_calls": 13.871666666666666,
+        "num_model_calls": 11.908333333333333
+      },
+      "cost_basis": "All physical RPCs, including auxiliary generations and failures, matched to selected task generation intervals;600 task coverage and logical call coverage verified; physical retries included."
+    },
+    "qwen35|TB2.1|w/o loop trigger": {
+      "model": "qwen35",
+      "benchmark": "TB2.1",
+      "method": "w/o loop trigger",
+      "n": 89,
+      "passed": 28,
+      "mean": 0.3146067415730337,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/local/campaign/jobs/terminalbench_ablate_tb_no_loop404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/tb_jobs/qwen35_ablate_tb_no_loop404"
+      ],
+      "rate": 0.3146067415730337,
+      "observed_n": 89,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawAudio|w/o loop trigger": {
+      "model": "qwen35",
+      "benchmark": "ClawAudio",
+      "method": "w/o loop trigger",
+      "n": 21,
+      "passed": 94,
+      "mean": 0.7175572519083969,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_no_loop404_s111"
+      ],
+      "rounds": 131,
+      "rate": 0.7175572519083969,
+      "observed_n": 21,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawNonAudio|w/o loop trigger": {
+      "model": "qwen35",
+      "benchmark": "ClawNonAudio",
+      "method": "w/o loop trigger",
+      "n": 19,
+      "passed": 72,
+      "mean": 0.5950413223140496,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/node189/campaign/jobs/clawarena_ablate_claw_no_loop404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_no_loop404_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.5950413223140496,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawArena-Team|w/o loop trigger": {
+      "model": "qwen35",
+      "benchmark": "ClawArena-Team",
+      "method": "w/o loop trigger",
+      "n": 40,
+      "passed": 166,
+      "mean": 0.6587301587301587,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/node189/campaign/jobs/clawarena_ablate_claw_no_loop404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_no_loop404_s111"
+      ],
+      "rounds": 252,
+      "rate": 0.6587301587301587,
+      "observed_n": 40,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|SkillsBench|w/o loop trigger": {
+      "model": "qwen35",
+      "benchmark": "SkillsBench",
+      "method": "w/o loop trigger",
+      "n": 81,
+      "passed": 5,
+      "mean": 0.07660493827160494,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/node189/campaign/jobs/skillsbench_ablate_skills_no_loop404_s111"
+      ],
+      "rate": 0.06172839506172839,
+      "observed_n": 81,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|AutomationBench|w/o loop trigger": {
+      "model": "qwen35",
+      "benchmark": "AutomationBench",
+      "method": "w/o loop trigger",
+      "n": 600,
+      "passed": 28,
+      "mean": 0.2926645783108159,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_automationbench_auto_typed_balanced_p2468_no_loop_s111"
+      ],
+      "rate": 0.04666666666666667,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 608594.7883333333,
+        "output_tokens": 8318.538333333334,
+        "num_tool_calls": 50.495,
+        "num_model_calls": 27.153333333333332
+      }
+    },
+    "qwen35|TB2.1|w/o error trigger": {
+      "model": "qwen35",
+      "benchmark": "TB2.1",
+      "method": "w/o error trigger",
+      "n": 89,
+      "passed": 19,
+      "mean": 0.21348314606741572,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/local/campaign/jobs/terminalbench_ablate_tb_no_error_trigger404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/tb_jobs/qwen35_ablate_tb_no_error_trigger404"
+      ],
+      "rate": 0.21348314606741572,
+      "observed_n": 89,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawAudio|w/o error trigger": {
+      "model": "qwen35",
+      "benchmark": "ClawAudio",
+      "method": "w/o error trigger",
+      "n": 21,
+      "passed": 79,
+      "mean": 0.6030534351145038,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_no_error_trigger404_s111"
+      ],
+      "rounds": 131,
+      "rate": 0.6030534351145038,
+      "observed_n": 21,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawNonAudio|w/o error trigger": {
+      "model": "qwen35",
+      "benchmark": "ClawNonAudio",
+      "method": "w/o error trigger",
+      "n": 19,
+      "passed": 69,
+      "mean": 0.5702479338842975,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/node189/campaign/jobs/clawarena_ablate_claw_no_error_trigger404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_no_error_trigger404_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.5702479338842975,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawArena-Team|w/o error trigger": {
+      "model": "qwen35",
+      "benchmark": "ClawArena-Team",
+      "method": "w/o error trigger",
+      "n": 40,
+      "passed": 148,
+      "mean": 0.5873015873015873,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/node189/campaign/jobs/clawarena_ablate_claw_no_error_trigger404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_no_error_trigger404_s111"
+      ],
+      "rounds": 252,
+      "rate": 0.5873015873015873,
+      "observed_n": 40,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|SkillsBench|w/o error trigger": {
+      "model": "qwen35",
+      "benchmark": "SkillsBench",
+      "method": "w/o error trigger",
+      "n": 81,
+      "passed": 4,
+      "mean": 0.06281481481481481,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/node189/campaign/jobs/skillsbench_ablate_skills_no_error_trigger404_s111"
+      ],
+      "rate": 0.04938271604938271,
+      "observed_n": 80,
+      "missing_as_failure_n": 1,
+      "missing_as_failure_tasks": [
+        "latex-formula-extraction"
+      ],
+      "completion_basis": "missing_as_failure"
+    },
+    "qwen35|AutomationBench|w/o error trigger": {
+      "model": "qwen35",
+      "benchmark": "AutomationBench",
+      "method": "w/o error trigger",
+      "n": 600,
+      "passed": 27,
+      "mean": 0.2564728947380202,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_automationbench_auto_typed_balanced_p2468_no_error_s111"
+      ],
+      "rate": 0.045,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 633832.0083333333,
+        "output_tokens": 8124.206666666667,
+        "num_tool_calls": 51.79,
+        "num_model_calls": 27.393333333333334
+      }
+    },
+    "qwen35|TB2.1|w/o adaptive strength": {
+      "model": "qwen35",
+      "benchmark": "TB2.1",
+      "method": "w/o adaptive strength",
+      "n": 89,
+      "passed": 26,
+      "mean": 0.29213483146067415,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/local/campaign/jobs/terminalbench_ablate_tb_no_adaptive404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/tb_jobs/qwen35_ablate_tb_no_adaptive404"
+      ],
+      "rate": 0.29213483146067415,
+      "observed_n": 89,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawAudio|w/o adaptive strength": {
+      "model": "qwen35",
+      "benchmark": "ClawAudio",
+      "method": "w/o adaptive strength",
+      "n": 21,
+      "passed": 89,
+      "mean": 0.6793893129770993,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_no_adaptive404_s111"
+      ],
+      "rounds": 131,
+      "rate": 0.6793893129770993,
+      "observed_n": 21,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawNonAudio|w/o adaptive strength": {
+      "model": "qwen35",
+      "benchmark": "ClawNonAudio",
+      "method": "w/o adaptive strength",
+      "n": 19,
+      "passed": 71,
+      "mean": 0.5867768595041323,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/local/campaign/jobs/clawarena_ablate_claw_no_adaptive404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_no_adaptive404_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.5867768595041323,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawArena-Team|w/o adaptive strength": {
+      "model": "qwen35",
+      "benchmark": "ClawArena-Team",
+      "method": "w/o adaptive strength",
+      "n": 40,
+      "passed": 160,
+      "mean": 0.6349206349206349,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/local/campaign/jobs/clawarena_ablate_claw_no_adaptive404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_no_adaptive404_s111"
+      ],
+      "rounds": 252,
+      "rate": 0.6349206349206349,
+      "observed_n": 40,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|SkillsBench|w/o adaptive strength": {
+      "model": "qwen35",
+      "benchmark": "SkillsBench",
+      "method": "w/o adaptive strength",
+      "n": 81,
+      "passed": 4,
+      "mean": 0.06485185185185185,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/node189/campaign/jobs/skillsbench_ablate_skills_no_adaptive404_s111"
+      ],
+      "rate": 0.04938271604938271,
+      "observed_n": 81,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|AutomationBench|w/o adaptive strength": {
+      "model": "qwen35",
+      "benchmark": "AutomationBench",
+      "method": "w/o adaptive strength",
+      "n": 600,
+      "passed": 32,
+      "mean": 0.29653188673864295,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_automationbench_auto_typed_balanced_p2468_no_adaptive_s111"
+      ],
+      "rate": 0.05333333333333334,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 616217.2516666667,
+        "output_tokens": 9305.906666666666,
+        "num_tool_calls": 50.846666666666664,
+        "num_model_calls": 27.415
+      }
+    },
+    "qwen35|TB2.1|temperature only": {
+      "model": "qwen35",
+      "benchmark": "TB2.1",
+      "method": "temperature only",
+      "n": 89,
+      "passed": 22,
+      "mean": 0.24719101123595505,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/local/campaign/jobs/terminalbench_ablate_tb_temperature_only404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/tb_jobs/qwen35_ablate_tb_temperature_only404"
+      ],
+      "rate": 0.24719101123595505,
+      "observed_n": 89,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawAudio|temperature only": {
+      "model": "qwen35",
+      "benchmark": "ClawAudio",
+      "method": "temperature only",
+      "n": 21,
+      "passed": 79,
+      "mean": 0.6030534351145038,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_temperature_only404_s111"
+      ],
+      "rounds": 131,
+      "rate": 0.6030534351145038,
+      "observed_n": 21,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawNonAudio|temperature only": {
+      "model": "qwen35",
+      "benchmark": "ClawNonAudio",
+      "method": "temperature only",
+      "n": 19,
+      "passed": 74,
+      "mean": 0.6115702479338843,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/node189/campaign/jobs/clawarena_ablate_claw_temperature_only404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_temperature_only404_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.6115702479338843,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawArena-Team|temperature only": {
+      "model": "qwen35",
+      "benchmark": "ClawArena-Team",
+      "method": "temperature only",
+      "n": 40,
+      "passed": 153,
+      "mean": 0.6071428571428571,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/node189/campaign/jobs/clawarena_ablate_claw_temperature_only404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_temperature_only404_s111"
+      ],
+      "rounds": 252,
+      "rate": 0.6071428571428571,
+      "observed_n": 40,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|SkillsBench|temperature only": {
+      "model": "qwen35",
+      "benchmark": "SkillsBench",
+      "method": "temperature only",
+      "n": 81,
+      "passed": 4,
+      "mean": 0.0651111111111111,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/node189/campaign/jobs/skillsbench_ablate_skills_temperature_only404_s111"
+      ],
+      "rate": 0.04938271604938271,
+      "observed_n": 81,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|AutomationBench|temperature only": {
+      "model": "qwen35",
+      "benchmark": "AutomationBench",
+      "method": "temperature only",
+      "n": 600,
+      "passed": 35,
+      "mean": 0.28383504220562383,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_automationbench_auto_typed_balanced_p2468_temperature_only_s111"
+      ],
+      "rate": 0.058333333333333334,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 629391.06,
+        "output_tokens": 8103.45,
+        "num_tool_calls": 53.13,
+        "num_model_calls": 27.735
+      }
+    },
+    "qwen35|TB2.1|presence only": {
+      "model": "qwen35",
+      "benchmark": "TB2.1",
+      "method": "presence only",
+      "n": 89,
+      "passed": 28,
+      "mean": 0.3146067415730337,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/local/campaign/jobs/terminalbench_ablate_tb_presence_only404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/tb_jobs/qwen35_ablate_tb_presence_only404"
+      ],
+      "rate": 0.3146067415730337,
+      "observed_n": 89,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawAudio|presence only": {
+      "model": "qwen35",
+      "benchmark": "ClawAudio",
+      "method": "presence only",
+      "n": 21,
+      "passed": 84,
+      "mean": 0.6412213740458015,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_presence_only404_s111"
+      ],
+      "rounds": 131,
+      "rate": 0.6412213740458015,
+      "observed_n": 21,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawNonAudio|presence only": {
+      "model": "qwen35",
+      "benchmark": "ClawNonAudio",
+      "method": "presence only",
+      "n": 19,
+      "passed": 67,
+      "mean": 0.5537190082644629,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/node189/campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_presence_only404_s111"
+      ],
+      "rounds": 121,
+      "rate": 0.5537190082644629,
+      "observed_n": 19,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|ClawArena-Team|presence only": {
+      "model": "qwen35",
+      "benchmark": "ClawArena-Team",
+      "method": "presence only",
+      "n": 40,
+      "passed": 151,
+      "mean": 0.5992063492063492,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/node189/campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_presence_only404_s111"
+      ],
+      "rounds": 252,
+      "rate": 0.5992063492063492,
+      "observed_n": 40,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|SkillsBench|presence only": {
+      "model": "qwen35",
+      "benchmark": "SkillsBench",
+      "method": "presence only",
+      "n": 81,
+      "passed": 5,
+      "mean": 0.08803703703703704,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/main_ablation_round404_20261027/node189/campaign/jobs/skillsbench_ablate_skills_presence_only404_s111"
+      ],
+      "rate": 0.06172839506172839,
+      "observed_n": 81,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster"
+    },
+    "qwen35|AutomationBench|presence only": {
+      "model": "qwen35",
+      "benchmark": "AutomationBench",
+      "method": "presence only",
+      "n": 600,
+      "passed": 34,
+      "mean": 0.2661852818567882,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_automationbench_auto_typed_balanced_p2468_presence_only_s111"
+      ],
+      "rate": 0.056666666666666664,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 631118.98,
+        "output_tokens": 7978.746666666667,
+        "num_tool_calls": 50.971666666666664,
+        "num_model_calls": 27.488333333333333
+      }
+    },
+    "qwen35|AutomationBench|shared phase parameters": {
+      "model": "qwen35",
+      "benchmark": "AutomationBench",
+      "method": "shared phase parameters",
+      "n": 600,
+      "passed": 34,
+      "mean": 0.27901898101208433,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/automation_ablations_round499_20261102/jobs/shared_phase_parameters"
+      ],
+      "rate": 0.056666666666666664,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 630153.0066666667,
+        "output_tokens": 8399.253333333334,
+        "num_tool_calls": 51.468333333333334,
+        "num_model_calls": 27.68
+      }
+    },
+    "qwen35|AutomationBench|untyped error recovery": {
+      "model": "qwen35",
+      "benchmark": "AutomationBench",
+      "method": "untyped error recovery",
+      "n": 600,
+      "passed": 33,
+      "mean": 0.2902610933555366,
+      "sources": [
+        "/cpfs01/pnx/paper_results/runs/automation_ablations_round499_20261102/jobs/untyped_error_recovery"
+      ],
+      "rate": 0.055,
+      "observed_n": 600,
+      "missing_as_failure_n": 0,
+      "missing_as_failure_tasks": [],
+      "completion_basis": "observed_full_roster",
+      "cost": {
+        "input_tokens": 650935.4466666667,
+        "output_tokens": 8642.413333333334,
+        "num_tool_calls": 51.77333333333333,
+        "num_model_calls": 27.515
+      }
+    }
+  },
+  "reported_task_records": 13139,
+  "original_source_files": 159,
+  "by_benchmark": "/cpfs01/pnx/paper_results/by_benchmark"
+}

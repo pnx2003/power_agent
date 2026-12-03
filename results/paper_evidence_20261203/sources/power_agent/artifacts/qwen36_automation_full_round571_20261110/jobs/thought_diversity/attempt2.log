@@ -1,0 +1,428 @@
+Filtering to 116 tasks: ['sales.create_note_on_contact', 
+'sales.slack_deal_notification', 'sales.linkedin_prospect_research', 
+'sales.linkedin_connection_outreach', 'sales.calendly_no_show_followup', 
+'sales.docusign_contract_send', 'sales.docusign_deal_workspace', 
+'sales.calendly_reschedule_chain', 'sales.zoom_meeting_followup', 
+'sales.linkedin_job_change', 'sales.calendly_meeting_prep', 
+'sales.zoom_recording_distribution', 'sales.calendly_capacity_management', 
+'sales.zoom_attendance_pipeline', 'sales.slack_channel_for_new_account', 
+'sales.docusign_void_resend', 'sales.calendly_sla_monitoring', 
+'sales.zoom_webinar_lead_capture', 'sales.docusign_sequential_signing', 
+'sales.zoom_customer_health', 'sales.calendly_lead_scoring', 
+'sales.linkedin_signal_monitoring', 'sales.linkedin_sales_prospecting', 
+'sales.demo_scheduling', 'sales.deal_escalation', 'sales.milestone_celebration',
+'sales.call_transcription', 'sales.partnership_contract', 
+'sales.feedback_routing', 'sales.linkedin_profile_enrichment', 
+'sales.job_posting_contact', 'sales.cold_email_personalization', 
+'sales.multi_step_drip_campaign', 'sales.linkedin_content_engagement', 
+'sales.event_followup_outreach', 'sales.competitive_displacement_outreach', 
+'sales.meeting_action_items', 'sales.champion_change_alert', 
+'sales.form_to_crm_qualification', 'sales.calendly_discovery_call', 
+'sales.invalid_email_cleanup', 'sales.sheets_multi_channel_campaign_router', 
+'sales.cross_platform_account_health_score', 
+'sales.chatgpt_lead_summary_generator', 'sales.chatgpt_proposal_customization', 
+'sales.chatgpt_email_sentiment_routing', 
+'sales.calendly_multi_stakeholder_scheduling', 
+'sales.calendly_timezone_aware_scheduling', 
+'sales.calendly_sequential_meetings', 
+'sales.calendly_availability_based_routing', 
+'sales.docusign_renewal_automation', 
+'sales.docusign_conditional_template_selection', 
+'sales.docusign_completion_processor', 'sales.docusign_bulk_nda_sender', 
+'sales.zoom_webinar_lead_scoring', 'sales.zoom_meeting_roi_analysis', 
+'sales.zoom_recurring_meeting_optimizer', 
+'sales.zoom_regional_webinar_coordinator', 'sales.gcal_travel_time_buffer', 
+'sales.gcal_deal_milestone_tracker', 'sales.full_sales_cycle_orchestrator', 
+'sales.event_to_opportunity_pipeline', 'sales.contract_renewal_coordinator', 
+'sales.historical_context_pipeline_report', 
+'sales.cross_modal_renewal_processing', 'sales.unreliable_label_account_review',
+'sales.historical_win_loss_recap', 'sales.vendor_review_prep', 
+'sales.overdue_followup_flag', 'marketing.social_engagement_response', 
+'marketing.lead_enrichment', 'marketing.ad_performance_review', 
+'marketing.ad_platform_audit', 'marketing.conversion_tracking', 
+'marketing.campaign_launch_checklist', 'marketing.influencer_outreach', 
+'marketing.landing_page_alert', 'marketing.referral_processing', 
+'marketing.partner_comarketing', 'marketing.seasonal_campaign', 
+'marketing.lead_scoring', 'marketing.event_registration_sync', 
+'marketing.content_performance', 'marketing.press_release_distribution', 
+'marketing.budget_reallocation', 'marketing.content_syndication', 
+'marketing.seo_audit', 'marketing.trending_topic', 
+'marketing.content_localization', 'marketing.keyword_cannibalization', 
+'marketing.industry_news', 'marketing.brand_mention_analysis', 
+'marketing.market_trend', 'marketing.competitive_response_plan', 
+'marketing.social_audit', 'marketing.hashtag_performance', 
+'marketing.trial_extension_processing', 'marketing.customer_milestone', 
+'marketing.lifecycle_stage', 'marketing.content_expiration_alert', 
+'marketing.industry_event_tracking', 'marketing.customer_feedback_aggregation', 
+'marketing.social_mention_response', 'marketing.landing_page_conversion', 
+'marketing.seo_brief_prioritization', 'marketing.app_review_triage', 
+'marketing.twitter_influencer_followup', 'marketing.facebook_photo_highlight', 
+'marketing.instagram_approved_asset_publish', 'operations.asana_fire_drill', 
+'operations.trello_basecamp_compliance', 'operations.monday_email_update', 
+'operations.jira_confluence_incident', 'operations.drive_notion_archive', 
+'operations.calendar_airtable_maintenance', 
+'operations.access_request_validation']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.6-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:47102/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 94 groups (116 total rollouts):   0%|          | 0/94 [00:00<?, ?it/s, pass_rate=?, reward=?]Processing 94 groups (116 total rollouts):   1%|          | 1/94 [00:28<43:30, 28.07s/it, pass_rate=?, reward=?]Processing 94 groups (116 total rollouts):   1%|          | 1/94 [00:28<43:30, 28.07s/it, reward=0.000, pass_rate=0.000]Processing 94 groups (116 total rollouts):   2%|▏         | 2/94 [00:30<20:07, 13.12s/it, reward=0.000, pass_rate=0.000]Processing 94 groups (116 total rollouts):   2%|▏         | 2/94 [00:30<20:07, 13.12s/it, reward=0.333, pass_rate=0.000]Processing 94 groups (116 total rollouts):   3%|▎         | 3/94 [00:33<12:31,  8.26s/it, reward=0.333, pass_rate=0.000]Processing 94 groups (116 total rollouts):   3%|▎         | 3/94 [00:33<12:31,  8.26s/it, reward=0.222, pass_rate=0.000]Processing 94 groups (116 total rollouts):   4%|▍         | 4/94 [01:01<24:12, 16.13s/it, reward=0.222, pass_rate=0.000]Processing 94 groups (116 total rollouts):   4%|▍         | 4/94 [01:01<24:12, 16.13s/it, reward=0.192, pass_rate=0.000]Processing 94 groups (116 total rollouts):   5%|▌         | 5/94 [01:15<22:42, 15.31s/it, reward=0.192, pass_rate=0.000]Processing 94 groups (116 total rollouts):   5%|▌         | 5/94 [01:15<22:42, 15.31s/it, reward=0.244, pass_rate=0.000]Processing 94 groups (116 total rollouts):   6%|▋         | 6/94 [01:58<36:30, 24.89s/it, reward=0.244, pass_rate=0.000]Processing 94 groups (116 total rollouts):   6%|▋         | 6/94 [01:58<36:30, 24.89s/it, reward=0.315, pass_rate=0.000]Processing 94 groups (116 total rollouts):   7%|▋         | 7/94 [02:24<36:19, 25.05s/it, reward=0.315, pass_rate=0.000]Processing 94 groups (116 total rollouts):   7%|▋         | 7/94 [02:24<36:19, 25.05s/it, reward=0.288, pass_rate=0.000]Processing 94 groups (116 total rollouts):   9%|▊         | 8/94 [02:31<27:37, 19.28s/it, reward=0.288, pass_rate=0.000]Processing 94 groups (116 total rollouts):   9%|▊         | 8/94 [02:31<27:37, 19.28s/it, reward=0.279, pass_rate=0.000]Processing 94 groups (116 total rollouts):  10%|▉         | 9/94 [03:09<35:45, 25.24s/it, reward=0.279, pass_rate=0.000]Processing 94 groups (116 total rollouts):  10%|▉         | 9/94 [03:09<35:45, 25.24s/it, reward=0.304, pass_rate=0.000]Processing 94 groups (116 total rollouts):  11%|█         | 10/94 [03:39<37:19, 26.66s/it, reward=0.304, pass_rate=0.000]Processing 94 groups (116 total rollouts):  11%|█         | 10/94 [03:39<37:19, 26.66s/it, reward=0.296, pass_rate=0.000]Processing 94 groups (116 total rollouts):  12%|█▏        | 11/94 [03:40<25:57, 18.76s/it, reward=0.296, pass_rate=0.000]Processing 94 groups (116 total rollouts):  12%|█▏        | 11/94 [03:40<25:57, 18.76s/it, reward=0.287, pass_rate=0.000]Processing 94 groups (116 total rollouts):  13%|█▎        | 12/94 [03:59<25:52, 18.93s/it, reward=0.287, pass_rate=0.000]Processing 94 groups (116 total rollouts):  13%|█▎        | 12/94 [03:59<25:52, 18.93s/it, reward=0.295, pass_rate=0.000]Processing 94 groups (116 total rollouts):  14%|█▍        | 13/94 [04:34<32:06, 23.78s/it, reward=0.295, pass_rate=0.000]Processing 94 groups (116 total rollouts):  14%|█▍        | 13/94 [04:34<32:06, 23.78s/it, reward=0.349, pass_rate=0.077]Processing 94 groups (116 total rollouts):  15%|█▍        | 14/94 [04:41<24:52, 18.65s/it, reward=0.349, pass_rate=0.077]Processing 94 groups (116 total rollouts):  15%|█▍        | 14/94 [04:41<24:52, 18.65s/it, reward=0.340, pass_rate=0.071]Processing 94 groups (116 total rollouts):  16%|█▌        | 15/94 [05:14<30:32, 23.20s/it, reward=0.340, pass_rate=0.071]Processing 94 groups (116 total rollouts):  16%|█▌        | 15/94 [05:14<30:32, 23.20s/it, reward=0.351, pass_rate=0.067]Processing 94 groups (116 total rollouts):  17%|█▋        | 16/94 [05:48<34:11, 26.30s/it, reward=0.351, pass_rate=0.067]Processing 94 groups (116 total rollouts):  17%|█▋        | 16/94 [05:48<34:11, 26.30s/it, reward=0.345, pass_rate=0.062]Processing 94 groups (116 total rollouts):  18%|█▊        | 17/94 [06:03<29:30, 23.00s/it, reward=0.345, pass_rate=0.062]Processing 94 groups (116 total rollouts):  18%|█▊        | 17/94 [06:03<29:30, 23.00s/it, reward=0.368, pass_rate=0.059]Processing 94 groups (116 total rollouts):  19%|█▉        | 18/94 [06:15<24:42, 19.51s/it, reward=0.368, pass_rate=0.059]Processing 94 groups (116 total rollouts):  19%|█▉        | 18/94 [06:15<24:42, 19.51s/it, reward=0.359, pass_rate=0.056]Processing 94 groups (116 total rollouts):  20%|██        | 19/94 [07:13<39:09, 31.33s/it, reward=0.359, pass_rate=0.056]Processing 94 groups (116 total rollouts):  20%|██        | 19/94 [07:13<39:09, 31.33s/it, reward=0.351, pass_rate=0.053]Processing 94 groups (116 total rollouts):  21%|██▏       | 20/94 [07:52<41:25, 33.58s/it, reward=0.351, pass_rate=0.053]Processing 94 groups (116 total rollouts):  21%|██▏       | 20/94 [07:52<41:25, 33.58s/it, reward=0.362, pass_rate=0.050]Processing 94 groups (116 total rollouts):  22%|██▏       | 21/94 [08:13<36:20, 29.87s/it, reward=0.362, pass_rate=0.050]Processing 94 groups (116 total rollouts):  22%|██▏       | 21/94 [08:13<36:20, 29.87s/it, reward=0.392, pass_rate=0.095]Processing 94 groups (116 total rollouts):  23%|██▎       | 22/94 [08:38<33:49, 28.19s/it, reward=0.392, pass_rate=0.095]Processing 94 groups (116 total rollouts):  23%|██▎       | 22/94 [08:38<33:49, 28.19s/it, reward=0.405, pass_rate=0.091]Processing 94 groups (116 total rollouts):  24%|██▍       | 23/94 [08:58<30:27, 25.74s/it, reward=0.405, pass_rate=0.091]Processing 94 groups (116 total rollouts):  24%|██▍       | 23/94 [08:58<30:27, 25.74s/it, reward=0.396, pass_rate=0.087]Processing 94 groups (116 total rollouts):  26%|██▌       | 24/94 [09:11<25:29, 21.85s/it, reward=0.396, pass_rate=0.087]Processing 94 groups (116 total rollouts):  26%|██▌       | 24/94 [09:11<25:29, 21.85s/it, reward=0.390, pass_rate=0.083]Processing 94 groups (116 total rollouts):  27%|██▋       | 25/94 [09:52<31:46, 27.62s/it, reward=0.390, pass_rate=0.083]Processing 94 groups (116 total rollouts):  27%|██▋       | 25/94 [09:52<31:46, 27.62s/it, reward=0.418, pass_rate=0.077]Processing 94 groups (116 total rollouts):  28%|██▊       | 26/94 [10:02<25:30, 22.51s/it, reward=0.418, pass_rate=0.077]Processing 94 groups (116 total rollouts):  28%|██▊       | 26/94 [10:02<25:30, 22.51s/it, reward=0.410, pass_rate=0.074]Processing 94 groups (116 total rollouts):  29%|██▊       | 27/94 [10:08<19:22, 17.35s/it, reward=0.410, pass_rate=0.074]Processing 94 groups (116 total rollouts):  29%|██▊       | 27/94 [10:08<19:22, 17.35s/it, reward=0.396, pass_rate=0.071]Processing 94 groups (116 total rollouts):  30%|██▉       | 28/94 [11:44<45:21, 41.23s/it, reward=0.396, pass_rate=0.071]Processing 94 groups (116 total rollouts):  30%|██▉       | 28/94 [11:44<45:21, 41.23s/it, reward=0.378, pass_rate=0.067]Processing 94 groups (116 total rollouts):  31%|███       | 29/94 [12:50<52:40, 48.62s/it, reward=0.378, pass_rate=0.067]Processing 94 groups (116 total rollouts):  31%|███       | 29/94 [12:50<52:40, 48.62s/it, reward=0.392, pass_rate=0.065]Processing 94 groups (116 total rollouts):  32%|███▏      | 30/94 [13:37<51:19, 48.12s/it, reward=0.392, pass_rate=0.065]Processing 94 groups (116 total rollouts):  32%|███▏      | 30/94 [13:37<51:19, 48.12s/it, reward=0.399, pass_rate=0.062]Processing 94 groups (116 total rollouts):  33%|███▎      | 31/94 [14:36<53:43, 51.17s/it, reward=0.399, pass_rate=0.062]Processing 94 groups (116 total rollouts):  33%|███▎      | 31/94 [14:36<53:43, 51.17s/it, reward=0.392, pass_rate=0.059]Processing 94 groups (116 total rollouts):  34%|███▍      | 32/94 [15:21<51:07, 49.47s/it, reward=0.392, pass_rate=0.059]Processing 94 groups (116 total rollouts):  34%|███▍      | 32/94 [15:21<51:07, 49.47s/it, reward=0.381, pass_rate=0.057]Processing 94 groups (116 total rollouts):  35%|███▌      | 33/94 [15:31<38:15, 37.63s/it, reward=0.381, pass_rate=0.057]Processing 94 groups (116 total rollouts):  35%|███▌      | 33/94 [15:31<38:15, 37.63s/it, reward=0.380, pass_rate=0.056]Processing 94 groups (116 total rollouts):  36%|███▌      | 34/94 [15:32<26:43, 26.73s/it, reward=0.380, pass_rate=0.056]Processing 94 groups (116 total rollouts):  36%|███▌      | 34/94 [15:32<26:43, 26.73s/it, reward=0.369, pass_rate=0.054]Processing 94 groups (116 total rollouts):  37%|███▋      | 35/94 [16:07<28:36, 29.08s/it, reward=0.369, pass_rate=0.054]Processing 94 groups (116 total rollouts):  37%|███▋      | 35/94 [16:07<28:36, 29.08s/it, reward=0.384, pass_rate=0.053]Processing 94 groups (116 total rollouts):  38%|███▊      | 36/94 [17:40<46:45, 48.36s/it, reward=0.384, pass_rate=0.053]Processing 94 groups (116 total rollouts):  38%|███▊      | 36/94 [17:40<46:45, 48.36s/it, reward=0.379, pass_rate=0.050]Processing 94 groups (116 total rollouts):  39%|███▉      | 37/94 [18:33<47:03, 49.53s/it, reward=0.379, pass_rate=0.050]Processing 94 groups (116 total rollouts):  39%|███▉      | 37/94 [18:33<47:03, 49.53s/it, reward=0.370, pass_rate=0.049]Processing 94 groups (116 total rollouts):  40%|████      | 38/94 [18:49<37:03, 39.70s/it, reward=0.370, pass_rate=0.049]Processing 94 groups (116 total rollouts):  40%|████      | 38/94 [18:49<37:03, 39.70s/it, reward=0.353, pass_rate=0.047]Processing 94 groups (116 total rollouts):  41%|████▏     | 39/94 [19:38<38:46, 42.31s/it, reward=0.353, pass_rate=0.047]Processing 94 groups (116 total rollouts):  41%|████▏     | 39/94 [19:38<38:46, 42.31s/it, reward=0.360, pass_rate=0.045]Processing 94 groups (116 total rollouts):  43%|████▎     | 40/94 [20:31<41:09, 45.74s/it, reward=0.360, pass_rate=0.045]Processing 94 groups (116 total rollouts):  43%|████▎     | 40/94 [20:31<41:09, 45.74s/it, reward=0.366, pass_rate=0.065]Processing 94 groups (116 total rollouts):  44%|████▎     | 41/94 [20:57<35:04, 39.71s/it, reward=0.366, pass_rate=0.065]Processing 94 groups (116 total rollouts):  44%|████▎     | 41/94 [20:57<35:04, 39.71s/it, reward=0.379, pass_rate=0.062]Processing 94 groups (116 total rollouts):  45%|████▍     | 42/94 [21:43<36:00, 41.55s/it, reward=0.379, pass_rate=0.062]Processing 94 groups (116 total rollouts):  45%|████▍     | 42/94 [21:43<36:00, 41.55s/it, reward=0.371, pass_rate=0.061]Processing 94 groups (116 total rollouts):  46%|████▌     | 43/94 [22:34<37:40, 44.32s/it, reward=0.371, pass_rate=0.061]Processing 94 groups (116 total rollouts):  46%|████▌     | 43/94 [22:34<37:40, 44.32s/it, reward=0.374, pass_rate=0.059]Processing 94 groups (116 total rollouts):  47%|████▋     | 44/94 [22:43<28:05, 33.72s/it, reward=0.374, pass_rate=0.059]Processing 94 groups (116 total rollouts):  47%|████▋     | 44/94 [22:43<28:05, 33.72s/it, reward=0.372, pass_rate=0.058]Processing 94 groups (116 total rollouts):  48%|████▊     | 45/94 [22:55<22:17, 27.30s/it, reward=0.372, pass_rate=0.058]Processing 94 groups (116 total rollouts):  48%|████▊     | 45/94 [22:55<22:17, 27.30s/it, reward=0.362, pass_rate=0.056]Processing 94 groups (116 total rollouts):  49%|████▉     | 46/94 [23:21<21:37, 27.02s/it, reward=0.362, pass_rate=0.056]Processing 94 groups (116 total rollouts):  49%|████▉     | 46/94 [23:21<21:37, 27.02s/it, reward=0.366, pass_rate=0.055]Processing 94 groups (116 total rollouts):  50%|█████     | 47/94 [23:47<20:50, 26.61s/it, reward=0.366, pass_rate=0.055]Processing 94 groups (116 total rollouts):  50%|█████     | 47/94 [23:47<20:50, 26.61s/it, reward=0.366, pass_rate=0.054]Processing 94 groups (116 total rollouts):  51%|█████     | 48/94 [23:53<15:37, 20.37s/it, reward=0.366, pass_rate=0.054]Processing 94 groups (116 total rollouts):  51%|█████     | 48/94 [23:53<15:37, 20.37s/it, reward=0.360, pass_rate=0.052]Processing 94 groups (116 total rollouts):  52%|█████▏    | 49/94 [24:05<13:24, 17.88s/it, reward=0.360, pass_rate=0.052]Processing 94 groups (116 total rollouts):  52%|█████▏    | 49/94 [24:05<13:24, 17.88s/it, reward=0.356, pass_rate=0.051]Processing 94 groups (116 total rollouts):  53%|█████▎    | 50/94 [24:50<19:05, 26.03s/it, reward=0.356, pass_rate=0.051]Processing 94 groups (116 total rollouts):  53%|█████▎    | 50/94 [24:50<19:05, 26.03s/it, reward=0.350, pass_rate=0.050]Processing 94 groups (116 total rollouts):  54%|█████▍    | 51/94 [24:55<14:06, 19.68s/it, reward=0.350, pass_rate=0.050]Processing 94 groups (116 total rollouts):  54%|█████▍    | 51/94 [24:55<14:06, 19.68s/it, reward=0.354, pass_rate=0.049]Processing 94 groups (116 total rollouts):  55%|█████▌    | 52/94 [25:41<19:19, 27.61s/it, reward=0.354, pass_rate=0.049]Processing 94 groups (116 total rollouts):  55%|█████▌    | 52/94 [25:41<19:19, 27.61s/it, reward=0.348, pass_rate=0.048]Processing 94 groups (116 total rollouts):  56%|█████▋    | 53/94 [26:08<18:48, 27.52s/it, reward=0.348, pass_rate=0.048]Processing 94 groups (116 total rollouts):  56%|█████▋    | 53/94 [26:08<18:48, 27.52s/it, reward=0.351, pass_rate=0.047]Processing 94 groups (116 total rollouts):  57%|█████▋    | 54/94 [26:26<16:25, 24.63s/it, reward=0.351, pass_rate=0.047]Processing 94 groups (116 total rollouts):  57%|█████▋    | 54/94 [26:26<16:25, 24.63s/it, reward=0.355, pass_rate=0.046]Processing 94 groups (116 total rollouts):  59%|█████▊    | 55/94 [27:53<28:08, 43.30s/it, reward=0.355, pass_rate=0.046]Processing 94 groups (116 total rollouts):  59%|█████▊    | 55/94 [27:53<28:08, 43.30s/it, reward=0.357, pass_rate=0.045]Processing 94 groups (116 total rollouts):  60%|█████▉    | 56/94 [28:20<24:19, 38.42s/it, reward=0.357, pass_rate=0.045]Processing 94 groups (116 total rollouts):  60%|█████▉    | 56/94 [28:20<24:19, 38.42s/it, reward=0.355, pass_rate=0.044]Processing 94 groups (116 total rollouts):  61%|██████    | 57/94 [28:35<19:25, 31.51s/it, reward=0.355, pass_rate=0.044]Processing 94 groups (116 total rollouts):  61%|██████    | 57/94 [28:35<19:25, 31.51s/it, reward=0.350, pass_rate=0.043]Processing 94 groups (116 total rollouts):  62%|██████▏   | 58/94 [28:43<14:35, 24.31s/it, reward=0.350, pass_rate=0.043]Processing 94 groups (116 total rollouts):  62%|██████▏   | 58/94 [28:43<14:35, 24.31s/it, reward=0.359, pass_rate=0.057]Processing 94 groups (116 total rollouts):  63%|██████▎   | 59/94 [29:11<14:45, 25.29s/it, reward=0.359, pass_rate=0.057]Processing 94 groups (116 total rollouts):  63%|██████▎   | 59/94 [29:11<14:45, 25.29s/it, reward=0.360, pass_rate=0.056]Processing 94 groups (116 total rollouts):  64%|██████▍   | 60/94 [29:28<13:04, 23.07s/it, reward=0.360, pass_rate=0.056]Processing 94 groups (116 total rollouts):  64%|██████▍   | 60/94 [29:28<13:04, 23.07s/it, reward=0.357, pass_rate=0.056]Processing 94 groups (116 total rollouts):  65%|██████▍   | 61/94 [30:35<19:51, 36.10s/it, reward=0.357, pass_rate=0.056]Processing 94 groups (116 total rollouts):  65%|██████▍   | 61/94 [30:35<19:51, 36.10s/it, reward=0.361, pass_rate=0.055]Processing 94 groups (116 total rollouts):  66%|██████▌   | 62/94 [30:39<14:03, 26.35s/it, reward=0.361, pass_rate=0.055]Processing 94 groups (116 total rollouts):  66%|██████▌   | 62/94 [30:39<14:03, 26.35s/it, reward=0.364, pass_rate=0.054]Processing 94 groups (116 total rollouts):  67%|██████▋   | 63/94 [31:28<17:09, 33.20s/it, reward=0.364, pass_rate=0.054]Processing 94 groups (116 total rollouts):  67%|██████▋   | 63/94 [31:28<17:09, 33.20s/it, reward=0.356, pass_rate=0.053]Processing 94 groups (116 total rollouts):  68%|██████▊   | 64/94 [33:17<28:05, 56.17s/it, reward=0.356, pass_rate=0.053]Processing 94 groups (116 total rollouts):  68%|██████▊   | 64/94 [33:17<28:05, 56.17s/it, reward=0.359, pass_rate=0.051]Processing 94 groups (116 total rollouts):  69%|██████▉   | 65/94 [33:30<20:50, 43.12s/it, reward=0.359, pass_rate=0.051]Processing 94 groups (116 total rollouts):  69%|██████▉   | 65/94 [33:30<20:50, 43.12s/it, reward=0.357, pass_rate=0.049]Processing 94 groups (116 total rollouts):  70%|███████   | 66/94 [35:29<30:39, 65.71s/it, reward=0.357, pass_rate=0.049]Processing 94 groups (116 total rollouts):  70%|███████   | 66/94 [35:29<30:39, 65.71s/it, reward=0.356, pass_rate=0.060]Processing 94 groups (116 total rollouts):  71%|███████▏  | 67/94 [35:42<22:27, 49.91s/it, reward=0.356, pass_rate=0.060]Processing 94 groups (116 total rollouts):  71%|███████▏  | 67/94 [35:42<22:27, 49.91s/it, reward=0.364, pass_rate=0.057]Processing 94 groups (116 total rollouts):  72%|███████▏  | 68/94 [36:34<21:53, 50.52s/it, reward=0.364, pass_rate=0.057]Processing 94 groups (116 total rollouts):  72%|███████▏  | 68/94 [36:34<21:53, 50.52s/it, reward=0.364, pass_rate=0.057]Processing 94 groups (116 total rollouts):  73%|███████▎  | 69/94 [37:13<19:40, 47.24s/it, reward=0.364, pass_rate=0.057]Processing 94 groups (116 total rollouts):  73%|███████▎  | 69/94 [37:13<19:40, 47.24s/it, reward=0.357, pass_rate=0.056]Processing 94 groups (116 total rollouts):  74%|███████▍  | 70/94 [37:36<15:59, 40.00s/it, reward=0.357, pass_rate=0.056]Processing 94 groups (116 total rollouts):  74%|███████▍  | 70/94 [37:36<15:59, 40.00s/it, reward=0.360, pass_rate=0.055]Processing 94 groups (116 total rollouts):  76%|███████▌  | 71/94 [38:06<14:10, 37.00s/it, reward=0.360, pass_rate=0.055]Processing 94 groups (116 total rollouts):  76%|███████▌  | 71/94 [38:06<14:10, 37.00s/it, reward=0.356, pass_rate=0.054]Processing 94 groups (116 total rollouts):  77%|███████▋  | 72/94 [38:13<10:13, 27.88s/it, reward=0.356, pass_rate=0.054]Processing 94 groups (116 total rollouts):  77%|███████▋  | 72/94 [38:13<10:13, 27.88s/it, reward=0.359, pass_rate=0.054]Processing 94 groups (116 total rollouts):  78%|███████▊  | 73/94 [39:04<12:12, 34.89s/it, reward=0.359, pass_rate=0.054]Processing 94 groups (116 total rollouts):  78%|███████▊  | 73/94 [39:04<12:12, 34.89s/it, reward=0.359, pass_rate=0.053]Processing 94 groups (116 total rollouts):  79%|███████▊  | 74/94 [39:13<09:01, 27.09s/it, reward=0.359, pass_rate=0.053]Processing 94 groups (116 total rollouts):  79%|███████▊  | 74/94 [39:13<09:01, 27.09s/it, reward=0.360, pass_rate=0.053]Processing 94 groups (116 total rollouts):  80%|███████▉  | 75/94 [39:33<07:54, 24.98s/it, reward=0.360, pass_rate=0.053]Processing 94 groups (116 total rollouts):  80%|███████▉  | 75/94 [39:33<07:54, 24.98s/it, reward=0.360, pass_rate=0.052]Processing 94 groups (116 total rollouts):  81%|████████  | 76/94 [40:19<09:21, 31.18s/it, reward=0.360, pass_rate=0.052]Processing 94 groups (116 total rollouts):  81%|████████  | 76/94 [40:19<09:21, 31.18s/it, reward=0.362, pass_rate=0.052]Processing 94 groups (116 total rollouts):  82%|████████▏ | 77/94 [40:48<08:38, 30.47s/it, reward=0.362, pass_rate=0.052]Processing 94 groups (116 total rollouts):  82%|████████▏ | 77/94 [40:48<08:38, 30.47s/it, reward=0.361, pass_rate=0.051]Processing 94 groups (116 total rollouts):  83%|████████▎ | 78/94 [40:51<05:59, 22.50s/it, reward=0.361, pass_rate=0.051]Processing 94 groups (116 total rollouts):  83%|████████▎ | 78/94 [40:51<05:59, 22.50s/it, reward=0.358, pass_rate=0.050]Processing 94 groups (116 total rollouts):  84%|████████▍ | 79/94 [40:57<04:22, 17.48s/it, reward=0.358, pass_rate=0.050]Processing 94 groups (116 total rollouts):  84%|████████▍ | 79/94 [40:57<04:22, 17.48s/it, reward=0.361, pass_rate=0.050]Processing 94 groups (116 total rollouts):  85%|████████▌ | 80/94 [41:45<06:10, 26.48s/it, reward=0.361, pass_rate=0.050]Processing 94 groups (116 total rollouts):  85%|████████▌ | 80/94 [41:45<06:10, 26.48s/it, reward=0.366, pass_rate=0.049]Processing 94 groups (116 total rollouts):  86%|████████▌ | 81/94 [42:00<05:01, 23.16s/it, reward=0.366, pass_rate=0.049]Processing 94 groups (116 total rollouts):  86%|████████▌ | 81/94 [42:00<05:01, 23.16s/it, reward=0.363, pass_rate=0.049]Processing 94 groups (116 total rollouts):  87%|████████▋ | 82/94 [42:47<06:02, 30.24s/it, reward=0.363, pass_rate=0.049]Processing 94 groups (116 total rollouts):  87%|████████▋ | 82/94 [42:47<06:02, 30.24s/it, reward=0.366, pass_rate=0.048]Processing 94 groups (116 total rollouts):  88%|████████▊ | 83/94 [43:16<05:27, 29.77s/it, reward=0.366, pass_rate=0.048]Processing 94 groups (116 total rollouts):  88%|████████▊ | 83/94 [43:16<05:27, 29.77s/it, reward=0.373, pass_rate=0.057]Processing 94 groups (116 total rollouts):  89%|████████▉ | 84/94 [43:26<03:59, 23.96s/it, reward=0.373, pass_rate=0.057]Processing 94 groups (116 total rollouts):  89%|████████▉ | 84/94 [43:26<03:59, 23.96s/it, reward=0.377, pass_rate=0.057]Processing 94 groups (116 total rollouts):  90%|█████████ | 85/94 [43:56<03:52, 25.88s/it, reward=0.377, pass_rate=0.057]Processing 94 groups (116 total rollouts):  90%|█████████ | 85/94 [43:56<03:52, 25.88s/it, reward=0.383, pass_rate=0.065]Processing 94 groups (116 total rollouts):  91%|█████████▏| 86/94 [44:01<02:37, 19.63s/it, reward=0.383, pass_rate=0.065]Processing 94 groups (116 total rollouts):  91%|█████████▏| 86/94 [44:01<02:37, 19.63s/it, reward=0.387, pass_rate=0.065]Processing 94 groups (116 total rollouts):  93%|█████████▎| 87/94 [44:55<03:28, 29.75s/it, reward=0.387, pass_rate=0.065]Processing 94 groups (116 total rollouts):  93%|█████████▎| 87/94 [44:55<03:28, 29.75s/it, reward=0.387, pass_rate=0.064]Processing 94 groups (116 total rollouts):  94%|█████████▎| 88/94 [45:02<02:18, 23.06s/it, reward=0.387, pass_rate=0.064]Processing 94 groups (116 total rollouts):  94%|█████████▎| 88/94 [45:02<02:18, 23.06s/it, reward=0.390, pass_rate=0.064]Processing 94 groups (116 total rollouts):  95%|█████████▍| 89/94 [45:43<02:22, 28.47s/it, reward=0.390, pass_rate=0.064]Processing 94 groups (116 total rollouts):  95%|█████████▍| 89/94 [45:43<02:22, 28.47s/it, reward=0.389, pass_rate=0.063]Processing 94 groups (116 total rollouts):  96%|█████████▌| 90/94 [46:46<02:34, 38.63s/it, reward=0.389, pass_rate=0.063]Processing 94 groups (116 total rollouts):  96%|█████████▌| 90/94 [46:46<02:34, 38.63s/it, reward=0.390, pass_rate=0.062]Processing 94 groups (116 total rollouts):  97%|█████████▋| 91/94 [47:49<02:17, 45.96s/it, reward=0.390, pass_rate=0.062]Processing 94 groups (116 total rollouts):  97%|█████████▋| 91/94 [47:49<02:17, 45.96s/it, reward=0.388, pass_rate=0.062]Processing 94 groups (116 total rollouts):  98%|█████████▊| 92/94 [48:45<01:37, 48.95s/it, reward=0.388, pass_rate=0.062]Processing 94 groups (116 total rollouts):  98%|█████████▊| 92/94 [48:45<01:37, 48.95s/it, reward=0.392, pass_rate=0.061]Processing 94 groups (116 total rollouts):  99%|█████████▉| 93/94 [52:27<01:40, 100.89s/it, reward=0.392, pass_rate=0.061]Processing 94 groups (116 total rollouts):  99%|█████████▉| 93/94 [52:27<01:40, 100.89s/it, reward=0.388, pass_rate=0.061]Processing 94 groups (116 total rollouts): 100%|██████████| 94/94 [54:59<00:00, 116.34s/it, reward=0.388, pass_rate=0.061]Processing 94 groups (116 total rollouts): 100%|██████████| 94/94 [54:59<00:00, 116.34s/it, reward=0.385, pass_rate=0.060]
+                                  Token Usage                                   
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━┓
+┃ Task                          ┃    Tokens ┃                    In/Out ┃ Cost ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━┩
+│ 1.                            │    73,051 │     70,506 in / 2,545 out │  N/A │
+│ sales.create_note_on_contact  │           │                           │      │
+│ 2.                            │    93,744 │     90,546 in / 3,198 out │  N/A │
+│ sales.slack_deal_notification │           │                           │      │
+│ 3.                            │   133,422 │    130,162 in / 3,260 out │  N/A │
+│ sales.slack_channel_for_new_… │           │                           │      │
+│ 4.                            │    65,776 │     62,341 in / 3,435 out │  N/A │
+│ sales.linkedin_prospect_rese… │           │                           │      │
+│ 5.                            │    79,211 │     75,540 in / 3,671 out │  N/A │
+│ sales.linkedin_connection_ou… │           │                           │      │
+│ 6.                            │   217,960 │    213,315 in / 4,645 out │  N/A │
+│ sales.calendly_discovery_call │           │                           │      │
+│ 7.                            │   470,131 │    460,511 in / 9,620 out │  N/A │
+│ sales.calendly_no_show_follo… │           │                           │      │
+│ 8.                            │   128,230 │    123,847 in / 4,383 out │  N/A │
+│ sales.docusign_contract_send  │           │                           │      │
+│ 9.                            │   515,402 │    506,248 in / 9,154 out │  N/A │
+│ sales.docusign_deal_workspace │           │                           │      │
+│ 10.                           │   444,608 │   432,585 in / 12,023 out │  N/A │
+│ sales.calendly_reschedule_ch… │           │                           │      │
+│ 11.                           │   263,904 │    260,027 in / 3,877 out │  N/A │
+│ sales.zoom_webinar_lead_capt… │           │                           │      │
+│ 12.                           │    41,914 │     39,596 in / 2,318 out │  N/A │
+│ sales.zoom_meeting_followup   │           │                           │      │
+│ 13. sales.linkedin_job_change │   257,426 │    249,501 in / 7,925 out │  N/A │
+│ 14.                           │   257,869 │    250,299 in / 7,570 out │  N/A │
+│ sales.calendly_meeting_prep   │           │                           │      │
+│ 15.                           │   145,571 │    140,616 in / 4,955 out │  N/A │
+│ sales.zoom_recording_distrib… │           │                           │      │
+│ 16.                           │ 1,335,429 │ 1,323,606 in / 11,823 out │  N/A │
+│ sales.calendly_capacity_mana… │           │                           │      │
+│ 17.                           │   163,047 │    156,833 in / 6,214 out │  N/A │
+│ sales.zoom_attendance_pipeli… │           │                           │      │
+│ 18.                           │   103,518 │     99,608 in / 3,910 out │  N/A │
+│ sales.docusign_void_resend    │           │                           │      │
+│ 19.                           │   162,244 │    157,511 in / 4,733 out │  N/A │
+│ sales.linkedin_content_engag… │           │                           │      │
+│ 20.                           │   602,204 │    594,516 in / 7,688 out │  N/A │
+│ sales.calendly_sla_monitoring │           │                           │      │
+│ 21.                           │   160,415 │    157,956 in / 2,459 out │  N/A │
+│ sales.docusign_sequential_si… │           │                           │      │
+│ 22.                           │ 1,230,653 │ 1,210,221 in / 20,432 out │  N/A │
+│ sales.zoom_customer_health    │           │                           │      │
+│ 23.                           │   357,001 │    351,080 in / 5,921 out │  N/A │
+│ sales.calendly_lead_scoring   │           │                           │      │
+│ 24.                           │    89,114 │     84,600 in / 4,514 out │  N/A │
+│ sales.linkedin_signal_monito… │           │                           │      │
+│ 25.                           │    38,204 │     35,969 in / 2,235 out │  N/A │
+│ sales.linkedin_sales_prospec… │           │                           │      │
+│ 26. sales.demo_scheduling     │    68,910 │     66,498 in / 2,412 out │  N/A │
+│ 27.                           │   110,215 │    106,107 in / 4,108 out │  N/A │
+│ marketing.social_engagement_… │           │                           │      │
+│ 28. sales.deal_escalation     │   124,188 │    121,126 in / 3,062 out │  N/A │
+│ 29.                           │    44,283 │     42,583 in / 1,700 out │  N/A │
+│ sales.milestone_celebration   │           │                           │      │
+│ 30. marketing.lead_enrichment │    35,391 │     29,470 in / 5,921 out │  N/A │
+│ 31. sales.call_transcription  │   143,891 │    139,367 in / 4,524 out │  N/A │
+│ 32.                           │    12,997 │     11,616 in / 1,381 out │  N/A │
+│ sales.partnership_contract    │           │                           │      │
+│ 33. sales.feedback_routing    │   849,537 │   836,577 in / 12,960 out │  N/A │
+│ 34.                           │    93,517 │    80,533 in / 12,984 out │  N/A │
+│ marketing.ad_performance_rev… │           │                           │      │
+│ 35.                           │    38,734 │     35,740 in / 2,994 out │  N/A │
+│ marketing.ad_platform_audit   │           │                           │      │
+│ 36.                           │    72,804 │     69,474 in / 3,330 out │  N/A │
+│ marketing.conversion_tracking │           │                           │      │
+│ 37.                           │    36,281 │     29,045 in / 7,236 out │  N/A │
+│ marketing.campaign_launch_ch… │           │                           │      │
+│ 38.                           │   144,211 │    136,107 in / 8,104 out │  N/A │
+│ marketing.influencer_outreach │           │                           │      │
+│ 39.                           │    23,960 │     20,504 in / 3,456 out │  N/A │
+│ marketing.landing_page_alert  │           │                           │      │
+│ 40.                           │   121,369 │    113,364 in / 8,005 out │  N/A │
+│ marketing.referral_processing │           │                           │      │
+│ 41.                           │   240,652 │    231,827 in / 8,825 out │  N/A │
+│ marketing.partner_comarketing │           │                           │      │
+│ 42.                           │   128,948 │    125,376 in / 3,572 out │  N/A │
+│ marketing.seasonal_campaign   │           │                           │      │
+│ 43. marketing.lead_scoring    │   132,424 │    128,564 in / 3,860 out │  N/A │
+│ 44.                           │   181,066 │    175,037 in / 6,029 out │  N/A │
+│ marketing.event_registration… │           │                           │      │
+│ 45.                           │   174,832 │   161,888 in / 12,944 out │  N/A │
+│ marketing.content_performance │           │                           │      │
+│ 46.                           │   179,838 │   169,089 in / 10,749 out │  N/A │
+│ marketing.budget_reallocation │           │                           │      │
+│ 47.                           │    65,724 │     62,190 in / 3,534 out │  N/A │
+│ marketing.content_syndication │           │                           │      │
+│ 48. marketing.seo_audit       │   208,203 │    203,759 in / 4,444 out │  N/A │
+│ 49. marketing.trending_topic  │   827,153 │    820,241 in / 6,912 out │  N/A │
+│ 50.                           │   321,271 │    314,701 in / 6,570 out │  N/A │
+│ marketing.content_localizati… │           │                           │      │
+│ 51.                           │   103,921 │     98,602 in / 5,319 out │  N/A │
+│ marketing.keyword_cannibaliz… │           │                           │      │
+│ 52. marketing.industry_news   │   156,391 │   142,648 in / 13,743 out │  N/A │
+│ 53.                           │    98,275 │     93,455 in / 4,820 out │  N/A │
+│ marketing.brand_mention_anal… │           │                           │      │
+│ 54. marketing.market_trend    │ 1,378,315 │ 1,364,325 in / 13,990 out │  N/A │
+│ 55.                           │   124,346 │    121,523 in / 2,823 out │  N/A │
+│ sales.linkedin_profile_enric… │           │                           │      │
+│ 56. marketing.social_audit    │   672,043 │    667,121 in / 4,922 out │  N/A │
+│ 57. sales.job_posting_contact │   710,156 │    701,080 in / 9,076 out │  N/A │
+│ 58.                           │ 1,662,814 │  1,653,818 in / 8,996 out │  N/A │
+│ marketing.hashtag_performance │           │                           │      │
+│ 59.                           │    74,864 │     71,323 in / 3,541 out │  N/A │
+│ sales.cold_email_personaliza… │           │                           │      │
+│ 60.                           │ 1,211,663 │  1,204,733 in / 6,930 out │  N/A │
+│ sales.multi_step_drip_campai… │           │                           │      │
+│ 61.                           │   260,326 │   245,126 in / 15,200 out │  N/A │
+│ marketing.press_release_dist… │           │                           │      │
+│ 62.                           │ 1,015,270 │ 1,000,330 in / 14,940 out │  N/A │
+│ sales.event_followup_outreach │           │                           │      │
+│ 63.                           │   239,756 │    234,441 in / 5,315 out │  N/A │
+│ sales.competitive_displaceme… │           │                           │      │
+│ 64.                           │   137,555 │   124,012 in / 13,543 out │  N/A │
+│ marketing.customer_milestone  │           │                           │      │
+│ 65.                           │   448,140 │    439,759 in / 8,381 out │  N/A │
+│ marketing.competitive_respon… │           │                           │      │
+│ 66.                           │    44,031 │     41,654 in / 2,377 out │  N/A │
+│ sales.meeting_action_items    │           │                           │      │
+│ 67.                           │   481,724 │   466,893 in / 14,831 out │  N/A │
+│ sales.champion_change_alert   │           │                           │      │
+│ 68. marketing.lifecycle_stage │    53,844 │     51,404 in / 2,440 out │  N/A │
+│ 69.                           │ 1,114,298 │ 1,102,502 in / 11,796 out │  N/A │
+│ sales.form_to_crm_qualificat… │           │                           │      │
+│ 70.                           │    56,991 │     47,244 in / 9,747 out │  N/A │
+│ marketing.trial_extension_pr… │           │                           │      │
+│ 71.                           │   943,297 │   929,043 in / 14,254 out │  N/A │
+│ sales.invalid_email_cleanup   │           │                           │      │
+│ 72.                           │   241,344 │    235,325 in / 6,019 out │  N/A │
+│ sales.sheets_multi_channel_c… │           │                           │      │
+│ 73.                           │    83,667 │     78,498 in / 5,169 out │  N/A │
+│ marketing.content_expiration… │           │                           │      │
+│ 74.                           │   399,139 │   388,302 in / 10,837 out │  N/A │
+│ sales.cross_platform_account… │           │                           │      │
+│ 75.                           │    27,457 │     25,088 in / 2,369 out │  N/A │
+│ marketing.industry_event_tra… │           │                           │      │
+│ 76.                           │   274,121 │    264,648 in / 9,473 out │  N/A │
+│ sales.chatgpt_lead_summary_g… │           │                           │      │
+│ 77.                           │   169,697 │    164,148 in / 5,549 out │  N/A │
+│ sales.chatgpt_proposal_custo… │           │                           │      │
+│ 78.                           │    31,911 │     24,507 in / 7,404 out │  N/A │
+│ marketing.customer_feedback_… │           │                           │      │
+│ 79.                           │   173,937 │    168,011 in / 5,926 out │  N/A │
+│ sales.chatgpt_email_sentimen… │           │                           │      │
+│ 80.                           │    39,851 │     36,852 in / 2,999 out │  N/A │
+│ sales.calendly_multi_stakeho… │           │                           │      │
+│ 81.                           │   122,563 │    117,702 in / 4,861 out │  N/A │
+│ sales.calendly_timezone_awar… │           │                           │      │
+│ 82.                           │   215,850 │    213,528 in / 2,322 out │  N/A │
+│ marketing.social_mention_res… │           │                           │      │
+│ 83.                           │    55,848 │     52,373 in / 3,475 out │  N/A │
+│ sales.calendly_sequential_me… │           │                           │      │
+│ 84.                           │   516,114 │   505,973 in / 10,141 out │  N/A │
+│ sales.calendly_availability_… │           │                           │      │
+│ 85.                           │   133,758 │    127,726 in / 6,032 out │  N/A │
+│ sales.docusign_renewal_autom… │           │                           │      │
+│ 86.                           │   120,138 │    114,853 in / 5,285 out │  N/A │
+│ sales.docusign_conditional_t… │           │                           │      │
+│ 87.                           │   400,776 │    397,954 in / 2,822 out │  N/A │
+│ sales.docusign_completion_pr… │           │                           │      │
+│ 88.                           │    25,906 │     20,881 in / 5,025 out │  N/A │
+│ marketing.landing_page_conve… │           │                           │      │
+│ 89.                           │ 1,410,633 │ 1,399,546 in / 11,087 out │  N/A │
+│ sales.docusign_bulk_nda_send… │           │                           │      │
+│ 90.                           │   166,280 │    158,418 in / 7,862 out │  N/A │
+│ marketing.seo_brief_prioriti… │           │                           │      │
+│ 91.                           │    73,772 │     70,609 in / 3,163 out │  N/A │
+│ sales.zoom_webinar_lead_scor… │           │                           │      │
+│ 92.                           │   862,497 │   849,120 in / 13,377 out │  N/A │
+│ sales.zoom_recurring_meeting… │           │                           │      │
+│ 93.                           │   392,177 │   381,885 in / 10,292 out │  N/A │
+│ sales.zoom_regional_webinar_… │           │                           │      │
+│ 94.                           │    18,545 │     16,246 in / 2,299 out │  N/A │
+│ sales.gcal_travel_time_buffer │           │                           │      │
+│ 95.                           │    80,926 │     77,785 in / 3,141 out │  N/A │
+│ sales.gcal_deal_milestone_tr… │           │                           │      │
+│ 96.                           │   132,393 │    128,225 in / 4,168 out │  N/A │
+│ sales.full_sales_cycle_orche… │           │                           │      │
+│ 97.                           │ 1,440,650 │ 1,429,183 in / 11,467 out │  N/A │
+│ marketing.app_review_triage   │           │                           │      │
+│ 98.                           │   558,147 │    550,852 in / 7,295 out │  N/A │
+│ sales.event_to_opportunity_p… │           │                           │      │
+│ 99.                           │   263,948 │    256,920 in / 7,028 out │  N/A │
+│ sales.contract_renewal_coord… │           │                           │      │
+│ 100.                          │   358,092 │   347,149 in / 10,943 out │  N/A │
+│ sales.zoom_meeting_roi_analy… │           │                           │      │
+│ 101.                          │   134,487 │    129,520 in / 4,967 out │  N/A │
+│ sales.historical_context_pip… │           │                           │      │
+│ 102.                          │   423,062 │    416,524 in / 6,538 out │  N/A │
+│ operations.asana_fire_drill   │           │                           │      │
+│ 103.                          │   431,046 │   417,998 in / 13,048 out │  N/A │
+│ sales.cross_modal_renewal_pr… │           │                           │      │
+│ 104.                          │    21,909 │     17,739 in / 4,170 out │  N/A │
+│ marketing.twitter_influencer… │           │                           │      │
+│ 105.                          │   109,297 │    104,461 in / 4,836 out │  N/A │
+│ operations.trello_basecamp_c… │           │                           │      │
+│ 106.                          │   203,470 │    194,815 in / 8,655 out │  N/A │
+│ sales.unreliable_label_accou… │           │                           │      │
+│ 107.                          │   195,868 │   184,194 in / 11,674 out │  N/A │
+│ operations.monday_email_upda… │           │                           │      │
+│ 108.                          │   207,261 │    199,899 in / 7,362 out │  N/A │
+│ sales.historical_win_loss_re… │           │                           │      │
+│ 109.                          │   351,082 │    347,846 in / 3,236 out │  N/A │
+│ marketing.facebook_photo_hig… │           │                           │      │
+│ 110.                          │   200,499 │    195,380 in / 5,119 out │  N/A │
+│ operations.jira_confluence_i… │           │                           │      │
+│ 111. sales.vendor_review_prep │    98,973 │     95,388 in / 3,585 out │  N/A │
+│ 112.                          │   242,005 │    237,104 in / 4,901 out │  N/A │
+│ marketing.instagram_approved… │           │                           │      │
+│ 113.                          │   220,383 │    215,095 in / 5,288 out │  N/A │
+│ operations.drive_notion_arch… │           │                           │      │
+│ 114.                          │   419,003 │    410,963 in / 8,040 out │  N/A │
+│ sales.overdue_followup_flag   │           │                           │      │
+│ 115.                          │   131,430 │    126,470 in / 4,960 out │  N/A │
+│ operations.calendar_airtable… │           │                           │      │
+│ 116.                          │   166,919 │    160,491 in / 6,428 out │  N/A │
+│ operations.access_request_va… │           │                           │      │
+└───────────────────────────────┴───────────┴───────────────────────────┴──────┘
+Use --input-cost and --output-cost to specify pricing
+
+Total: 35,145,298 (34,365,553 in / 779,745 out)
+Estimated cost: N/A
+
+─────────────────────────────────── Results ────────────────────────────────────
+Average score (partial credit): 39%
+Pass rate (100% only): 6%
+  Task 1 (sales.create_note_on_contact): FAIL
+  Task 2 (sales.slack_deal_notification): FAIL
+  Task 3 (sales.slack_channel_for_new_account): PASS
+  Task 4 (sales.linkedin_prospect_research): FAIL
+  Task 5 (sales.linkedin_connection_outreach): FAIL
+  Task 6 (sales.calendly_discovery_call): FAIL
+  Task 7 (sales.calendly_no_show_followup): FAIL
+  Task 8 (sales.docusign_contract_send): FAIL
+  Task 9 (sales.docusign_deal_workspace): FAIL
+  Task 10 (sales.calendly_reschedule_chain): FAIL
+  Task 11 (sales.zoom_webinar_lead_capture): FAIL
+  Task 12 (sales.zoom_meeting_followup): FAIL
+  Task 13 (sales.linkedin_job_change): FAIL
+  Task 14 (sales.calendly_meeting_prep): FAIL
+  Task 15 (sales.zoom_recording_distribution): FAIL
+  Task 16 (sales.calendly_capacity_management): FAIL
+  Task 17 (sales.zoom_attendance_pipeline): FAIL
+  Task 18 (sales.docusign_void_resend): FAIL
+  Task 19 (sales.linkedin_content_engagement): FAIL
+  Task 20 (sales.calendly_sla_monitoring): FAIL
+  Task 21 (sales.docusign_sequential_signing): FAIL
+  Task 22 (sales.zoom_customer_health): FAIL
+  Task 23 (sales.calendly_lead_scoring): FAIL
+  Task 24 (sales.linkedin_signal_monitoring): FAIL
+  Task 25 (sales.linkedin_sales_prospecting): PASS
+  Task 26 (sales.demo_scheduling): FAIL
+  Task 27 (marketing.social_engagement_response): FAIL
+  Task 28 (sales.deal_escalation): FAIL
+  Task 29 (sales.milestone_celebration): FAIL
+  Task 30 (marketing.lead_enrichment): FAIL
+  Task 31 (sales.call_transcription): FAIL
+  Task 32 (sales.partnership_contract): FAIL
+  Task 33 (sales.feedback_routing): FAIL
+  Task 34 (marketing.ad_performance_review): FAIL
+  Task 35 (marketing.ad_platform_audit): FAIL
+  Task 36 (marketing.conversion_tracking): FAIL
+  Task 37 (marketing.campaign_launch_checklist): FAIL
+  Task 38 (marketing.influencer_outreach): FAIL
+  Task 39 (marketing.landing_page_alert): FAIL
+  Task 40 (marketing.referral_processing): FAIL
+  Task 41 (marketing.partner_comarketing): FAIL
+  Task 42 (marketing.seasonal_campaign): FAIL
+  Task 43 (marketing.lead_scoring): FAIL
+  Task 44 (marketing.event_registration_sync): FAIL
+  Task 45 (marketing.content_performance): FAIL
+  Task 46 (marketing.budget_reallocation): FAIL
+  Task 47 (marketing.content_syndication): PASS
+  Task 48 (marketing.seo_audit): FAIL
+  Task 49 (marketing.trending_topic): FAIL
+  Task 50 (marketing.content_localization): FAIL
+  Task 51 (marketing.keyword_cannibalization): FAIL
+  Task 52 (marketing.industry_news): FAIL
+  Task 53 (marketing.brand_mention_analysis): FAIL
+  Task 54 (marketing.market_trend): FAIL
+  Task 55 (sales.linkedin_profile_enrichment): FAIL
+  Task 56 (marketing.social_audit): FAIL
+  Task 57 (sales.job_posting_contact): FAIL
+  Task 58 (marketing.hashtag_performance): FAIL
+  Task 59 (sales.cold_email_personalization): FAIL
+  Task 60 (sales.multi_step_drip_campaign): FAIL
+  Task 61 (marketing.press_release_distribution): PASS
+  Task 62 (sales.event_followup_outreach): FAIL
+  Task 63 (sales.competitive_displacement_outreach): FAIL
+  Task 64 (marketing.customer_milestone): FAIL
+  Task 65 (marketing.competitive_response_plan): FAIL
+  Task 66 (sales.meeting_action_items): FAIL
+  Task 67 (sales.champion_change_alert): FAIL
+  Task 68 (marketing.lifecycle_stage): FAIL
+  Task 69 (sales.form_to_crm_qualification): FAIL
+  Task 70 (marketing.trial_extension_processing): PASS
+  Task 71 (sales.invalid_email_cleanup): FAIL
+  Task 72 (sales.sheets_multi_channel_campaign_router): FAIL
+  Task 73 (marketing.content_expiration_alert): FAIL
+  Task 74 (sales.cross_platform_account_health_score): FAIL
+  Task 75 (marketing.industry_event_tracking): FAIL
+  Task 76 (sales.chatgpt_lead_summary_generator): FAIL
+  Task 77 (sales.chatgpt_proposal_customization): FAIL
+  Task 78 (marketing.customer_feedback_aggregation): FAIL
+  Task 79 (sales.chatgpt_email_sentiment_routing): FAIL
+  Task 80 (sales.calendly_multi_stakeholder_scheduling): FAIL
+  Task 81 (sales.calendly_timezone_aware_scheduling): FAIL
+  Task 82 (marketing.social_mention_response): FAIL
+  Task 83 (sales.calendly_sequential_meetings): FAIL
+  Task 84 (sales.calendly_availability_based_routing): FAIL
+  Task 85 (sales.docusign_renewal_automation): FAIL
+  Task 86 (sales.docusign_conditional_template_selection): FAIL
+  Task 87 (sales.docusign_completion_processor): FAIL
+  Task 88 (marketing.landing_page_conversion): FAIL
+  Task 89 (sales.docusign_bulk_nda_sender): FAIL
+  Task 90 (marketing.seo_brief_prioritization): FAIL
+  Task 91 (sales.zoom_webinar_lead_scoring): FAIL
+  Task 92 (sales.zoom_recurring_meeting_optimizer): FAIL
+  Task 93 (sales.zoom_regional_webinar_coordinator): FAIL
+  Task 94 (sales.gcal_travel_time_buffer): PASS
+  Task 95 (sales.gcal_deal_milestone_tracker): FAIL
+  Task 96 (sales.full_sales_cycle_orchestrator): FAIL
+  Task 97 (marketing.app_review_triage): FAIL
+  Task 98 (sales.event_to_opportunity_pipeline): FAIL
+  Task 99 (sales.contract_renewal_coordinator): FAIL
+  Task 100 (sales.zoom_meeting_roi_analysis): FAIL
+  Task 101 (sales.historical_context_pipeline_report): FAIL
+  Task 102 (operations.asana_fire_drill): FAIL
+  Task 103 (sales.cross_modal_renewal_processing): FAIL
+  Task 104 (marketing.twitter_influencer_followup): FAIL
+  Task 105 (operations.trello_basecamp_compliance): FAIL
+  Task 106 (sales.unreliable_label_account_review): FAIL
+  Task 107 (operations.monday_email_update): FAIL
+  Task 108 (sales.historical_win_loss_recap): FAIL
+  Task 109 (marketing.facebook_photo_highlight): FAIL
+  Task 110 (operations.jira_confluence_incident): PASS
+  Task 111 (sales.vendor_review_prep): FAIL
+  Task 112 (marketing.instagram_approved_asset_publish): FAIL
+  Task 113 (operations.drive_notion_archive): FAIL
+  Task 114 (sales.overdue_followup_flag): FAIL
+  Task 115 (operations.calendar_airtable_maintenance): FAIL
+  Task 116 (operations.access_request_validation): FAIL
+
+Results exported to: 
+/cpfs01/pnx/power_agent/artifacts/qwen36_automation_full_round571_20261110/jobs/
+thought_diversity/attempt2.json
+Processing 94 groups (116 total rollouts): 100%|██████████| 94/94 [55:01<00:00, 35.12s/it, reward=0.385, pass_rate=0.060] 

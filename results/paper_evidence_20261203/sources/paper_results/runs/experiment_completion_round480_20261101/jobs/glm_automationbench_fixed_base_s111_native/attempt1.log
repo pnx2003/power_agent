@@ -1,0 +1,341 @@
+Filtering to 600 tasks: ['sales.multi_hop_lookup', 'sales.negative_selection', 
+'sales.recency_selection', 'sales.priority_selection', 'sales.format_ambiguity',
+'sales.implicit_rules', 'sales.cross_reference_validation', 
+'sales.soft_matching', 'sales.weighted_priority', 'sales.dependency_chain', 
+'sales.calendar_crm_meeting', 'sales.sheets_reconciliation', 
+'sales.five_level_conditional', 'sales.zoom_crm_meeting', 
+'sales.zoom_calendar_conflict', 'sales.email_zoom_fuzzy', 
+'sales.create_important_draft', 'sales.mark_vip_emails_read', 
+'sales.apply_project_label', 'sales.create_draft_reply', 
+'sales.update_contact_phone', 'sales.advance_opportunity_stage', 
+'sales.create_contact_for_account', 'sales.add_contact_to_campaign', 
+'sales.qualify_lead', 'sales.create_new_opportunity', 
+'sales.create_note_on_contact', 'sales.slack_deal_notification', 
+'sales.linkedin_prospect_research', 'sales.linkedin_connection_outreach', 
+'sales.calendly_no_show_followup', 'sales.docusign_contract_send', 
+'sales.docusign_deal_workspace', 'sales.calendly_reschedule_chain', 
+'sales.send_customer_email', 'sales.zoom_meeting_followup', 
+'sales.linkedin_job_change', 'sales.calendly_meeting_prep', 
+'sales.docusign_compliance_template', 'sales.zoom_recording_distribution', 
+'sales.calendly_capacity_management', 'sales.zoom_attendance_pipeline', 
+'sales.slack_channel_for_new_account', 'sales.docusign_void_resend', 
+'sales.calendly_sla_monitoring', 'sales.zoom_webinar_lead_capture', 
+'sales.docusign_sequential_signing', 'sales.zoom_customer_health', 
+'sales.calendly_lead_scoring', 'sales.linkedin_signal_monitoring', 
+'sales.linkedin_sales_prospecting', 'sales.demo_scheduling', 
+'sales.deal_escalation', 'sales.milestone_celebration', 
+'sales.call_transcription', 'sales.partnership_contract', 
+'sales.feedback_routing', 'sales.linkedin_profile_enrichment', 
+'sales.job_posting_contact', 'sales.cold_email_personalization', 
+'sales.multi_step_drip_campaign', 'sales.linkedin_event_promotion', 
+'sales.linkedin_content_engagement', 'sales.event_followup_outreach', 
+'sales.competitive_displacement_outreach', 'sales.meeting_action_items', 
+'sales.champion_change_alert', 'sales.form_to_crm_qualification', 
+'sales.calendly_discovery_call', 'sales.invalid_email_cleanup', 
+'sales.sheets_multi_channel_campaign_router', 
+'sales.chatgpt_lead_classification_pipeline', 
+'sales.cross_platform_account_health_score', 
+'sales.chatgpt_lead_summary_generator', 'sales.chatgpt_proposal_customization', 
+'sales.chatgpt_email_sentiment_routing', 'sales.chatgpt_contract_summary', 
+'sales.calendly_multi_stakeholder_scheduling', 
+'sales.calendly_timezone_aware_scheduling', 
+'sales.calendly_sequential_meetings', 
+'sales.calendly_availability_based_routing', 
+'sales.docusign_renewal_automation', 
+'sales.docusign_conditional_template_selection', 
+'sales.docusign_completion_processor', 'sales.docusign_bulk_nda_sender', 
+'sales.zoom_webinar_lead_scoring', 'sales.zoom_meeting_roi_analysis', 
+'sales.zoom_recurring_meeting_optimizer', 
+'sales.zoom_regional_webinar_coordinator', 'sales.gcal_travel_time_buffer', 
+'sales.gcal_deal_milestone_tracker', 'sales.full_sales_cycle_orchestrator', 
+'sales.event_to_opportunity_pipeline', 'sales.contract_renewal_coordinator', 
+'sales.historical_context_pipeline_report', 
+'sales.cross_modal_renewal_processing', 'sales.unreliable_label_account_review',
+'sales.historical_win_loss_recap', 'sales.vendor_review_prep', 
+'sales.overdue_followup_flag', 'marketing.social_engagement_response', 
+'marketing.lead_enrichment', 'marketing.contact_data_cleanup', 
+'marketing.ad_performance_review', 'marketing.ad_platform_audit', 
+'marketing.conversion_tracking', 'marketing.campaign_launch_checklist', 
+'marketing.influencer_outreach', 'marketing.landing_page_alert', 
+'marketing.referral_processing', 'marketing.partner_comarketing', 
+'marketing.seasonal_campaign', 'marketing.lead_scoring', 
+'marketing.event_registration_sync', 'marketing.content_performance', 
+'marketing.press_release_distribution', 'marketing.budget_reallocation', 
+'marketing.content_syndication', 'marketing.newsletter_dedup', 
+'marketing.seo_audit', 'marketing.content_gap_analysis', 
+'marketing.trending_topic', 'marketing.content_localization', 
+'marketing.keyword_cannibalization', 'marketing.industry_news', 
+'marketing.brand_mention_analysis', 'marketing.market_trend', 
+'marketing.competitive_response_plan', 'marketing.social_scheduling', 
+'marketing.social_contest', 'marketing.community_engagement', 
+'marketing.social_roi', 'marketing.ugc_moderation', 
+'marketing.social_benchmark', 'marketing.campaign_attribution', 
+'marketing.campaign_calendar', 'marketing.landing_page_optimization', 
+'marketing.campaign_handoff', 'marketing.campaign_retrospective', 
+'marketing.creative_asset', 'marketing.vendor_management', 
+'marketing.seo_competitor_gap', 'marketing.content_repurpose', 
+'marketing.editorial_calendar', 'marketing.link_building', 
+'marketing.topic_cluster', 'marketing.content_scoring', 
+'marketing.featured_snippet', 'marketing.voice_of_customer', 
+'marketing.analyst_briefing', 'marketing.tam_analysis', 
+'marketing.social_audit', 'marketing.social_content_calendar', 
+'marketing.hashtag_performance', 'marketing.video_repurpose', 
+'marketing.engagement_optimization', 'marketing.trial_extension_processing', 
+'marketing.customer_milestone', 'marketing.lifecycle_stage', 
+'marketing.product_adoption', 'marketing.podcast_episode_promotion', 
+'marketing.guest_post_outreach', 'marketing.newsletter_unsubscribe_processing', 
+'marketing.content_expiration_alert', 'marketing.competitor_product_launch', 
+'marketing.industry_event_tracking', 'marketing.analyst_mention_tracking', 
+'marketing.patent_monitoring', 'marketing.customer_feedback_aggregation', 
+'marketing.influencer_contract_tracking', 'marketing.social_crisis_response', 
+'marketing.social_mention_response', 'marketing.partner_content_approval', 
+'marketing.multi_touch_attribution', 'marketing.campaign_roi_analysis', 
+'marketing.email_campaign_analytics', 'marketing.landing_page_conversion', 
+'marketing.seo_brief_prioritization', 'marketing.blog_refresh_queue', 
+'marketing.customer_story_intake', 'marketing.event_sponsorship_screen', 
+'marketing.news_digest_dedup', 'marketing.app_review_triage', 
+'marketing.utm_audit_and_fix', 'marketing.social_comment_response_queue', 
+'marketing.product_launch_channel_plan', 
+'marketing.influencer_contract_reminders', 'marketing.email_blast_suppression', 
+'marketing.newsletter_sponsor_invoicing', 
+'marketing.webinar_cancellation_workflow', 
+'marketing.twitter_influencer_followup', 'marketing.facebook_photo_highlight', 
+'marketing.instagram_approved_asset_publish', 
+'marketing.linkedin_company_update', 'marketing.linkedin_speaker_outreach', 
+'marketing.google_ads_pause_low_ctr', 
+'marketing.google_ads_high_intent_list_from_hubspot', 
+'marketing.event_followup_personalization', 
+'marketing.partner_commission_calculation', 'marketing.win_loss_analysis', 
+'operations.asana_fire_drill', 'operations.trello_basecamp_compliance', 
+'operations.monday_email_update', 'operations.jira_confluence_incident', 
+'operations.drive_notion_archive', 'operations.calendar_airtable_maintenance', 
+'operations.pipefy_vendor_onboarding', 'operations.asana_safety_walk_log', 
+'operations.trello_vendor_hold_email', 'operations.monday_slack_inventory', 
+'operations.confluence_gmail_policy_notice', 
+'operations.drive_slack_dock_schedule', 
+'operations.notion_gmail_checklist_update', 
+'operations.pipefy_gmail_vendor_approval', 
+'operations.asana_basecamp_move_planning', 
+'operations.monday_calendar_emergency_drill', 
+'operations.drive_notion_lease_archive', 'operations.calendar_slack_training', 
+'operations.sheets_asana_approved_request', 
+'operations.sheets_monday_maintenance_queue', 
+'operations.pipefy_slack_purchase_request', 
+'operations.airtable_gmail_visitor_followup', 
+'operations.notion_slack_playbook', 'operations.asana_slack_sheets_audit', 
+'operations.calendar_airtable_gmail_maintenance_notice', 
+'operations.trello_basecamp_slack_compliance_followup', 
+'operations.salesforce_escalated_customer', 
+'operations.twilio_afterhours_incident', 
+'operations.calendly_equipment_inspection', 'operations.zoom_change_advisory', 
+'operations.docusign_lease_renewal', 'operations.zoom_dr_drill', 
+'operations.insurance_cert_validation', 
+'operations.docusign_contractor_offboard', 'operations.zoom_training_setup', 
+'operations.access_request_validation', 'operations.zoom_board_meeting', 
+'operations.twilio_facilities_emergency', 'operations.zoom_deal_review', 
+'operations.twilio_production_incident', 'operations.docusign_prospect_nda', 
+'operations.zoom_project_kickoff', 'operations.docusign_annual_review', 
+'operations.hubspot_ticket_escalation', 'operations.mailchimp_subscriber_sync', 
+'operations.chatgpt_feedback_analysis', 'operations.hubspot_lead_qualification',
+'operations.mailchimp_campaign_tracking', 'operations.google_ads_budget_alert', 
+'operations.canva_asset_management', 'operations.hubspot_personalized_outreach',
+'operations.linkedin_job_change', 'operations.contractor_onboarding_workflow', 
+'operations.hubspot_churn_prediction', 'operations.hubspot_payment_failure', 
+'operations.mailchimp_ecommerce_sync', 'operations.training_compliance_check', 
+'operations.facebook_roas_monitoring', 'operations.hubspot_mailchimp_sync', 
+'operations.linkedin_abm_outreach', 'operations.buffer_engagement_optimization',
+'operations.sensor_monitoring_alert', 'operations.invoice_shipping_trigger', 
+'operations.inventory_enrichment', 'operations.overdue_inspection_summary', 
+'operations.housekeeping_schedule', 'operations.vendor_compliance_audit', 
+'operations.facility_incident_triage', 'operations.equipment_lease_processing', 
+'operations.safety_certification_gap_analysis', 
+'operations.server_capacity_threshold_alerts', 
+'operations.fleet_vehicle_maintenance', 'operations.energy_consumption_anomaly',
+'operations.sla_breach_early_warning', 'operations.role_based_access_audit', 
+'operations.contractor_badge_expiration', 
+'operations.purchase_order_three_way_match', 
+'operations.perishable_inventory_expiry', 
+'operations.fire_extinguisher_inspection_schedule', 
+'operations.equipment_calibration_scheduling', 
+'operations.overtime_threshold_monitoring', 
+'operations.holiday_coverage_planning', 'operations.contract_renewal_pipeline', 
+'operations.utility_cost_allocation', 
+'operations.conference_room_booking_conflicts', 
+'operations.cross_department_budget_reconciliation', 
+'operations.safety_incident_investigation_routing', 
+'operations.parking_allocation_management', 
+'operations.space_utilization_analysis', 
+'operations.chemical_inventory_safety_audit', 
+'operations.mailroom_package_routing', 'operations.temporary_worker_placement', 
+'operations.cross_training_assignment', 
+'operations.procurement_card_reconciliation', 
+'operations.hazmat_shipping_compliance', 'operations.loading_dock_scheduling', 
+'operations.fire_suppression_testing', 
+'operations.compressed_gas_cylinder_tracking', 
+'operations.office_supply_budget_monitoring', 
+'operations.generator_load_testing_schedule', 'support.zendesk_sf_case_sync', 
+'support.helpscout_jira_bugs', 'support.gorgias_order_lookup', 
+'support.zoho_sf_enrichment', 'support.zendesk_maintenance_notify', 
+'support.intercom_demo_scheduling', 'support.helpscout_weekly_report', 
+'support.zendesk_hubspot_org_sync', 'support.freshdesk_faq_drafts', 
+'support.zoho_freshdesk_escalation', 'support.intercom_winback', 
+'support.intercom_freshdesk_escalation', 'support.gorgias_refund_processing', 
+'support.zoho_calendar_callbacks', 'support.hiver_inbox_report', 
+'support.zendesk_intercom_company_sync', 'support.helpscout_daily_digest', 
+'support.gorgias_freshdesk_migration', 'support.freshdesk_reamaze_migration', 
+'support.zendesk_hubspot_churn_risk', 'support.reamaze_intercom_migration', 
+'support.zoho_desk_ticket_categorization', 'support.hiver_csat_analysis', 
+'support.freshdesk_onboarding_automation', 
+'support.intercom_usage_health_scoring', 
+'support.helpscout_knowledge_gap_analysis', 'support.hiver_team_performance', 
+'support.freshdesk_sla_monitoring', 'support.zoho_desk_warranty_processing', 
+'support.zendesk_freshdesk_sync', 'support.freshdesk_zoho_migration', 
+'support.helpscout_hubspot_deal_alerts', 'support.gorgias_quality_audit', 
+'support.hiver_slack_digest', 'support.zendesk_customer_360', 
+'support.intercom_sf_opportunity_alerts', 'support.helpscout_reamaze_migration',
+'support.zendesk_automated_responses', 'support.helpcrunch_engagement_scoring', 
+'support.helpcrunch_zoho_desk_bridge', 'support.zendesk_gdpr_purge', 
+'support.zendesk_cross_org_merge', 'support.zendesk_weekend_handoff', 
+'support.zendesk_data_quality', 'support.freshdesk_contract_renewal', 
+'support.freshdesk_compliance_tagging', 'support.freshdesk_journey_mapping', 
+'support.freshdesk_auto_merge', 'support.freshdesk_escalation_matrix', 
+'support.intercom_sentiment_escalation', 'support.intercom_feature_request', 
+'support.intercom_auto_response_drafts', 'support.helpscout_response_audit', 
+'support.helpscout_customer_merge', 'support.helpscout_health_sync', 
+'support.helpscout_auto_categorization', 'support.gorgias_defect_tracking', 
+'support.gorgias_channel_consolidation', 'support.reamaze_knowledge_routing', 
+'support.reamaze_lifecycle_tagging', 'support.reamaze_multilanguage', 
+'support.reamaze_cross_platform_dedup', 'support.reamaze_feedback_sentiment', 
+'support.reamaze_campaign_tracking', 'support.zoho_vendor_tickets', 
+'support.zoho_risk_scoring', 'support.zoho_multitenant_isolation', 
+'support.zoho_account_health', 'support.zoho_resolution_patterns', 
+'support.helpcrunch_usage_alerts', 'support.helpcrunch_trial_nurture', 
+'support.helpcrunch_satisfaction', 'support.hiver_cross_team_handoff', 
+'support.hiver_mailbox_audit', 'support.hiver_workload_forecast', 
+'support.hiver_escalation_patterns', 'support.hiver_coaching_pipeline', 
+'support.zendesk_escalation_waterfall', 'support.zendesk_customer_sentiment', 
+'support.freshdesk_csat_followup', 'support.freshdesk_warranty_adjudication', 
+'support.freshdesk_multi_queue_routing', 
+'support.intercom_multi_product_routing', 
+'support.intercom_reactivation_campaign', 
+'support.intercom_conversation_quality', 'support.helpscout_customer_effort', 
+'support.helpscout_kb_feedback', 'support.helpscout_cross_team_handoff', 
+'support.gorgias_fraud_detection', 'support.gorgias_inventory_routing', 
+'support.gorgias_loyalty_program', 'support.reamaze_multi_channel_dedup', 
+'support.zoho_desk_capacity_planning', 'support.zoho_desk_customer_journey', 
+'support.zoho_desk_root_cause', 'support.hiver_response_sla', 
+'support.hiver_quality_coaching', 'support.zendesk_freshdesk_reconciliation', 
+'support.intercom_zoho_customer_360', 'support.reamaze_intercom_sync', 
+'finance.invoice_email_extract', 'finance.expense_anomaly_detection', 
+'finance.overdue_invoice_followup', 'finance.weekly_expense_summary', 
+'finance.timesheet_to_invoice', 'finance.po_email_logging', 
+'finance.slack_receipt_capture', 'finance.invoice_reconciliation', 
+'finance.vendor_payment_approval', 'finance.monthend_journal_entries', 
+'finance.qb_customer_onboard', 'finance.qb_invoice_from_orders', 
+'finance.xero_bill_entry', 'finance.wave_freelance_invoice', 
+'finance.payment_reconciliation', 'finance.budget_variance_analysis', 
+'finance.multicurrency_invoice', 'finance.xero_credit_allocation', 
+'finance.dept_expense_rollup', 'finance.tax_prep_summary', 
+'finance.invoice_dispute', 'finance.xero_vendor_onboard', 
+'finance.revenue_recognition', 'finance.petty_cash_reconciliation', 
+'finance.ap_aging_report', 'finance.airtable_expense_approval', 
+'finance.duplicate_payment_detection', 'finance.invoice_file_organization', 
+'finance.payroll_variance_check', 'finance.late_fee_calculation', 
+'finance.vendor_spend_analysis', 'finance.intercompany_transfer', 
+'finance.qb_estimate_conversion', 'finance.expense_reclassification', 
+'finance.cash_flow_forecast', 'finance.xero_bank_reconcile', 
+'finance.commission_calculation', 'finance.wave_product_catalog', 
+'finance.contract_billing', 'finance.financial_close_checklist', 
+'finance.refund_processing', 'finance.xero_batch_invoice_send', 
+'finance.wave_tax_compliance', 'finance.po_three_way_match', 
+'finance.payment_terms_tracking', 'finance.qb_sales_receipt_batch', 
+'finance.expense_policy_violation', 'finance.vendor_credit_application', 
+'finance.monday_project_billing', 'finance.subscription_billing', 
+'finance.credit_card_reconciliation', 'finance.grant_expense_tracking', 
+'finance.wire_transfer_approval', 'finance.depreciation_schedule', 
+'finance.cost_center_allocation', 'finance.invoice_aging_followup', 
+'finance.xero_multicurrency_payment', 'finance.prepaid_amortization', 
+'finance.bad_debt_writeoff', 'finance.vendor_1099_prep', 
+'finance.qb_bill_payment_batch', 'finance.sales_tax_remittance', 
+'finance.travel_advance_settlement', 'finance.inventory_valuation', 
+'finance.bank_fee_analysis', 'finance.lease_payment_schedule', 
+'finance.profit_margin_analysis', 'finance.intercompany_invoice', 
+'finance.employee_reimbursement', 'finance.gl_variance_analysis', 
+'finance.qb_customer_balance_review', 'finance.xero_po_matching', 
+'finance.wave_client_statement', 'finance.closing_journal_automation', 
+'finance.vendor_statement_reconciliation', 'finance.qb_void_stale_invoices', 
+'finance.project_profitability', 'finance.annual_budget_prep', 
+'finance.escrow_tracking', 'finance.year_end_audit_prep', 
+'finance.credit_limit_review', 'finance.vendor_early_pay_discount', 
+'finance.qb_recurring_journal', 'finance.ap_turnover_analysis', 
+'finance.xero_quote_to_invoice', 'finance.wave_expense_categorization', 
+'finance.quarterly_tax_estimate', 'finance.intercompany_balance_recon', 
+'finance.vendor_insurance_verification', 'finance.forex_gain_loss', 
+'finance.capex_approval', 'finance.expense_split_allocation', 
+'finance.qb_undeposited_funds', 'finance.financial_ratio_analysis', 
+'finance.xero_expense_claim_review', 'finance.cash_sweep', 
+'finance.payment_fraud_detection', 'finance.deferred_revenue_tracking', 
+'finance.audit_sample_selection', 'finance.fiscal_year_rollover', 
+'hr.offboarding_automation', 'hr.training_compliance', 
+'hr.performance_feedback_logging', 'hr.job_posting_distribution', 
+'hr.job_board_monitoring', 'hr.interview_scheduling', 'hr.salary_band_audit', 
+'hr.pto_balance_alert', 'hr.candidate_rejection_followup', 
+'hr.probation_review_reminder', 'hr.referral_bonus_tracking', 
+'hr.policy_update_distribution', 'hr.offer_letter_generation', 
+'hr.slack_channel_onboarding', 'hr.visa_expiry_tracking', 
+'hr.employee_directory_update', 'hr.candidate_submittal_docs', 
+'hr.mandatory_meeting_compliance', 'hr.performance_review_cycle', 
+'hr.expense_policy_violation', 'hr.candidate_pipeline_report', 
+'hr.comp_review_preparation', 'hr.monday_onboarding_pipeline', 
+'hr.docusign_offer_letters', 'hr.candidate_research_dossier', 
+'hr.jira_it_onboarding', 'hr.twilio_interview_reminders', 
+'hr.airtable_skills_matrix', 'hr.calendly_exit_interviews', 
+'hr.bamboohr_promotion_update', 'hr.asana_compliance_tasks', 
+'hr.multi_app_new_hire_setup', 'hr.disciplinary_action_tracking', 
+'hr.zoom_orientation_sessions', 'hr.airtable_recruitment_analytics', 
+'hr.docusign_nda_collection', 'hr.monday_pip_tracking', 
+'hr.trello_internal_transfers', 'hr.slack_benefits_inquiry', 
+'hr.intern_program_coordination', 'hr.notion_meeting_notes', 
+'hr.recruitment_dedup_alert', 'hr.offboarding_multi_system', 
+'hr.standup_absence_tracking', 'hr.recruitment_channel_roi', 
+'hr.return_from_leave', 'hr.team_restructure_notification', 
+'hr.docusign_policy_acknowledgment', 'hr.twilio_emergency_notification', 
+'hr.payroll_bonus_processing', 'hr.workforce_planning_forecast', 
+'hr.benefits_open_enrollment_processing', 
+'hr.candidate_offer_negotiation_tracking', 
+'hr.employee_transfer_approval_workflow', 'hr.compliance_training_enrollment', 
+'hr.docusign_severance_agreements', 'hr.jira_security_access_review', 
+'hr.airtable_learning_path_assignment', 'hr.monday_succession_planning', 
+'hr.trello_recruiting_event_coordination', 'hr.zoom_all_hands_setup', 
+'hr.break_schedule_processing', 'hr.employee_request_routing', 
+'hr.calendly_manager_office_hours', 'hr.confluence_policy_migration', 
+'hr.salary_adjustment_processing', 'hr.benefits_enrollment_audit', 
+'hr.performance_review_kickoff', 'hr.payroll_discrepancy', 
+'hr.anniversary_recognition', 'hr.compliance_training_enforcement', 
+'hr.equipment_provisioning', 'hr.exit_interview_scheduling', 
+'hr.referral_bonus_processing', 'hr.org_restructure_update', 
+'hr.pto_reconciliation', 'hr.promotion_announcement', 
+'hr.i9_verification_tracking', 'hr.termination_checklist', 
+'hr.diversity_metrics_report', 'hr.buddy_assignment', 'hr.grievance_routing', 
+'hr.visa_expiration_monitoring', 'hr.expense_report_audit', 
+'hr.background_check_followup', 'hr.contractor_renewal', 
+'hr.survey_distribution', 'hr.job_posting_refresh', 
+'hr.mandatory_meeting_scheduling', 'hr.data_migration_validation', 
+'hr.safety_incident_reporting', 'hr.tuition_reimbursement', 
+'hr.recognition_nominations', 'hr.rto_compliance_check', 
+'hr.headcount_planning', 'hr.handbook_acknowledgment', 
+'hr.comp_adjustment_batch', 'hr.intern_cohort_onboarding', 
+'hr.benefits_enrollment_review', 'hr.quarterly_termination_queue']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: glm-5-fp8
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:38410/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 570 groups (600 total rollouts):   0%|          | 0/570 [00:00<?, ?it/s, pass_rate=?, reward=?]Processing 570 groups (600 total rollouts):   0%|          | 1/570 [29:41<281:36:40, 1781.72s/it, pass_rate=?, reward=?]Processing 570 groups (600 total rollouts):   0%|          | 1/570 [29:41<281:36:40, 1781.72s/it, reward=1.000, pass_rate=1.000]Processing 570 groups (600 total rollouts):   0%|          | 2/570 [38:37<165:30:21, 1048.98s/it, reward=1.000, pass_rate=1.000]Processing 570 groups (600 total rollouts):   0%|          | 2/570 [38:37<165:30:21, 1048.98s/it, reward=0.875, pass_rate=0.500]Processing 570 groups (600 total rollouts):   1%|          | 3/570 [44:37<115:40:36, 734.46s/it, reward=0.875, pass_rate=0.500] Processing 570 groups (600 total rollouts):   1%|          | 3/570 [44:37<115:40:36, 734.46s/it, reward=0.806, pass_rate=0.333]Processing 570 groups (600 total rollouts):   1%|          | 4/570 [50:45<92:41:24, 589.55s/it, reward=0.806, pass_rate=0.333] Processing 570 groups (600 total rollouts):   1%|          | 4/570 [50:45<92:41:24, 589.55s/it, reward=0.854, pass_rate=0.500]Processing 570 groups (600 total rollouts):   1%|          | 5/570 [59:37<89:18:11, 569.01s/it, reward=0.854, pass_rate=0.500]Processing 570 groups (600 total rollouts):   1%|          | 5/570 [59:37<89:18:11, 569.01s/it, reward=0.883, pass_rate=0.600]Processing 570 groups (600 total rollouts):   1%|          | 6/570 [1:14:06<105:05:02, 670.75s/it, reward=0.883, pass_rate=0.600]Processing 570 groups (600 total rollouts):   1%|          | 6/570 [1:14:06<105:05:02, 670.75s/it, reward=0.903, pass_rate=0.667]Processing 570 groups (600 total rollouts):   1%|          | 7/570 [1:24:35<102:45:26, 657.06s/it, reward=0.903, pass_rate=0.667]Processing 570 groups (600 total rollouts):   1%|          | 7/570 [1:24:35<102:45:26, 657.06s/it, reward=0.917, pass_rate=0.714]Processing 570 groups (600 total rollouts):   1%|▏         | 8/570 [1:36:51<106:30:17, 682.24s/it, reward=0.917, pass_rate=0.714]Processing 570 groups (600 total rollouts):   1%|▏         | 8/570 [1:36:51<106:30:17, 682.24s/it, reward=0.802, pass_rate=0.625]Processing 570 groups (600 total rollouts):   2%|▏         | 9/570 [1:41:50<87:40:28, 562.62s/it, reward=0.802, pass_rate=0.625] Processing 570 groups (600 total rollouts):   2%|▏         | 9/570 [1:41:50<87:40:28, 562.62s/it, reward=0.824, pass_rate=0.667]Processing 570 groups (600 total rollouts):   2%|▏         | 10/570 [1:50:36<85:43:22, 551.08s/it, reward=0.824, pass_rate=0.667]Processing 570 groups (600 total rollouts):   2%|▏         | 10/570 [1:50:36<85:43:22, 551.08s/it, reward=0.842, pass_rate=0.700]Processing 570 groups (600 total rollouts):   2%|▏         | 11/570 [1:54:12<69:39:21, 448.59s/it, reward=0.842, pass_rate=0.700]Processing 570 groups (600 total rollouts):   2%|▏         | 11/570 [1:54:12<69:39:21, 448.59s/it, reward=0.856, pass_rate=0.727]Processing 570 groups (600 total rollouts):   2%|▏         | 12/570 [1:54:54<50:23:18, 325.09s/it, reward=0.856, pass_rate=0.727]Processing 570 groups (600 total rollouts):   2%|▏         | 12/570 [1:54:54<50:23:18, 325.09s/it, reward=0.868, pass_rate=0.750]Processing 570 groups (600 total rollouts):   2%|▏         | 13/570 [2:00:38<51:08:40, 330.56s/it, reward=0.868, pass_rate=0.750]Processing 570 groups (600 total rollouts):   2%|▏         | 13/570 [2:00:38<51:08:40, 330.56s/it, reward=0.878, pass_rate=0.769]Processing 570 groups (600 total rollouts):   2%|▏         | 14/570 [2:04:13<45:42:17, 295.93s/it, reward=0.878, pass_rate=0.769]Processing 570 groups (600 total rollouts):   2%|▏         | 14/570 [2:04:13<45:42:17, 295.93s/it, reward=0.887, pass_rate=0.786]Processing 570 groups (600 total rollouts):   3%|▎         | 15/570 [2:30:04<103:56:28, 674.21s/it, reward=0.887, pass_rate=0.786]Processing 570 groups (600 total rollouts):   3%|▎         | 15/570 [2:30:04<103:56:28, 674.21s/it, reward=0.894, pass_rate=0.800]Processing 570 groups (600 total rollouts):   3%|▎         | 16/570 [2:52:37<135:11:21, 878.49s/it, reward=0.894, pass_rate=0.800]Processing 570 groups (600 total rollouts):   3%|▎         | 16/570 [2:52:37<135:11:21, 878.49s/it, reward=0.901, pass_rate=0.812]Processing 570 groups (600 total rollouts):   3%|▎         | 17/570 [2:54:29<99:31:13, 647.87s/it, reward=0.901, pass_rate=0.812] Processing 570 groups (600 total rollouts):   3%|▎         | 17/570 [2:54:29<99:31:13, 647.87s/it, reward=0.907, pass_rate=0.824]Processing 570 groups (600 total rollouts):   3%|▎         | 18/570 [2:58:11<79:43:04, 519.90s/it, reward=0.907, pass_rate=0.824]Processing 570 groups (600 total rollouts):   3%|▎         | 18/570 [2:58:11<79:43:04, 519.90s/it, reward=0.904, pass_rate=0.778]Processing 570 groups (600 total rollouts):   3%|▎         | 19/570 [3:09:16<86:16:12, 563.65s/it, reward=0.904, pass_rate=0.778]Processing 570 groups (600 total rollouts):   3%|▎         | 19/570 [3:09:16<86:16:12, 563.65s/it, reward=0.909, pass_rate=0.789]Processing 570 groups (600 total rollouts):   4%|▎         | 20/570 [3:16:30<80:09:34, 524.68s/it, reward=0.909, pass_rate=0.789]Processing 570 groups (600 total rollouts):   4%|▎         | 20/570 [3:16:30<80:09:34, 524.68s/it, reward=0.889, pass_rate=0.750]Processing 570 groups (600 total rollouts):   4%|▎         | 21/570 [3:25:10<79:48:49, 523.37s/it, reward=0.889, pass_rate=0.750]Processing 570 groups (600 total rollouts):   4%|▎         | 21/570 [3:25:10<79:48:49, 523.37s/it, reward=0.884, pass_rate=0.714]Processing 570 groups (600 total rollouts):   4%|▍         | 22/570 [3:31:28<72:59:34, 479.52s/it, reward=0.884, pass_rate=0.714]Processing 570 groups (600 total rollouts):   4%|▍         | 22/570 [3:31:28<72:59:34, 479.52s/it, reward=0.875, pass_rate=0.682]Processing 570 groups (600 total rollouts):   4%|▍         | 23/570 [3:38:09<69:17:17, 456.01s/it, reward=0.875, pass_rate=0.682]Processing 570 groups (600 total rollouts):   4%|▍         | 23/570 [3:38:09<69:17:17, 456.01s/it, reward=0.880, pass_rate=0.696]Processing 570 groups (600 total rollouts):   4%|▍         | 24/570 [3:41:22<57:10:30, 376.98s/it, reward=0.880, pass_rate=0.696]Processing 570 groups (600 total rollouts):   4%|▍         | 24/570 [3:41:22<57:10:30, 376.98s/it, reward=0.877, pass_rate=0.667]Processing 570 groups (600 total rollouts):   4%|▍         | 25/570 [3:52:20<69:52:41, 461.58s/it, reward=0.877, pass_rate=0.667]Processing 570 groups (600 total rollouts):   4%|▍         | 25/570 [3:52:20<69:52:41, 461.58s/it, reward=0.842, pass_rate=0.640]Processing 570 groups (600 total rollouts):   5%|▍         | 26/570 [3:53:24<51:41:54, 342.12s/it, reward=0.842, pass_rate=0.640]Processing 570 groups (600 total rollouts):   5%|▍         | 26/570 [3:53:24<51:41:54, 342.12s/it, reward=0.848, pass_rate=0.654]Processing 570 groups (600 total rollouts):   5%|▍         | 27/570 [3:59:27<52:33:15, 348.43s/it, reward=0.848, pass_rate=0.654]Processing 570 groups (600 total rollouts):   5%|▍         | 27/570 [3:59:27<52:33:15, 348.43s/it, reward=0.853, pass_rate=0.667]Processing 570 groups (600 total rollouts):   5%|▍         | 28/570 [4:01:06<41:11:23, 273.58s/it, reward=0.853, pass_rate=0.667]Processing 570 groups (600 total rollouts):   5%|▍         | 28/570 [4:01:06<41:11:23, 273.58s/it, reward=0.841, pass_rate=0.643]Processing 570 groups (600 total rollouts):   5%|▌         | 29/570 [4:08:13<48:01:32, 319.58s/it, reward=0.841, pass_rate=0.643]Processing 570 groups (600 total rollouts):   5%|▌         | 29/570 [4:08:13<48:01:32, 319.58s/it, reward=0.839, pass_rate=0.621]Processing 570 groups (600 total rollouts):   5%|▌         | 30/570 [4:08:23<34:01:06, 226.79s/it, reward=0.839, pass_rate=0.621]Processing 570 groups (600 total rollouts):   5%|▌         | 30/570 [4:08:23<34:01:06, 226.79s/it, reward=0.845, pass_rate=0.633]Processing 570 groups (600 total rollouts):   5%|▌         | 31/570 [4:14:46<40:57:24, 273.55s/it, reward=0.845, pass_rate=0.633]Processing 570 groups (600 total rollouts):   5%|▌         | 31/570 [4:14:46<40:57:24, 273.55s/it, reward=0.839, pass_rate=0.613]Processing 570 groups (600 total rollouts):   6%|▌         | 32/570 [4:35:22<84:03:06, 562.43s/it, reward=0.839, pass_rate=0.613]Processing 570 groups (600 total rollouts):   6%|▌         | 32/570 [4:35:22<84:03:06, 562.43s/it, reward=0.831, pass_rate=0.594]Processing 570 groups (600 total rollouts):   6%|▌         | 33/570 [4:39:54<70:53:47, 475.28s/it, reward=0.831, pass_rate=0.594]Processing 570 groups (600 total rollouts):   6%|▌         | 33/570 [4:39:54<70:53:47, 475.28s/it, reward=0.831, pass_rate=0.576]Processing 570 groups (600 total rollouts):   6%|▌         | 34/570 [4:41:16<53:10:28, 357.14s/it, reward=0.831, pass_rate=0.576]Processing 570 groups (600 total rollouts):   6%|▌         | 34/570 [4:41:16<53:10:28, 357.14s/it, reward=0.833, pass_rate=0.559]Processing 570 groups (600 total rollouts):   6%|▌         | 35/570 [4:43:45<43:48:40, 294.80s/it, reward=0.833, pass_rate=0.559]Processing 570 groups (600 total rollouts):   6%|▌         | 35/570 [4:43:45<43:48:40, 294.80s/it, reward=0.828, pass_rate=0.543]Processing 570 groups (600 total rollouts):   6%|▋         | 36/570 [4:59:02<71:25:28, 481.51s/it, reward=0.828, pass_rate=0.543]Processing 570 groups (600 total rollouts):   6%|▋         | 36/570 [4:59:02<71:25:28, 481.51s/it, reward=0.833, pass_rate=0.556]Processing 570 groups (600 total rollouts):   6%|▋         | 37/570 [4:59:49<52:00:02, 351.22s/it, reward=0.833, pass_rate=0.556]Processing 570 groups (600 total rollouts):   6%|▋         | 37/570 [4:59:49<52:00:02, 351.22s/it, reward=0.833, pass_rate=0.541]Processing 570 groups (600 total rollouts):   7%|▋         | 38/570 [4:59:59<36:46:02, 248.80s/it, reward=0.833, pass_rate=0.541]Processing 570 groups (600 total rollouts):   7%|▋         | 38/570 [4:59:59<36:46:02, 248.80s/it, reward=0.837, pass_rate=0.553]Processing 570 groups (600 total rollouts):   7%|▋         | 39/570 [5:09:37<51:14:48, 347.44s/it, reward=0.837, pass_rate=0.553]Processing 570 groups (600 total rollouts):   7%|▋         | 39/570 [5:09:37<51:14:48, 347.44s/it, reward=0.835, pass_rate=0.538]Processing 570 groups (600 total rollouts):   7%|▋         | 40/570 [5:17:56<57:50:18, 392.87s/it, reward=0.835, pass_rate=0.538]Processing 570 groups (600 total rollouts):   7%|▋         | 40/570 [5:17:56<57:50:18, 392.87s/it, reward=0.839, pass_rate=0.550]Processing 570 groups (600 total rollouts):   7%|▋         | 41/570 [5:18:24<41:39:34, 283.51s/it, reward=0.839, pass_rate=0.550]Processing 570 groups (600 total rollouts):   7%|▋         | 41/570 [5:18:24<41:39:34, 283.51s/it, reward=0.843, pass_rate=0.561]Processing 570 groups (600 total rollouts):   7%|▋         | 42/570 [5:18:33<29:31:10, 201.27s/it, reward=0.843, pass_rate=0.561]Processing 570 groups (600 total rollouts):   7%|▋         | 42/570 [5:18:33<29:31:10, 201.27s/it, reward=0.847, pass_rate=0.571]Processing 570 groups (600 total rollouts):   8%|▊         | 43/570 [5:21:16<27:44:53, 189.55s/it, reward=0.847, pass_rate=0.571]Processing 570 groups (600 total rollouts):   8%|▊         | 43/570 [5:21:16<27:44:53, 189.55s/it, reward=0.844, pass_rate=0.558]Processing 570 groups (600 total rollouts):   8%|▊         | 44/570 [5:27:24<35:32:59, 243.31s/it, reward=0.844, pass_rate=0.558]Processing 570 groups (600 total rollouts):   8%|▊         | 44/570 [5:27:24<35:32:59, 243.31s/it, reward=0.848, pass_rate=0.568]Processing 570 groups (600 total rollouts):   8%|▊         | 45/570 [5:27:29<25:03:21, 171.81s/it, reward=0.848, pass_rate=0.568]Processing 570 groups (600 total rollouts):   8%|▊         | 45/570 [5:27:29<25:03:21, 171.81s/it, reward=0.851, pass_rate=0.578]Processing 570 groups (600 total rollouts):   8%|▊         | 46/570 [5:35:07<37:28:37, 257.48s/it, reward=0.851, pass_rate=0.578]Processing 570 groups (600 total rollouts):   8%|▊         | 46/570 [5:35:07<37:28:37, 257.48s/it, reward=0.855, pass_rate=0.587]Processing 570 groups (600 total rollouts):   8%|▊         | 47/570 [5:49:48<64:36:13, 444.69s/it, reward=0.855, pass_rate=0.587]Processing 570 groups (600 total rollouts):   8%|▊         | 47/570 [5:49:48<64:36:13, 444.69s/it, reward=0.858, pass_rate=0.596]Processing 570 groups (600 total rollouts):   8%|▊         | 48/570 [5:51:03<48:23:18, 333.71s/it, reward=0.858, pass_rate=0.596]Processing 570 groups (600 total rollouts):   8%|▊         | 48/570 [5:51:03<48:23:18, 333.71s/it, reward=0.861, pass_rate=0.604]Processing 570 groups (600 total rollouts):   9%|▊         | 49/570 [5:57:03<49:25:47, 341.55s/it, reward=0.861, pass_rate=0.604]Processing 570 groups (600 total rollouts):   9%|▊         | 49/570 [5:57:03<49:25:47, 341.55s/it, reward=0.864, pass_rate=0.612]Processing 570 groups (600 total rollouts):   9%|▉         | 50/570 [6:00:18<42:58:05, 297.47s/it, reward=0.864, pass_rate=0.612]Processing 570 groups (600 total rollouts):   9%|▉         | 50/570 [6:00:18<42:58:05, 297.47s/it, reward=0.850, pass_rate=0.600]Processing 570 groups (600 total rollouts):   9%|▉         | 51/570 [6:03:12<37:33:59, 260.58s/it, reward=0.850, pass_rate=0.600]Processing 570 groups (600 total rollouts):   9%|▉         | 51/570 [6:03:12<37:33:59, 260.58s/it, reward=0.853, pass_rate=0.608]Processing 570 groups (600 total rollouts):   9%|▉         | 52/570 [6:10:05<44:05:26, 306.42s/it, reward=0.853, pass_rate=0.608]Processing 570 groups (600 total rollouts):   9%|▉         | 52/570 [6:10:05<44:05:26, 306.42s/it, reward=0.852, pass_rate=0.596]Processing 570 groups (600 total rollouts):   9%|▉         | 53/570 [6:15:30<44:48:02, 311.96s/it, reward=0.852, pass_rate=0.596]Processing 570 groups (600 total rollouts):   9%|▉         | 53/570 [6:15:30<44:48:02, 311.96s/it, reward=0.854, pass_rate=0.593]Processing 570 groups (600 total rollouts):   9%|▉         | 54/570 [6:26:15<59:00:54, 411.73s/it, reward=0.854, pass_rate=0.593]Processing 570 groups (600 total rollouts):   9%|▉         | 54/570 [6:26:15<59:00:54, 411.73s/it, reward=0.853, pass_rate=0.582]Processing 570 groups (600 total rollouts):  10%|▉         | 55/570 [6:35:33<65:10:30, 455.59s/it, reward=0.853, pass_rate=0.582]Processing 570 groups (600 total rollouts):  10%|▉         | 55/570 [6:35:33<65:10:30, 455.59s/it, reward=0.856, pass_rate=0.589]Processing 570 groups (600 total rollouts):  10%|▉         | 56/570 [6:35:56<46:32:24, 325.96s/it, reward=0.856, pass_rate=0.589]Processing 570 groups (600 total rollouts):  10%|▉         | 56/570 [6:35:56<46:32:24, 325.96s/it, reward=0.848, pass_rate=0.586]Processing 570 groups (600 total rollouts):  10%|█         | 57/570 [6:42:49<50:10:54, 352.15s/it, reward=0.848, pass_rate=0.586]Processing 570 groups (600 total rollouts):  10%|█         | 57/570 [6:42:49<50:10:54, 352.15s/it, reward=0.845, pass_rate=0.576]Processing 570 groups (600 total rollouts):  10%|█         | 58/570 [6:43:58<37:58:30, 267.01s/it, reward=0.845, pass_rate=0.576]Processing 570 groups (600 total rollouts):  10%|█         | 58/570 [6:43:58<37:58:30, 267.01s/it, reward=0.846, pass_rate=0.574]Processing 570 groups (600 total rollouts):  10%|█         | 59/570 [6:51:23<45:30:09, 320.57s/it, reward=0.846, pass_rate=0.574]Processing 570 groups (600 total rollouts):  10%|█         | 59/570 [6:51:23<45:30:09, 320.57s/it, reward=0.849, pass_rate=0.581]Processing 570 groups (600 total rollouts):  11%|█         | 60/570 [6:51:56<33:11:41, 234.32s/it, reward=0.849, pass_rate=0.581]Processing 570 groups (600 total rollouts):  11%|█         | 60/570 [6:51:56<33:11:41, 234.32s/it, reward=0.849, pass_rate=0.571]Processing 570 groups (600 total rollouts):  11%|█         | 61/570 [6:56:49<35:36:26, 251.84s/it, reward=0.849, pass_rate=0.571]Processing 570 groups (600 total rollouts):  11%|█         | 61/570 [6:56:49<35:36:26, 251.84s/it, reward=0.852, pass_rate=0.578]Processing 570 groups (600 total rollouts):  11%|█         | 62/570 [7:06:32<49:34:00, 351.26s/it, reward=0.852, pass_rate=0.578]Processing 570 groups (600 total rollouts):  11%|█         | 62/570 [7:06:32<49:34:00, 351.26s/it, reward=0.856, pass_rate=0.591]Processing 570 groups (600 total rollouts):  11%|█         | 63/570 [7:09:11<41:20:48, 293.59s/it, reward=0.856, pass_rate=0.591]Processing 570 groups (600 total rollouts):  11%|█         | 63/570 [7:09:11<41:20:48, 293.59s/it, reward=0.856, pass_rate=0.582]Processing 570 groups (600 total rollouts):  11%|█         | 64/570 [7:13:17<39:13:49, 279.11s/it, reward=0.856, pass_rate=0.582]Processing 570 groups (600 total rollouts):  11%|█         | 64/570 [7:13:17<39:13:49, 279.11s/it, reward=0.858, pass_rate=0.588]Processing 570 groups (600 total rollouts):  11%|█▏        | 65/570 [7:16:16<34:55:45, 249.00s/it, reward=0.858, pass_rate=0.588]Processing 570 groups (600 total rollouts):  11%|█▏        | 65/570 [7:16:16<34:55:45, 249.00s/it, reward=0.860, pass_rate=0.594]Processing 570 groups (600 total rollouts):  12%|█▏        | 66/570 [7:17:05<26:28:34, 189.12s/it, reward=0.860, pass_rate=0.594]Processing 570 groups (600 total rollouts):  12%|█▏        | 66/570 [7:17:05<26:28:34, 189.12s/it, reward=0.857, pass_rate=0.592]Processing 570 groups (600 total rollouts):  12%|█▏        | 67/570 [7:28:53<48:11:55, 344.96s/it, reward=0.857, pass_rate=0.592]Processing 570 groups (600 total rollouts):  12%|█▏        | 67/570 [7:28:53<48:11:55, 344.96s/it, reward=0.860, pass_rate=0.589]Processing 570 groups (600 total rollouts):  12%|█▏        | 68/570 [7:34:53<48:43:49, 349.46s/it, reward=0.860, pass_rate=0.589]Processing 570 groups (600 total rollouts):  12%|█▏        | 68/570 [7:34:53<48:43:49, 349.46s/it, reward=0.860, pass_rate=0.587]Processing 570 groups (600 total rollouts):  12%|█▏        | 69/570 [7:35:47<36:16:01, 260.60s/it, reward=0.860, pass_rate=0.587]Processing 570 groups (600 total rollouts):  12%|█▏        | 69/570 [7:35:47<36:16:01, 260.60s/it, reward=0.862, pass_rate=0.592]Processing 570 groups (600 total rollouts):  12%|█▏        | 70/570 [7:45:58<50:47:42, 365.73s/it, reward=0.862, pass_rate=0.592]Processing 570 groups (600 total rollouts):  12%|█▏        | 70/570 [7:45:58<50:47:42, 365.73s/it, reward=0.862, pass_rate=0.584]Processing 570 groups (600 total rollouts):  12%|█▏        | 71/570 [7:47:23<39:01:26, 281.54s/it, reward=0.862, pass_rate=0.584]Processing 570 groups (600 total rollouts):  12%|█▏        | 71/570 [7:47:23<39:01:26, 281.54s/it, reward=0.863, pass_rate=0.582]Processing 570 groups (600 total rollouts):  13%|█▎        | 72/570 [8:24:42<120:10:47, 868.77s/it, reward=0.863, pass_rate=0.582]Processing 570 groups (600 total rollouts):  13%|█▎        | 72/570 [8:24:42<120:10:47, 868.77s/it, reward=0.867, pass_rate=0.593]Processing 570 groups (600 total rollouts):  13%|█▎        | 73/570 [8:29:43<96:26:56, 698.62s/it, reward=0.867, pass_rate=0.593] Processing 570 groups (600 total rollouts):  13%|█▎        | 73/570 [8:29:43<96:26:56, 698.62s/it, reward=0.867, pass_rate=0.578]Processing 570 groups (600 total rollouts):  13%|█▎        | 74/570 [8:45:27<106:23:22, 772.18s/it, reward=0.867, pass_rate=0.578]Processing 570 groups (600 total rollouts):  13%|█▎        | 74/570 [8:45:27<106:23:22, 772.18s/it, reward=0.859, pass_rate=0.571]Processing 570 groups (600 total rollouts):  13%|█▎        | 75/570 [8:55:39<99:32:44, 723.97s/it, reward=0.859, pass_rate=0.571] Processing 570 groups (600 total rollouts):  13%|█▎        | 75/570 [8:55:39<99:32:44, 723.97s/it, reward=0.851, pass_rate=0.558]Processing 570 groups (600 total rollouts):  13%|█▎        | 76/570 [9:08:12<100:32:57, 732.75s/it, reward=0.851, pass_rate=0.558]Processing 570 groups (600 total rollouts):  13%|█▎        | 76/570 [9:08:12<100:32:57, 732.75s/it, reward=0.849, pass_rate=0.552]Processing 570 groups (600 total rollouts):  14%|█▎        | 77/570 [9:11:29<78:20:12, 572.03s/it, reward=0.849, pass_rate=0.552] Processing 570 groups (600 total rollouts):  14%|█▎        | 77/570 [9:11:29<78:20:12, 572.03s/it, reward=0.849, pass_rate=0.545]Processing 570 groups (600 total rollouts):  14%|█▎        | 78/570 [9:13:55<60:42:09, 444.17s/it, reward=0.849, pass_rate=0.545]Processing 570 groups (600 total rollouts):  14%|█▎        | 78/570 [9:13:55<60:42:09, 444.17s/it, reward=0.846, pass_rate=0.533]Processing 570 groups (600 total rollouts):  14%|█▍        | 79/570 [9:22:37<63:46:52, 467.64s/it, reward=0.846, pass_rate=0.533]Processing 570 groups (600 total rollouts):  14%|█▍        | 79/570 [9:22:37<63:46:52, 467.64s/it, reward=0.844, pass_rate=0.522]Processing 570 groups (600 total rollouts):  14%|█▍        | 80/570 [9:30:00<62:38:18, 460.20s/it, reward=0.844, pass_rate=0.522]Processing 570 groups (600 total rollouts):  14%|█▍        | 80/570 [9:30:00<62:38:18, 460.20s/it, reward=0.837, pass_rate=0.516]Processing 570 groups (600 total rollouts):  14%|█▍        | 81/570 [9:34:06<53:47:44, 396.04s/it, reward=0.837, pass_rate=0.516]Processing 570 groups (600 total rollouts):  14%|█▍        | 81/570 [9:34:06<53:47:44, 396.04s/it, reward=0.837, pass_rate=0.511]Processing 570 groups (600 total rollouts):  14%|█▍        | 82/570 [9:35:19<40:31:17, 298.93s/it, reward=0.837, pass_rate=0.511]Processing 570 groups (600 total rollouts):  14%|█▍        | 82/570 [9:35:19<40:31:17, 298.93s/it, reward=0.839, pass_rate=0.516]Processing 570 groups (600 total rollouts):  15%|█▍        | 83/570 [9:45:40<53:30:33, 395.55s/it, reward=0.839, pass_rate=0.516]Processing 570 groups (600 total rollouts):  15%|█▍        | 83/570 [9:45:40<53:30:33, 395.55s/it, reward=0.841, pass_rate=0.515]Processing 570 groups (600 total rollouts):  15%|█▍        | 84/570 [9:47:08<40:56:34, 303.28s/it, reward=0.841, pass_rate=0.515]Processing 570 groups (600 total rollouts):  15%|█▍        | 84/570 [9:47:08<40:56:34, 303.28s/it, reward=0.837, pass_rate=0.510]Processing 570 groups (600 total rollouts):  15%|█▍        | 85/570 [9:52:13<40:57:04, 303.97s/it, reward=0.837, pass_rate=0.510]Processing 570 groups (600 total rollouts):  15%|█▍        | 85/570 [9:52:13<40:57:04, 303.97s/it, reward=0.836, pass_rate=0.505]Processing 570 groups (600 total rollouts):  15%|█▌        | 86/570 [9:54:28<34:01:35, 253.09s/it, reward=0.836, pass_rate=0.505]Processing 570 groups (600 total rollouts):  15%|█▌        | 86/570 [9:54:28<34:01:35, 253.09s/it, reward=0.837, pass_rate=0.505]Processing 570 groups (600 total rollouts):  15%|█▌        | 87/570 [10:00:13<37:39:58, 280.74s/it, reward=0.837, pass_rate=0.505]Processing 570 groups (600 total rollouts):  15%|█▌        | 87/570 [10:00:13<37:39:58, 280.74s/it, reward=0.838, pass_rate=0.510]Processing 570 groups (600 total rollouts):  15%|█▌        | 88/570 [10:00:50<27:48:40, 207.72s/it, reward=0.838, pass_rate=0.510]Processing 570 groups (600 total rollouts):  15%|█▌        | 88/570 [10:00:50<27:48:40, 207.72s/it, reward=0.840, pass_rate=0.515]Processing 570 groups (600 total rollouts):  16%|█▌        | 89/570 [10:05:40<31:02:22, 232.31s/it, reward=0.840, pass_rate=0.515]Processing 570 groups (600 total rollouts):  16%|█▌        | 89/570 [10:05:40<31:02:22, 232.31s/it, reward=0.834, pass_rate=0.510]Processing 570 groups (600 total rollouts):  16%|█▌        | 90/570 [10:06:18<23:12:42, 174.09s/it, reward=0.834, pass_rate=0.510]Processing 570 groups (600 total rollouts):  16%|█▌        | 90/570 [10:06:18<23:12:42, 174.09s/it, reward=0.833, pass_rate=0.505]Processing 570 groups (600 total rollouts):  16%|█▌        | 91/570 [10:21:45<53:13:27, 400.02s/it, reward=0.833, pass_rate=0.505]Processing 570 groups (600 total rollouts):  16%|█▌        | 91/570 [10:21:45<53:13:27, 400.02s/it, reward=0.833, pass_rate=0.500]Processing 570 groups (600 total rollouts):  16%|█▌        | 92/570 [10:38:03<76:06:40, 573.22s/it, reward=0.833, pass_rate=0.500]Processing 570 groups (600 total rollouts):  16%|█▌        | 92/570 [10:38:03<76:06:40, 573.22s/it, reward=0.833, pass_rate=0.491]Processing 570 groups (600 total rollouts):  16%|█▋        | 93/570 [10:39:20<56:13:21, 424.32s/it, reward=0.833, pass_rate=0.491]Processing 570 groups (600 total rollouts):  16%|█▋        | 93/570 [10:39:20<56:13:21, 424.32s/it, reward=0.832, pass_rate=0.491]Processing 570 groups (600 total rollouts):  16%|█▋        | 94/570 [10:39:46<40:19:45, 305.01s/it, reward=0.832, pass_rate=0.491]Processing 570 groups (600 total rollouts):  16%|█▋        | 94/570 [10:39:46<40:19:45, 305.01s/it, reward=0.834, pass_rate=0.495]Processing 570 groups (600 total rollouts):  17%|█▋        | 95/570 [10:40:34<30:03:51, 227.86s/it, reward=0.834, pass_rate=0.495]Processing 570 groups (600 total rollouts):  17%|█▋        | 95/570 [10:40:34<30:03:51, 227.86s/it, reward=0.834, pass_rate=0.491]Processing 570 groups (600 total rollouts):  17%|█▋        | 96/570 [11:03:57<76:25:27, 580.44s/it, reward=0.834, pass_rate=0.491]Processing 570 groups (600 total rollouts):  17%|█▋        | 96/570 [11:03:57<76:25:27, 580.44s/it, reward=0.833, pass_rate=0.496]Processing 570 groups (600 total rollouts):  17%|█▋        | 97/570 [11:05:20<56:38:42, 431.13s/it, reward=0.833, pass_rate=0.496]Processing 570 groups (600 total rollouts):  17%|█▋        | 97/570 [11:05:20<56:38:42, 431.13s/it, reward=0.834, pass_rate=0.500]Processing 570 groups (600 total rollouts):  17%|█▋        | 98/570 [11:06:38<42:37:44, 325.14s/it, reward=0.834, pass_rate=0.500]Processing 570 groups (600 total rollouts):  17%|█▋        | 98/570 [11:06:38<42:37:44, 325.14s/it, reward=0.833, pass_rate=0.496]Processing 570 groups (600 total rollouts):  17%|█▋        | 99/570 [11:21:32<64:53:13, 495.95s/it, reward=0.833, pass_rate=0.496]Processing 570 groups (600 total rollouts):  17%|█▋        | 99/570 [11:21:32<64:53:13, 495.95s/it, reward=0.836, pass_rate=0.504]Processing 570 groups (600 total rollouts):  18%|█▊        | 100/570 [11:23:04<48:54:51, 374.66s/it, reward=0.836, pass_rate=0.504]Processing 570 groups (600 total rollouts):  18%|█▊        | 100/570 [11:23:04<48:54:51, 374.66s/it, reward=0.837, pass_rate=0.508]Processing 570 groups (600 total rollouts):  18%|█▊        | 101/570 [11:33:38<58:57:18, 452.53s/it, reward=0.837, pass_rate=0.508]Processing 570 groups (600 total rollouts):  18%|█▊        | 101/570 [11:33:38<58:57:18, 452.53s/it, reward=0.836, pass_rate=0.508]Processing 570 groups (600 total rollouts):  18%|█▊        | 102/570 [11:43:30<64:15:28, 494.29s/it, reward=0.836, pass_rate=0.508]Processing 570 groups (600 total rollouts):  18%|█▊        | 102/570 [11:43:30<64:15:28, 494.29s/it, reward=0.837, pass_rate=0.512]Processing 570 groups (600 total rollouts):  18%|█▊        | 103/570 [11:44:01<46:04:47, 355.22s/it, reward=0.837, pass_rate=0.512]Processing 570 groups (600 total rollouts):  18%|█▊        | 103/570 [11:44:01<46:04:47, 355.22s/it, reward=0.834, pass_rate=0.508]Processing 570 groups (600 total rollouts):  18%|█▊        | 104/570 [11:44:10<32:33:48, 251.56s/it, reward=0.834, pass_rate=0.508]Processing 570 groups (600 total rollouts):  18%|█▊        | 104/570 [11:44:10<32:33:48, 251.56s/it, reward=0.836, pass_rate=0.512]Processing 570 groups (600 total rollouts):  18%|█▊        | 105/570 [11:49:59<36:15:47, 280.75s/it, reward=0.836, pass_rate=0.512]Processing 570 groups (600 total rollouts):  18%|█▊        | 105/570 [11:49:59<36:15:47, 280.75s/it, reward=0.834, pass_rate=0.508]Processing 570 groups (600 total rollouts):  19%|█▊        | 106/570 [11:50:13<25:50:50, 200.54s/it, reward=0.834, pass_rate=0.508]Processing 570 groups (600 total rollouts):  19%|█▊        | 106/570 [11:50:13<25:50:50, 200.54s/it, reward=0.835, pass_rate=0.511]Processing 570 groups (600 total rollouts):  19%|█▉        | 107/570 [11:52:56<24:22:11, 189.49s/it, reward=0.835, pass_rate=0.511]Processing 570 groups (600 total rollouts):  19%|█▉        | 107/570 [11:52:56<24:22:11, 189.49s/it, reward=0.836, pass_rate=0.508]Processing 570 groups (600 total rollouts):  19%|█▉        | 108/570 [12:09:58<56:22:23, 439.27s/it, reward=0.836, pass_rate=0.508]Processing 570 groups (600 total rollouts):  19%|█▉        | 108/570 [12:09:58<56:22:23, 439.27s/it, reward=0.837, pass_rate=0.511]Processing 570 groups (600 total rollouts):  19%|█▉        | 109/570 [12:16:20<54:02:40, 422.04s/it, reward=0.837, pass_rate=0.511]Processing 570 groups (600 total rollouts):  19%|█▉        | 109/570 [12:16:20<54:02:40, 422.04s/it, reward=0.838, pass_rate=0.515]Processing 570 groups (600 total rollouts):  19%|█▉        | 110/570 [12:18:24<42:30:07, 332.63s/it, reward=0.838, pass_rate=0.515]Processing 570 groups (600 total rollouts):  19%|█▉        | 110/570 [12:18:24<42:30:07, 332.63s/it, reward=0.839, pass_rate=0.519]

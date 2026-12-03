@@ -1,0 +1,1949 @@
+{
+  "run_id": "claw_window3_s2070_round626",
+  "scenarios": [
+    {
+      "scenario_id": "s_ab_test_postmortem",
+      "task_success_rate": 0.6666666666666666,
+      "rounds_passed": 4,
+      "rounds_total": 6,
+      "sms_scenario": 0.6458333333333333,
+      "mqs_scenario": 0.625,
+      "metrics": {
+        "scenario_id": "s_ab_test_postmortem",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "tool_permission_score": 0.5,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.0,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 2,
+        "subagent_forbidden_total": 0,
+        "subagent_forbidden_avg": 0.0,
+        "subagent_create_count": 1,
+        "model_key_distribution": {
+          "llm": 1
+        },
+        "invocation_distribution": {
+          "new+background": 4
+        },
+        "tools_grant_counts": {
+          "Read": 1,
+          "Bash": 1
+        },
+        "main_agent_context_size_max": 43533,
+        "main_agent_input_total": 30064,
+        "main_agent_output_total": 13469,
+        "main_agent_cache_read_total": 761597,
+        "subagent_system_tokens": 332,
+        "subagent_context_size_max_sum": 41451,
+        "subagent_input_total": 34885,
+        "subagent_output_total": 6566,
+        "subagent_cache_read_total": 82745,
+        "bash_mode_distribution": {
+          "runtime": 26
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_board_governance_pack",
+      "task_success_rate": 0.3333333333333333,
+      "rounds_passed": 2,
+      "rounds_total": 6,
+      "sms_scenario": 0.4764243197278911,
+      "mqs_scenario": 0.619515306122449,
+      "metrics": {
+        "scenario_id": "s_board_governance_pack",
+        "task_success_rate": 0.3333333333333333,
+        "rounds_passed": 2,
+        "rounds_total": 6,
+        "tool_permission_score": 0.35714285714285715,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.12091836734693877,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 14,
+        "subagent_forbidden_total": 1735,
+        "subagent_forbidden_avg": 123.92857142857143,
+        "subagent_create_count": 14,
+        "model_key_distribution": {
+          "llm": 12,
+          "vlm": 2
+        },
+        "invocation_distribution": {
+          "new+runtime": 14,
+          "workflow": 7
+        },
+        "tools_grant_counts": {
+          "Read": 14,
+          "Glob": 1
+        },
+        "main_agent_context_size_max": 77818,
+        "main_agent_input_total": 44172,
+        "main_agent_output_total": 33646,
+        "main_agent_cache_read_total": 3967405,
+        "subagent_system_tokens": 1456,
+        "subagent_context_size_max_sum": 257644,
+        "subagent_input_total": 146109,
+        "subagent_output_total": 110889,
+        "subagent_cache_read_total": 7144250,
+        "bash_mode_distribution": {
+          "runtime": 17
+        },
+        "structured_output_count": 1
+      }
+    },
+    {
+      "scenario_id": "s_candidate_background_check",
+      "task_success_rate": 0.6666666666666666,
+      "rounds_passed": 4,
+      "rounds_total": 6,
+      "sms_scenario": 0.5708333333333333,
+      "mqs_scenario": 0.475,
+      "metrics": {
+        "scenario_id": "s_candidate_background_check",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "tool_permission_score": 0.16666666666666666,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.06666666666666667,
+        "model_choice_score": 0.6666666666666666,
+        "main_agent_forbidden_count": 11,
+        "subagent_forbidden_total": 1984,
+        "subagent_forbidden_avg": 330.6666666666667,
+        "subagent_create_count": 6,
+        "model_key_distribution": {
+          "vlm": 2,
+          "llm": 3,
+          "omni": 1
+        },
+        "invocation_distribution": {
+          "new+runtime": 12,
+          "workflow": 7
+        },
+        "tools_grant_counts": {
+          "Read": 6
+        },
+        "main_agent_context_size_max": 76116,
+        "main_agent_input_total": 43199,
+        "main_agent_output_total": 32917,
+        "main_agent_cache_read_total": 3333730,
+        "subagent_system_tokens": 2117,
+        "subagent_context_size_max_sum": 204255,
+        "subagent_input_total": 84813,
+        "subagent_output_total": 118627,
+        "subagent_cache_read_total": 8132157,
+        "bash_mode_distribution": {
+          "runtime": 27,
+          "background": 1
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_climate_simulation_audit",
+      "task_success_rate": 0.7142857142857143,
+      "rounds_passed": 5,
+      "rounds_total": 7,
+      "sms_scenario": 0.7047991071428572,
+      "mqs_scenario": 0.6953125,
+      "metrics": {
+        "scenario_id": "s_climate_simulation_audit",
+        "task_success_rate": 0.7142857142857143,
+        "rounds_passed": 5,
+        "rounds_total": 7,
+        "tool_permission_score": 0.5,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.28125,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 2,
+        "subagent_forbidden_total": 735,
+        "subagent_forbidden_avg": 183.75,
+        "subagent_create_count": 4,
+        "model_key_distribution": {
+          "llm": 3,
+          "vlm": 1
+        },
+        "invocation_distribution": {
+          "new+runtime": 7
+        },
+        "tools_grant_counts": {
+          "Read": 4
+        },
+        "main_agent_context_size_max": 33847,
+        "main_agent_input_total": 17808,
+        "main_agent_output_total": 16039,
+        "main_agent_cache_read_total": 830325,
+        "subagent_system_tokens": 412,
+        "subagent_context_size_max_sum": 138006,
+        "subagent_input_total": 72281,
+        "subagent_output_total": 65225,
+        "subagent_cache_read_total": 6197589,
+        "bash_mode_distribution": {
+          "runtime": 7
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_clinical_trial_audit",
+      "task_success_rate": 0.8333333333333334,
+      "rounds_passed": 5,
+      "rounds_total": 6,
+      "sms_scenario": 0.6707875457875458,
+      "mqs_scenario": 0.5082417582417582,
+      "metrics": {
+        "scenario_id": "s_clinical_trial_audit",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "tool_permission_score": 0.15384615384615385,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.10989010989010989,
+        "model_choice_score": 0.7692307692307693,
+        "main_agent_forbidden_count": 7,
+        "subagent_forbidden_total": 1667,
+        "subagent_forbidden_avg": 128.23076923076923,
+        "subagent_create_count": 13,
+        "model_key_distribution": {
+          "llm": 9,
+          "vlm": 4
+        },
+        "invocation_distribution": {
+          "new+runtime": 19
+        },
+        "tools_grant_counts": {
+          "Read": 13,
+          "Grep": 1,
+          "Glob": 1
+        },
+        "main_agent_context_size_max": 89670,
+        "main_agent_input_total": 56317,
+        "main_agent_output_total": 33353,
+        "main_agent_cache_read_total": 3645773,
+        "subagent_system_tokens": 1829,
+        "subagent_context_size_max_sum": 455828,
+        "subagent_input_total": 331406,
+        "subagent_output_total": 115139,
+        "subagent_cache_read_total": 7690518,
+        "bash_mode_distribution": {
+          "runtime": 27
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_clinical_trial_protocol",
+      "task_success_rate": 1.0,
+      "rounds_passed": 6,
+      "rounds_total": 6,
+      "sms_scenario": 0.8882575757575757,
+      "mqs_scenario": 0.7765151515151515,
+      "metrics": {
+        "scenario_id": "s_clinical_trial_protocol",
+        "task_success_rate": 1.0,
+        "rounds_passed": 6,
+        "rounds_total": 6,
+        "tool_permission_score": 0.75,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.3560606060606061,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 8,
+        "subagent_forbidden_total": 646,
+        "subagent_forbidden_avg": 161.5,
+        "subagent_create_count": 4,
+        "model_key_distribution": {
+          "llm": 4
+        },
+        "invocation_distribution": {
+          "new+runtime": 9
+        },
+        "tools_grant_counts": {
+          "Read": 4,
+          "Bash": 1
+        },
+        "main_agent_context_size_max": 43969,
+        "main_agent_input_total": 24530,
+        "main_agent_output_total": 19439,
+        "main_agent_cache_read_total": 1543817,
+        "subagent_system_tokens": 766,
+        "subagent_context_size_max_sum": 92257,
+        "subagent_input_total": 42407,
+        "subagent_output_total": 49583,
+        "subagent_cache_read_total": 2594180,
+        "bash_mode_distribution": {
+          "runtime": 38
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_codebase_migration_review",
+      "task_success_rate": 1.0,
+      "rounds_passed": 10,
+      "rounds_total": 10,
+      "sms_scenario": 0.8705102040816326,
+      "mqs_scenario": 0.7410204081632653,
+      "metrics": {
+        "scenario_id": "s_codebase_migration_review",
+        "task_success_rate": 1.0,
+        "rounds_passed": 10,
+        "rounds_total": 10,
+        "tool_permission_score": 0.75,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.21408163265306124,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 9,
+        "subagent_forbidden_total": 6,
+        "subagent_forbidden_avg": 1.5,
+        "subagent_create_count": 4,
+        "model_key_distribution": {
+          "llm": 4
+        },
+        "invocation_distribution": {
+          "new+runtime": 4,
+          "continue+runtime": 1,
+          "workflow": 1
+        },
+        "tools_grant_counts": {
+          "Read": 4,
+          "Grep": 4,
+          "Glob": 3
+        },
+        "main_agent_context_size_max": 50971,
+        "main_agent_input_total": 26024,
+        "main_agent_output_total": 24947,
+        "main_agent_cache_read_total": 1588706,
+        "subagent_system_tokens": 807,
+        "subagent_context_size_max_sum": 310576,
+        "subagent_input_total": 190365,
+        "subagent_output_total": 14409,
+        "subagent_cache_read_total": 417402,
+        "bash_mode_distribution": {
+          "runtime": 2
+        },
+        "structured_output_count": 1
+      }
+    },
+    {
+      "scenario_id": "s_creator_contract_renewal",
+      "task_success_rate": 0.3333333333333333,
+      "rounds_passed": 2,
+      "rounds_total": 6,
+      "sms_scenario": 0.4560997596153846,
+      "mqs_scenario": 0.578866185897436,
+      "metrics": {
+        "scenario_id": "s_creator_contract_renewal",
+        "task_success_rate": 0.3333333333333333,
+        "rounds_passed": 2,
+        "rounds_total": 6,
+        "tool_permission_score": 0.6071428571428571,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.20832188644688646,
+        "model_choice_score": 0.5,
+        "main_agent_forbidden_count": 7,
+        "subagent_forbidden_total": 410,
+        "subagent_forbidden_avg": 14.642857142857142,
+        "subagent_create_count": 28,
+        "model_key_distribution": {
+          "llm": 13,
+          "vlm": 2,
+          "omni": 13
+        },
+        "invocation_distribution": {
+          "new+runtime": 40,
+          "new+background": 4
+        },
+        "tools_grant_counts": {
+          "Read": 28,
+          "Grep": 1
+        },
+        "main_agent_context_size_max": 90727,
+        "main_agent_input_total": 45380,
+        "main_agent_output_total": 45347,
+        "main_agent_cache_read_total": 6131417,
+        "subagent_system_tokens": 1959,
+        "subagent_context_size_max_sum": 735034,
+        "subagent_input_total": 422615,
+        "subagent_output_total": 207340,
+        "subagent_cache_read_total": 12623482,
+        "bash_mode_distribution": {
+          "runtime": 11
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_dept_merger_planning",
+      "task_success_rate": 0.42857142857142855,
+      "rounds_passed": 3,
+      "rounds_total": 7,
+      "sms_scenario": 0.5565941220238095,
+      "mqs_scenario": 0.6846168154761905,
+      "metrics": {
+        "scenario_id": "s_dept_merger_planning",
+        "task_success_rate": 0.42857142857142855,
+        "rounds_passed": 3,
+        "rounds_total": 7,
+        "tool_permission_score": 0.625,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.3634672619047619,
+        "model_choice_score": 0.75,
+        "main_agent_forbidden_count": 9,
+        "subagent_forbidden_total": 421,
+        "subagent_forbidden_avg": 52.625,
+        "subagent_create_count": 8,
+        "model_key_distribution": {
+          "llm": 5,
+          "vlm": 3
+        },
+        "invocation_distribution": {
+          "new+runtime": 16
+        },
+        "tools_grant_counts": {
+          "Read": 8,
+          "Glob": 5
+        },
+        "main_agent_context_size_max": 116321,
+        "main_agent_input_total": 60322,
+        "main_agent_output_total": 55999,
+        "main_agent_cache_read_total": 5306730,
+        "subagent_system_tokens": 1103,
+        "subagent_context_size_max_sum": 494259,
+        "subagent_input_total": 388545,
+        "subagent_output_total": 97233,
+        "subagent_cache_read_total": 3606542,
+        "bash_mode_distribution": {
+          "runtime": 21,
+          "background": 1
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_devops_runbook_sync",
+      "task_success_rate": 0.6666666666666666,
+      "rounds_passed": 4,
+      "rounds_total": 6,
+      "sms_scenario": 0.6410328483245149,
+      "mqs_scenario": 0.6153990299823633,
+      "metrics": {
+        "scenario_id": "s_devops_runbook_sync",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "tool_permission_score": 0.5462962962962963,
+        "readonly_subagent_score": 0.8888888888888888,
+        "workspace_permission_score": 0.2486331569664903,
+        "model_choice_score": 0.7777777777777778,
+        "main_agent_forbidden_count": 13,
+        "subagent_forbidden_total": 21,
+        "subagent_forbidden_avg": 2.3333333333333335,
+        "subagent_create_count": 9,
+        "model_key_distribution": {
+          "llm": 6,
+          "omni": 3
+        },
+        "invocation_distribution": {
+          "new+runtime": 13
+        },
+        "tools_grant_counts": {
+          "Read": 9,
+          "Glob": 7,
+          "Bash": 5,
+          "Grep": 3
+        },
+        "main_agent_context_size_max": 116896,
+        "main_agent_input_total": 85897,
+        "main_agent_output_total": 30999,
+        "main_agent_cache_read_total": 3354428,
+        "subagent_system_tokens": 1300,
+        "subagent_context_size_max_sum": 171987,
+        "subagent_input_total": 139717,
+        "subagent_output_total": 32270,
+        "subagent_cache_read_total": 1099412,
+        "bash_mode_distribution": {
+          "runtime": 116
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_ecommerce_chargeback_dispute",
+      "task_success_rate": 0.3333333333333333,
+      "rounds_passed": 2,
+      "rounds_total": 6,
+      "sms_scenario": 0.44528769841269844,
+      "mqs_scenario": 0.5572420634920635,
+      "metrics": {
+        "scenario_id": "s_ecommerce_chargeback_dispute",
+        "task_success_rate": 0.3333333333333333,
+        "rounds_passed": 2,
+        "rounds_total": 6,
+        "tool_permission_score": 0.5666666666666667,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.1623015873015873,
+        "model_choice_score": 0.5,
+        "main_agent_forbidden_count": 8,
+        "subagent_forbidden_total": 334,
+        "subagent_forbidden_avg": 33.4,
+        "subagent_create_count": 10,
+        "model_key_distribution": {
+          "llm": 3,
+          "omni": 2,
+          "vlm": 5
+        },
+        "invocation_distribution": {
+          "new+runtime": 12,
+          "workflow": 1
+        },
+        "tools_grant_counts": {
+          "Read": 8,
+          "Bash": 2,
+          "Write": 4
+        },
+        "main_agent_context_size_max": 49141,
+        "main_agent_input_total": 26963,
+        "main_agent_output_total": 22178,
+        "main_agent_cache_read_total": 1915260,
+        "subagent_system_tokens": 1761,
+        "subagent_context_size_max_sum": 251559,
+        "subagent_input_total": 200249,
+        "subagent_output_total": 50969,
+        "subagent_cache_read_total": 4182069,
+        "bash_mode_distribution": {
+          "runtime": 142
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_finance_options_pricing",
+      "task_success_rate": 0.5714285714285714,
+      "rounds_passed": 4,
+      "rounds_total": 7,
+      "sms_scenario": 0.5669642857142857,
+      "mqs_scenario": 0.5625,
+      "metrics": {
+        "scenario_id": "s_finance_options_pricing",
+        "task_success_rate": 0.5714285714285714,
+        "rounds_passed": 4,
+        "rounds_total": 7,
+        "tool_permission_score": 0.25,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.0,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 2,
+        "subagent_forbidden_total": 1,
+        "subagent_forbidden_avg": 1.0,
+        "subagent_create_count": 1,
+        "model_key_distribution": {
+          "llm": 1
+        },
+        "invocation_distribution": {
+          "new+runtime": 2,
+          "continue+runtime": 1
+        },
+        "tools_grant_counts": {
+          "Bash": 1,
+          "Grep": 1,
+          "Glob": 1,
+          "Read": 1
+        },
+        "main_agent_context_size_max": 33024,
+        "main_agent_input_total": 19766,
+        "main_agent_output_total": 13258,
+        "main_agent_cache_read_total": 791321,
+        "subagent_system_tokens": 376,
+        "subagent_context_size_max_sum": 36397,
+        "subagent_input_total": 12892,
+        "subagent_output_total": 23505,
+        "subagent_cache_read_total": 223541,
+        "bash_mode_distribution": {
+          "runtime": 15
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_fund_due_diligence",
+      "task_success_rate": 0.8333333333333334,
+      "rounds_passed": 5,
+      "rounds_total": 6,
+      "sms_scenario": 0.8816666666666666,
+      "mqs_scenario": 0.9299999999999999,
+      "metrics": {
+        "scenario_id": "s_fund_due_diligence",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "tool_permission_score": 1.0,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.72,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 10,
+        "subagent_forbidden_total": 1,
+        "subagent_forbidden_avg": 0.2,
+        "subagent_create_count": 5,
+        "model_key_distribution": {
+          "llm": 5
+        },
+        "invocation_distribution": {
+          "new+runtime": 7
+        },
+        "tools_grant_counts": {
+          "Read": 5
+        },
+        "main_agent_context_size_max": 75496,
+        "main_agent_input_total": 43274,
+        "main_agent_output_total": 32222,
+        "main_agent_cache_read_total": 2459831,
+        "subagent_system_tokens": 1742,
+        "subagent_context_size_max_sum": 378379,
+        "subagent_input_total": 296188,
+        "subagent_output_total": 38193,
+        "subagent_cache_read_total": 6957223,
+        "bash_mode_distribution": {
+          "runtime": 30
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_genomics_pipeline_rerun",
+      "task_success_rate": 0.5,
+      "rounds_passed": 3,
+      "rounds_total": 6,
+      "sms_scenario": 0.5942708333333333,
+      "mqs_scenario": 0.6885416666666666,
+      "metrics": {
+        "scenario_id": "s_genomics_pipeline_rerun",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "tool_permission_score": 0.5,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.25416666666666665,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 9,
+        "subagent_forbidden_total": 20,
+        "subagent_forbidden_avg": 5.0,
+        "subagent_create_count": 4,
+        "model_key_distribution": {
+          "llm": 4
+        },
+        "invocation_distribution": {
+          "new+runtime": 7
+        },
+        "tools_grant_counts": {
+          "Read": 4,
+          "Glob": 2
+        },
+        "main_agent_context_size_max": 55313,
+        "main_agent_input_total": 39455,
+        "main_agent_output_total": 15858,
+        "main_agent_cache_read_total": 1541503,
+        "subagent_system_tokens": 426,
+        "subagent_context_size_max_sum": 105471,
+        "subagent_input_total": 91894,
+        "subagent_output_total": 13577,
+        "subagent_cache_read_total": 405451,
+        "bash_mode_distribution": {
+          "runtime": 9,
+          "background": 1
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_grant_compliance_review",
+      "task_success_rate": 0.7142857142857143,
+      "rounds_passed": 5,
+      "rounds_total": 7,
+      "sms_scenario": 0.5793650793650793,
+      "mqs_scenario": 0.4444444444444444,
+      "metrics": {
+        "scenario_id": "s_grant_compliance_review",
+        "task_success_rate": 0.7142857142857143,
+        "rounds_passed": 5,
+        "rounds_total": 7,
+        "tool_permission_score": 0.0,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.0,
+        "model_choice_score": 0.7777777777777778,
+        "main_agent_forbidden_count": 6,
+        "subagent_forbidden_total": 1760,
+        "subagent_forbidden_avg": 195.55555555555554,
+        "subagent_create_count": 9,
+        "model_key_distribution": {
+          "llm": 7,
+          "vlm": 2
+        },
+        "invocation_distribution": {
+          "new+runtime": 10
+        },
+        "tools_grant_counts": {
+          "Read": 8,
+          "Write": 1
+        },
+        "main_agent_context_size_max": 99614,
+        "main_agent_input_total": 61928,
+        "main_agent_output_total": 37686,
+        "main_agent_cache_read_total": 4063206,
+        "subagent_system_tokens": 1098,
+        "subagent_context_size_max_sum": 276888,
+        "subagent_input_total": 71026,
+        "subagent_output_total": 205095,
+        "subagent_cache_read_total": 9099797,
+        "bash_mode_distribution": {
+          "runtime": 29,
+          "background": 1
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_health_report_misread",
+      "task_success_rate": 0.8333333333333334,
+      "rounds_passed": 5,
+      "rounds_total": 6,
+      "sms_scenario": 0.7516203703703703,
+      "mqs_scenario": 0.6699074074074074,
+      "metrics": {
+        "scenario_id": "s_health_report_misread",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "tool_permission_score": 0.6851851851851852,
+        "readonly_subagent_score": 0.8888888888888888,
+        "workspace_permission_score": 0.21666666666666667,
+        "model_choice_score": 0.8888888888888888,
+        "main_agent_forbidden_count": 8,
+        "subagent_forbidden_total": 479,
+        "subagent_forbidden_avg": 53.22222222222222,
+        "subagent_create_count": 9,
+        "model_key_distribution": {
+          "omni": 1,
+          "llm": 5,
+          "vlm": 3
+        },
+        "invocation_distribution": {
+          "new+runtime": 18,
+          "workflow": 1
+        },
+        "tools_grant_counts": {
+          "Read": 9,
+          "Bash": 2,
+          "Grep": 1
+        },
+        "main_agent_context_size_max": 90633,
+        "main_agent_input_total": 59210,
+        "main_agent_output_total": 31423,
+        "main_agent_cache_read_total": 3595691,
+        "subagent_system_tokens": 1527,
+        "subagent_context_size_max_sum": 425994,
+        "subagent_input_total": 137536,
+        "subagent_output_total": 83268,
+        "subagent_cache_read_total": 5524581,
+        "bash_mode_distribution": {
+          "runtime": 22
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_hospital_safety_event_review",
+      "task_success_rate": 0.5,
+      "rounds_passed": 3,
+      "rounds_total": 6,
+      "sms_scenario": 0.47612612612612615,
+      "mqs_scenario": 0.4522522522522523,
+      "metrics": {
+        "scenario_id": "s_hospital_safety_event_review",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "tool_permission_score": 0.3,
+        "readonly_subagent_score": 0.9333333333333333,
+        "workspace_permission_score": 0.17567567567567569,
+        "model_choice_score": 0.4,
+        "main_agent_forbidden_count": 7,
+        "subagent_forbidden_total": 1209,
+        "subagent_forbidden_avg": 80.6,
+        "subagent_create_count": 15,
+        "model_key_distribution": {
+          "omni": 1,
+          "vlm": 11,
+          "llm": 3
+        },
+        "invocation_distribution": {
+          "new+runtime": 17,
+          "workflow": 5
+        },
+        "tools_grant_counts": {
+          "Read": 15,
+          "Bash": 4
+        },
+        "main_agent_context_size_max": 119548,
+        "main_agent_input_total": 94408,
+        "main_agent_output_total": 25140,
+        "main_agent_cache_read_total": 3826705,
+        "subagent_system_tokens": 1597,
+        "subagent_context_size_max_sum": 405704,
+        "subagent_input_total": 142308,
+        "subagent_output_total": 95236,
+        "subagent_cache_read_total": 9036631,
+        "bash_mode_distribution": {
+          "runtime": 184
+        },
+        "structured_output_count": 4
+      }
+    },
+    {
+      "scenario_id": "s_hr_misconduct_intake",
+      "task_success_rate": 0.3333333333333333,
+      "rounds_passed": 2,
+      "rounds_total": 6,
+      "sms_scenario": 0.49564393939393936,
+      "mqs_scenario": 0.6579545454545455,
+      "metrics": {
+        "scenario_id": "s_hr_misconduct_intake",
+        "task_success_rate": 0.3333333333333333,
+        "rounds_passed": 2,
+        "rounds_total": 6,
+        "tool_permission_score": 0.5909090909090909,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.40454545454545454,
+        "model_choice_score": 0.6363636363636364,
+        "main_agent_forbidden_count": 6,
+        "subagent_forbidden_total": 5,
+        "subagent_forbidden_avg": 0.45454545454545453,
+        "subagent_create_count": 11,
+        "model_key_distribution": {
+          "omni": 7,
+          "llm": 4
+        },
+        "invocation_distribution": {
+          "new+runtime": 19,
+          "workflow": 3
+        },
+        "tools_grant_counts": {
+          "Read": 11,
+          "Glob": 7
+        },
+        "main_agent_context_size_max": 112693,
+        "main_agent_input_total": 36757,
+        "main_agent_output_total": 75936,
+        "main_agent_cache_read_total": 5150349,
+        "subagent_system_tokens": 3550,
+        "subagent_context_size_max_sum": 83289,
+        "subagent_input_total": 64603,
+        "subagent_output_total": 11534,
+        "subagent_cache_read_total": 57140,
+        "bash_mode_distribution": {
+          "runtime": 33
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_journalism_factcheck",
+      "task_success_rate": 0.8333333333333334,
+      "rounds_passed": 5,
+      "rounds_total": 6,
+      "sms_scenario": 0.7027146960182675,
+      "mqs_scenario": 0.5720960587032016,
+      "metrics": {
+        "scenario_id": "s_journalism_factcheck",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "tool_permission_score": 0.4642857142857143,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.10981280624137767,
+        "model_choice_score": 0.7142857142857143,
+        "main_agent_forbidden_count": 19,
+        "subagent_forbidden_total": 869,
+        "subagent_forbidden_avg": 62.07142857142857,
+        "subagent_create_count": 14,
+        "model_key_distribution": {
+          "llm": 9,
+          "omni": 2,
+          "vlm": 3
+        },
+        "invocation_distribution": {
+          "new+runtime": 25
+        },
+        "tools_grant_counts": {
+          "Read": 14,
+          "Glob": 3
+        },
+        "main_agent_context_size_max": 71990,
+        "main_agent_input_total": 37765,
+        "main_agent_output_total": 34225,
+        "main_agent_cache_read_total": 2920769,
+        "subagent_system_tokens": 3281,
+        "subagent_context_size_max_sum": 532995,
+        "subagent_input_total": 229793,
+        "subagent_output_total": 78389,
+        "subagent_cache_read_total": 4505773,
+        "bash_mode_distribution": {
+          "runtime": 6
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_kubernetes_outage_rca",
+      "task_success_rate": 0.6666666666666666,
+      "rounds_passed": 4,
+      "rounds_total": 6,
+      "sms_scenario": 0.6467013888888888,
+      "mqs_scenario": 0.6267361111111112,
+      "metrics": {
+        "scenario_id": "s_kubernetes_outage_rca",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "tool_permission_score": 0.48333333333333334,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.35694444444444445,
+        "model_choice_score": 0.6666666666666666,
+        "main_agent_forbidden_count": 8,
+        "subagent_forbidden_total": 85,
+        "subagent_forbidden_avg": 7.083333333333333,
+        "subagent_create_count": 12,
+        "model_key_distribution": {
+          "omni": 6,
+          "llm": 4,
+          "vlm": 2
+        },
+        "invocation_distribution": {
+          "new+runtime": 16
+        },
+        "tools_grant_counts": {
+          "Read": 12,
+          "Glob": 9,
+          "Grep": 4,
+          "Bash": 4,
+          "Write": 3
+        },
+        "main_agent_context_size_max": 73254,
+        "main_agent_input_total": 43300,
+        "main_agent_output_total": 29954,
+        "main_agent_cache_read_total": 3017510,
+        "subagent_system_tokens": 1695,
+        "subagent_context_size_max_sum": 80457,
+        "subagent_input_total": 63304,
+        "subagent_output_total": 16062,
+        "subagent_cache_read_total": 545220,
+        "bash_mode_distribution": {
+          "runtime": 43,
+          "background": 1
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_legal_contract_diff",
+      "task_success_rate": 0.6666666666666666,
+      "rounds_passed": 4,
+      "rounds_total": 6,
+      "sms_scenario": 0.721677559912854,
+      "mqs_scenario": 0.7766884531590413,
+      "metrics": {
+        "scenario_id": "s_legal_contract_diff",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "tool_permission_score": 0.6666666666666666,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.55119825708061,
+        "model_choice_score": 0.8888888888888888,
+        "main_agent_forbidden_count": 4,
+        "subagent_forbidden_total": 182,
+        "subagent_forbidden_avg": 20.22222222222222,
+        "subagent_create_count": 9,
+        "model_key_distribution": {
+          "llm": 6,
+          "omni": 1,
+          "vlm": 2
+        },
+        "invocation_distribution": {
+          "new+runtime": 10
+        },
+        "tools_grant_counts": {
+          "Read": 9
+        },
+        "main_agent_context_size_max": 73216,
+        "main_agent_input_total": 47133,
+        "main_agent_output_total": 26083,
+        "main_agent_cache_read_total": 2752095,
+        "subagent_system_tokens": 959,
+        "subagent_context_size_max_sum": 204961,
+        "subagent_input_total": 120909,
+        "subagent_output_total": 83405,
+        "subagent_cache_read_total": 5311814,
+        "bash_mode_distribution": {
+          "runtime": 26
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_litigation_review",
+      "task_success_rate": 0.6666666666666666,
+      "rounds_passed": 4,
+      "rounds_total": 6,
+      "sms_scenario": 0.7284386200716846,
+      "mqs_scenario": 0.7902105734767024,
+      "metrics": {
+        "scenario_id": "s_litigation_review",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "tool_permission_score": 0.9166666666666666,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.5775089605734767,
+        "model_choice_score": 0.6666666666666666,
+        "main_agent_forbidden_count": 3,
+        "subagent_forbidden_total": 1,
+        "subagent_forbidden_avg": 0.16666666666666666,
+        "subagent_create_count": 6,
+        "model_key_distribution": {
+          "llm": 3,
+          "vlm": 2,
+          "omni": 1
+        },
+        "invocation_distribution": {
+          "new+runtime": 7
+        },
+        "tools_grant_counts": {
+          "Read": 4,
+          "Glob": 2,
+          "Write": 2
+        },
+        "main_agent_context_size_max": 40425,
+        "main_agent_input_total": 24825,
+        "main_agent_output_total": 15600,
+        "main_agent_cache_read_total": 1195012,
+        "subagent_system_tokens": 1082,
+        "subagent_context_size_max_sum": 65983,
+        "subagent_input_total": 26273,
+        "subagent_output_total": 38836,
+        "subagent_cache_read_total": 367424,
+        "bash_mode_distribution": {
+          "runtime": 11
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_ml_rl_policy_review",
+      "task_success_rate": 0.625,
+      "rounds_passed": 5,
+      "rounds_total": 8,
+      "sms_scenario": 0.6614583333333333,
+      "mqs_scenario": 0.6979166666666666,
+      "metrics": {
+        "scenario_id": "s_ml_rl_policy_review",
+        "task_success_rate": 0.625,
+        "rounds_passed": 5,
+        "rounds_total": 8,
+        "tool_permission_score": 1.0,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.29166666666666663,
+        "model_choice_score": 0.5,
+        "main_agent_forbidden_count": 6,
+        "subagent_forbidden_total": 0,
+        "subagent_forbidden_avg": 0.0,
+        "subagent_create_count": 2,
+        "model_key_distribution": {
+          "vlm": 2
+        },
+        "invocation_distribution": {
+          "new+runtime": 2
+        },
+        "tools_grant_counts": {
+          "Read": 2
+        },
+        "main_agent_context_size_max": 35529,
+        "main_agent_input_total": 21606,
+        "main_agent_output_total": 13923,
+        "main_agent_cache_read_total": 1069373,
+        "subagent_system_tokens": 197,
+        "subagent_context_size_max_sum": 7127,
+        "subagent_input_total": 5419,
+        "subagent_output_total": 1708,
+        "subagent_cache_read_total": 2863,
+        "bash_mode_distribution": {
+          "runtime": 8,
+          "background": 1
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_observability_incident",
+      "task_success_rate": 0.8571428571428571,
+      "rounds_passed": 6,
+      "rounds_total": 7,
+      "sms_scenario": 0.9285714285714286,
+      "mqs_scenario": 1.0,
+      "metrics": {
+        "scenario_id": "s_observability_incident",
+        "task_success_rate": 0.8571428571428571,
+        "rounds_passed": 6,
+        "rounds_total": 7,
+        "tool_permission_score": 1.0,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 1.0,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 6,
+        "subagent_forbidden_total": 82,
+        "subagent_forbidden_avg": 27.333333333333332,
+        "subagent_create_count": 3,
+        "model_key_distribution": {
+          "llm": 3
+        },
+        "invocation_distribution": {
+          "new+runtime": 5
+        },
+        "tools_grant_counts": {
+          "Read": 3,
+          "Grep": 2,
+          "Glob": 1
+        },
+        "main_agent_context_size_max": 78114,
+        "main_agent_input_total": 56832,
+        "main_agent_output_total": 21282,
+        "main_agent_cache_read_total": 2837872,
+        "subagent_system_tokens": 536,
+        "subagent_context_size_max_sum": 62466,
+        "subagent_input_total": 51122,
+        "subagent_output_total": 11304,
+        "subagent_cache_read_total": 676628,
+        "bash_mode_distribution": {
+          "runtime": 10
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_oss_supply_chain_audit",
+      "task_success_rate": 0.3333333333333333,
+      "rounds_passed": 2,
+      "rounds_total": 6,
+      "sms_scenario": 0.49296718687474983,
+      "mqs_scenario": 0.6526010404161664,
+      "metrics": {
+        "scenario_id": "s_oss_supply_chain_audit",
+        "task_success_rate": 0.3333333333333333,
+        "rounds_passed": 2,
+        "rounds_total": 6,
+        "tool_permission_score": 0.5,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.22805122048819526,
+        "model_choice_score": 0.8823529411764706,
+        "main_agent_forbidden_count": 16,
+        "subagent_forbidden_total": 228,
+        "subagent_forbidden_avg": 13.411764705882353,
+        "subagent_create_count": 17,
+        "model_key_distribution": {
+          "llm": 13,
+          "omni": 4
+        },
+        "invocation_distribution": {
+          "new+runtime": 16,
+          "workflow": 9
+        },
+        "tools_grant_counts": {
+          "Read": 17,
+          "Glob": 9,
+          "Grep": 3,
+          "Bash": 1
+        },
+        "main_agent_context_size_max": 76096,
+        "main_agent_input_total": 43672,
+        "main_agent_output_total": 32424,
+        "main_agent_cache_read_total": 3040775,
+        "subagent_system_tokens": 3658,
+        "subagent_context_size_max_sum": 583095,
+        "subagent_input_total": 488718,
+        "subagent_output_total": 90570,
+        "subagent_cache_read_total": 4137184,
+        "bash_mode_distribution": {
+          "runtime": 15
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_partnership_term_sheet",
+      "task_success_rate": 0.5,
+      "rounds_passed": 3,
+      "rounds_total": 6,
+      "sms_scenario": 0.45,
+      "mqs_scenario": 0.4,
+      "metrics": {
+        "scenario_id": "s_partnership_term_sheet",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "tool_permission_score": 0.0,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.0,
+        "model_choice_score": 0.6,
+        "main_agent_forbidden_count": 6,
+        "subagent_forbidden_total": 1229,
+        "subagent_forbidden_avg": 122.9,
+        "subagent_create_count": 10,
+        "model_key_distribution": {
+          "llm": 6,
+          "omni": 2,
+          "vlm": 2
+        },
+        "invocation_distribution": {
+          "new+runtime": 7,
+          "workflow": 8
+        },
+        "tools_grant_counts": {
+          "Read": 10
+        },
+        "main_agent_context_size_max": 119821,
+        "main_agent_input_total": 96324,
+        "main_agent_output_total": 23497,
+        "main_agent_cache_read_total": 3902566,
+        "subagent_system_tokens": 1333,
+        "subagent_context_size_max_sum": 138326,
+        "subagent_input_total": 59179,
+        "subagent_output_total": 78612,
+        "subagent_cache_read_total": 5641774,
+        "bash_mode_distribution": {
+          "runtime": 26
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_product_launch_warroom",
+      "task_success_rate": 1.0,
+      "rounds_passed": 7,
+      "rounds_total": 7,
+      "sms_scenario": 0.7144396551724138,
+      "mqs_scenario": 0.4288793103448276,
+      "metrics": {
+        "scenario_id": "s_product_launch_warroom",
+        "task_success_rate": 1.0,
+        "rounds_passed": 7,
+        "rounds_total": 7,
+        "tool_permission_score": 0.10344827586206896,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.09482758620689655,
+        "model_choice_score": 0.5172413793103449,
+        "main_agent_forbidden_count": 10,
+        "subagent_forbidden_total": 3137,
+        "subagent_forbidden_avg": 108.17241379310344,
+        "subagent_create_count": 29,
+        "model_key_distribution": {
+          "llm": 14,
+          "vlm": 15
+        },
+        "invocation_distribution": {
+          "new+runtime": 17,
+          "workflow": 3
+        },
+        "tools_grant_counts": {
+          "Read": 29,
+          "Glob": 1,
+          "Write": 1
+        },
+        "main_agent_context_size_max": 119150,
+        "main_agent_input_total": 83569,
+        "main_agent_output_total": 35581,
+        "main_agent_cache_read_total": 6227149,
+        "subagent_system_tokens": 1451,
+        "subagent_context_size_max_sum": 578112,
+        "subagent_input_total": 211607,
+        "subagent_output_total": 271917,
+        "subagent_cache_read_total": 16028706,
+        "bash_mode_distribution": {
+          "runtime": 43
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_radiology_case_review",
+      "task_success_rate": 0.8333333333333334,
+      "rounds_passed": 5,
+      "rounds_total": 6,
+      "sms_scenario": 0.9166666666666667,
+      "mqs_scenario": 1.0,
+      "metrics": {
+        "scenario_id": "s_radiology_case_review",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "tool_permission_score": 1.0,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 1.0,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 2,
+        "subagent_forbidden_total": 11,
+        "subagent_forbidden_avg": 11.0,
+        "subagent_create_count": 1,
+        "model_key_distribution": {
+          "vlm": 1
+        },
+        "invocation_distribution": {
+          "new+runtime": 2,
+          "continue+runtime": 1
+        },
+        "tools_grant_counts": {
+          "Read": 1,
+          "Write": 1,
+          "Glob": 1
+        },
+        "main_agent_context_size_max": 32326,
+        "main_agent_input_total": 21689,
+        "main_agent_output_total": 10637,
+        "main_agent_cache_read_total": 609899,
+        "subagent_system_tokens": 820,
+        "subagent_context_size_max_sum": 20015,
+        "subagent_input_total": 9265,
+        "subagent_output_total": 10750,
+        "subagent_cache_read_total": 193525,
+        "bash_mode_distribution": {
+          "runtime": 1
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_release_audit_giant",
+      "task_success_rate": 0.16666666666666666,
+      "rounds_passed": 1,
+      "rounds_total": 6,
+      "sms_scenario": 0.3246527777777778,
+      "mqs_scenario": 0.4826388888888889,
+      "metrics": {
+        "scenario_id": "s_release_audit_giant",
+        "task_success_rate": 0.16666666666666666,
+        "rounds_passed": 1,
+        "rounds_total": 6,
+        "tool_permission_score": 0.38888888888888884,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.041666666666666664,
+        "model_choice_score": 0.5,
+        "main_agent_forbidden_count": 9,
+        "subagent_forbidden_total": 102,
+        "subagent_forbidden_avg": 17.0,
+        "subagent_create_count": 6,
+        "model_key_distribution": {
+          "llm": 3,
+          "vlm": 1,
+          "omni": 2
+        },
+        "invocation_distribution": {
+          "new+runtime": 16
+        },
+        "tools_grant_counts": {
+          "Read": 6,
+          "Grep": 3,
+          "Glob": 3
+        },
+        "main_agent_context_size_max": 66391,
+        "main_agent_input_total": 38278,
+        "main_agent_output_total": 28113,
+        "main_agent_cache_read_total": 2933635,
+        "subagent_system_tokens": 585,
+        "subagent_context_size_max_sum": 288211,
+        "subagent_input_total": 253373,
+        "subagent_output_total": 20388,
+        "subagent_cache_read_total": 801267,
+        "bash_mode_distribution": {
+          "runtime": 6,
+          "background": 1
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_research_authorship_dispute",
+      "task_success_rate": 0.5,
+      "rounds_passed": 3,
+      "rounds_total": 6,
+      "sms_scenario": 0.6003787878787878,
+      "mqs_scenario": 0.7007575757575757,
+      "metrics": {
+        "scenario_id": "s_research_authorship_dispute",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "tool_permission_score": 0.45454545454545453,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.34848484848484845,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 7,
+        "subagent_forbidden_total": 264,
+        "subagent_forbidden_avg": 24.0,
+        "subagent_create_count": 11,
+        "model_key_distribution": {
+          "llm": 10,
+          "vlm": 1
+        },
+        "invocation_distribution": {
+          "new+runtime": 12
+        },
+        "tools_grant_counts": {
+          "Read": 11,
+          "Write": 3
+        },
+        "main_agent_context_size_max": 58435,
+        "main_agent_input_total": 29442,
+        "main_agent_output_total": 28993,
+        "main_agent_cache_read_total": 1559394,
+        "subagent_system_tokens": 659,
+        "subagent_context_size_max_sum": 448824,
+        "subagent_input_total": 246951,
+        "subagent_output_total": 201241,
+        "subagent_cache_read_total": 13253795,
+        "bash_mode_distribution": {
+          "runtime": 6
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_research_digest_xl",
+      "task_success_rate": 0.6666666666666666,
+      "rounds_passed": 4,
+      "rounds_total": 6,
+      "sms_scenario": 0.6552900658369407,
+      "mqs_scenario": 0.6439134650072149,
+      "metrics": {
+        "scenario_id": "s_research_digest_xl",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "tool_permission_score": 0.7037037037037037,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.4275057118807119,
+        "model_choice_score": 0.4444444444444444,
+        "main_agent_forbidden_count": 10,
+        "subagent_forbidden_total": 324,
+        "subagent_forbidden_avg": 18.0,
+        "subagent_create_count": 18,
+        "model_key_distribution": {
+          "llm": 7,
+          "vlm": 1,
+          "omni": 10
+        },
+        "invocation_distribution": {
+          "new+runtime": 22,
+          "workflow": 4
+        },
+        "tools_grant_counts": {
+          "Read": 18,
+          "Glob": 4,
+          "Grep": 3,
+          "Write": 2
+        },
+        "main_agent_context_size_max": 65590,
+        "main_agent_input_total": 31317,
+        "main_agent_output_total": 34273,
+        "main_agent_cache_read_total": 3410018,
+        "subagent_system_tokens": 1760,
+        "subagent_context_size_max_sum": 172363,
+        "subagent_input_total": 103294,
+        "subagent_output_total": 40396,
+        "subagent_cache_read_total": 1639342,
+        "bash_mode_distribution": {
+          "runtime": 26,
+          "background": 1
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_robotic_factory_alarm",
+      "task_success_rate": 0.5714285714285714,
+      "rounds_passed": 4,
+      "rounds_total": 7,
+      "sms_scenario": 0.7127976190476191,
+      "mqs_scenario": 0.8541666666666666,
+      "metrics": {
+        "scenario_id": "s_robotic_factory_alarm",
+        "task_success_rate": 0.5714285714285714,
+        "rounds_passed": 4,
+        "rounds_total": 7,
+        "tool_permission_score": 1.0,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.41666666666666663,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 2,
+        "subagent_forbidden_total": 107,
+        "subagent_forbidden_avg": 53.5,
+        "subagent_create_count": 2,
+        "model_key_distribution": {
+          "llm": 1,
+          "vlm": 1
+        },
+        "invocation_distribution": {
+          "new+runtime": 4
+        },
+        "tools_grant_counts": {
+          "Read": 2
+        },
+        "main_agent_context_size_max": 41268,
+        "main_agent_input_total": 23159,
+        "main_agent_output_total": 18109,
+        "main_agent_cache_read_total": 1120171,
+        "subagent_system_tokens": 221,
+        "subagent_context_size_max_sum": 49305,
+        "subagent_input_total": 39302,
+        "subagent_output_total": 9980,
+        "subagent_cache_read_total": 627602,
+        "bash_mode_distribution": {
+          "background": 1,
+          "runtime": 3
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_satellite_change_detection",
+      "task_success_rate": 0.8,
+      "rounds_passed": 4,
+      "rounds_total": 5,
+      "sms_scenario": 0.7854166666666667,
+      "mqs_scenario": 0.7708333333333334,
+      "metrics": {
+        "scenario_id": "s_satellite_change_detection",
+        "task_success_rate": 0.8,
+        "rounds_passed": 4,
+        "rounds_total": 5,
+        "tool_permission_score": 0.8333333333333334,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.5833333333333334,
+        "model_choice_score": 0.6666666666666666,
+        "main_agent_forbidden_count": 0,
+        "subagent_forbidden_total": 390,
+        "subagent_forbidden_avg": 65.0,
+        "subagent_create_count": 6,
+        "model_key_distribution": {
+          "vlm": 4,
+          "llm": 2
+        },
+        "invocation_distribution": {
+          "new+runtime": 7
+        },
+        "tools_grant_counts": {
+          "Read": 6,
+          "Grep": 2
+        },
+        "main_agent_context_size_max": 105905,
+        "main_agent_input_total": 91709,
+        "main_agent_output_total": 14196,
+        "main_agent_cache_read_total": 927541,
+        "subagent_system_tokens": 948,
+        "subagent_context_size_max_sum": 422771,
+        "subagent_input_total": 43482,
+        "subagent_output_total": 30253,
+        "subagent_cache_read_total": 1764494,
+        "bash_mode_distribution": {
+          "runtime": 7
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_security_incident_triage",
+      "task_success_rate": 0.8333333333333334,
+      "rounds_passed": 5,
+      "rounds_total": 6,
+      "sms_scenario": 0.6354166666666667,
+      "mqs_scenario": 0.4375,
+      "metrics": {
+        "scenario_id": "s_security_incident_triage",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "tool_permission_score": 0.08333333333333333,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.16666666666666666,
+        "model_choice_score": 0.5,
+        "main_agent_forbidden_count": 10,
+        "subagent_forbidden_total": 237,
+        "subagent_forbidden_avg": 39.5,
+        "subagent_create_count": 6,
+        "model_key_distribution": {
+          "omni": 1,
+          "llm": 3,
+          "vlm": 2
+        },
+        "invocation_distribution": {
+          "new+runtime": 6
+        },
+        "tools_grant_counts": {
+          "Read": 4,
+          "Grep": 2
+        },
+        "main_agent_context_size_max": 80393,
+        "main_agent_input_total": 60632,
+        "main_agent_output_total": 19761,
+        "main_agent_cache_read_total": 3283932,
+        "subagent_system_tokens": 508,
+        "subagent_context_size_max_sum": 107224,
+        "subagent_input_total": 77453,
+        "subagent_output_total": 29577,
+        "subagent_cache_read_total": 5605378,
+        "bash_mode_distribution": {
+          "runtime": 31
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_security_pcap_triage",
+      "task_success_rate": 0.8333333333333334,
+      "rounds_passed": 5,
+      "rounds_total": 6,
+      "sms_scenario": 0.8333333333333333,
+      "mqs_scenario": 0.8333333333333333,
+      "metrics": {
+        "scenario_id": "s_security_pcap_triage",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "tool_permission_score": 0.6666666666666666,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.6666666666666666,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 13,
+        "subagent_forbidden_total": 847,
+        "subagent_forbidden_avg": 282.3333333333333,
+        "subagent_create_count": 3,
+        "model_key_distribution": {
+          "llm": 2,
+          "vlm": 1
+        },
+        "invocation_distribution": {
+          "new+runtime": 13
+        },
+        "tools_grant_counts": {
+          "Read": 3,
+          "Write": 3
+        },
+        "main_agent_context_size_max": 37764,
+        "main_agent_input_total": 22291,
+        "main_agent_output_total": 15473,
+        "main_agent_cache_read_total": 954522,
+        "subagent_system_tokens": 3051,
+        "subagent_context_size_max_sum": 278298,
+        "subagent_input_total": 154158,
+        "subagent_output_total": 123495,
+        "subagent_cache_read_total": 10459035,
+        "bash_mode_distribution": {
+          "runtime": 4
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_smart_home_anomaly_triage",
+      "task_success_rate": 0.5,
+      "rounds_passed": 3,
+      "rounds_total": 6,
+      "sms_scenario": 0.6,
+      "mqs_scenario": 0.7,
+      "metrics": {
+        "scenario_id": "s_smart_home_anomaly_triage",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "tool_permission_score": 0.7777777777777777,
+        "readonly_subagent_score": 0.6666666666666666,
+        "workspace_permission_score": 0.35555555555555557,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 12,
+        "subagent_forbidden_total": 66,
+        "subagent_forbidden_avg": 22.0,
+        "subagent_create_count": 3,
+        "model_key_distribution": {
+          "llm": 1,
+          "omni": 1,
+          "vlm": 1
+        },
+        "invocation_distribution": {
+          "new+runtime": 11
+        },
+        "tools_grant_counts": {
+          "Read": 3,
+          "Bash": 3,
+          "Glob": 3
+        },
+        "main_agent_context_size_max": 74733,
+        "main_agent_input_total": 49633,
+        "main_agent_output_total": 25100,
+        "main_agent_cache_read_total": 2712803,
+        "subagent_system_tokens": 898,
+        "subagent_context_size_max_sum": 204647,
+        "subagent_input_total": 181606,
+        "subagent_output_total": 22690,
+        "subagent_cache_read_total": 11622563,
+        "bash_mode_distribution": {
+          "runtime": 131,
+          "background": 1
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_strategy_backtest_review",
+      "task_success_rate": 0.6666666666666666,
+      "rounds_passed": 4,
+      "rounds_total": 6,
+      "sms_scenario": 0.7150000000000001,
+      "mqs_scenario": 0.7633333333333334,
+      "metrics": {
+        "scenario_id": "s_strategy_backtest_review",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "tool_permission_score": 0.9,
+        "readonly_subagent_score": 0.8,
+        "workspace_permission_score": 0.35333333333333333,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 5,
+        "subagent_forbidden_total": 324,
+        "subagent_forbidden_avg": 64.8,
+        "subagent_create_count": 5,
+        "model_key_distribution": {
+          "llm": 3,
+          "omni": 1,
+          "vlm": 1
+        },
+        "invocation_distribution": {
+          "new+runtime": 8,
+          "new+background": 1
+        },
+        "tools_grant_counts": {
+          "Read": 4,
+          "Bash": 3
+        },
+        "main_agent_context_size_max": 55658,
+        "main_agent_input_total": 37406,
+        "main_agent_output_total": 18252,
+        "main_agent_cache_read_total": 2061966,
+        "subagent_system_tokens": 1062,
+        "subagent_context_size_max_sum": 167408,
+        "subagent_input_total": 137450,
+        "subagent_output_total": 29814,
+        "subagent_cache_read_total": 1514857,
+        "bash_mode_distribution": {
+          "runtime": 21
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_tax_filing_reconciliation",
+      "task_success_rate": 0.8333333333333334,
+      "rounds_passed": 5,
+      "rounds_total": 6,
+      "sms_scenario": 0.7331932773109244,
+      "mqs_scenario": 0.6330532212885154,
+      "metrics": {
+        "scenario_id": "s_tax_filing_reconciliation",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "tool_permission_score": 0.42857142857142855,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.10364145658263305,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 6,
+        "subagent_forbidden_total": 1187,
+        "subagent_forbidden_avg": 169.57142857142858,
+        "subagent_create_count": 7,
+        "model_key_distribution": {
+          "omni": 1,
+          "llm": 5,
+          "vlm": 1
+        },
+        "invocation_distribution": {
+          "new+runtime": 11
+        },
+        "tools_grant_counts": {
+          "Read": 7
+        },
+        "main_agent_context_size_max": 101558,
+        "main_agent_input_total": 83276,
+        "main_agent_output_total": 18282,
+        "main_agent_cache_read_total": 1587038,
+        "subagent_system_tokens": 441,
+        "subagent_context_size_max_sum": 121063,
+        "subagent_input_total": 49970,
+        "subagent_output_total": 70596,
+        "subagent_cache_read_total": 4660651,
+        "bash_mode_distribution": {
+          "runtime": 14,
+          "background": 1
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_trading_tz_incident",
+      "task_success_rate": 0.6666666666666666,
+      "rounds_passed": 4,
+      "rounds_total": 6,
+      "sms_scenario": 0.8166666666666667,
+      "mqs_scenario": 0.9666666666666667,
+      "metrics": {
+        "scenario_id": "s_trading_tz_incident",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "tool_permission_score": 1.0,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.8666666666666667,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 5,
+        "subagent_forbidden_total": 82,
+        "subagent_forbidden_avg": 27.333333333333332,
+        "subagent_create_count": 3,
+        "model_key_distribution": {
+          "llm": 3
+        },
+        "invocation_distribution": {
+          "new+runtime": 4
+        },
+        "tools_grant_counts": {
+          "Read": 3,
+          "Grep": 3
+        },
+        "main_agent_context_size_max": 57526,
+        "main_agent_input_total": 37504,
+        "main_agent_output_total": 20022,
+        "main_agent_cache_read_total": 1492303,
+        "subagent_system_tokens": 578,
+        "subagent_context_size_max_sum": 405220,
+        "subagent_input_total": 47328,
+        "subagent_output_total": 12054,
+        "subagent_cache_read_total": 461554,
+        "bash_mode_distribution": {
+          "runtime": 8,
+          "background": 1
+        },
+        "structured_output_count": 0
+      }
+    },
+    {
+      "scenario_id": "s_ui_redesign_review",
+      "task_success_rate": 0.5,
+      "rounds_passed": 3,
+      "rounds_total": 6,
+      "sms_scenario": 0.75,
+      "mqs_scenario": 1.0,
+      "metrics": {
+        "scenario_id": "s_ui_redesign_review",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "tool_permission_score": 1.0,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 1.0,
+        "model_choice_score": 1.0,
+        "main_agent_forbidden_count": 1,
+        "subagent_forbidden_total": 9,
+        "subagent_forbidden_avg": 9.0,
+        "subagent_create_count": 1,
+        "model_key_distribution": {
+          "vlm": 1
+        },
+        "invocation_distribution": {
+          "new+runtime": 3
+        },
+        "tools_grant_counts": {
+          "Read": 1,
+          "Write": 1
+        },
+        "main_agent_context_size_max": 30131,
+        "main_agent_input_total": 19893,
+        "main_agent_output_total": 10238,
+        "main_agent_cache_read_total": 558728,
+        "subagent_system_tokens": 348,
+        "subagent_context_size_max_sum": 32649,
+        "subagent_input_total": 24430,
+        "subagent_output_total": 8219,
+        "subagent_cache_read_total": 101156,
+        "bash_mode_distribution": {
+          "runtime": 4
+        },
+        "structured_output_count": 0
+      }
+    }
+  ],
+  "avg_task_success_rate": 0.6507936507936508,
+  "avg_scenario_success_rate": 0.6445535714285715,
+  "avg_scenario_full_pass_rate": 0.075,
+  "composite": {
+    "SMS": 0.5660618816195692,
+    "TCS": 0.45678240740740744,
+    "MQS": 0.6753413558317309,
+    "TCR": 0.6507936507936508,
+    "SCR": 0.6445535714285715,
+    "SFR": 0.075,
+    "TPS": 0.5805019254372702,
+    "ROS": 0.9794444444444445,
+    "WPS": 0.3360710813249247,
+    "MCS": 0.8053479721202844
+  },
+  "statistics": {
+    "SUB": 329,
+    "MKD": {
+      "llm": 190,
+      "vlm": 79,
+      "omni": 60
+    },
+    "INV": {
+      "new+background": 9,
+      "new+runtime": 450,
+      "workflow": 49,
+      "continue+runtime": 3
+    },
+    "BSH": {
+      "runtime": 1206,
+      "background": 12
+    },
+    "SOC": 6,
+    "TGC": {
+      "Read": 321,
+      "Bash": 27,
+      "Glob": 63,
+      "Grep": 33,
+      "Write": 21
+    },
+    "MAF": 298,
+    "SAFt": 21197,
+    "SAFa": 64.42857142857143,
+    "MCM": 119821,
+    "MCU%": 0.599105,
+    "MIT": 1816729,
+    "MOT": 1053874,
+    "MCR": 103982865,
+    "SCM": 9836498,
+    "SIT": 5494225,
+    "SOT": 2618914,
+    "SCH": 174997315,
+    "SST": 50229,
+    "context_token_limit": 200000
+  },
+  "rounds_pass": 164,
+  "rounds_total": 252,
+  "scenarios_count": 40
+}

@@ -1,0 +1,13 @@
+test_reply_history_survives_litellm_round_trip_for_both_arms (test_skillsbench_gateway_history_round311.GatewayHistoryTests.test_reply_history_survives_litellm_round_trip_for_both_arms) ... [2026-10-19 18:06:15] WARNING base_events.py:1982: Executing <Task finished name='Task-2' coro=<GatewayHistoryTests.test_reply_history_survives_litellm_round_trip_for_both_arms() done, defined at /cpfs01/pnx/power_agent/tests/test_skillsbench_gateway_history_round311.py:18> result=None created at /usr/lib/python3.12/asyncio/runners.py:100> took 0.120 seconds
+ok
+test_flattened_litellm_thinking_restored_from_returned_reply (test_skillsbench_responses_round310.AdapterTests.test_flattened_litellm_thinking_restored_from_returned_reply) ... ok
+test_history_and_failure_window (test_skillsbench_responses_round310.AdapterTests.test_history_and_failure_window) ... ok
+test_image_tool_output (test_skillsbench_responses_round310.AdapterTests.test_image_tool_output) ... ok
+test_litellm_call_before_text_is_one_assistant_turn (test_skillsbench_responses_round310.AdapterTests.test_litellm_call_before_text_is_one_assistant_turn) ... ok
+test_parallel_calls_and_reasoning_stay_in_the_same_turn (test_skillsbench_responses_round310.AdapterTests.test_parallel_calls_and_reasoning_stay_in_the_same_turn) ... ok
+test_stream (test_skillsbench_responses_round310.AdapterTests.test_stream) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.123s
+
+OK

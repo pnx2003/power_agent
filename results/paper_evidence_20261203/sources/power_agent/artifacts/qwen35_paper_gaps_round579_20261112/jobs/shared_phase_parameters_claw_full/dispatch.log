@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_gap_job_round579.py", line 61, in <module>
+    main()
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_gap_job_round579.py", line 53, in main
+    exec(compile(source, str(R/'scripts/run_audio_completion_round552.py'), 'exec'),
+  File "/cpfs01/pnx/power_agent/scripts/run_audio_completion_round552.py", line 99, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_audio_completion_round552.py", line 41, in main
+    if job['benchmark']=='clawarena_audio':run_claw(job,folder,env)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_audio_completion_round552.py", line 57, in run_claw
+    config=yaml.safe_load((old/'config.yaml').read_text())
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1029, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/claw_template/thought05/config.yaml'
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 100, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/process_supervisor_round457.py", line 41, in main
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable

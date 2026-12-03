@@ -1,0 +1,10 @@
+{
+  "at": "2026-10-25T11:51:58.504094+00:00",
+  "scenario": "s_research_authorship_dispute",
+  "valid": true,
+  "metadata_path": "/cpfs01/pnx/power_agent/artifacts/clawarena_phase_exploration_round367_20261025/cases/confirm375_ablate_error_types_s111/s_research_authorship_dispute/attempt1/runs/run_1792928307_ecc48f/s_research_authorship_dispute/metadata.json",
+  "rounds": 6,
+  "passed": 4,
+  "mqs": 0.9861111111111112,
+  "first_valid": true
+}

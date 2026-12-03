@@ -1,0 +1,14 @@
+base-0 URL:http://archive.ubuntu.com/ubuntu/pool/main/libx/libxcb/libxcb1_1.15-1ubuntu2_amd64.deb
+200 47730 0.042396
+URL:https://pypi.org/simple/setuptools/
+200 537245 2.791950
+URL:https://auth.docker.io/token
+200 5020 2.864905
+ 
+thought05-0 URL:http://archive.ubuntu.com/ubuntu/pool/main/libx/libxcb/libxcb1_1.15-1ubuntu2_amd64.deb
+200 47730 0.053126
+URL:https://pypi.org/simple/setuptools/
+200 537245 5.341626
+URL:https://auth.docker.io/token
+200 5021 1.147355
+ 

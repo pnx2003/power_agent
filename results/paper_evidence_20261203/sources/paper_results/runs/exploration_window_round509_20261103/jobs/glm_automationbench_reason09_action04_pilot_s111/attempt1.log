@@ -1,0 +1,193 @@
+Filtering to 48 tasks: ['finance.wave_expense_categorization', 
+'hr.slack_channel_onboarding', 'marketing.social_engagement_response', 
+'operations.temporary_worker_placement', 'sales.soft_matching', 
+'support.zendesk_maintenance_notify', 'finance.xero_expense_claim_review', 
+'hr.twilio_interview_reminders', 'marketing.utm_audit_and_fix', 
+'operations.zoom_board_meeting', 'sales.zoom_meeting_roi_analysis', 
+'support.zoho_freshdesk_escalation', 'finance.expense_split_allocation', 
+'hr.disciplinary_action_tracking', 'marketing.creative_asset', 
+'operations.drive_notion_archive', 'sales.create_draft_reply', 
+'support.helpcrunch_zoho_desk_bridge', 'finance.budget_variance_analysis', 
+'hr.benefits_enrollment_audit', 'marketing.budget_reallocation', 
+'operations.calendar_airtable_gmail_maintenance_notice', 
+'sales.calendly_lead_scoring', 'support.freshdesk_multi_queue_routing', 
+'finance.subscription_billing', 'hr.quarterly_termination_queue', 
+'marketing.product_launch_channel_plan', 
+'operations.procurement_card_reconciliation', 'sales.multi_step_drip_campaign', 
+'support.zendesk_automated_responses', 'finance.refund_processing', 
+'hr.probation_review_reminder', 'marketing.patent_monitoring', 
+'operations.perishable_inventory_expiry', 'sales.mark_vip_emails_read', 
+'support.reamaze_knowledge_routing', 'finance.qb_recurring_journal', 
+'hr.payroll_discrepancy', 'marketing.newsletter_sponsor_invoicing', 
+'operations.notion_slack_playbook', 'sales.linkedin_job_change', 
+'support.reamaze_campaign_tracking', 'finance.wave_tax_compliance', 
+'hr.team_restructure_notification', 'marketing.social_scheduling', 
+'operations.trello_basecamp_slack_compliance_followup', 
+'sales.vendor_review_prep', 'support.zoho_account_health']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: glm-5-fp8
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:43119/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 47 groups (48 total rollouts):   0%|          | 0/47 [00:00<?, ?it/s, pass_rate=?, reward=?]Processing 47 groups (48 total rollouts):   2%|▏         | 1/47 [24:01<18:25:22, 1441.80s/it, pass_rate=?, reward=?]Processing 47 groups (48 total rollouts):   2%|▏         | 1/47 [24:01<18:25:22, 1441.80s/it, reward=1.000, pass_rate=1.000]Processing 47 groups (48 total rollouts):   4%|▍         | 2/47 [25:35<8:06:46, 649.04s/it, reward=1.000, pass_rate=1.000]  Processing 47 groups (48 total rollouts):   4%|▍         | 2/47 [25:35<8:06:46, 649.04s/it, reward=0.900, pass_rate=0.500]Processing 47 groups (48 total rollouts):   6%|▋         | 3/47 [36:52<8:05:11, 661.64s/it, reward=0.900, pass_rate=0.500]Processing 47 groups (48 total rollouts):   6%|▋         | 3/47 [36:52<8:05:11, 661.64s/it, reward=0.950, pass_rate=0.750]Processing 47 groups (48 total rollouts):   9%|▊         | 4/47 [38:41<5:17:40, 443.26s/it, reward=0.950, pass_rate=0.750]Processing 47 groups (48 total rollouts):   9%|▊         | 4/47 [38:41<5:17:40, 443.26s/it, reward=0.960, pass_rate=0.800]Processing 47 groups (48 total rollouts):  11%|█         | 5/47 [38:45<3:19:24, 284.88s/it, reward=0.960, pass_rate=0.800]Processing 47 groups (48 total rollouts):  11%|█         | 5/47 [38:45<3:19:24, 284.88s/it, reward=0.949, pass_rate=0.667]Processing 47 groups (48 total rollouts):  13%|█▎        | 6/47 [40:49<2:37:22, 230.31s/it, reward=0.949, pass_rate=0.667]Processing 47 groups (48 total rollouts):  13%|█▎        | 6/47 [40:49<2:37:22, 230.31s/it, reward=0.956, pass_rate=0.714]Processing 47 groups (48 total rollouts):  15%|█▍        | 7/47 [41:26<1:51:31, 167.28s/it, reward=0.956, pass_rate=0.714]Processing 47 groups (48 total rollouts):  15%|█▍        | 7/47 [41:26<1:51:31, 167.28s/it, reward=0.962, pass_rate=0.750]Processing 47 groups (48 total rollouts):  17%|█▋        | 8/47 [46:06<2:12:01, 203.12s/it, reward=0.962, pass_rate=0.750]Processing 47 groups (48 total rollouts):  17%|█▋        | 8/47 [46:06<2:12:01, 203.12s/it, reward=0.966, pass_rate=0.778]Processing 47 groups (48 total rollouts):  19%|█▉        | 9/47 [51:05<2:27:38, 233.12s/it, reward=0.966, pass_rate=0.778]Processing 47 groups (48 total rollouts):  19%|█▉        | 9/47 [51:05<2:27:38, 233.12s/it, reward=0.969, pass_rate=0.800]Processing 47 groups (48 total rollouts):  21%|██▏       | 10/47 [55:51<2:33:42, 249.26s/it, reward=0.969, pass_rate=0.800]Processing 47 groups (48 total rollouts):  21%|██▏       | 10/47 [55:51<2:33:42, 249.26s/it, reward=0.972, pass_rate=0.818]Processing 47 groups (48 total rollouts):  23%|██▎       | 11/47 [56:46<1:53:52, 189.80s/it, reward=0.972, pass_rate=0.818]Processing 47 groups (48 total rollouts):  23%|██▎       | 11/47 [56:46<1:53:52, 189.80s/it, reward=0.954, pass_rate=0.750]Processing 47 groups (48 total rollouts):  26%|██▌       | 12/47 [57:02<1:19:54, 137.00s/it, reward=0.954, pass_rate=0.750]Processing 47 groups (48 total rollouts):  26%|██▌       | 12/47 [57:02<1:19:54, 137.00s/it, reward=0.957, pass_rate=0.769]Processing 47 groups (48 total rollouts):  28%|██▊       | 13/47 [1:01:19<1:38:18, 173.47s/it, reward=0.957, pass_rate=0.769]Processing 47 groups (48 total rollouts):  28%|██▊       | 13/47 [1:01:19<1:38:18, 173.47s/it, reward=0.960, pass_rate=0.786]Processing 47 groups (48 total rollouts):  30%|██▉       | 14/47 [1:03:23<1:27:11, 158.53s/it, reward=0.960, pass_rate=0.786]Processing 47 groups (48 total rollouts):  30%|██▉       | 14/47 [1:03:23<1:27:11, 158.53s/it, reward=0.952, pass_rate=0.733]Processing 47 groups (48 total rollouts):  32%|███▏      | 15/47 [1:04:30<1:09:46, 130.84s/it, reward=0.952, pass_rate=0.733]Processing 47 groups (48 total rollouts):  32%|███▏      | 15/47 [1:04:30<1:09:46, 130.84s/it, reward=0.955, pass_rate=0.750]Processing 47 groups (48 total rollouts):  34%|███▍      | 16/47 [1:15:22<2:28:34, 287.57s/it, reward=0.955, pass_rate=0.750]Processing 47 groups (48 total rollouts):  34%|███▍      | 16/47 [1:15:22<2:28:34, 287.57s/it, reward=0.958, pass_rate=0.765]Processing 47 groups (48 total rollouts):  36%|███▌      | 17/47 [1:16:26<1:50:12, 220.41s/it, reward=0.958, pass_rate=0.765]Processing 47 groups (48 total rollouts):  36%|███▌      | 17/47 [1:16:26<1:50:12, 220.41s/it, reward=0.949, pass_rate=0.722]Processing 47 groups (48 total rollouts):  38%|███▊      | 18/47 [1:17:09<1:20:50, 167.26s/it, reward=0.949, pass_rate=0.722]Processing 47 groups (48 total rollouts):  38%|███▊      | 18/47 [1:17:09<1:20:50, 167.26s/it, reward=0.932, pass_rate=0.684]Processing 47 groups (48 total rollouts):  40%|████      | 19/47 [1:21:56<1:34:50, 203.22s/it, reward=0.932, pass_rate=0.684]Processing 47 groups (48 total rollouts):  40%|████      | 19/47 [1:21:56<1:34:50, 203.22s/it, reward=0.936, pass_rate=0.700]Processing 47 groups (48 total rollouts):  43%|████▎     | 20/47 [1:29:00<2:01:10, 269.29s/it, reward=0.936, pass_rate=0.700]Processing 47 groups (48 total rollouts):  43%|████▎     | 20/47 [1:29:00<2:01:10, 269.29s/it, reward=0.936, pass_rate=0.667]Processing 47 groups (48 total rollouts):  45%|████▍     | 21/47 [1:30:49<1:35:50, 221.15s/it, reward=0.936, pass_rate=0.667]Processing 47 groups (48 total rollouts):  45%|████▍     | 21/47 [1:30:49<1:35:50, 221.15s/it, reward=0.937, pass_rate=0.636]Processing 47 groups (48 total rollouts):  47%|████▋     | 22/47 [1:33:31<1:24:47, 203.49s/it, reward=0.937, pass_rate=0.636]Processing 47 groups (48 total rollouts):  47%|████▋     | 22/47 [1:33:31<1:24:47, 203.49s/it, reward=0.940, pass_rate=0.652]Processing 47 groups (48 total rollouts):  49%|████▉     | 23/47 [1:39:32<1:40:18, 250.77s/it, reward=0.940, pass_rate=0.652]Processing 47 groups (48 total rollouts):  49%|████▉     | 23/47 [1:39:32<1:40:18, 250.77s/it, reward=0.943, pass_rate=0.667]Processing 47 groups (48 total rollouts):  51%|█████     | 24/47 [1:45:23<1:47:38, 280.81s/it, reward=0.943, pass_rate=0.667]Processing 47 groups (48 total rollouts):  51%|█████     | 24/47 [1:45:23<1:47:38, 280.81s/it, reward=0.928, pass_rate=0.640]Processing 47 groups (48 total rollouts):  53%|█████▎    | 25/47 [1:46:44<1:20:58, 220.83s/it, reward=0.928, pass_rate=0.640]Processing 47 groups (48 total rollouts):  53%|█████▎    | 25/47 [1:46:44<1:20:58, 220.83s/it, reward=0.927, pass_rate=0.615]Processing 47 groups (48 total rollouts):  55%|█████▌    | 26/47 [1:47:40<1:00:02, 171.53s/it, reward=0.927, pass_rate=0.615]Processing 47 groups (48 total rollouts):  55%|█████▌    | 26/47 [1:47:40<1:00:02, 171.53s/it, reward=0.930, pass_rate=0.630]Processing 47 groups (48 total rollouts):  57%|█████▋    | 27/47 [1:48:43<46:18, 138.94s/it, reward=0.930, pass_rate=0.630]  Processing 47 groups (48 total rollouts):  57%|█████▋    | 27/47 [1:48:43<46:18, 138.94s/it, reward=0.932, pass_rate=0.643]Processing 47 groups (48 total rollouts):  60%|█████▉    | 28/47 [1:54:01<1:00:58, 192.55s/it, reward=0.932, pass_rate=0.643]Processing 47 groups (48 total rollouts):  60%|█████▉    | 28/47 [1:54:01<1:00:58, 192.55s/it, reward=0.934, pass_rate=0.655]Processing 47 groups (48 total rollouts):  62%|██████▏   | 29/47 [1:56:46<55:20, 184.47s/it, reward=0.934, pass_rate=0.655]  Processing 47 groups (48 total rollouts):  62%|██████▏   | 29/47 [1:56:46<55:20, 184.47s/it, reward=0.933, pass_rate=0.633]Processing 47 groups (48 total rollouts):  64%|██████▍   | 30/47 [2:03:52<1:12:46, 256.83s/it, reward=0.933, pass_rate=0.633]Processing 47 groups (48 total rollouts):  64%|██████▍   | 30/47 [2:03:52<1:12:46, 256.83s/it, reward=0.935, pass_rate=0.645]Processing 47 groups (48 total rollouts):  66%|██████▌   | 31/47 [2:04:45<52:10, 195.66s/it, reward=0.935, pass_rate=0.645]  Processing 47 groups (48 total rollouts):  66%|██████▌   | 31/47 [2:04:45<52:10, 195.66s/it, reward=0.926, pass_rate=0.625]Processing 47 groups (48 total rollouts):  68%|██████▊   | 32/47 [2:05:15<36:30, 146.02s/it, reward=0.926, pass_rate=0.625]Processing 47 groups (48 total rollouts):  68%|██████▊   | 32/47 [2:05:15<36:30, 146.02s/it, reward=0.928, pass_rate=0.636]Processing 47 groups (48 total rollouts):  70%|███████   | 33/47 [2:09:44<42:39, 182.84s/it, reward=0.928, pass_rate=0.636]Processing 47 groups (48 total rollouts):  70%|███████   | 33/47 [2:09:44<42:39, 182.84s/it, reward=0.930, pass_rate=0.647]Processing 47 groups (48 total rollouts):  72%|███████▏  | 34/47 [2:14:06<44:45, 206.58s/it, reward=0.930, pass_rate=0.647]Processing 47 groups (48 total rollouts):  72%|███████▏  | 34/47 [2:14:06<44:45, 206.58s/it, reward=0.932, pass_rate=0.657]Processing 47 groups (48 total rollouts):  74%|███████▍  | 35/47 [2:17:45<42:05, 210.48s/it, reward=0.932, pass_rate=0.657]Processing 47 groups (48 total rollouts):  74%|███████▍  | 35/47 [2:17:45<42:05, 210.48s/it, reward=0.934, pass_rate=0.667]Processing 47 groups (48 total rollouts):  77%|███████▋  | 36/47 [2:18:00<27:49, 151.74s/it, reward=0.934, pass_rate=0.667]Processing 47 groups (48 total rollouts):  77%|███████▋  | 36/47 [2:18:00<27:49, 151.74s/it, reward=0.936, pass_rate=0.676]Processing 47 groups (48 total rollouts):  79%|███████▊  | 37/47 [2:18:09<18:08, 108.80s/it, reward=0.936, pass_rate=0.676]Processing 47 groups (48 total rollouts):  79%|███████▊  | 37/47 [2:18:09<18:08, 108.80s/it, reward=0.927, pass_rate=0.658]Processing 47 groups (48 total rollouts):  81%|████████  | 38/47 [2:30:35<45:01, 300.13s/it, reward=0.927, pass_rate=0.658]Processing 47 groups (48 total rollouts):  81%|████████  | 38/47 [2:30:35<45:01, 300.13s/it, reward=0.929, pass_rate=0.667]Processing 47 groups (48 total rollouts):  83%|████████▎ | 39/47 [2:31:00<28:59, 217.45s/it, reward=0.929, pass_rate=0.667]Processing 47 groups (48 total rollouts):  83%|████████▎ | 39/47 [2:31:00<28:59, 217.45s/it, reward=0.927, pass_rate=0.650]Processing 47 groups (48 total rollouts):  85%|████████▌ | 40/47 [2:31:54<19:38, 168.37s/it, reward=0.927, pass_rate=0.650]Processing 47 groups (48 total rollouts):  85%|████████▌ | 40/47 [2:31:54<19:38, 168.37s/it, reward=0.919, pass_rate=0.634]Processing 47 groups (48 total rollouts):  87%|████████▋ | 41/47 [2:32:12<12:20, 123.40s/it, reward=0.919, pass_rate=0.634]Processing 47 groups (48 total rollouts):  87%|████████▋ | 41/47 [2:32:12<12:20, 123.40s/it, reward=0.918, pass_rate=0.619]Processing 47 groups (48 total rollouts):  89%|████████▉ | 42/47 [2:36:11<13:09, 157.94s/it, reward=0.918, pass_rate=0.619]Processing 47 groups (48 total rollouts):  89%|████████▉ | 42/47 [2:36:11<13:09, 157.94s/it, reward=0.920, pass_rate=0.628]Processing 47 groups (48 total rollouts):  91%|█████████▏| 43/47 [2:38:22<09:59, 149.80s/it, reward=0.920, pass_rate=0.628]Processing 47 groups (48 total rollouts):  91%|█████████▏| 43/47 [2:38:22<09:59, 149.80s/it, reward=0.922, pass_rate=0.636]Processing 47 groups (48 total rollouts):  94%|█████████▎| 44/47 [2:39:47<06:31, 130.58s/it, reward=0.922, pass_rate=0.636]Processing 47 groups (48 total rollouts):  94%|█████████▎| 44/47 [2:39:47<06:31, 130.58s/it, reward=0.919, pass_rate=0.622]Processing 47 groups (48 total rollouts):  96%|█████████▌| 45/47 [2:44:34<05:55, 177.58s/it, reward=0.919, pass_rate=0.622]Processing 47 groups (48 total rollouts):  96%|█████████▌| 45/47 [2:44:34<05:55, 177.58s/it, reward=0.917, pass_rate=0.609]Processing 47 groups (48 total rollouts):  98%|█████████▊| 46/47 [2:56:09<05:32, 332.68s/it, reward=0.917, pass_rate=0.609]Processing 47 groups (48 total rollouts):  98%|█████████▊| 46/47 [2:56:09<05:32, 332.68s/it, reward=0.906, pass_rate=0.596]Processing 47 groups (48 total rollouts): 100%|██████████| 47/47 [2:59:20<00:00, 290.05s/it, reward=0.906, pass_rate=0.596]Processing 47 groups (48 total rollouts): 100%|██████████| 47/47 [2:59:20<00:00, 290.05s/it, reward=0.908, pass_rate=0.604]
+                                  Token Usage                                   
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━┓
+┃ Task                          ┃    Tokens ┃                    In/Out ┃ Cost ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━┩
+│ 1. sales.mark_vip_emails_read │   637,077 │   619,267 in / 17,810 out │  N/A │
+│ 2. sales.create_draft_reply   │   304,490 │    296,873 in / 7,617 out │  N/A │
+│ 3. sales.soft_matching        │   436,876 │   408,925 in / 27,951 out │  N/A │
+│ 4. sales.linkedin_job_change  │ 1,181,500 │ 1,148,860 in / 32,640 out │  N/A │
+│ 5.                            │   665,684 │    657,725 in / 7,959 out │  N/A │
+│ sales.calendly_lead_scoring   │           │                           │      │
+│ 6.                            │   208,547 │    204,115 in / 4,432 out │  N/A │
+│ marketing.social_engagement_… │           │                           │      │
+│ 7.                            │    80,908 │     73,669 in / 7,239 out │  N/A │
+│ marketing.budget_reallocation │           │                           │      │
+│ 8.                            │   108,228 │    101,268 in / 6,960 out │  N/A │
+│ marketing.social_scheduling   │           │                           │      │
+│ 9. marketing.creative_asset   │   111,621 │    107,001 in / 4,620 out │  N/A │
+│ 10.                           │   146,285 │    140,617 in / 5,668 out │  N/A │
+│ sales.multi_step_drip_campai… │           │                           │      │
+│ 11.                           │   104,471 │     96,667 in / 7,804 out │  N/A │
+│ marketing.patent_monitoring   │           │                           │      │
+│ 12.                           │   473,635 │   449,064 in / 24,571 out │  N/A │
+│ marketing.utm_audit_and_fix   │           │                           │      │
+│ 13.                           │   130,875 │    123,369 in / 7,506 out │  N/A │
+│ marketing.newsletter_sponsor… │           │                           │      │
+│ 14.                           │   704,375 │   692,906 in / 11,469 out │  N/A │
+│ sales.zoom_meeting_roi_analy… │           │                           │      │
+│ 15. sales.vendor_review_prep  │   330,503 │    326,207 in / 4,296 out │  N/A │
+│ 16.                           │   196,523 │    190,490 in / 6,033 out │  N/A │
+│ operations.drive_notion_arch… │           │                           │      │
+│ 17.                           │   132,107 │    129,350 in / 2,757 out │  N/A │
+│ operations.notion_slack_play… │           │                           │      │
+│ 18.                           │   256,769 │    247,768 in / 9,001 out │  N/A │
+│ operations.calendar_airtable… │           │                           │      │
+│ 19.                           │   621,338 │   595,118 in / 26,220 out │  N/A │
+│ operations.trello_basecamp_s… │           │                           │      │
+│ 20.                           │   181,121 │    176,353 in / 4,768 out │  N/A │
+│ operations.zoom_board_meeting │           │                           │      │
+│ 21.                           │   309,491 │   296,076 in / 13,415 out │  N/A │
+│ operations.perishable_invent… │           │                           │      │
+│ 22.                           │   128,906 │    123,115 in / 5,791 out │  N/A │
+│ operations.temporary_worker_… │           │                           │      │
+│ 23.                           │   252,607 │    244,149 in / 8,458 out │  N/A │
+│ operations.procurement_card_… │           │                           │      │
+│ 24.                           │   300,795 │   287,261 in / 13,534 out │  N/A │
+│ support.zendesk_maintenance_… │           │                           │      │
+│ 25.                           │   185,605 │    177,555 in / 8,050 out │  N/A │
+│ support.zoho_freshdesk_escal… │           │                           │      │
+│ 26.                           │   166,716 │    157,273 in / 9,443 out │  N/A │
+│ support.zendesk_automated_re… │           │                           │      │
+│ 27.                           │   710,794 │   695,723 in / 15,071 out │  N/A │
+│ support.helpcrunch_zoho_desk… │           │                           │      │
+│ 28.                           │   218,249 │   181,803 in / 36,446 out │  N/A │
+│ support.reamaze_knowledge_ro… │           │                           │      │
+│ 29.                           │    96,985 │     93,858 in / 3,127 out │  N/A │
+│ support.reamaze_campaign_tra… │           │                           │      │
+│ 30.                           │   518,400 │   504,168 in / 14,232 out │  N/A │
+│ support.zoho_account_health   │           │                           │      │
+│ 31.                           │   169,267 │    164,863 in / 4,404 out │  N/A │
+│ support.freshdesk_multi_queu… │           │                           │      │
+│ 32.                           │ 1,255,642 │ 1,228,409 in / 27,233 out │  N/A │
+│ marketing.product_launch_cha… │           │                           │      │
+│ 33.                           │    96,861 │     91,904 in / 4,957 out │  N/A │
+│ finance.budget_variance_anal… │           │                           │      │
+│ 34. finance.refund_processing │ 1,344,462 │ 1,313,949 in / 30,513 out │  N/A │
+│ 35.                           │   452,507 │   436,954 in / 15,553 out │  N/A │
+│ finance.wave_tax_compliance   │           │                           │      │
+│ 36.                           │   299,546 │    291,053 in / 8,493 out │  N/A │
+│ finance.subscription_billing  │           │                           │      │
+│ 37.                           │   715,096 │   697,331 in / 17,765 out │  N/A │
+│ finance.qb_recurring_journal  │           │                           │      │
+│ 38.                           │   110,997 │    107,238 in / 3,759 out │  N/A │
+│ finance.wave_expense_categor… │           │                           │      │
+│ 39.                           │   227,338 │   214,509 in / 12,829 out │  N/A │
+│ finance.expense_split_alloca… │           │                           │      │
+│ 40.                           │   128,554 │    124,428 in / 4,126 out │  N/A │
+│ finance.xero_expense_claim_r… │           │                           │      │
+│ 41.                           │   903,099 │   848,976 in / 54,123 out │  N/A │
+│ hr.probation_review_reminder  │           │                           │      │
+│ 42.                           │    82,397 │     80,322 in / 2,075 out │  N/A │
+│ hr.slack_channel_onboarding   │           │                           │      │
+│ 43.                           │ 1,066,252 │ 1,051,127 in / 15,125 out │  N/A │
+│ hr.twilio_interview_reminders │           │                           │      │
+│ 44.                           │   189,805 │    183,602 in / 6,203 out │  N/A │
+│ hr.disciplinary_action_track… │           │                           │      │
+│ 45.                           │   255,977 │   245,273 in / 10,704 out │  N/A │
+│ hr.team_restructure_notifica… │           │                           │      │
+│ 46.                           │   354,185 │    347,471 in / 6,714 out │  N/A │
+│ hr.benefits_enrollment_audit  │           │                           │      │
+│ 47. hr.payroll_discrepancy    │ 1,737,908 │ 1,688,335 in / 49,573 out │  N/A │
+│ 48.                           │   168,063 │    161,665 in / 6,398 out │  N/A │
+│ hr.quarterly_termination_que… │           │                           │      │
+└───────────────────────────────┴───────────┴───────────────────────────┴──────┘
+Use --input-cost and --output-cost to specify pricing
+
+Total: 19,459,437 (18,824,002 in / 635,435 out)
+Estimated cost: N/A
+
+─────────────────────────────────── Results ────────────────────────────────────
+Average score (partial credit): 91%
+Pass rate (100% only): 60%
+  Task 1 (sales.mark_vip_emails_read): PASS
+  Task 2 (sales.create_draft_reply): FAIL
+  Task 3 (sales.soft_matching): PASS
+  Task 4 (sales.linkedin_job_change): FAIL
+  Task 5 (sales.calendly_lead_scoring): PASS
+  Task 6 (marketing.social_engagement_response): PASS
+  Task 7 (marketing.budget_reallocation): FAIL
+  Task 8 (marketing.social_scheduling): PASS
+  Task 9 (marketing.creative_asset): PASS
+  Task 10 (sales.multi_step_drip_campaign): PASS
+  Task 11 (marketing.patent_monitoring): PASS
+  Task 12 (marketing.utm_audit_and_fix): FAIL
+  Task 13 (marketing.newsletter_sponsor_invoicing): FAIL
+  Task 14 (sales.zoom_meeting_roi_analysis): PASS
+  Task 15 (sales.vendor_review_prep): PASS
+  Task 16 (operations.drive_notion_archive): PASS
+  Task 17 (operations.notion_slack_playbook): PASS
+  Task 18 (operations.calendar_airtable_gmail_maintenance_notice): FAIL
+  Task 19 (operations.trello_basecamp_slack_compliance_followup): PASS
+  Task 20 (operations.zoom_board_meeting): FAIL
+  Task 21 (operations.perishable_inventory_expiry): PASS
+  Task 22 (operations.temporary_worker_placement): PASS
+  Task 23 (operations.procurement_card_reconciliation): PASS
+  Task 24 (support.zendesk_maintenance_notify): PASS
+  Task 25 (support.zoho_freshdesk_escalation): FAIL
+  Task 26 (support.zendesk_automated_responses): FAIL
+  Task 27 (support.helpcrunch_zoho_desk_bridge): PASS
+  Task 28 (support.reamaze_knowledge_routing): FAIL
+  Task 29 (support.reamaze_campaign_tracking): FAIL
+  Task 30 (support.zoho_account_health): FAIL
+  Task 31 (support.freshdesk_multi_queue_routing): FAIL
+  Task 32 (marketing.product_launch_channel_plan): PASS
+  Task 33 (finance.budget_variance_analysis): PASS
+  Task 34 (finance.refund_processing): FAIL
+  Task 35 (finance.wave_tax_compliance): FAIL
+  Task 36 (finance.subscription_billing): PASS
+  Task 37 (finance.qb_recurring_journal): PASS
+  Task 38 (finance.wave_expense_categorization): PASS
+  Task 39 (finance.expense_split_allocation): PASS
+  Task 40 (finance.xero_expense_claim_review): PASS
+  Task 41 (hr.probation_review_reminder): FAIL
+  Task 42 (hr.slack_channel_onboarding): PASS
+  Task 43 (hr.twilio_interview_reminders): PASS
+  Task 44 (hr.disciplinary_action_tracking): FAIL
+  Task 45 (hr.team_restructure_notification): FAIL
+  Task 46 (hr.benefits_enrollment_audit): FAIL
+  Task 47 (hr.payroll_discrepancy): PASS
+  Task 48 (hr.quarterly_termination_queue): PASS
+
+Results exported to: 
+/cpfs01/pnx/power_agent/artifacts/exploration_window_round509_20261103/jobs/glm_
+automationbench_reason09_action04_pilot_s111/attempt1.json
+Processing 47 groups (48 total rollouts): 100%|██████████| 47/47 [2:59:21<00:00, 228.96s/it, reward=0.908, pass_rate=0.604]

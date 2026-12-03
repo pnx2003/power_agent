@@ -1,0 +1,15 @@
+{
+  "at": 1794300109.8588734,
+  "reported_cells": 86,
+  "task_rows": 13139,
+  "all_task_sources_exist": true,
+  "all_scores_unchanged": true,
+  "all_reported_costs_unchanged": true,
+  "raw_cost_trace_reconstruction_passed": true,
+  "baseline_coverage": {
+    "Base": true,
+    "Sentry": true,
+    "GWA": true
+  },
+  "unreported_data_ready_to_delete": true
+}

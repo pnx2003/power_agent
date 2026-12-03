@@ -1,0 +1,29 @@
+{
+  "id": "clawarena_fixed_base_s111",
+  "benchmark": "clawarena",
+  "policy": "fixed_base",
+  "seed": 111,
+  "tasks": [
+    "s_candidate_background_check",
+    "s_clinical_trial_protocol",
+    "s_codebase_migration_review",
+    "s_devops_runbook_sync",
+    "s_ecommerce_chargeback_dispute",
+    "s_genomics_pipeline_rerun",
+    "s_health_report_misread",
+    "s_hospital_safety_event_review",
+    "s_hr_misconduct_intake",
+    "s_journalism_factcheck",
+    "s_kubernetes_outage_rca",
+    "s_legal_contract_diff",
+    "s_litigation_review",
+    "s_oss_supply_chain_audit",
+    "s_partnership_term_sheet",
+    "s_robotic_factory_alarm",
+    "s_security_incident_triage",
+    "s_smart_home_anomaly_triage",
+    "s_strategy_backtest_review",
+    "s_tax_filing_reconciliation"
+  ],
+  "shared_physical_slots": true
+}

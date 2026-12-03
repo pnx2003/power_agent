@@ -1,0 +1,71 @@
+Filtering to 36 tasks: ['sales.create_important_draft', 'sales.qualify_lead', 
+'sales.full_sales_cycle_orchestrator', 'sales.linkedin_signal_monitoring', 
+'sales.zoom_calendar_conflict', 'sales.champion_change_alert', 
+'marketing.customer_feedback_aggregation', 'marketing.seo_competitor_gap', 
+'marketing.landing_page_optimization', 'marketing.partner_content_approval', 
+'marketing.trending_topic', 'marketing.competitor_product_launch', 
+'operations.drive_notion_lease_archive', 
+'operations.salesforce_escalated_customer', 'operations.linkedin_abm_outreach', 
+'operations.parking_allocation_management', 
+'operations.twilio_facilities_emergency', 
+'operations.confluence_gmail_policy_notice', 
+'support.helpscout_auto_categorization', 'support.zendesk_escalation_waterfall',
+'support.intercom_conversation_quality', 'support.reamaze_intercom_sync', 
+'support.zoho_desk_customer_journey', 'support.gorgias_freshdesk_migration', 
+'finance.financial_close_checklist', 'finance.vendor_credit_application', 
+'finance.petty_cash_reconciliation', 'finance.quarterly_tax_estimate', 
+'finance.xero_bank_reconcile', 'finance.credit_limit_review', 
+'hr.diversity_metrics_report', 'hr.referral_bonus_tracking', 
+'hr.mandatory_meeting_scheduling', 'hr.policy_update_distribution', 
+'hr.trello_internal_transfers', 'hr.candidate_rejection_followup']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.5-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:29622/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 36 groups (36 total rollouts):   0%|          | 0/36 [00:00<?, ?it/s, pass_rate=?, reward=?]Processing 36 groups (36 total rollouts):   3%|▎         | 1/36 [02:49<1:38:45, 169.31s/it, pass_rate=?, reward=?]Processing 36 groups (36 total rollouts):   3%|▎         | 1/36 [02:49<1:38:45, 169.31s/it, reward=0.286, pass_rate=0.000]Processing 36 groups (36 total rollouts):   6%|▌         | 2/36 [03:08<45:58, 81.14s/it, reward=0.286, pass_rate=0.000]   Processing 36 groups (36 total rollouts):   6%|▌         | 2/36 [03:08<45:58, 81.14s/it, reward=0.143, pass_rate=0.000]Processing 36 groups (36 total rollouts):   8%|▊         | 3/36 [03:13<25:20, 46.07s/it, reward=0.143, pass_rate=0.000]Processing 36 groups (36 total rollouts):   8%|▊         | 3/36 [03:13<25:20, 46.07s/it, reward=0.429, pass_rate=0.333]Processing 36 groups (36 total rollouts):  11%|█         | 4/36 [04:39<33:00, 61.90s/it, reward=0.429, pass_rate=0.333]Processing 36 groups (36 total rollouts):  11%|█         | 4/36 [04:39<33:00, 61.90s/it, reward=0.571, pass_rate=0.500]Processing 36 groups (36 total rollouts):  14%|█▍        | 5/36 [05:16<27:19, 52.90s/it, reward=0.571, pass_rate=0.500]Processing 36 groups (36 total rollouts):  14%|█▍        | 5/36 [05:16<27:19, 52.90s/it, reward=0.507, pass_rate=0.400]Processing 36 groups (36 total rollouts):  17%|█▋        | 6/36 [08:06<46:26, 92.88s/it, reward=0.507, pass_rate=0.400]Processing 36 groups (36 total rollouts):  17%|█▋        | 6/36 [08:06<46:26, 92.88s/it, reward=0.573, pass_rate=0.333]Processing 36 groups (36 total rollouts):  19%|█▉        | 7/36 [09:40<45:04, 93.26s/it, reward=0.573, pass_rate=0.333]Processing 36 groups (36 total rollouts):  19%|█▉        | 7/36 [09:40<45:04, 93.26s/it, reward=0.491, pass_rate=0.286]Processing 36 groups (36 total rollouts):  22%|██▏       | 8/36 [16:34<1:31:11, 195.41s/it, reward=0.491, pass_rate=0.286]Processing 36 groups (36 total rollouts):  22%|██▏       | 8/36 [16:34<1:31:11, 195.41s/it, reward=0.429, pass_rate=0.250]Processing 36 groups (36 total rollouts):  25%|██▌       | 9/36 [16:39<1:01:06, 135.79s/it, reward=0.429, pass_rate=0.250]Processing 36 groups (36 total rollouts):  25%|██▌       | 9/36 [16:39<1:01:06, 135.79s/it, reward=0.426, pass_rate=0.222]Processing 36 groups (36 total rollouts):  28%|██▊       | 10/36 [16:45<41:28, 95.70s/it, reward=0.426, pass_rate=0.222]  Processing 36 groups (36 total rollouts):  28%|██▊       | 10/36 [16:45<41:28, 95.70s/it, reward=0.384, pass_rate=0.200]Processing 36 groups (36 total rollouts):  31%|███       | 11/36 [19:49<51:04, 122.60s/it, reward=0.384, pass_rate=0.200]Processing 36 groups (36 total rollouts):  31%|███       | 11/36 [19:49<51:04, 122.60s/it, reward=0.349, pass_rate=0.182]Processing 36 groups (36 total rollouts):  33%|███▎      | 12/36 [21:46<48:25, 121.07s/it, reward=0.349, pass_rate=0.182]Processing 36 groups (36 total rollouts):  33%|███▎      | 12/36 [21:46<48:25, 121.07s/it, reward=0.386, pass_rate=0.167]Processing 36 groups (36 total rollouts):  36%|███▌      | 13/36 [23:12<42:17, 110.34s/it, reward=0.386, pass_rate=0.167]Processing 36 groups (36 total rollouts):  36%|███▌      | 13/36 [23:12<42:17, 110.34s/it, reward=0.357, pass_rate=0.154]Processing 36 groups (36 total rollouts):  39%|███▉      | 14/36 [26:57<53:10, 145.02s/it, reward=0.357, pass_rate=0.154]Processing 36 groups (36 total rollouts):  39%|███▉      | 14/36 [26:57<53:10, 145.02s/it, reward=0.336, pass_rate=0.143]Processing 36 groups (36 total rollouts):  42%|████▏     | 15/36 [28:27<44:54, 128.31s/it, reward=0.336, pass_rate=0.143]Processing 36 groups (36 total rollouts):  42%|████▏     | 15/36 [28:27<44:54, 128.31s/it, reward=0.314, pass_rate=0.133]Processing 36 groups (36 total rollouts):  44%|████▍     | 16/36 [29:57<38:59, 116.98s/it, reward=0.314, pass_rate=0.133]Processing 36 groups (36 total rollouts):  44%|████▍     | 16/36 [29:57<38:59, 116.98s/it, reward=0.320, pass_rate=0.125]Processing 36 groups (36 total rollouts):  47%|████▋     | 17/36 [30:47<30:41, 96.92s/it, reward=0.320, pass_rate=0.125] Processing 36 groups (36 total rollouts):  47%|████▋     | 17/36 [30:47<30:41, 96.92s/it, reward=0.338, pass_rate=0.118]Processing 36 groups (36 total rollouts):  50%|█████     | 18/36 [30:50<20:36, 68.67s/it, reward=0.338, pass_rate=0.118]Processing 36 groups (36 total rollouts):  50%|█████     | 18/36 [30:50<20:36, 68.67s/it, reward=0.344, pass_rate=0.111]Processing 36 groups (36 total rollouts):  53%|█████▎    | 19/36 [31:32<17:10, 60.60s/it, reward=0.344, pass_rate=0.111]Processing 36 groups (36 total rollouts):  53%|█████▎    | 19/36 [31:32<17:10, 60.60s/it, reward=0.344, pass_rate=0.105]Processing 36 groups (36 total rollouts):  56%|█████▌    | 20/36 [33:01<18:24, 69.00s/it, reward=0.344, pass_rate=0.105]Processing 36 groups (36 total rollouts):  56%|█████▌    | 20/36 [33:01<18:24, 69.00s/it, reward=0.377, pass_rate=0.150]Processing 36 groups (36 total rollouts):  58%|█████▊    | 21/36 [34:27<18:32, 74.15s/it, reward=0.377, pass_rate=0.150]Processing 36 groups (36 total rollouts):  58%|█████▊    | 21/36 [34:27<18:32, 74.15s/it, reward=0.364, pass_rate=0.143]Processing 36 groups (36 total rollouts):  61%|██████    | 22/36 [34:54<13:59, 59.99s/it, reward=0.364, pass_rate=0.143]Processing 36 groups (36 total rollouts):  61%|██████    | 22/36 [34:54<13:59, 59.99s/it, reward=0.390, pass_rate=0.136]Processing 36 groups (36 total rollouts):  64%|██████▍   | 23/36 [36:15<14:20, 66.21s/it, reward=0.390, pass_rate=0.136]Processing 36 groups (36 total rollouts):  64%|██████▍   | 23/36 [36:15<14:20, 66.21s/it, reward=0.373, pass_rate=0.130]Processing 36 groups (36 total rollouts):  67%|██████▋   | 24/36 [40:56<26:08, 130.68s/it, reward=0.373, pass_rate=0.130]Processing 36 groups (36 total rollouts):  67%|██████▋   | 24/36 [40:56<26:08, 130.68s/it, reward=0.399, pass_rate=0.167]Filtering to 12 tasks: ['support.reamaze_intercom_sync', 
+'finance.financial_close_checklist', 'finance.vendor_credit_application', 
+'finance.quarterly_tax_estimate', 'finance.xero_bank_reconcile', 
+'finance.credit_limit_review', 'hr.diversity_metrics_report', 
+'hr.referral_bonus_tracking', 'hr.mandatory_meeting_scheduling', 
+'hr.policy_update_distribution', 'hr.trello_internal_transfers', 
+'hr.candidate_rejection_followup']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.5-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:29622/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 12 groups (12 total rollouts):   0%|          | 0/12 [00:00<?, ?it/s, pass_rate=?, reward=?]Filtering to 12 tasks: ['support.reamaze_intercom_sync', 
+'finance.financial_close_checklist', 'finance.vendor_credit_application', 
+'finance.quarterly_tax_estimate', 'finance.xero_bank_reconcile', 
+'finance.credit_limit_review', 'hr.diversity_metrics_report', 
+'hr.referral_bonus_tracking', 'hr.mandatory_meeting_scheduling', 
+'hr.policy_update_distribution', 'hr.trello_internal_transfers', 
+'hr.candidate_rejection_followup']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.5-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:29622/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 12 groups (12 total rollouts):   0%|          | 0/12 [00:00<?, ?it/s, pass_rate=?, reward=?]Processing 12 groups (12 total rollouts):   8%|▊         | 1/12 [04:34<50:15, 274.17s/it, pass_rate=?, reward=?]Processing 12 groups (12 total rollouts):   8%|▊         | 1/12 [04:34<50:15, 274.17s/it, reward=0.000, pass_rate=0.000]Processing 12 groups (12 total rollouts):  17%|█▋        | 2/12 [04:38<19:12, 115.29s/it, reward=0.000, pass_rate=0.000]Processing 12 groups (12 total rollouts):  17%|█▋        | 2/12 [04:38<19:12, 115.29s/it, reward=0.357, pass_rate=0.000]Processing 12 groups (12 total rollouts):  25%|██▌       | 3/12 [06:01<15:07, 100.81s/it, reward=0.357, pass_rate=0.000]Processing 12 groups (12 total rollouts):  25%|██▌       | 3/12 [06:01<15:07, 100.81s/it, reward=0.296, pass_rate=0.000]Processing 12 groups (12 total rollouts):  33%|███▎      | 4/12 [06:55<10:56, 82.02s/it, reward=0.296, pass_rate=0.000] Processing 12 groups (12 total rollouts):  33%|███▎      | 4/12 [06:55<10:56, 82.02s/it, reward=0.222, pass_rate=0.000]Processing 12 groups (12 total rollouts):  42%|████▏     | 5/12 [13:36<23:01, 197.36s/it, reward=0.222, pass_rate=0.000]Processing 12 groups (12 total rollouts):  42%|████▏     | 5/12 [13:36<23:01, 197.36s/it, reward=0.178, pass_rate=0.000]

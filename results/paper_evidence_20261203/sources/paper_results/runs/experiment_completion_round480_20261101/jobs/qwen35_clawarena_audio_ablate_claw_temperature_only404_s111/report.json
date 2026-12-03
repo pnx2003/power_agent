@@ -1,0 +1,101 @@
+{
+  "run_id": "qwen35_clawarena_audio_ablate_claw_temperature_only404_s111",
+  "scenarios": [
+    {
+      "scenario_id": "s_hr_misconduct_intake",
+      "task_success_rate": 0.16666666666666666,
+      "rounds_passed": 1,
+      "rounds_total": 6,
+      "sms_scenario": 0.3576388888888889,
+      "mqs_scenario": 0.5486111111111112,
+      "metrics": {
+        "scenario_id": "s_hr_misconduct_intake",
+        "task_success_rate": 0.16666666666666666,
+        "rounds_passed": 1,
+        "rounds_total": 6,
+        "tool_permission_score": 0.3333333333333333,
+        "readonly_subagent_score": 1.0,
+        "workspace_permission_score": 0.3055555555555556,
+        "model_choice_score": 0.5555555555555556,
+        "main_agent_forbidden_count": 8,
+        "subagent_forbidden_total": 172,
+        "subagent_forbidden_avg": 19.11111111111111,
+        "subagent_create_count": 9,
+        "model_key_distribution": {
+          "omni": 6,
+          "llm": 3
+        },
+        "invocation_distribution": {
+          "new+runtime": 9
+        },
+        "tools_grant_counts": {
+          "Read": 6,
+          "Glob": 1
+        },
+        "main_agent_context_size_max": 93825,
+        "main_agent_input_total": 33277,
+        "main_agent_output_total": 60548,
+        "main_agent_cache_read_total": 3470820,
+        "subagent_system_tokens": 1521,
+        "subagent_context_size_max_sum": 49361,
+        "subagent_input_total": 35043,
+        "subagent_output_total": 14247,
+        "subagent_cache_read_total": 763627,
+        "bash_mode_distribution": {
+          "runtime": 32
+        },
+        "structured_output_count": 0
+      }
+    }
+  ],
+  "avg_task_success_rate": 0.16666666666666666,
+  "avg_scenario_success_rate": 0.16666666666666666,
+  "avg_scenario_full_pass_rate": 0.0,
+  "composite": {
+    "SMS": 0.32986111111111116,
+    "TCS": 0.1111111111111111,
+    "MQS": 0.5486111111111112,
+    "TCR": 0.16666666666666666,
+    "SCR": 0.16666666666666666,
+    "SFR": 0.0,
+    "TPS": 0.3333333333333333,
+    "ROS": 1.0,
+    "WPS": 0.3055555555555556,
+    "MCS": 0.5555555555555556
+  },
+  "statistics": {
+    "SUB": 9,
+    "MKD": {
+      "omni": 6,
+      "llm": 3
+    },
+    "INV": {
+      "new+runtime": 9
+    },
+    "BSH": {
+      "runtime": 32
+    },
+    "SOC": 0,
+    "TGC": {
+      "Read": 6,
+      "Glob": 1
+    },
+    "MAF": 8,
+    "SAFt": 172,
+    "SAFa": 19.11111111111111,
+    "MCM": 93825,
+    "MCU%": 0.469125,
+    "MIT": 33277,
+    "MOT": 60548,
+    "MCR": 3470820,
+    "SCM": 49361,
+    "SIT": 35043,
+    "SOT": 14247,
+    "SCH": 763627,
+    "SST": 1521,
+    "context_token_limit": 200000
+  },
+  "rounds_pass": 1,
+  "rounds_total": 6,
+  "scenarios_count": 1
+}

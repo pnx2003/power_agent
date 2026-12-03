@@ -1,0 +1,1 @@
+{"model": "qwen35", "benchmark": "AutomationBench", "method": "GWA", "task": "sales.multi_hop_lookup", "score": 0.0, "source": "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_automationbench_gwa_author_s111/attempt1.completed.jsonl", "cost": {"input_tokens": 1202071, "output_tokens": 20532, "num_tool_calls": 25, "num_model_calls": 10}}

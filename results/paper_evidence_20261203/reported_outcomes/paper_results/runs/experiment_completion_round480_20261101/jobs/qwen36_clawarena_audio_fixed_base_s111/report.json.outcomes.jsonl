@@ -1,0 +1,2 @@
+{"model": "qwen36", "benchmark": "ClawAudio", "method": "Base", "task": "s_litigation_review", "score": 0.5, "passed": 3, "total": 6, "source": "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen36_clawarena_audio_fixed_base_s111/report.json"}
+{"model": "qwen36", "benchmark": "ClawArena-Team", "method": "Base", "task": "s_litigation_review", "score": 0.5, "passed": 3, "total": 6, "source": "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen36_clawarena_audio_fixed_base_s111/report.json"}

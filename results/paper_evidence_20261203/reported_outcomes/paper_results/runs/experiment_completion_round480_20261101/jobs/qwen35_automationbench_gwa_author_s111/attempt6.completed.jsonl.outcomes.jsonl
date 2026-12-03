@@ -1,0 +1,1 @@
+{"model": "qwen35", "benchmark": "AutomationBench", "method": "GWA", "task": "finance.intercompany_balance_recon", "score": 0.0, "source": "/cpfs01/pnx/paper_results/runs/experiment_completion_round480_20261101/jobs/qwen35_automationbench_gwa_author_s111/attempt6.completed.jsonl", "cost": {"input_tokens": 76652, "output_tokens": 2442, "num_tool_calls": 5, "num_model_calls": 8}}

@@ -1,0 +1,840 @@
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59872)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 8367893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 48126)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 3951893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 34432)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 1351894 bytes, expected 11344505)' for url 'http://archive.ubuntu.com/ubuntu/dists/focal/universe/binary-amd64/by-hash/SHA256/200acdc3421757fa8f8759c1cedacae2cf8f5821d7810ca59d8a313c5b3ae71e'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 438, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54306)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 1687895 bytes, expected 2167837)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble-updates/universe/binary-amd64/by-hash/SHA256/08095b54c3eb82e61ae5537e086454e299e764d866740df55ad1f88f31a56ae6'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 45696)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 12911893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 438, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 42244)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 11151893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 438, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55492)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 11751893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49798)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 1775893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56330)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 5351893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51130)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 3071790 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/Packages.gz'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58900)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 15607893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53442)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 14575793 bytes, expected 15037908)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/Packages.xz'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56776)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 12927894 bytes, expected 15037908)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ba9057fa1b91438cc8a1d26808d00c85389fe101d0c1496254df97236405599a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 37872)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 3463790 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/Packages.gz'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 41432)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 13599893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 438, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 44372)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 9607893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 36482)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 8336512 bytes, expected 9678380)' for url 'http://deb.debian.org/debian/dists/trixie/main/binary-amd64/by-hash/SHA256/7778d3e3f303b7ddb8ce0fe7c8d57473a076c6bf2e8f241f75421d2396352498'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56268)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 7146304 bytes, expected 9678380)' for url 'http://deb.debian.org/debian/dists/trixie/main/binary-amd64/Packages.xz'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51880)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 2063895 bytes, expected 2230731)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble-updates/restricted/binary-amd64/by-hash/SHA256/b499ee4317cb38a7e84c07c853bf75ccb9433fd3de60bb99a560ea193ce2eeb9'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 438, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 52498)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 7799893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56114)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 303893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 438, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 37872)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 5855893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 438, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 52698)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 peer closed connection without sending complete message body (received 16159893 bytes, expected 19315644)' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 438, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 34972)
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 24, in forward
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '502 The read operation timed out' for url 'http://archive.ubuntu.com/ubuntu/dists/noble/universe/binary-amd64/by-hash/SHA256/ce57756edcce0a5f7993ceb89057e1510148e04e3b85a066d780e4bc00485c8a'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_download_proxy_round320.py", line 144, in do_GET
+    def do_GET(self):self.forward()
+                     ^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/skillsbench_retry_download_front_round320.py", line 28, in forward
+    self.send_error(502,str(error).splitlines()[0][:200]);return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------

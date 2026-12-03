@@ -1,0 +1,72 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/seed_expansion_round621.py", line 186, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/seed_expansion_round621.py", line 131, in main
+    active={j['id'] for j in jobs if alive(read(Path(j['folder'])/'supervisor.json').get('supervisor_pid',0))}
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/queue_evidence_round593.py", line 12, in read
+    try:return json.loads(p.read_text())
+                          ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1030, in read_text
+    return f.read()
+           ^^^^^^^^
+OSError: [Errno 116] Stale file handle
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/seed_expansion_round621.py", line 186, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/seed_expansion_round621.py", line 131, in main
+    active={j['id'] for j in jobs if alive(read(Path(j['folder'])/'supervisor.json').get('supervisor_pid',0))}
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/queue_evidence_round593.py", line 12, in read
+    try:return json.loads(p.read_text())
+                          ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1030, in read_text
+    return f.read()
+           ^^^^^^^^
+OSError: [Errno 116] Stale file handle
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/seed_expansion_round621.py", line 186, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/seed_expansion_round621.py", line 125, in main
+    launch_service('local_model',read(skills.C/'local_model_launch.json')['command'],
+  File "/cpfs01/pnx/power_agent/scripts/seed_expansion_round621.py", line 75, in launch_service
+    if alive(read(state).get('supervisor_pid',0)):return
+             ^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/queue_evidence_round593.py", line 12, in read
+    try:return json.loads(p.read_text())
+                          ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1030, in read_text
+    return f.read()
+           ^^^^^^^^
+OSError: [Errno 116] Stale file handle
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/seed_expansion_round621.py", line 186, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/seed_expansion_round621.py", line 131, in main
+    active={j['id'] for j in jobs if alive(read(Path(j['folder'])/'supervisor.json').get('supervisor_pid',0))}
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/queue_evidence_round593.py", line 12, in read
+    try:return json.loads(p.read_text())
+                          ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1030, in read_text
+    return f.read()
+           ^^^^^^^^
+OSError: [Errno 116] Stale file handle
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/seed_expansion_round621.py", line 186, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/seed_expansion_round621.py", line 131, in main
+    active={j['id'] for j in jobs if alive(read(Path(j['folder'])/'supervisor.json').get('supervisor_pid',0))}
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/queue_evidence_round593.py", line 12, in read
+    try:return json.loads(p.read_text())
+                          ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1030, in read_text
+    return f.read()
+           ^^^^^^^^
+OSError: [Errno 116] Stale file handle

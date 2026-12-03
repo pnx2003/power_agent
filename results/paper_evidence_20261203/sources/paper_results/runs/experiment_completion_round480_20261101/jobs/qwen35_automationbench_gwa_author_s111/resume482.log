@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 93, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 34, in main
+    if g.poll() is not None:raise RuntimeError('Gateway exited: '+str(folder/'gateway.log'))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Gateway exited: /cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/jobs/qwen35_automationbench_gwa_author_s111/gateway.log

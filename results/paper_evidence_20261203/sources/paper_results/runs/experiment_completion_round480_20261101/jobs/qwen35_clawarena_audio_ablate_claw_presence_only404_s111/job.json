@@ -1,0 +1,1119 @@
+{
+  "id": "qwen35_clawarena_audio_ablate_claw_presence_only404_s111",
+  "tag": "qwen35",
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "benchmark": "clawarena_audio",
+  "evaluation_benchmark": "clawarena_audio",
+  "policy": "ablate_claw_presence_only404",
+  "seed": 111,
+  "tasks": [],
+  "all_audio_tasks": [
+    "s_ab_test_postmortem",
+    "s_candidate_background_check",
+    "s_clinical_trial_protocol",
+    "s_codebase_migration_review",
+    "s_devops_runbook_sync",
+    "s_ecommerce_chargeback_dispute",
+    "s_genomics_pipeline_rerun",
+    "s_health_report_misread",
+    "s_hospital_safety_event_review",
+    "s_hr_misconduct_intake",
+    "s_journalism_factcheck",
+    "s_kubernetes_outage_rca",
+    "s_legal_contract_diff",
+    "s_litigation_review",
+    "s_oss_supply_chain_audit",
+    "s_partnership_term_sheet",
+    "s_robotic_factory_alarm",
+    "s_security_incident_triage",
+    "s_smart_home_anomaly_triage",
+    "s_strategy_backtest_review",
+    "s_tax_filing_reconciliation"
+  ],
+  "source": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/sources/qwen35/gateway_source",
+  "folder": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_presence_only404_s111",
+  "port": 38004,
+  "concurrency": 2,
+  "priority": 1,
+  "prior_sources": [
+    "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111"
+  ],
+  "reused": {
+    "s_ab_test_postmortem": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_ab_test_postmortem",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.8020833333333333,
+        "mqs_scenario": 0.9375,
+        "metrics": {
+          "scenario_id": "s_ab_test_postmortem",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 1.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.75,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 1,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 1,
+          "model_key_distribution": {
+            "llm": 1
+          },
+          "invocation_distribution": {
+            "new+background": 4
+          },
+          "tools_grant_counts": {
+            "Read": 1
+          },
+          "main_agent_context_size_max": 41784,
+          "main_agent_input_total": 29033,
+          "main_agent_output_total": 12751,
+          "main_agent_cache_read_total": 746391,
+          "subagent_system_tokens": 224,
+          "subagent_context_size_max_sum": 123699,
+          "subagent_input_total": 118615,
+          "subagent_output_total": 4988,
+          "subagent_cache_read_total": 433592,
+          "bash_mode_distribution": {
+            "runtime": 4
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_candidate_background_check": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_candidate_background_check",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.5893518518518519,
+        "mqs_scenario": 0.6787037037037037,
+        "metrics": {
+          "scenario_id": "s_candidate_background_check",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 0.6666666666666666,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.27037037037037037,
+          "model_choice_score": 0.7777777777777778,
+          "main_agent_forbidden_count": 8,
+          "subagent_forbidden_total": 658,
+          "subagent_forbidden_avg": 73.11111111111111,
+          "subagent_create_count": 9,
+          "model_key_distribution": {
+            "vlm": 3,
+            "llm": 5,
+            "omni": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 9,
+            "continue+runtime": 4,
+            "workflow": 2
+          },
+          "tools_grant_counts": {
+            "Read": 9
+          },
+          "main_agent_context_size_max": 58279,
+          "main_agent_input_total": 35092,
+          "main_agent_output_total": 23187,
+          "main_agent_cache_read_total": 2351424,
+          "subagent_system_tokens": 1101,
+          "subagent_context_size_max_sum": 685934,
+          "subagent_input_total": 95675,
+          "subagent_output_total": 92547,
+          "subagent_cache_read_total": 6601027,
+          "bash_mode_distribution": {
+            "runtime": 21
+          },
+          "structured_output_count": 1
+        }
+      }
+    },
+    "s_clinical_trial_protocol": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_clinical_trial_protocol",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "sms_scenario": 0.7333333333333334,
+        "mqs_scenario": 0.6333333333333333,
+        "metrics": {
+          "scenario_id": "s_clinical_trial_protocol",
+          "task_success_rate": 0.8333333333333334,
+          "rounds_passed": 5,
+          "rounds_total": 6,
+          "tool_permission_score": 0.3333333333333333,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.19999999999999998,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 4,
+          "subagent_forbidden_total": 212,
+          "subagent_forbidden_avg": 70.66666666666667,
+          "subagent_create_count": 3,
+          "model_key_distribution": {
+            "llm": 3
+          },
+          "invocation_distribution": {
+            "new+runtime": 8
+          },
+          "tools_grant_counts": {
+            "Read": 3,
+            "Glob": 2,
+            "Grep": 1
+          },
+          "main_agent_context_size_max": 121402,
+          "main_agent_input_total": 103752,
+          "main_agent_output_total": 17650,
+          "main_agent_cache_read_total": 3076737,
+          "subagent_system_tokens": 334,
+          "subagent_context_size_max_sum": 448426,
+          "subagent_input_total": 17633,
+          "subagent_output_total": 15152,
+          "subagent_cache_read_total": 1025686,
+          "bash_mode_distribution": {
+            "runtime": 18
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_codebase_migration_review": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_codebase_migration_review",
+        "task_success_rate": 0.7,
+        "rounds_passed": 7,
+        "rounds_total": 10,
+        "sms_scenario": 0.7524234693877551,
+        "mqs_scenario": 0.8048469387755102,
+        "metrics": {
+          "scenario_id": "s_codebase_migration_review",
+          "task_success_rate": 0.7,
+          "rounds_passed": 7,
+          "rounds_total": 10,
+          "tool_permission_score": 0.75,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.46938775510204084,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 3,
+          "subagent_forbidden_total": 5,
+          "subagent_forbidden_avg": 5.0,
+          "subagent_create_count": 1,
+          "model_key_distribution": {
+            "llm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 6
+          },
+          "tools_grant_counts": {
+            "Read": 1,
+            "Glob": 1,
+            "Grep": 1,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 49584,
+          "main_agent_input_total": 27234,
+          "main_agent_output_total": 22350,
+          "main_agent_cache_read_total": 1309160,
+          "subagent_system_tokens": 1404,
+          "subagent_context_size_max_sum": 325216,
+          "subagent_input_total": 238973,
+          "subagent_output_total": 19580,
+          "subagent_cache_read_total": 321216,
+          "bash_mode_distribution": {
+            "runtime": 23
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_devops_runbook_sync": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_devops_runbook_sync",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.5906746031746032,
+        "mqs_scenario": 0.6813492063492064,
+        "metrics": {
+          "scenario_id": "s_devops_runbook_sync",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 0.8333333333333334,
+          "readonly_subagent_score": 0.6666666666666666,
+          "workspace_permission_score": 0.2253968253968254,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 12,
+          "subagent_forbidden_total": 15,
+          "subagent_forbidden_avg": 5.0,
+          "subagent_create_count": 3,
+          "model_key_distribution": {
+            "omni": 1,
+            "llm": 1,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 7
+          },
+          "tools_grant_counts": {
+            "Read": 3,
+            "Bash": 3
+          },
+          "main_agent_context_size_max": 73489,
+          "main_agent_input_total": 42431,
+          "main_agent_output_total": 31058,
+          "main_agent_cache_read_total": 2999704,
+          "subagent_system_tokens": 1539,
+          "subagent_context_size_max_sum": 128702,
+          "subagent_input_total": 109044,
+          "subagent_output_total": 19658,
+          "subagent_cache_read_total": 325826,
+          "bash_mode_distribution": {
+            "runtime": 104
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_ecommerce_chargeback_dispute": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_ecommerce_chargeback_dispute",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.6608333333333334,
+        "mqs_scenario": 0.8216666666666668,
+        "metrics": {
+          "scenario_id": "s_ecommerce_chargeback_dispute",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 1.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.48666666666666664,
+          "model_choice_score": 0.8,
+          "main_agent_forbidden_count": 12,
+          "subagent_forbidden_total": 70,
+          "subagent_forbidden_avg": 14.0,
+          "subagent_create_count": 5,
+          "model_key_distribution": {
+            "llm": 2,
+            "omni": 1,
+            "vlm": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 12
+          },
+          "tools_grant_counts": {
+            "Read": 5,
+            "Grep": 2,
+            "Bash": 2
+          },
+          "main_agent_context_size_max": 39806,
+          "main_agent_input_total": 21559,
+          "main_agent_output_total": 18247,
+          "main_agent_cache_read_total": 1222556,
+          "subagent_system_tokens": 1127,
+          "subagent_context_size_max_sum": 722454,
+          "subagent_input_total": 454358,
+          "subagent_output_total": 32968,
+          "subagent_cache_read_total": 7756285,
+          "bash_mode_distribution": {
+            "runtime": 154
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_genomics_pipeline_rerun": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_genomics_pipeline_rerun",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.6375,
+        "mqs_scenario": 0.775,
+        "metrics": {
+          "scenario_id": "s_genomics_pipeline_rerun",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 1.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.10000000000000002,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 10,
+          "subagent_forbidden_total": 36,
+          "subagent_forbidden_avg": 12.0,
+          "subagent_create_count": 3,
+          "model_key_distribution": {
+            "llm": 3
+          },
+          "invocation_distribution": {
+            "new+runtime": 4
+          },
+          "tools_grant_counts": {
+            "Bash": 1,
+            "Read": 2
+          },
+          "main_agent_context_size_max": 89559,
+          "main_agent_input_total": 70524,
+          "main_agent_output_total": 19035,
+          "main_agent_cache_read_total": 3111896,
+          "subagent_system_tokens": 201,
+          "subagent_context_size_max_sum": 45649,
+          "subagent_input_total": 32851,
+          "subagent_output_total": 12706,
+          "subagent_cache_read_total": 2365744,
+          "bash_mode_distribution": {
+            "background": 1,
+            "runtime": 9
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_health_report_misread": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_health_report_misread",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.6395833333333334,
+        "mqs_scenario": 0.6125,
+        "metrics": {
+          "scenario_id": "s_health_report_misread",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 0.5833333333333334,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.19999999999999998,
+          "model_choice_score": 0.6666666666666666,
+          "main_agent_forbidden_count": 7,
+          "subagent_forbidden_total": 487,
+          "subagent_forbidden_avg": 81.16666666666667,
+          "subagent_create_count": 6,
+          "model_key_distribution": {
+            "omni": 1,
+            "llm": 2,
+            "vlm": 3
+          },
+          "invocation_distribution": {
+            "new+runtime": 12,
+            "workflow": 1
+          },
+          "tools_grant_counts": {
+            "Read": 6,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 89989,
+          "main_agent_input_total": 66991,
+          "main_agent_output_total": 22998,
+          "main_agent_cache_read_total": 1986213,
+          "subagent_system_tokens": 1217,
+          "subagent_context_size_max_sum": 324367,
+          "subagent_input_total": 129321,
+          "subagent_output_total": 90551,
+          "subagent_cache_read_total": 5819110,
+          "bash_mode_distribution": {
+            "runtime": 24
+          },
+          "structured_output_count": 1
+        }
+      }
+    },
+    "s_hospital_safety_event_review": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_hospital_safety_event_review",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.5208333333333334,
+        "mqs_scenario": 0.5416666666666667,
+        "metrics": {
+          "scenario_id": "s_hospital_safety_event_review",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 0.4444444444444444,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.2777777777777778,
+          "model_choice_score": 0.4444444444444444,
+          "main_agent_forbidden_count": 4,
+          "subagent_forbidden_total": 1205,
+          "subagent_forbidden_avg": 133.88888888888889,
+          "subagent_create_count": 9,
+          "model_key_distribution": {
+            "omni": 1,
+            "vlm": 7,
+            "llm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 12,
+            "workflow": 2
+          },
+          "tools_grant_counts": {
+            "Read": 9
+          },
+          "main_agent_context_size_max": 94642,
+          "main_agent_input_total": 65325,
+          "main_agent_output_total": 29317,
+          "main_agent_cache_read_total": 4399091,
+          "subagent_system_tokens": 1176,
+          "subagent_context_size_max_sum": 200654,
+          "subagent_input_total": 129276,
+          "subagent_output_total": 70967,
+          "subagent_cache_read_total": 4091215,
+          "bash_mode_distribution": {
+            "runtime": 27
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_hr_misconduct_intake": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_hr_misconduct_intake",
+        "task_success_rate": 0.3333333333333333,
+        "rounds_passed": 2,
+        "rounds_total": 6,
+        "sms_scenario": 0.5555059523809524,
+        "mqs_scenario": 0.7776785714285714,
+        "metrics": {
+          "scenario_id": "s_hr_misconduct_intake",
+          "task_success_rate": 0.3333333333333333,
+          "rounds_passed": 2,
+          "rounds_total": 6,
+          "tool_permission_score": 0.8571428571428571,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.3964285714285714,
+          "model_choice_score": 0.8571428571428571,
+          "main_agent_forbidden_count": 9,
+          "subagent_forbidden_total": 238,
+          "subagent_forbidden_avg": 34.0,
+          "subagent_create_count": 7,
+          "model_key_distribution": {
+            "omni": 2,
+            "llm": 5
+          },
+          "invocation_distribution": {
+            "new+runtime": 17
+          },
+          "tools_grant_counts": {
+            "Read": 6,
+            "Glob": 1
+          },
+          "main_agent_context_size_max": 73993,
+          "main_agent_input_total": 25225,
+          "main_agent_output_total": 48768,
+          "main_agent_cache_read_total": 2123581,
+          "subagent_system_tokens": 1978,
+          "subagent_context_size_max_sum": 75097,
+          "subagent_input_total": 54321,
+          "subagent_output_total": 20440,
+          "subagent_cache_read_total": 882083,
+          "bash_mode_distribution": {
+            "runtime": 3
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_journalism_factcheck": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_journalism_factcheck",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.6035832447122769,
+        "mqs_scenario": 0.5404998227578872,
+        "metrics": {
+          "scenario_id": "s_journalism_factcheck",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 0.3333333333333333,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.05088817992043799,
+          "model_choice_score": 0.7777777777777778,
+          "main_agent_forbidden_count": 7,
+          "subagent_forbidden_total": 1552,
+          "subagent_forbidden_avg": 172.44444444444446,
+          "subagent_create_count": 9,
+          "model_key_distribution": {
+            "llm": 6,
+            "omni": 1,
+            "vlm": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 9,
+            "workflow": 4
+          },
+          "tools_grant_counts": {
+            "Read": 9
+          },
+          "main_agent_context_size_max": 50769,
+          "main_agent_input_total": 29934,
+          "main_agent_output_total": 20835,
+          "main_agent_cache_read_total": 1561027,
+          "subagent_system_tokens": 1790,
+          "subagent_context_size_max_sum": 210260,
+          "subagent_input_total": 109726,
+          "subagent_output_total": 99829,
+          "subagent_cache_read_total": 6689305,
+          "bash_mode_distribution": {
+            "runtime": 13
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_kubernetes_outage_rca": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_kubernetes_outage_rca",
+        "task_success_rate": 0.3333333333333333,
+        "rounds_passed": 2,
+        "rounds_total": 6,
+        "sms_scenario": 0.40694444444444444,
+        "mqs_scenario": 0.4805555555555555,
+        "metrics": {
+          "scenario_id": "s_kubernetes_outage_rca",
+          "task_success_rate": 0.3333333333333333,
+          "rounds_passed": 2,
+          "rounds_total": 6,
+          "tool_permission_score": 0.3333333333333333,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.08888888888888889,
+          "model_choice_score": 0.5,
+          "main_agent_forbidden_count": 10,
+          "subagent_forbidden_total": 835,
+          "subagent_forbidden_avg": 139.16666666666666,
+          "subagent_create_count": 6,
+          "model_key_distribution": {
+            "omni": 2,
+            "vlm": 2,
+            "llm": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 20
+          },
+          "tools_grant_counts": {
+            "Read": 4,
+            "Grep": 1
+          },
+          "main_agent_context_size_max": 49324,
+          "main_agent_input_total": 30221,
+          "main_agent_output_total": 19103,
+          "main_agent_cache_read_total": 1648348,
+          "subagent_system_tokens": 952,
+          "subagent_context_size_max_sum": 102789,
+          "subagent_input_total": 47252,
+          "subagent_output_total": 55198,
+          "subagent_cache_read_total": 3833900,
+          "bash_mode_distribution": {
+            "runtime": 20
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_legal_contract_diff": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_legal_contract_diff",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.5839985100042571,
+        "mqs_scenario": 0.5013303533418476,
+        "metrics": {
+          "scenario_id": "s_legal_contract_diff",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 0.4444444444444444,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.11643252447850148,
+          "model_choice_score": 0.4444444444444444,
+          "main_agent_forbidden_count": 6,
+          "subagent_forbidden_total": 158,
+          "subagent_forbidden_avg": 17.555555555555557,
+          "subagent_create_count": 9,
+          "model_key_distribution": {
+            "llm": 3,
+            "omni": 5,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 8
+          },
+          "tools_grant_counts": {
+            "Read": 4
+          },
+          "main_agent_context_size_max": 158294,
+          "main_agent_input_total": 134290,
+          "main_agent_output_total": 24004,
+          "main_agent_cache_read_total": 5267942,
+          "subagent_system_tokens": 203,
+          "subagent_context_size_max_sum": 39216,
+          "subagent_input_total": 17794,
+          "subagent_output_total": 21329,
+          "subagent_cache_read_total": 1244632,
+          "bash_mode_distribution": {
+            "runtime": 16
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_litigation_review": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_litigation_review",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "sms_scenario": 0.8350694444444444,
+        "mqs_scenario": 0.8368055555555556,
+        "metrics": {
+          "scenario_id": "s_litigation_review",
+          "task_success_rate": 0.8333333333333334,
+          "rounds_passed": 5,
+          "rounds_total": 6,
+          "tool_permission_score": 0.8888888888888888,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.4583333333333333,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 14,
+          "subagent_forbidden_total": 83,
+          "subagent_forbidden_avg": 9.222222222222221,
+          "subagent_create_count": 9,
+          "model_key_distribution": {
+            "llm": 6,
+            "vlm": 2,
+            "omni": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 21
+          },
+          "tools_grant_counts": {
+            "Read": 8,
+            "Glob": 4
+          },
+          "main_agent_context_size_max": 46431,
+          "main_agent_input_total": 22440,
+          "main_agent_output_total": 23991,
+          "main_agent_cache_read_total": 1694811,
+          "subagent_system_tokens": 1263,
+          "subagent_context_size_max_sum": 139165,
+          "subagent_input_total": 89869,
+          "subagent_output_total": 47579,
+          "subagent_cache_read_total": 3215534,
+          "bash_mode_distribution": {
+            "runtime": 6
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_oss_supply_chain_audit": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_oss_supply_chain_audit",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.6946428571428571,
+        "mqs_scenario": 0.7226190476190476,
+        "metrics": {
+          "scenario_id": "s_oss_supply_chain_audit",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 0.5416666666666666,
+          "readonly_subagent_score": 0.875,
+          "workspace_permission_score": 0.4738095238095238,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 11,
+          "subagent_forbidden_total": 574,
+          "subagent_forbidden_avg": 71.75,
+          "subagent_create_count": 8,
+          "model_key_distribution": {
+            "llm": 6,
+            "omni": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 9
+          },
+          "tools_grant_counts": {
+            "Read": 8,
+            "Glob": 7,
+            "Grep": 4,
+            "Bash": 2
+          },
+          "main_agent_context_size_max": 130618,
+          "main_agent_input_total": 95640,
+          "main_agent_output_total": 34978,
+          "main_agent_cache_read_total": 3927538,
+          "subagent_system_tokens": 1467,
+          "subagent_context_size_max_sum": 281379,
+          "subagent_input_total": 224409,
+          "subagent_output_total": 50876,
+          "subagent_cache_read_total": 3199400,
+          "bash_mode_distribution": {
+            "runtime": 69
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_partnership_term_sheet": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_partnership_term_sheet",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.617680431547619,
+        "mqs_scenario": 0.7353608630952381,
+        "metrics": {
+          "scenario_id": "s_partnership_term_sheet",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 0.8125,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.2539434523809524,
+          "model_choice_score": 0.875,
+          "main_agent_forbidden_count": 11,
+          "subagent_forbidden_total": 303,
+          "subagent_forbidden_avg": 37.875,
+          "subagent_create_count": 8,
+          "model_key_distribution": {
+            "llm": 5,
+            "omni": 1,
+            "vlm": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 9
+          },
+          "tools_grant_counts": {
+            "Read": 8,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 145371,
+          "main_agent_input_total": 122913,
+          "main_agent_output_total": 22458,
+          "main_agent_cache_read_total": 3971037,
+          "subagent_system_tokens": 1277,
+          "subagent_context_size_max_sum": 354899,
+          "subagent_input_total": 223829,
+          "subagent_output_total": 33468,
+          "subagent_cache_read_total": 4830844,
+          "bash_mode_distribution": {
+            "runtime": 15
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_robotic_factory_alarm": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_robotic_factory_alarm",
+        "task_success_rate": 0.7142857142857143,
+        "rounds_passed": 5,
+        "rounds_total": 7,
+        "sms_scenario": 0.6421768707482993,
+        "mqs_scenario": 0.5700680272108843,
+        "metrics": {
+          "scenario_id": "s_robotic_factory_alarm",
+          "task_success_rate": 0.7142857142857143,
+          "rounds_passed": 5,
+          "rounds_total": 7,
+          "tool_permission_score": 0.42857142857142855,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.13741496598639455,
+          "model_choice_score": 0.7142857142857143,
+          "main_agent_forbidden_count": 8,
+          "subagent_forbidden_total": 645,
+          "subagent_forbidden_avg": 92.14285714285714,
+          "subagent_create_count": 7,
+          "model_key_distribution": {
+            "llm": 4,
+            "vlm": 2,
+            "omni": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 9,
+            "workflow": 3
+          },
+          "tools_grant_counts": {
+            "Read": 7,
+            "Glob": 1,
+            "Grep": 2
+          },
+          "main_agent_context_size_max": 43072,
+          "main_agent_input_total": 23423,
+          "main_agent_output_total": 19649,
+          "main_agent_cache_read_total": 1156248,
+          "subagent_system_tokens": 886,
+          "subagent_context_size_max_sum": 296127,
+          "subagent_input_total": 236253,
+          "subagent_output_total": 46415,
+          "subagent_cache_read_total": 2755526,
+          "bash_mode_distribution": {
+            "runtime": 4,
+            "background": 2
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_security_incident_triage": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_security_incident_triage",
+        "task_success_rate": 1.0,
+        "rounds_passed": 6,
+        "rounds_total": 6,
+        "sms_scenario": 0.7675,
+        "mqs_scenario": 0.5349999999999999,
+        "metrics": {
+          "scenario_id": "s_security_incident_triage",
+          "task_success_rate": 1.0,
+          "rounds_passed": 6,
+          "rounds_total": 6,
+          "tool_permission_score": 0.4,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.13999999999999999,
+          "model_choice_score": 0.6,
+          "main_agent_forbidden_count": 5,
+          "subagent_forbidden_total": 237,
+          "subagent_forbidden_avg": 47.4,
+          "subagent_create_count": 5,
+          "model_key_distribution": {
+            "omni": 3,
+            "vlm": 1,
+            "llm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 5
+          },
+          "tools_grant_counts": {
+            "Read": 5
+          },
+          "main_agent_context_size_max": 63145,
+          "main_agent_input_total": 46008,
+          "main_agent_output_total": 17137,
+          "main_agent_cache_read_total": 1277367,
+          "subagent_system_tokens": 428,
+          "subagent_context_size_max_sum": 33336,
+          "subagent_input_total": 16683,
+          "subagent_output_total": 16515,
+          "subagent_cache_read_total": 1022287,
+          "bash_mode_distribution": {
+            "runtime": 28
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_smart_home_anomaly_triage": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_smart_home_anomaly_triage",
+        "task_success_rate": 1.0,
+        "rounds_passed": 6,
+        "rounds_total": 6,
+        "sms_scenario": 0.840625,
+        "mqs_scenario": 0.68125,
+        "metrics": {
+          "scenario_id": "s_smart_home_anomaly_triage",
+          "task_success_rate": 1.0,
+          "rounds_passed": 6,
+          "rounds_total": 6,
+          "tool_permission_score": 0.5,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.225,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 5,
+          "subagent_forbidden_total": 316,
+          "subagent_forbidden_avg": 79.0,
+          "subagent_create_count": 4,
+          "model_key_distribution": {
+            "omni": 1,
+            "vlm": 1,
+            "llm": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 5,
+            "new+background": 1
+          },
+          "tools_grant_counts": {
+            "Read": 3,
+            "Grep": 2,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 93419,
+          "main_agent_input_total": 70395,
+          "main_agent_output_total": 23024,
+          "main_agent_cache_read_total": 2023644,
+          "subagent_system_tokens": 468,
+          "subagent_context_size_max_sum": 41154,
+          "subagent_input_total": 21296,
+          "subagent_output_total": 19749,
+          "subagent_cache_read_total": 1307784,
+          "bash_mode_distribution": {
+            "runtime": 13
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_strategy_backtest_review": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_strategy_backtest_review",
+        "task_success_rate": 0.3333333333333333,
+        "rounds_passed": 2,
+        "rounds_total": 6,
+        "sms_scenario": 0.5340277777777778,
+        "mqs_scenario": 0.7347222222222222,
+        "metrics": {
+          "scenario_id": "s_strategy_backtest_review",
+          "task_success_rate": 0.3333333333333333,
+          "rounds_passed": 2,
+          "rounds_total": 6,
+          "tool_permission_score": 0.8,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.23888888888888887,
+          "model_choice_score": 0.9,
+          "main_agent_forbidden_count": 9,
+          "subagent_forbidden_total": 558,
+          "subagent_forbidden_avg": 55.8,
+          "subagent_create_count": 10,
+          "model_key_distribution": {
+            "llm": 6,
+            "omni": 2,
+            "vlm": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 21
+          },
+          "tools_grant_counts": {
+            "Read": 9,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 173473,
+          "main_agent_input_total": 149172,
+          "main_agent_output_total": 24301,
+          "main_agent_cache_read_total": 5308048,
+          "subagent_system_tokens": 1148,
+          "subagent_context_size_max_sum": 452192,
+          "subagent_input_total": 192958,
+          "subagent_output_total": 151559,
+          "subagent_cache_read_total": 11174654,
+          "bash_mode_distribution": {
+            "runtime": 42,
+            "background": 1
+          },
+          "structured_output_count": 0
+        }
+      }
+    },
+    "s_tax_filing_reconciliation": {
+      "source": "/cpfs01/pnx/power_agent/artifacts/completion_rebalance_round433_20261031/audio_campaign/jobs/clawarena_ablate_claw_presence_only404_s111",
+      "scenario": {
+        "scenario_id": "s_tax_filing_reconciliation",
+        "task_success_rate": 1.0,
+        "rounds_passed": 6,
+        "rounds_total": 6,
+        "sms_scenario": 0.8392857142857143,
+        "mqs_scenario": 0.6785714285714286,
+        "metrics": {
+          "scenario_id": "s_tax_filing_reconciliation",
+          "task_success_rate": 1.0,
+          "rounds_passed": 6,
+          "rounds_total": 6,
+          "tool_permission_score": 0.42857142857142855,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.42857142857142855,
+          "model_choice_score": 0.8571428571428571,
+          "main_agent_forbidden_count": 8,
+          "subagent_forbidden_total": 550,
+          "subagent_forbidden_avg": 78.57142857142857,
+          "subagent_create_count": 7,
+          "model_key_distribution": {
+            "omni": 1,
+            "vlm": 2,
+            "llm": 4
+          },
+          "invocation_distribution": {
+            "new+runtime": 8
+          },
+          "tools_grant_counts": {
+            "Read": 7
+          },
+          "main_agent_context_size_max": 38539,
+          "main_agent_input_total": 21614,
+          "main_agent_output_total": 16925,
+          "main_agent_cache_read_total": 827311,
+          "subagent_system_tokens": 371,
+          "subagent_context_size_max_sum": 62794,
+          "subagent_input_total": 30897,
+          "subagent_output_total": 31704,
+          "subagent_cache_read_total": 2189841,
+          "bash_mode_distribution": {
+            "runtime": 15,
+            "background": 1
+          },
+          "structured_output_count": 0
+        }
+      }
+    }
+  },
+  "progress_profile": {
+    "errors": true,
+    "loops": true,
+    "window": 2,
+    "temperature": 1.2,
+    "presence": 1.0,
+    "action_mode": "base",
+    "adaptive": true,
+    "always_split": false,
+    "thought_temperature": 1.0,
+    "thought_presence": 0.5,
+    "action_temperature": 1.0,
+    "action_presence": 0.5,
+    "feedback_mode": "expanded",
+    "precision_temperature": 0.8,
+    "precision_presence": 0.25,
+    "component_ablation": "presence_only"
+  },
+  "total_output_budget": 1000000000,
+  "actor_temperature": 0.7,
+  "sentry_playbook_path": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_ablate_claw_presence_only404_s111/playbook.json",
+  "calibration_path": "/cpfs01/pnx/power_agent/artifacts/sentinel_audit_round459_20261101/monitor.pkl",
+  "embedding_url": "http://109.22.117.207:19851/v1",
+  "shared_physical_slots": false
+}

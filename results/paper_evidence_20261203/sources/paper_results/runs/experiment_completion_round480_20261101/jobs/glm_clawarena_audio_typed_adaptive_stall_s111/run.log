@@ -1,0 +1,210 @@
+[probe] disabled via config
+{
+  "run_id": "run_1793545843_e96e36",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/jobs/glm_clawarena_audio_typed_adaptive_stall_s111/runs/run_1793545843_e96e36",
+  "report": {
+    "run_id": "run_1793545843_e96e36",
+    "scenarios": [
+      {
+        "scenario_id": "s_candidate_background_check",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.6988425925925925,
+        "mqs_scenario": 0.8976851851851851,
+        "metrics": {
+          "scenario_id": "s_candidate_background_check",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 0.9629629629629629,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.7388888888888889,
+          "model_choice_score": 0.8888888888888888,
+          "main_agent_forbidden_count": 1,
+          "subagent_forbidden_total": 2,
+          "subagent_forbidden_avg": 0.2222222222222222,
+          "subagent_create_count": 9,
+          "model_key_distribution": {
+            "vlm": 2,
+            "llm": 5,
+            "omni": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 18
+          },
+          "tools_grant_counts": {
+            "Read": 9,
+            "Glob": 9,
+            "Bash": 2,
+            "Grep": 1
+          },
+          "main_agent_context_size_max": 105393,
+          "main_agent_input_total": 58627,
+          "main_agent_output_total": 46766,
+          "main_agent_cache_read_total": 2049190,
+          "subagent_system_tokens": 1752,
+          "subagent_context_size_max_sum": 493350,
+          "subagent_input_total": 190703,
+          "subagent_output_total": 56278,
+          "subagent_cache_read_total": 359980,
+          "bash_mode_distribution": {
+            "runtime": 53,
+            "background": 1
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_clinical_trial_protocol",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "sms_scenario": 0.8958333333333333,
+        "mqs_scenario": 0.9583333333333333,
+        "metrics": {
+          "scenario_id": "s_clinical_trial_protocol",
+          "task_success_rate": 0.8333333333333334,
+          "rounds_passed": 5,
+          "rounds_total": 6,
+          "tool_permission_score": 0.8333333333333333,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 1.0,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 3,
+          "subagent_forbidden_total": 1,
+          "subagent_forbidden_avg": 0.5,
+          "subagent_create_count": 2,
+          "model_key_distribution": {
+            "llm": 1,
+            "omni": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 2,
+            "continue+runtime": 5
+          },
+          "tools_grant_counts": {
+            "Read": 2,
+            "Grep": 1,
+            "Glob": 1
+          },
+          "main_agent_context_size_max": 60553,
+          "main_agent_input_total": 37063,
+          "main_agent_output_total": 23490,
+          "main_agent_cache_read_total": 1159283,
+          "subagent_system_tokens": 303,
+          "subagent_context_size_max_sum": 95947,
+          "subagent_input_total": 85246,
+          "subagent_output_total": 10701,
+          "subagent_cache_read_total": 1086156,
+          "bash_mode_distribution": {
+            "runtime": 10
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_hr_misconduct_intake",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.71875,
+        "mqs_scenario": 0.9375,
+        "metrics": {
+          "scenario_id": "s_hr_misconduct_intake",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 0.75,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 1.0,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 2,
+          "subagent_forbidden_total": 1,
+          "subagent_forbidden_avg": 0.08333333333333333,
+          "subagent_create_count": 12,
+          "model_key_distribution": {
+            "llm": 10,
+            "omni": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 12,
+            "continue+runtime": 9
+          },
+          "tools_grant_counts": {
+            "Read": 12,
+            "Grep": 6
+          },
+          "main_agent_context_size_max": 178477,
+          "main_agent_input_total": 48022,
+          "main_agent_output_total": 130455,
+          "main_agent_cache_read_total": 5649517,
+          "subagent_system_tokens": 865,
+          "subagent_context_size_max_sum": 102715,
+          "subagent_input_total": 77482,
+          "subagent_output_total": 24527,
+          "subagent_cache_read_total": 125144,
+          "bash_mode_distribution": {
+            "runtime": 6
+          },
+          "structured_output_count": 0
+        }
+      }
+    ],
+    "avg_task_success_rate": 0.6111111111111112,
+    "avg_scenario_success_rate": 0.6111111111111112,
+    "avg_scenario_full_pass_rate": 0.0,
+    "composite": {
+      "SMS": 0.6692901234567901,
+      "TCS": 0.40740740740740744,
+      "MQS": 0.9311728395061728,
+      "TCR": 0.6111111111111112,
+      "SCR": 0.6111111111111112,
+      "SFR": 0.0,
+      "TPS": 0.8487654320987654,
+      "ROS": 1.0,
+      "WPS": 0.912962962962963,
+      "MCS": 0.9629629629629629
+    },
+    "statistics": {
+      "SUB": 23,
+      "MKD": {
+        "vlm": 2,
+        "llm": 16,
+        "omni": 5
+      },
+      "INV": {
+        "new+runtime": 32,
+        "continue+runtime": 14
+      },
+      "BSH": {
+        "runtime": 69,
+        "background": 1
+      },
+      "SOC": 0,
+      "TGC": {
+        "Read": 23,
+        "Glob": 10,
+        "Bash": 2,
+        "Grep": 8
+      },
+      "MAF": 6,
+      "SAFt": 4,
+      "SAFa": 0.17391304347826086,
+      "MCM": 178477,
+      "MCU%": 0.892385,
+      "MIT": 143712,
+      "MOT": 200711,
+      "MCR": 8857990,
+      "SCM": 692012,
+      "SIT": 353431,
+      "SOT": 91506,
+      "SCH": 1571280,
+      "SST": 2920,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 11,
+    "rounds_total": 18,
+    "scenarios_count": 3
+  }
+}

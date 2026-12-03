@@ -1,0 +1,2 @@
+{"model": "qwen35", "benchmark": "ClawAudio", "method": "Base", "task": "s_ab_test_postmortem", "score": 0.8333333333333334, "passed": 5, "total": 6, "source": "/cpfs01/pnx/paper_results/runs/gemma_audio_round421_20261030/campaign/jobs/clawarena_fixed_base_s111"}
+{"model": "qwen35", "benchmark": "ClawArena-Team", "method": "Base", "task": "s_ab_test_postmortem", "score": 0.8333333333333334, "passed": 5, "total": 6, "source": "/cpfs01/pnx/paper_results/runs/gemma_audio_round421_20261030/campaign/jobs/clawarena_fixed_base_s111"}

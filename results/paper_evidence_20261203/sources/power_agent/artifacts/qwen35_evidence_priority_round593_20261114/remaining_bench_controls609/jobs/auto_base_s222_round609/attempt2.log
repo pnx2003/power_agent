@@ -1,0 +1,805 @@
+Filtering to 230 tasks: ['support.zendesk_gdpr_purge', 
+'support.reamaze_feedback_sentiment', 'support.zoho_risk_scoring', 
+'support.zoho_multitenant_isolation', 'support.zoho_account_health', 
+'support.helpcrunch_satisfaction', 'support.hiver_cross_team_handoff', 
+'support.hiver_coaching_pipeline', 'support.zendesk_escalation_waterfall', 
+'support.freshdesk_csat_followup', 'support.freshdesk_warranty_adjudication', 
+'support.freshdesk_multi_queue_routing', 
+'support.intercom_multi_product_routing', 
+'support.intercom_reactivation_campaign', 
+'support.intercom_conversation_quality', 'support.helpscout_customer_effort', 
+'support.helpscout_kb_feedback', 'support.helpscout_cross_team_handoff', 
+'support.gorgias_fraud_detection', 'support.gorgias_inventory_routing', 
+'support.gorgias_loyalty_program', 'support.reamaze_multi_channel_dedup', 
+'support.zoho_desk_capacity_planning', 'support.zoho_desk_customer_journey', 
+'support.zoho_desk_root_cause', 'support.hiver_response_sla', 
+'support.hiver_quality_coaching', 'support.zendesk_freshdesk_reconciliation', 
+'support.intercom_zoho_customer_360', 'support.reamaze_intercom_sync', 
+'finance.invoice_email_extract', 'finance.expense_anomaly_detection', 
+'finance.overdue_invoice_followup', 'finance.weekly_expense_summary', 
+'finance.timesheet_to_invoice', 'finance.po_email_logging', 
+'finance.slack_receipt_capture', 'finance.invoice_reconciliation', 
+'finance.vendor_payment_approval', 'finance.monthend_journal_entries', 
+'finance.qb_customer_onboard', 'finance.qb_invoice_from_orders', 
+'finance.xero_bill_entry', 'finance.wave_freelance_invoice', 
+'finance.payment_reconciliation', 'finance.budget_variance_analysis', 
+'finance.multicurrency_invoice', 'finance.xero_credit_allocation', 
+'finance.dept_expense_rollup', 'finance.tax_prep_summary', 
+'finance.invoice_dispute', 'finance.xero_vendor_onboard', 
+'finance.revenue_recognition', 'finance.petty_cash_reconciliation', 
+'finance.ap_aging_report', 'finance.airtable_expense_approval', 
+'finance.duplicate_payment_detection', 'finance.invoice_file_organization', 
+'finance.payroll_variance_check', 'finance.late_fee_calculation', 
+'finance.vendor_spend_analysis', 'finance.intercompany_transfer', 
+'finance.qb_estimate_conversion', 'finance.expense_reclassification', 
+'finance.cash_flow_forecast', 'finance.xero_bank_reconcile', 
+'finance.commission_calculation', 'finance.wave_product_catalog', 
+'finance.contract_billing', 'finance.financial_close_checklist', 
+'finance.refund_processing', 'finance.xero_batch_invoice_send', 
+'finance.wave_tax_compliance', 'finance.po_three_way_match', 
+'finance.payment_terms_tracking', 'finance.qb_sales_receipt_batch', 
+'finance.expense_policy_violation', 'finance.vendor_credit_application', 
+'finance.monday_project_billing', 'finance.subscription_billing', 
+'finance.credit_card_reconciliation', 'finance.grant_expense_tracking', 
+'finance.wire_transfer_approval', 'finance.depreciation_schedule', 
+'finance.cost_center_allocation', 'finance.invoice_aging_followup', 
+'finance.xero_multicurrency_payment', 'finance.prepaid_amortization', 
+'finance.bad_debt_writeoff', 'finance.vendor_1099_prep', 
+'finance.qb_bill_payment_batch', 'finance.sales_tax_remittance', 
+'finance.travel_advance_settlement', 'finance.inventory_valuation', 
+'finance.bank_fee_analysis', 'finance.lease_payment_schedule', 
+'finance.profit_margin_analysis', 'finance.intercompany_invoice', 
+'finance.employee_reimbursement', 'finance.gl_variance_analysis', 
+'finance.qb_customer_balance_review', 'finance.xero_po_matching', 
+'finance.wave_client_statement', 'finance.closing_journal_automation', 
+'finance.vendor_statement_reconciliation', 'finance.qb_void_stale_invoices', 
+'finance.project_profitability', 'finance.annual_budget_prep', 
+'finance.escrow_tracking', 'finance.year_end_audit_prep', 
+'finance.credit_limit_review', 'finance.vendor_early_pay_discount', 
+'finance.qb_recurring_journal', 'finance.ap_turnover_analysis', 
+'finance.xero_quote_to_invoice', 'finance.wave_expense_categorization', 
+'finance.quarterly_tax_estimate', 'finance.intercompany_balance_recon', 
+'finance.vendor_insurance_verification', 'finance.forex_gain_loss', 
+'finance.capex_approval', 'finance.expense_split_allocation', 
+'finance.qb_undeposited_funds', 'finance.financial_ratio_analysis', 
+'finance.xero_expense_claim_review', 'finance.cash_sweep', 
+'finance.payment_fraud_detection', 'finance.deferred_revenue_tracking', 
+'finance.audit_sample_selection', 'finance.fiscal_year_rollover', 
+'hr.offboarding_automation', 'hr.training_compliance', 
+'hr.performance_feedback_logging', 'hr.job_posting_distribution', 
+'hr.job_board_monitoring', 'hr.interview_scheduling', 'hr.salary_band_audit', 
+'hr.pto_balance_alert', 'hr.candidate_rejection_followup', 
+'hr.probation_review_reminder', 'hr.referral_bonus_tracking', 
+'hr.policy_update_distribution', 'hr.offer_letter_generation', 
+'hr.slack_channel_onboarding', 'hr.visa_expiry_tracking', 
+'hr.employee_directory_update', 'hr.candidate_submittal_docs', 
+'hr.mandatory_meeting_compliance', 'hr.performance_review_cycle', 
+'hr.expense_policy_violation', 'hr.candidate_pipeline_report', 
+'hr.comp_review_preparation', 'hr.monday_onboarding_pipeline', 
+'hr.docusign_offer_letters', 'hr.candidate_research_dossier', 
+'hr.jira_it_onboarding', 'hr.twilio_interview_reminders', 
+'hr.airtable_skills_matrix', 'hr.calendly_exit_interviews', 
+'hr.bamboohr_promotion_update', 'hr.asana_compliance_tasks', 
+'hr.multi_app_new_hire_setup', 'hr.disciplinary_action_tracking', 
+'hr.zoom_orientation_sessions', 'hr.airtable_recruitment_analytics', 
+'hr.docusign_nda_collection', 'hr.monday_pip_tracking', 
+'hr.trello_internal_transfers', 'hr.slack_benefits_inquiry', 
+'hr.intern_program_coordination', 'hr.notion_meeting_notes', 
+'hr.recruitment_dedup_alert', 'hr.offboarding_multi_system', 
+'hr.standup_absence_tracking', 'hr.recruitment_channel_roi', 
+'hr.return_from_leave', 'hr.team_restructure_notification', 
+'hr.docusign_policy_acknowledgment', 'hr.twilio_emergency_notification', 
+'hr.payroll_bonus_processing', 'hr.workforce_planning_forecast', 
+'hr.benefits_open_enrollment_processing', 
+'hr.candidate_offer_negotiation_tracking', 
+'hr.employee_transfer_approval_workflow', 'hr.compliance_training_enrollment', 
+'hr.docusign_severance_agreements', 'hr.jira_security_access_review', 
+'hr.airtable_learning_path_assignment', 'hr.monday_succession_planning', 
+'hr.trello_recruiting_event_coordination', 'hr.zoom_all_hands_setup', 
+'hr.break_schedule_processing', 'hr.employee_request_routing', 
+'hr.calendly_manager_office_hours', 'hr.confluence_policy_migration', 
+'hr.salary_adjustment_processing', 'hr.benefits_enrollment_audit', 
+'hr.performance_review_kickoff', 'hr.payroll_discrepancy', 
+'hr.anniversary_recognition', 'hr.compliance_training_enforcement', 
+'hr.equipment_provisioning', 'hr.exit_interview_scheduling', 
+'hr.referral_bonus_processing', 'hr.org_restructure_update', 
+'hr.pto_reconciliation', 'hr.promotion_announcement', 
+'hr.i9_verification_tracking', 'hr.termination_checklist', 
+'hr.diversity_metrics_report', 'hr.buddy_assignment', 'hr.grievance_routing', 
+'hr.visa_expiration_monitoring', 'hr.expense_report_audit', 
+'hr.background_check_followup', 'hr.contractor_renewal', 
+'hr.survey_distribution', 'hr.job_posting_refresh', 
+'hr.mandatory_meeting_scheduling', 'hr.data_migration_validation', 
+'hr.safety_incident_reporting', 'hr.tuition_reimbursement', 
+'hr.recognition_nominations', 'hr.rto_compliance_check', 
+'hr.headcount_planning', 'hr.handbook_acknowledgment', 
+'hr.comp_adjustment_batch', 'hr.intern_cohort_onboarding', 
+'hr.benefits_enrollment_review', 'hr.quarterly_termination_queue']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.5-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:9400/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 230 groups (230 total rollouts):   0%|          | 0/230 [00:00<?, ?it/s, pass_rate=?, reward=?]Processing 230 groups (230 total rollouts):   0%|          | 1/230 [02:44<10:27:21, 164.37s/it, pass_rate=?, reward=?]Processing 230 groups (230 total rollouts):   0%|          | 1/230 [02:44<10:27:21, 164.37s/it, reward=0.731, pass_rate=0.000]Processing 230 groups (230 total rollouts):   1%|          | 2/230 [03:18<5:33:57, 87.88s/it, reward=0.731, pass_rate=0.000]  Processing 230 groups (230 total rollouts):   1%|          | 2/230 [03:18<5:33:57, 87.88s/it, reward=0.647, pass_rate=0.000]Processing 230 groups (230 total rollouts):   1%|▏         | 3/230 [04:31<5:06:17, 80.96s/it, reward=0.647, pass_rate=0.000]Processing 230 groups (230 total rollouts):   1%|▏         | 3/230 [04:31<5:06:17, 80.96s/it, reward=0.591, pass_rate=0.000]Processing 230 groups (230 total rollouts):   2%|▏         | 4/230 [05:11<4:03:54, 64.76s/it, reward=0.591, pass_rate=0.000]Processing 230 groups (230 total rollouts):   2%|▏         | 4/230 [05:11<4:03:54, 64.76s/it, reward=0.622, pass_rate=0.000]Processing 230 groups (230 total rollouts):   2%|▏         | 5/230 [08:03<6:28:03, 103.48s/it, reward=0.622, pass_rate=0.000]Processing 230 groups (230 total rollouts):   2%|▏         | 5/230 [08:03<6:28:03, 103.48s/it, reward=0.536, pass_rate=0.000]Processing 230 groups (230 total rollouts):   3%|▎         | 6/230 [08:08<4:20:56, 69.89s/it, reward=0.536, pass_rate=0.000] Processing 230 groups (230 total rollouts):   3%|▎         | 6/230 [08:08<4:20:56, 69.89s/it, reward=0.605, pass_rate=0.000]Processing 230 groups (230 total rollouts):   3%|▎         | 7/230 [08:15<3:03:38, 49.41s/it, reward=0.605, pass_rate=0.000]Processing 230 groups (230 total rollouts):   3%|▎         | 7/230 [08:15<3:03:38, 49.41s/it, reward=0.636, pass_rate=0.000]Processing 230 groups (230 total rollouts):   3%|▎         | 8/230 [08:55<2:51:21, 46.31s/it, reward=0.636, pass_rate=0.000]Processing 230 groups (230 total rollouts):   3%|▎         | 8/230 [08:55<2:51:21, 46.31s/it, reward=0.670, pass_rate=0.000]Processing 230 groups (230 total rollouts):   4%|▍         | 9/230 [09:49<3:00:13, 48.93s/it, reward=0.670, pass_rate=0.000]Processing 230 groups (230 total rollouts):   4%|▍         | 9/230 [09:49<3:00:13, 48.93s/it, reward=0.596, pass_rate=0.000]Processing 230 groups (230 total rollouts):   4%|▍         | 10/230 [09:58<2:13:53, 36.52s/it, reward=0.596, pass_rate=0.000]Processing 230 groups (230 total rollouts):   4%|▍         | 10/230 [09:58<2:13:53, 36.52s/it, reward=0.536, pass_rate=0.000]Processing 230 groups (230 total rollouts):   5%|▍         | 11/230 [10:29<2:07:28, 34.93s/it, reward=0.536, pass_rate=0.000]Processing 230 groups (230 total rollouts):   5%|▍         | 11/230 [10:29<2:07:28, 34.93s/it, reward=0.557, pass_rate=0.000]Processing 230 groups (230 total rollouts):   5%|▌         | 12/230 [10:39<1:39:20, 27.34s/it, reward=0.557, pass_rate=0.000]Processing 230 groups (230 total rollouts):   5%|▌         | 12/230 [10:39<1:39:20, 27.34s/it, reward=0.510, pass_rate=0.000]Processing 230 groups (230 total rollouts):   6%|▌         | 13/230 [11:38<2:12:54, 36.75s/it, reward=0.510, pass_rate=0.000]Processing 230 groups (230 total rollouts):   6%|▌         | 13/230 [11:38<2:12:54, 36.75s/it, reward=0.471, pass_rate=0.000]Processing 230 groups (230 total rollouts):   6%|▌         | 14/230 [12:14<2:11:47, 36.61s/it, reward=0.471, pass_rate=0.000]Processing 230 groups (230 total rollouts):   6%|▌         | 14/230 [12:14<2:11:47, 36.61s/it, reward=0.463, pass_rate=0.000]Processing 230 groups (230 total rollouts):   7%|▋         | 15/230 [12:23<1:41:29, 28.32s/it, reward=0.463, pass_rate=0.000]Processing 230 groups (230 total rollouts):   7%|▋         | 15/230 [12:23<1:41:29, 28.32s/it, reward=0.477, pass_rate=0.000]Processing 230 groups (230 total rollouts):   7%|▋         | 16/230 [12:44<1:33:06, 26.10s/it, reward=0.477, pass_rate=0.000]Processing 230 groups (230 total rollouts):   7%|▋         | 16/230 [12:44<1:33:06, 26.10s/it, reward=0.482, pass_rate=0.000]Processing 230 groups (230 total rollouts):   7%|▋         | 17/230 [12:58<1:19:47, 22.47s/it, reward=0.482, pass_rate=0.000]Processing 230 groups (230 total rollouts):   7%|▋         | 17/230 [12:58<1:19:47, 22.47s/it, reward=0.479, pass_rate=0.000]Processing 230 groups (230 total rollouts):   8%|▊         | 18/230 [13:20<1:18:24, 22.19s/it, reward=0.479, pass_rate=0.000]Processing 230 groups (230 total rollouts):   8%|▊         | 18/230 [13:20<1:18:24, 22.19s/it, reward=0.476, pass_rate=0.000]Processing 230 groups (230 total rollouts):   8%|▊         | 19/230 [13:40<1:16:33, 21.77s/it, reward=0.476, pass_rate=0.000]Processing 230 groups (230 total rollouts):   8%|▊         | 19/230 [13:40<1:16:33, 21.77s/it, reward=0.451, pass_rate=0.000]Processing 230 groups (230 total rollouts):   9%|▊         | 20/230 [13:47<1:00:03, 17.16s/it, reward=0.451, pass_rate=0.000]Processing 230 groups (230 total rollouts):   9%|▊         | 20/230 [13:47<1:00:03, 17.16s/it, reward=0.478, pass_rate=0.050]Processing 230 groups (230 total rollouts):   9%|▉         | 21/230 [14:58<1:56:21, 33.40s/it, reward=0.478, pass_rate=0.050]Processing 230 groups (230 total rollouts):   9%|▉         | 21/230 [14:58<1:56:21, 33.40s/it, reward=0.458, pass_rate=0.048]Processing 230 groups (230 total rollouts):  10%|▉         | 22/230 [16:55<3:22:50, 58.51s/it, reward=0.458, pass_rate=0.048]Processing 230 groups (230 total rollouts):  10%|▉         | 22/230 [16:55<3:22:50, 58.51s/it, reward=0.437, pass_rate=0.045]Processing 230 groups (230 total rollouts):  10%|█         | 23/230 [17:04<2:30:32, 43.64s/it, reward=0.437, pass_rate=0.045]Processing 230 groups (230 total rollouts):  10%|█         | 23/230 [17:04<2:30:32, 43.64s/it, reward=0.418, pass_rate=0.043]Processing 230 groups (230 total rollouts):  10%|█         | 24/230 [17:24<2:05:34, 36.58s/it, reward=0.418, pass_rate=0.043]Processing 230 groups (230 total rollouts):  10%|█         | 24/230 [17:24<2:05:34, 36.58s/it, reward=0.434, pass_rate=0.042]Processing 230 groups (230 total rollouts):  11%|█         | 25/230 [17:40<1:43:52, 30.40s/it, reward=0.434, pass_rate=0.042]Processing 230 groups (230 total rollouts):  11%|█         | 25/230 [17:40<1:43:52, 30.40s/it, reward=0.416, pass_rate=0.040]Processing 230 groups (230 total rollouts):  11%|█▏        | 26/230 [18:39<2:12:24, 38.94s/it, reward=0.416, pass_rate=0.040]Processing 230 groups (230 total rollouts):  11%|█▏        | 26/230 [18:39<2:12:24, 38.94s/it, reward=0.400, pass_rate=0.038]Processing 230 groups (230 total rollouts):  12%|█▏        | 27/230 [18:46<1:39:22, 29.37s/it, reward=0.400, pass_rate=0.038]Processing 230 groups (230 total rollouts):  12%|█▏        | 27/230 [18:46<1:39:22, 29.37s/it, reward=0.385, pass_rate=0.037]Processing 230 groups (230 total rollouts):  12%|█▏        | 28/230 [20:25<2:48:51, 50.15s/it, reward=0.385, pass_rate=0.037]Processing 230 groups (230 total rollouts):  12%|█▏        | 28/230 [20:25<2:48:51, 50.15s/it, reward=0.390, pass_rate=0.036]Processing 230 groups (230 total rollouts):  13%|█▎        | 29/230 [20:55<2:27:49, 44.13s/it, reward=0.390, pass_rate=0.036]Processing 230 groups (230 total rollouts):  13%|█▎        | 29/230 [20:55<2:27:49, 44.13s/it, reward=0.376, pass_rate=0.034]Processing 230 groups (230 total rollouts):  13%|█▎        | 30/230 [21:09<1:57:27, 35.24s/it, reward=0.376, pass_rate=0.034]Processing 230 groups (230 total rollouts):  13%|█▎        | 30/230 [21:09<1:57:27, 35.24s/it, reward=0.364, pass_rate=0.033]Processing 230 groups (230 total rollouts):  13%|█▎        | 31/230 [21:21<1:32:59, 28.04s/it, reward=0.364, pass_rate=0.033]Processing 230 groups (230 total rollouts):  13%|█▎        | 31/230 [21:21<1:32:59, 28.04s/it, reward=0.352, pass_rate=0.032]Processing 230 groups (230 total rollouts):  14%|█▍        | 32/230 [21:44<1:27:50, 26.62s/it, reward=0.352, pass_rate=0.032]Processing 230 groups (230 total rollouts):  14%|█▍        | 32/230 [21:44<1:27:50, 26.62s/it, reward=0.341, pass_rate=0.031]Processing 230 groups (230 total rollouts):  14%|█▍        | 33/230 [21:47<1:04:12, 19.56s/it, reward=0.341, pass_rate=0.031]Processing 230 groups (230 total rollouts):  14%|█▍        | 33/230 [21:47<1:04:12, 19.56s/it, reward=0.331, pass_rate=0.030]Processing 230 groups (230 total rollouts):  15%|█▍        | 34/230 [23:12<2:08:07, 39.22s/it, reward=0.331, pass_rate=0.030]Processing 230 groups (230 total rollouts):  15%|█▍        | 34/230 [23:12<2:08:07, 39.22s/it, reward=0.329, pass_rate=0.029]Processing 230 groups (230 total rollouts):  15%|█▌        | 35/230 [24:18<2:33:56, 47.37s/it, reward=0.329, pass_rate=0.029]Processing 230 groups (230 total rollouts):  15%|█▌        | 35/230 [24:18<2:33:56, 47.37s/it, reward=0.331, pass_rate=0.029]Processing 230 groups (230 total rollouts):  16%|█▌        | 36/230 [24:28<1:56:04, 35.90s/it, reward=0.331, pass_rate=0.029]Processing 230 groups (230 total rollouts):  16%|█▌        | 36/230 [24:28<1:56:04, 35.90s/it, reward=0.342, pass_rate=0.028]Processing 230 groups (230 total rollouts):  16%|█▌        | 37/230 [24:51<1:43:19, 32.12s/it, reward=0.342, pass_rate=0.028]Processing 230 groups (230 total rollouts):  16%|█▌        | 37/230 [24:51<1:43:19, 32.12s/it, reward=0.340, pass_rate=0.027]Processing 230 groups (230 total rollouts):  17%|█▋        | 38/230 [26:58<3:13:34, 60.49s/it, reward=0.340, pass_rate=0.027]Processing 230 groups (230 total rollouts):  17%|█▋        | 38/230 [26:58<3:13:34, 60.49s/it, reward=0.341, pass_rate=0.026]Processing 230 groups (230 total rollouts):  17%|█▋        | 39/230 [27:32<2:47:11, 52.52s/it, reward=0.341, pass_rate=0.026]Processing 230 groups (230 total rollouts):  17%|█▋        | 39/230 [27:32<2:47:11, 52.52s/it, reward=0.358, pass_rate=0.051]Processing 230 groups (230 total rollouts):  17%|█▋        | 40/230 [29:43<4:00:59, 76.10s/it, reward=0.358, pass_rate=0.051]Processing 230 groups (230 total rollouts):  17%|█▋        | 40/230 [29:43<4:00:59, 76.10s/it, reward=0.349, pass_rate=0.050]Processing 230 groups (230 total rollouts):  18%|█▊        | 41/230 [30:19<3:22:11, 64.19s/it, reward=0.349, pass_rate=0.050]Processing 230 groups (230 total rollouts):  18%|█▊        | 41/230 [30:19<3:22:11, 64.19s/it, reward=0.353, pass_rate=0.049]Processing 230 groups (230 total rollouts):  18%|█▊        | 42/230 [32:02<3:57:45, 75.88s/it, reward=0.353, pass_rate=0.049]Processing 230 groups (230 total rollouts):  18%|█▊        | 42/230 [32:02<3:57:45, 75.88s/it, reward=0.357, pass_rate=0.048]Processing 230 groups (230 total rollouts):  19%|█▊        | 43/230 [32:20<3:02:28, 58.55s/it, reward=0.357, pass_rate=0.048]Processing 230 groups (230 total rollouts):  19%|█▊        | 43/230 [32:20<3:02:28, 58.55s/it, reward=0.348, pass_rate=0.047]Processing 230 groups (230 total rollouts):  19%|█▉        | 44/230 [33:07<2:50:20, 54.95s/it, reward=0.348, pass_rate=0.047]Processing 230 groups (230 total rollouts):  19%|█▉        | 44/230 [33:07<2:50:20, 54.95s/it, reward=0.341, pass_rate=0.045]Processing 230 groups (230 total rollouts):  20%|█▉        | 45/230 [33:59<2:46:28, 53.99s/it, reward=0.341, pass_rate=0.045]Processing 230 groups (230 total rollouts):  20%|█▉        | 45/230 [33:59<2:46:28, 53.99s/it, reward=0.355, pass_rate=0.067]Processing 230 groups (230 total rollouts):  20%|██        | 46/230 [34:42<2:35:59, 50.87s/it, reward=0.355, pass_rate=0.067]Processing 230 groups (230 total rollouts):  20%|██        | 46/230 [34:42<2:35:59, 50.87s/it, reward=0.369, pass_rate=0.087]Processing 230 groups (230 total rollouts):  20%|██        | 47/230 [35:43<2:44:22, 53.89s/it, reward=0.369, pass_rate=0.087]Processing 230 groups (230 total rollouts):  20%|██        | 47/230 [35:43<2:44:22, 53.89s/it, reward=0.373, pass_rate=0.085]Processing 230 groups (230 total rollouts):  21%|██        | 48/230 [35:48<1:58:39, 39.12s/it, reward=0.373, pass_rate=0.085]Processing 230 groups (230 total rollouts):  21%|██        | 48/230 [35:48<1:58:39, 39.12s/it, reward=0.366, pass_rate=0.083]Processing 230 groups (230 total rollouts):  21%|██▏       | 49/230 [35:49<1:23:59, 27.84s/it, reward=0.366, pass_rate=0.083]Processing 230 groups (230 total rollouts):  21%|██▏       | 49/230 [35:49<1:23:59, 27.84s/it, reward=0.358, pass_rate=0.082]Processing 230 groups (230 total rollouts):  22%|██▏       | 50/230 [36:29<1:34:13, 31.41s/it, reward=0.358, pass_rate=0.082]Processing 230 groups (230 total rollouts):  22%|██▏       | 50/230 [36:29<1:34:13, 31.41s/it, reward=0.351, pass_rate=0.080]Processing 230 groups (230 total rollouts):  22%|██▏       | 51/230 [36:44<1:19:16, 26.57s/it, reward=0.351, pass_rate=0.080]Processing 230 groups (230 total rollouts):  22%|██▏       | 51/230 [36:44<1:19:16, 26.57s/it, reward=0.364, pass_rate=0.098]Processing 230 groups (230 total rollouts):  23%|██▎       | 52/230 [38:12<2:12:58, 44.83s/it, reward=0.364, pass_rate=0.098]Processing 230 groups (230 total rollouts):  23%|██▎       | 52/230 [38:12<2:12:58, 44.83s/it, reward=0.357, pass_rate=0.096]Processing 230 groups (230 total rollouts):  23%|██▎       | 53/230 [38:23<1:42:27, 34.73s/it, reward=0.357, pass_rate=0.096]Processing 230 groups (230 total rollouts):  23%|██▎       | 53/230 [38:23<1:42:27, 34.73s/it, reward=0.350, pass_rate=0.094]Processing 230 groups (230 total rollouts):  23%|██▎       | 54/230 [39:12<1:54:38, 39.08s/it, reward=0.350, pass_rate=0.094]Processing 230 groups (230 total rollouts):  23%|██▎       | 54/230 [39:12<1:54:38, 39.08s/it, reward=0.344, pass_rate=0.093]Processing 230 groups (230 total rollouts):  24%|██▍       | 55/230 [40:15<2:14:31, 46.12s/it, reward=0.344, pass_rate=0.093]Processing 230 groups (230 total rollouts):  24%|██▍       | 55/230 [40:15<2:14:31, 46.12s/it, reward=0.337, pass_rate=0.091]Processing 230 groups (230 total rollouts):  24%|██▍       | 56/230 [41:03<2:15:35, 46.76s/it, reward=0.337, pass_rate=0.091]Processing 230 groups (230 total rollouts):  24%|██▍       | 56/230 [41:03<2:15:35, 46.76s/it, reward=0.331, pass_rate=0.089]Processing 230 groups (230 total rollouts):  25%|██▍       | 57/230 [41:37<2:03:58, 43.00s/it, reward=0.331, pass_rate=0.089]Processing 230 groups (230 total rollouts):  25%|██▍       | 57/230 [41:37<2:03:58, 43.00s/it, reward=0.331, pass_rate=0.088]Processing 230 groups (230 total rollouts):  25%|██▌       | 58/230 [42:36<2:16:44, 47.70s/it, reward=0.331, pass_rate=0.088]Processing 230 groups (230 total rollouts):  25%|██▌       | 58/230 [42:36<2:16:44, 47.70s/it, reward=0.326, pass_rate=0.086]Processing 230 groups (230 total rollouts):  26%|██▌       | 59/230 [42:57<1:52:55, 39.62s/it, reward=0.326, pass_rate=0.086]Processing 230 groups (230 total rollouts):  26%|██▌       | 59/230 [42:57<1:52:55, 39.62s/it, reward=0.320, pass_rate=0.085]Processing 230 groups (230 total rollouts):  26%|██▌       | 60/230 [43:01<1:21:54, 28.91s/it, reward=0.320, pass_rate=0.085]Processing 230 groups (230 total rollouts):  26%|██▌       | 60/230 [43:01<1:21:54, 28.91s/it, reward=0.315, pass_rate=0.083]Processing 230 groups (230 total rollouts):  27%|██▋       | 61/230 [43:52<1:40:15, 35.59s/it, reward=0.315, pass_rate=0.083]Processing 230 groups (230 total rollouts):  27%|██▋       | 61/230 [43:52<1:40:15, 35.59s/it, reward=0.321, pass_rate=0.082]Processing 230 groups (230 total rollouts):  27%|██▋       | 62/230 [45:15<2:20:02, 50.02s/it, reward=0.321, pass_rate=0.082]Processing 230 groups (230 total rollouts):  27%|██▋       | 62/230 [45:15<2:20:02, 50.02s/it, reward=0.315, pass_rate=0.081]Processing 230 groups (230 total rollouts):  27%|██▋       | 63/230 [45:20<1:41:27, 36.45s/it, reward=0.315, pass_rate=0.081]Processing 230 groups (230 total rollouts):  27%|██▋       | 63/230 [45:20<1:41:27, 36.45s/it, reward=0.310, pass_rate=0.079]Processing 230 groups (230 total rollouts):  28%|██▊       | 64/230 [45:32<1:20:36, 29.13s/it, reward=0.310, pass_rate=0.079]Processing 230 groups (230 total rollouts):  28%|██▊       | 64/230 [45:32<1:20:36, 29.13s/it, reward=0.315, pass_rate=0.078]Processing 230 groups (230 total rollouts):  28%|██▊       | 65/230 [46:13<1:29:32, 32.56s/it, reward=0.315, pass_rate=0.078]Processing 230 groups (230 total rollouts):  28%|██▊       | 65/230 [46:13<1:29:32, 32.56s/it, reward=0.310, pass_rate=0.077]Processing 230 groups (230 total rollouts):  29%|██▊       | 66/230 [47:44<2:17:16, 50.22s/it, reward=0.310, pass_rate=0.077]Processing 230 groups (230 total rollouts):  29%|██▊       | 66/230 [47:44<2:17:16, 50.22s/it, reward=0.305, pass_rate=0.076]Processing 230 groups (230 total rollouts):  29%|██▉       | 67/230 [48:19<2:04:11, 45.72s/it, reward=0.305, pass_rate=0.076]Processing 230 groups (230 total rollouts):  29%|██▉       | 67/230 [48:19<2:04:11, 45.72s/it, reward=0.301, pass_rate=0.075]Processing 230 groups (230 total rollouts):  30%|██▉       | 68/230 [49:53<2:41:57, 59.99s/it, reward=0.301, pass_rate=0.075]Processing 230 groups (230 total rollouts):  30%|██▉       | 68/230 [49:53<2:41:57, 59.99s/it, reward=0.308, pass_rate=0.074]Processing 230 groups (230 total rollouts):  30%|███       | 69/230 [50:36<2:27:47, 55.08s/it, reward=0.308, pass_rate=0.074]Processing 230 groups (230 total rollouts):  30%|███       | 69/230 [50:36<2:27:47, 55.08s/it, reward=0.304, pass_rate=0.072]Processing 230 groups (230 total rollouts):  30%|███       | 70/230 [51:06<2:06:34, 47.46s/it, reward=0.304, pass_rate=0.072]Processing 230 groups (230 total rollouts):  30%|███       | 70/230 [51:06<2:06:34, 47.46s/it, reward=0.299, pass_rate=0.071]Processing 230 groups (230 total rollouts):  31%|███       | 71/230 [52:02<2:12:40, 50.07s/it, reward=0.299, pass_rate=0.071]Processing 230 groups (230 total rollouts):  31%|███       | 71/230 [52:02<2:12:40, 50.07s/it, reward=0.295, pass_rate=0.070]Processing 230 groups (230 total rollouts):  31%|███▏      | 72/230 [52:46<2:07:12, 48.31s/it, reward=0.295, pass_rate=0.070]Processing 230 groups (230 total rollouts):  31%|███▏      | 72/230 [52:46<2:07:12, 48.31s/it, reward=0.291, pass_rate=0.069]Processing 230 groups (230 total rollouts):  32%|███▏      | 73/230 [53:08<1:45:38, 40.37s/it, reward=0.291, pass_rate=0.069]Processing 230 groups (230 total rollouts):  32%|███▏      | 73/230 [53:08<1:45:38, 40.37s/it, reward=0.297, pass_rate=0.068]Processing 230 groups (230 total rollouts):  32%|███▏      | 74/230 [53:31<1:31:29, 35.19s/it, reward=0.297, pass_rate=0.068]Processing 230 groups (230 total rollouts):  32%|███▏      | 74/230 [53:31<1:31:29, 35.19s/it, reward=0.293, pass_rate=0.068]Processing 230 groups (230 total rollouts):  33%|███▎      | 75/230 [54:29<1:48:01, 41.81s/it, reward=0.293, pass_rate=0.068]Processing 230 groups (230 total rollouts):  33%|███▎      | 75/230 [54:29<1:48:01, 41.81s/it, reward=0.289, pass_rate=0.067]Processing 230 groups (230 total rollouts):  33%|███▎      | 76/230 [55:02<1:40:40, 39.23s/it, reward=0.289, pass_rate=0.067]Processing 230 groups (230 total rollouts):  33%|███▎      | 76/230 [55:02<1:40:40, 39.23s/it, reward=0.299, pass_rate=0.079]Processing 230 groups (230 total rollouts):  33%|███▎      | 77/230 [56:19<2:08:51, 50.53s/it, reward=0.299, pass_rate=0.079]Processing 230 groups (230 total rollouts):  33%|███▎      | 77/230 [56:19<2:08:51, 50.53s/it, reward=0.295, pass_rate=0.078]Processing 230 groups (230 total rollouts):  34%|███▍      | 78/230 [56:29<1:37:15, 38.39s/it, reward=0.295, pass_rate=0.078]Processing 230 groups (230 total rollouts):  34%|███▍      | 78/230 [56:29<1:37:15, 38.39s/it, reward=0.291, pass_rate=0.077]Processing 230 groups (230 total rollouts):  34%|███▍      | 79/230 [56:52<1:25:08, 33.83s/it, reward=0.291, pass_rate=0.077]Processing 230 groups (230 total rollouts):  34%|███▍      | 79/230 [56:52<1:25:08, 33.83s/it, reward=0.287, pass_rate=0.076]Processing 230 groups (230 total rollouts):  35%|███▍      | 80/230 [57:10<1:12:54, 29.16s/it, reward=0.287, pass_rate=0.076]Processing 230 groups (230 total rollouts):  35%|███▍      | 80/230 [57:10<1:12:54, 29.16s/it, reward=0.284, pass_rate=0.075]Processing 230 groups (230 total rollouts):  35%|███▌      | 81/230 [57:40<1:12:34, 29.22s/it, reward=0.284, pass_rate=0.075]Processing 230 groups (230 total rollouts):  35%|███▌      | 81/230 [57:40<1:12:34, 29.22s/it, reward=0.280, pass_rate=0.074]Processing 230 groups (230 total rollouts):  36%|███▌      | 82/230 [58:48<1:40:49, 40.87s/it, reward=0.280, pass_rate=0.074]Processing 230 groups (230 total rollouts):  36%|███▌      | 82/230 [58:48<1:40:49, 40.87s/it, reward=0.282, pass_rate=0.073]Processing 230 groups (230 total rollouts):  36%|███▌      | 83/230 [59:28<1:40:06, 40.86s/it, reward=0.282, pass_rate=0.073]Processing 230 groups (230 total rollouts):  36%|███▌      | 83/230 [59:28<1:40:06, 40.86s/it, reward=0.278, pass_rate=0.072]Processing 230 groups (230 total rollouts):  37%|███▋      | 84/230 [59:52<1:26:47, 35.67s/it, reward=0.278, pass_rate=0.072]Processing 230 groups (230 total rollouts):  37%|███▋      | 84/230 [59:52<1:26:47, 35.67s/it, reward=0.275, pass_rate=0.071]Processing 230 groups (230 total rollouts):  37%|███▋      | 85/230 [59:53<1:00:58, 25.23s/it, reward=0.275, pass_rate=0.071]Processing 230 groups (230 total rollouts):  37%|███▋      | 85/230 [59:53<1:00:58, 25.23s/it, reward=0.272, pass_rate=0.071]Processing 230 groups (230 total rollouts):  37%|███▋      | 86/230 [1:01:03<1:32:59, 38.75s/it, reward=0.272, pass_rate=0.071]Processing 230 groups (230 total rollouts):  37%|███▋      | 86/230 [1:01:03<1:32:59, 38.75s/it, reward=0.278, pass_rate=0.070]Processing 230 groups (230 total rollouts):  38%|███▊      | 87/230 [1:01:48<1:37:00, 40.70s/it, reward=0.278, pass_rate=0.070]Processing 230 groups (230 total rollouts):  38%|███▊      | 87/230 [1:01:48<1:37:00, 40.70s/it, reward=0.275, pass_rate=0.069]Processing 230 groups (230 total rollouts):  38%|███▊      | 88/230 [1:01:59<1:14:41, 31.56s/it, reward=0.275, pass_rate=0.069]Processing 230 groups (230 total rollouts):  38%|███▊      | 88/230 [1:01:59<1:14:41, 31.56s/it, reward=0.277, pass_rate=0.068]Processing 230 groups (230 total rollouts):  39%|███▊      | 89/230 [1:03:57<2:15:21, 57.60s/it, reward=0.277, pass_rate=0.068]Processing 230 groups (230 total rollouts):  39%|███▊      | 89/230 [1:03:57<2:15:21, 57.60s/it, reward=0.280, pass_rate=0.067]Processing 230 groups (230 total rollouts):  39%|███▉      | 90/230 [1:04:00<1:36:23, 41.31s/it, reward=0.280, pass_rate=0.067]Processing 230 groups (230 total rollouts):  39%|███▉      | 90/230 [1:04:00<1:36:23, 41.31s/it, reward=0.277, pass_rate=0.067]Processing 230 groups (230 total rollouts):  40%|███▉      | 91/230 [1:05:06<1:52:17, 48.47s/it, reward=0.277, pass_rate=0.067]Processing 230 groups (230 total rollouts):  40%|███▉      | 91/230 [1:05:06<1:52:17, 48.47s/it, reward=0.274, pass_rate=0.066]Processing 230 groups (230 total rollouts):  40%|████      | 92/230 [1:06:01<1:56:34, 50.69s/it, reward=0.274, pass_rate=0.066]Processing 230 groups (230 total rollouts):  40%|████      | 92/230 [1:06:01<1:56:34, 50.69s/it, reward=0.271, pass_rate=0.065]Processing 230 groups (230 total rollouts):  40%|████      | 93/230 [1:06:13<1:29:08, 39.04s/it, reward=0.271, pass_rate=0.065]Processing 230 groups (230 total rollouts):  40%|████      | 93/230 [1:06:13<1:29:08, 39.04s/it, reward=0.274, pass_rate=0.065]Processing 230 groups (230 total rollouts):  41%|████      | 94/230 [1:07:51<2:08:17, 56.60s/it, reward=0.274, pass_rate=0.065]Processing 230 groups (230 total rollouts):  41%|████      | 94/230 [1:07:51<2:08:17, 56.60s/it, reward=0.271, pass_rate=0.064]Processing 230 groups (230 total rollouts):  41%|████▏     | 95/230 [1:07:57<1:33:21, 41.49s/it, reward=0.271, pass_rate=0.064]Processing 230 groups (230 total rollouts):  41%|████▏     | 95/230 [1:07:57<1:33:21, 41.49s/it, reward=0.272, pass_rate=0.063]Processing 230 groups (230 total rollouts):  42%|████▏     | 96/230 [1:08:02<1:08:27, 30.65s/it, reward=0.272, pass_rate=0.063]Processing 230 groups (230 total rollouts):  42%|████▏     | 96/230 [1:08:02<1:08:27, 30.65s/it, reward=0.280, pass_rate=0.073]Processing 230 groups (230 total rollouts):  42%|████▏     | 97/230 [1:09:39<1:51:34, 50.33s/it, reward=0.280, pass_rate=0.073]Processing 230 groups (230 total rollouts):  42%|████▏     | 97/230 [1:09:39<1:51:34, 50.33s/it, reward=0.277, pass_rate=0.072]Processing 230 groups (230 total rollouts):  43%|████▎     | 98/230 [1:09:51<1:25:51, 39.02s/it, reward=0.277, pass_rate=0.072]Processing 230 groups (230 total rollouts):  43%|████▎     | 98/230 [1:09:51<1:25:51, 39.02s/it, reward=0.274, pass_rate=0.071]Processing 230 groups (230 total rollouts):  43%|████▎     | 99/230 [1:09:59<1:04:34, 29.57s/it, reward=0.274, pass_rate=0.071]Processing 230 groups (230 total rollouts):  43%|████▎     | 99/230 [1:09:59<1:04:34, 29.57s/it, reward=0.271, pass_rate=0.071]Processing 230 groups (230 total rollouts):  43%|████▎     | 100/230 [1:10:20<58:29, 26.99s/it, reward=0.271, pass_rate=0.071] Processing 230 groups (230 total rollouts):  43%|████▎     | 100/230 [1:10:20<58:29, 26.99s/it, reward=0.271, pass_rate=0.070]Processing 230 groups (230 total rollouts):  44%|████▍     | 101/230 [1:10:21<41:15, 19.19s/it, reward=0.271, pass_rate=0.070]Processing 230 groups (230 total rollouts):  44%|████▍     | 101/230 [1:10:21<41:15, 19.19s/it, reward=0.269, pass_rate=0.069]Processing 230 groups (230 total rollouts):  44%|████▍     | 102/230 [1:10:39<40:25, 18.95s/it, reward=0.269, pass_rate=0.069]Processing 230 groups (230 total rollouts):  44%|████▍     | 102/230 [1:10:39<40:25, 18.95s/it, reward=0.266, pass_rate=0.069]Processing 230 groups (230 total rollouts):  45%|████▍     | 103/230 [1:11:01<41:42, 19.70s/it, reward=0.266, pass_rate=0.069]Processing 230 groups (230 total rollouts):  45%|████▍     | 103/230 [1:11:01<41:42, 19.70s/it, reward=0.269, pass_rate=0.068]Processing 230 groups (230 total rollouts):  45%|████▌     | 104/230 [1:11:45<56:56, 27.12s/it, reward=0.269, pass_rate=0.068]Processing 230 groups (230 total rollouts):  45%|████▌     | 104/230 [1:11:45<56:56, 27.12s/it, reward=0.266, pass_rate=0.067]Processing 230 groups (230 total rollouts):  46%|████▌     | 105/230 [1:11:47<40:30, 19.44s/it, reward=0.266, pass_rate=0.067]Processing 230 groups (230 total rollouts):  46%|████▌     | 105/230 [1:11:47<40:30, 19.44s/it, reward=0.264, pass_rate=0.067]Processing 230 groups (230 total rollouts):  46%|████▌     | 106/230 [1:12:13<44:47, 21.67s/it, reward=0.264, pass_rate=0.067]Processing 230 groups (230 total rollouts):  46%|████▌     | 106/230 [1:12:13<44:47, 21.67s/it, reward=0.265, pass_rate=0.066]Processing 230 groups (230 total rollouts):  47%|████▋     | 107/230 [1:12:53<55:17, 26.97s/it, reward=0.265, pass_rate=0.066]Processing 230 groups (230 total rollouts):  47%|████▋     | 107/230 [1:12:53<55:17, 26.97s/it, reward=0.263, pass_rate=0.065]Processing 230 groups (230 total rollouts):  47%|████▋     | 108/230 [1:13:53<1:15:18, 37.03s/it, reward=0.263, pass_rate=0.065]Processing 230 groups (230 total rollouts):  47%|████▋     | 108/230 [1:13:53<1:15:18, 37.03s/it, reward=0.261, pass_rate=0.065]Processing 230 groups (230 total rollouts):  47%|████▋     | 109/230 [1:14:13<1:04:15, 31.87s/it, reward=0.261, pass_rate=0.065]Processing 230 groups (230 total rollouts):  47%|████▋     | 109/230 [1:14:13<1:04:15, 31.87s/it, reward=0.258, pass_rate=0.064]Processing 230 groups (230 total rollouts):  48%|████▊     | 110/230 [1:14:27<52:56, 26.47s/it, reward=0.258, pass_rate=0.064]  Processing 230 groups (230 total rollouts):  48%|████▊     | 110/230 [1:14:27<52:56, 26.47s/it, reward=0.256, pass_rate=0.064]Processing 230 groups (230 total rollouts):  48%|████▊     | 111/230 [1:14:35<41:45, 21.06s/it, reward=0.256, pass_rate=0.064]Processing 230 groups (230 total rollouts):  48%|████▊     | 111/230 [1:14:35<41:45, 21.06s/it, reward=0.253, pass_rate=0.063]Processing 230 groups (230 total rollouts):  49%|████▊     | 112/230 [1:14:54<39:44, 20.21s/it, reward=0.253, pass_rate=0.063]Processing 230 groups (230 total rollouts):  49%|████▊     | 112/230 [1:14:54<39:44, 20.21s/it, reward=0.251, pass_rate=0.062]Processing 230 groups (230 total rollouts):  49%|████▉     | 113/230 [1:16:05<1:09:20, 35.56s/it, reward=0.251, pass_rate=0.062]Processing 230 groups (230 total rollouts):  49%|████▉     | 113/230 [1:16:05<1:09:20, 35.56s/it, reward=0.251, pass_rate=0.062]Processing 230 groups (230 total rollouts):  50%|████▉     | 114/230 [1:16:06<48:53, 25.29s/it, reward=0.251, pass_rate=0.062]  Processing 230 groups (230 total rollouts):  50%|████▉     | 114/230 [1:16:06<48:53, 25.29s/it, reward=0.249, pass_rate=0.061]Processing 230 groups (230 total rollouts):  50%|█████     | 115/230 [1:16:42<54:25, 28.40s/it, reward=0.249, pass_rate=0.061]Processing 230 groups (230 total rollouts):  50%|█████     | 115/230 [1:16:42<54:25, 28.40s/it, reward=0.246, pass_rate=0.061]Processing 230 groups (230 total rollouts):  50%|█████     | 116/230 [1:17:26<1:02:41, 33.00s/it, reward=0.246, pass_rate=0.061]Processing 230 groups (230 total rollouts):  50%|█████     | 116/230 [1:17:26<1:02:41, 33.00s/it, reward=0.244, pass_rate=0.060]Processing 230 groups (230 total rollouts):  51%|█████     | 117/230 [1:18:21<1:14:35, 39.60s/it, reward=0.244, pass_rate=0.060]Processing 230 groups (230 total rollouts):  51%|█████     | 117/230 [1:18:21<1:14:35, 39.60s/it, reward=0.242, pass_rate=0.060]Processing 230 groups (230 total rollouts):  51%|█████▏    | 118/230 [1:19:39<1:35:30, 51.17s/it, reward=0.242, pass_rate=0.060]Processing 230 groups (230 total rollouts):  51%|█████▏    | 118/230 [1:19:39<1:35:30, 51.17s/it, reward=0.249, pass_rate=0.068]Processing 230 groups (230 total rollouts):  52%|█████▏    | 119/230 [1:20:08<1:22:21, 44.52s/it, reward=0.249, pass_rate=0.068]Processing 230 groups (230 total rollouts):  52%|█████▏    | 119/230 [1:20:08<1:22:21, 44.52s/it, reward=0.247, pass_rate=0.067]Processing 230 groups (230 total rollouts):  52%|█████▏    | 120/230 [1:20:36<1:12:21, 39.47s/it, reward=0.247, pass_rate=0.067]Processing 230 groups (230 total rollouts):  52%|█████▏    | 120/230 [1:20:36<1:12:21, 39.47s/it, reward=0.244, pass_rate=0.067]Processing 230 groups (230 total rollouts):  53%|█████▎    | 121/230 [1:22:15<1:44:13, 57.37s/it, reward=0.244, pass_rate=0.067]Processing 230 groups (230 total rollouts):  53%|█████▎    | 121/230 [1:22:15<1:44:13, 57.37s/it, reward=0.242, pass_rate=0.066]Processing 230 groups (230 total rollouts):  53%|█████▎    | 122/230 [1:22:50<1:31:10, 50.65s/it, reward=0.242, pass_rate=0.066]Processing 230 groups (230 total rollouts):  53%|█████▎    | 122/230 [1:22:50<1:31:10, 50.65s/it, reward=0.243, pass_rate=0.066]Processing 230 groups (230 total rollouts):  53%|█████▎    | 123/230 [1:23:08<1:12:52, 40.86s/it, reward=0.243, pass_rate=0.066]Processing 230 groups (230 total rollouts):  53%|█████▎    | 123/230 [1:23:08<1:12:52, 40.86s/it, reward=0.247, pass_rate=0.065]Processing 230 groups (230 total rollouts):  54%|█████▍    | 124/230 [1:24:10<1:23:34, 47.31s/it, reward=0.247, pass_rate=0.065]Processing 230 groups (230 total rollouts):  54%|█████▍    | 124/230 [1:24:10<1:23:34, 47.31s/it, reward=0.245, pass_rate=0.065]Processing 230 groups (230 total rollouts):  54%|█████▍    | 125/230 [1:24:36<1:11:21, 40.77s/it, reward=0.245, pass_rate=0.065]Processing 230 groups (230 total rollouts):  54%|█████▍    | 125/230 [1:24:36<1:11:21, 40.77s/it, reward=0.243, pass_rate=0.064]Processing 230 groups (230 total rollouts):  55%|█████▍    | 126/230 [1:26:09<1:37:54, 56.48s/it, reward=0.243, pass_rate=0.064]Processing 230 groups (230 total rollouts):  55%|█████▍    | 126/230 [1:26:09<1:37:54, 56.48s/it, reward=0.243, pass_rate=0.063]Processing 230 groups (230 total rollouts):  55%|█████▌    | 127/230 [1:26:21<1:14:11, 43.22s/it, reward=0.243, pass_rate=0.063]Processing 230 groups (230 total rollouts):  55%|█████▌    | 127/230 [1:26:21<1:14:11, 43.22s/it, reward=0.241, pass_rate=0.063]Processing 230 groups (230 total rollouts):  56%|█████▌    | 128/230 [1:28:37<2:00:41, 71.00s/it, reward=0.241, pass_rate=0.063]Processing 230 groups (230 total rollouts):  56%|█████▌    | 128/230 [1:28:37<2:00:41, 71.00s/it, reward=0.239, pass_rate=0.062]Processing 230 groups (230 total rollouts):  56%|█████▌    | 129/230 [1:29:23<1:46:46, 63.43s/it, reward=0.239, pass_rate=0.062]Processing 230 groups (230 total rollouts):  56%|█████▌    | 129/230 [1:29:23<1:46:46, 63.43s/it, reward=0.237, pass_rate=0.062]Processing 230 groups (230 total rollouts):  57%|█████▋    | 130/230 [1:31:00<2:02:48, 73.69s/it, reward=0.237, pass_rate=0.062]Processing 230 groups (230 total rollouts):  57%|█████▋    | 130/230 [1:31:00<2:02:48, 73.69s/it, reward=0.235, pass_rate=0.062]Processing 230 groups (230 total rollouts):  57%|█████▋    | 131/230 [1:31:16<1:32:45, 56.22s/it, reward=0.235, pass_rate=0.062]Processing 230 groups (230 total rollouts):  57%|█████▋    | 131/230 [1:31:16<1:32:45, 56.22s/it, reward=0.233, pass_rate=0.061]Processing 230 groups (230 total rollouts):  57%|█████▋    | 132/230 [1:32:52<1:51:30, 68.27s/it, reward=0.233, pass_rate=0.061]Processing 230 groups (230 total rollouts):  57%|█████▋    | 132/230 [1:32:52<1:51:30, 68.27s/it, reward=0.232, pass_rate=0.061]Processing 230 groups (230 total rollouts):  58%|█████▊    | 133/230 [1:34:15<1:57:24, 72.62s/it, reward=0.232, pass_rate=0.061]Processing 230 groups (230 total rollouts):  58%|█████▊    | 133/230 [1:34:15<1:57:24, 72.62s/it, reward=0.237, pass_rate=0.068]Processing 230 groups (230 total rollouts):  58%|█████▊    | 134/230 [1:34:55<1:40:28, 62.80s/it, reward=0.237, pass_rate=0.068]Processing 230 groups (230 total rollouts):  58%|█████▊    | 134/230 [1:34:55<1:40:28, 62.80s/it, reward=0.236, pass_rate=0.067]Processing 230 groups (230 total rollouts):  59%|█████▊    | 135/230 [1:35:05<1:14:32, 47.08s/it, reward=0.236, pass_rate=0.067]Processing 230 groups (230 total rollouts):  59%|█████▊    | 135/230 [1:35:05<1:14:32, 47.08s/it, reward=0.234, pass_rate=0.067]Processing 230 groups (230 total rollouts):  59%|█████▉    | 136/230 [1:35:07<52:42, 33.65s/it, reward=0.234, pass_rate=0.067]  Processing 230 groups (230 total rollouts):  59%|█████▉    | 136/230 [1:35:07<52:42, 33.65s/it, reward=0.232, pass_rate=0.066]Processing 230 groups (230 total rollouts):  60%|█████▉    | 137/230 [1:36:31<1:15:28, 48.69s/it, reward=0.232, pass_rate=0.066]Processing 230 groups (230 total rollouts):  60%|█████▉    | 137/230 [1:36:31<1:15:28, 48.69s/it, reward=0.232, pass_rate=0.066]Processing 230 groups (230 total rollouts):  60%|██████    | 138/230 [1:36:35<54:03, 35.26s/it, reward=0.232, pass_rate=0.066]  Processing 230 groups (230 total rollouts):  60%|██████    | 138/230 [1:36:35<54:03, 35.26s/it, reward=0.230, pass_rate=0.065]Processing 230 groups (230 total rollouts):  60%|██████    | 139/230 [1:36:51<44:29, 29.34s/it, reward=0.230, pass_rate=0.065]Processing 230 groups (230 total rollouts):  60%|██████    | 139/230 [1:36:51<44:29, 29.34s/it, reward=0.228, pass_rate=0.065]Processing 230 groups (230 total rollouts):  61%|██████    | 140/230 [1:37:24<45:43, 30.48s/it, reward=0.228, pass_rate=0.065]Processing 230 groups (230 total rollouts):  61%|██████    | 140/230 [1:37:24<45:43, 30.48s/it, reward=0.227, pass_rate=0.064]Processing 230 groups (230 total rollouts):  61%|██████▏   | 141/230 [1:38:42<1:06:29, 44.83s/it, reward=0.227, pass_rate=0.064]Processing 230 groups (230 total rollouts):  61%|██████▏   | 141/230 [1:38:42<1:06:29, 44.83s/it, reward=0.225, pass_rate=0.064]Processing 230 groups (230 total rollouts):  62%|██████▏   | 142/230 [1:38:51<49:49, 33.97s/it, reward=0.225, pass_rate=0.064]  Processing 230 groups (230 total rollouts):  62%|██████▏   | 142/230 [1:38:51<49:49, 33.97s/it, reward=0.226, pass_rate=0.063]Processing 230 groups (230 total rollouts):  62%|██████▏   | 143/230 [1:39:19<46:57, 32.38s/it, reward=0.226, pass_rate=0.063]Processing 230 groups (230 total rollouts):  62%|██████▏   | 143/230 [1:39:19<46:57, 32.38s/it, reward=0.232, pass_rate=0.070]Processing 230 groups (230 total rollouts):  63%|██████▎   | 144/230 [1:39:23<33:52, 23.64s/it, reward=0.232, pass_rate=0.070]Processing 230 groups (230 total rollouts):  63%|██████▎   | 144/230 [1:39:23<33:52, 23.64s/it, reward=0.230, pass_rate=0.069]Processing 230 groups (230 total rollouts):  63%|██████▎   | 145/230 [1:39:46<33:16, 23.49s/it, reward=0.230, pass_rate=0.069]Processing 230 groups (230 total rollouts):  63%|██████▎   | 145/230 [1:39:46<33:16, 23.49s/it, reward=0.229, pass_rate=0.069]Processing 230 groups (230 total rollouts):  63%|██████▎   | 146/230 [1:41:21<1:02:49, 44.87s/it, reward=0.229, pass_rate=0.069]Processing 230 groups (230 total rollouts):  63%|██████▎   | 146/230 [1:41:21<1:02:49, 44.87s/it, reward=0.227, pass_rate=0.068]Processing 230 groups (230 total rollouts):  64%|██████▍   | 147/230 [1:41:35<49:30, 35.80s/it, reward=0.227, pass_rate=0.068]  Processing 230 groups (230 total rollouts):  64%|██████▍   | 147/230 [1:41:35<49:30, 35.80s/it, reward=0.225, pass_rate=0.068]Processing 230 groups (230 total rollouts):  64%|██████▍   | 148/230 [1:41:37<35:06, 25.69s/it, reward=0.225, pass_rate=0.068]Processing 230 groups (230 total rollouts):  64%|██████▍   | 148/230 [1:41:37<35:06, 25.69s/it, reward=0.228, pass_rate=0.068]Processing 230 groups (230 total rollouts):  65%|██████▍   | 149/230 [1:42:32<46:34, 34.50s/it, reward=0.228, pass_rate=0.068]Processing 230 groups (230 total rollouts):  65%|██████▍   | 149/230 [1:42:32<46:34, 34.50s/it, reward=0.226, pass_rate=0.067]Processing 230 groups (230 total rollouts):  65%|██████▌   | 150/230 [1:44:02<1:08:08, 51.11s/it, reward=0.226, pass_rate=0.067]Processing 230 groups (230 total rollouts):  65%|██████▌   | 150/230 [1:44:02<1:08:08, 51.11s/it, reward=0.225, pass_rate=0.067]Processing 230 groups (230 total rollouts):  66%|██████▌   | 151/230 [1:44:43<1:03:04, 47.90s/it, reward=0.225, pass_rate=0.067]Processing 230 groups (230 total rollouts):  66%|██████▌   | 151/230 [1:44:43<1:03:04, 47.90s/it, reward=0.223, pass_rate=0.066]Processing 230 groups (230 total rollouts):  66%|██████▌   | 152/230 [1:44:54<48:02, 36.95s/it, reward=0.223, pass_rate=0.066]  Processing 230 groups (230 total rollouts):  66%|██████▌   | 152/230 [1:44:54<48:02, 36.95s/it, reward=0.223, pass_rate=0.066]Processing 230 groups (230 total rollouts):  67%|██████▋   | 153/230 [1:45:02<36:14, 28.24s/it, reward=0.223, pass_rate=0.066]Processing 230 groups (230 total rollouts):  67%|██████▋   | 153/230 [1:45:02<36:14, 28.24s/it, reward=0.221, pass_rate=0.065]Processing 230 groups (230 total rollouts):  67%|██████▋   | 154/230 [1:45:02<25:04, 19.80s/it, reward=0.221, pass_rate=0.065]Processing 230 groups (230 total rollouts):  67%|██████▋   | 154/230 [1:45:02<25:04, 19.80s/it, reward=0.220, pass_rate=0.065]Processing 230 groups (230 total rollouts):  67%|██████▋   | 155/230 [1:45:26<26:08, 20.92s/it, reward=0.220, pass_rate=0.065]Processing 230 groups (230 total rollouts):  67%|██████▋   | 155/230 [1:45:26<26:08, 20.92s/it, reward=0.218, pass_rate=0.065]Processing 230 groups (230 total rollouts):  68%|██████▊   | 156/230 [1:46:22<39:04, 31.69s/it, reward=0.218, pass_rate=0.065]Processing 230 groups (230 total rollouts):  68%|██████▊   | 156/230 [1:46:22<39:04, 31.69s/it, reward=0.217, pass_rate=0.064]Processing 230 groups (230 total rollouts):  68%|██████▊   | 157/230 [1:47:08<43:34, 35.82s/it, reward=0.217, pass_rate=0.064]Processing 230 groups (230 total rollouts):  68%|██████▊   | 157/230 [1:47:08<43:34, 35.82s/it, reward=0.216, pass_rate=0.064]Processing 230 groups (230 total rollouts):  69%|██████▊   | 158/230 [1:47:17<33:26, 27.87s/it, reward=0.216, pass_rate=0.064]Processing 230 groups (230 total rollouts):  69%|██████▊   | 158/230 [1:47:17<33:26, 27.87s/it, reward=0.221, pass_rate=0.070]Processing 230 groups (230 total rollouts):  69%|██████▉   | 159/230 [1:48:37<51:24, 43.44s/it, reward=0.221, pass_rate=0.070]Processing 230 groups (230 total rollouts):  69%|██████▉   | 159/230 [1:48:37<51:24, 43.44s/it, reward=0.219, pass_rate=0.069]Processing 230 groups (230 total rollouts):  70%|██████▉   | 160/230 [1:48:48<39:23, 33.77s/it, reward=0.219, pass_rate=0.069]Processing 230 groups (230 total rollouts):  70%|██████▉   | 160/230 [1:48:48<39:23, 33.77s/it, reward=0.218, pass_rate=0.069]Processing 230 groups (230 total rollouts):  70%|███████   | 161/230 [1:48:49<27:22, 23.81s/it, reward=0.218, pass_rate=0.069]Processing 230 groups (230 total rollouts):  70%|███████   | 161/230 [1:48:49<27:22, 23.81s/it, reward=0.217, pass_rate=0.068]Processing 230 groups (230 total rollouts):  70%|███████   | 162/230 [1:49:15<27:57, 24.67s/it, reward=0.217, pass_rate=0.068]Processing 230 groups (230 total rollouts):  70%|███████   | 162/230 [1:49:15<27:57, 24.67s/it, reward=0.215, pass_rate=0.068]Processing 230 groups (230 total rollouts):  71%|███████   | 163/230 [1:49:30<24:08, 21.61s/it, reward=0.215, pass_rate=0.068]Processing 230 groups (230 total rollouts):  71%|███████   | 163/230 [1:49:30<24:08, 21.61s/it, reward=0.214, pass_rate=0.067]Processing 230 groups (230 total rollouts):  71%|███████▏  | 164/230 [1:49:58<25:57, 23.60s/it, reward=0.214, pass_rate=0.067]Processing 230 groups (230 total rollouts):  71%|███████▏  | 164/230 [1:49:58<25:57, 23.60s/it, reward=0.213, pass_rate=0.067]Processing 230 groups (230 total rollouts):  72%|███████▏  | 165/230 [1:51:41<51:23, 47.44s/it, reward=0.213, pass_rate=0.067]Processing 230 groups (230 total rollouts):  72%|███████▏  | 165/230 [1:51:41<51:23, 47.44s/it, reward=0.211, pass_rate=0.067]Processing 230 groups (230 total rollouts):  72%|███████▏  | 166/230 [1:52:01<41:44, 39.14s/it, reward=0.211, pass_rate=0.067]Processing 230 groups (230 total rollouts):  72%|███████▏  | 166/230 [1:52:01<41:44, 39.14s/it, reward=0.210, pass_rate=0.066]Processing 230 groups (230 total rollouts):  73%|███████▎  | 167/230 [1:52:30<38:03, 36.25s/it, reward=0.210, pass_rate=0.066]Processing 230 groups (230 total rollouts):  73%|███████▎  | 167/230 [1:52:30<38:03, 36.25s/it, reward=0.209, pass_rate=0.066]Processing 230 groups (230 total rollouts):  73%|███████▎  | 168/230 [1:52:39<28:50, 27.91s/it, reward=0.209, pass_rate=0.066]Processing 230 groups (230 total rollouts):  73%|███████▎  | 168/230 [1:52:39<28:50, 27.91s/it, reward=0.208, pass_rate=0.065]Processing 230 groups (230 total rollouts):  73%|███████▎  | 169/230 [1:52:49<22:57, 22.58s/it, reward=0.208, pass_rate=0.065]Processing 230 groups (230 total rollouts):  73%|███████▎  | 169/230 [1:52:49<22:57, 22.58s/it, reward=0.206, pass_rate=0.065]Processing 230 groups (230 total rollouts):  74%|███████▍  | 170/230 [1:53:36<29:48, 29.81s/it, reward=0.206, pass_rate=0.065]Processing 230 groups (230 total rollouts):  74%|███████▍  | 170/230 [1:53:36<29:48, 29.81s/it, reward=0.211, pass_rate=0.071]Processing 230 groups (230 total rollouts):  74%|███████▍  | 171/230 [1:53:49<24:32, 24.96s/it, reward=0.211, pass_rate=0.071]Processing 230 groups (230 total rollouts):  74%|███████▍  | 171/230 [1:53:49<24:32, 24.96s/it, reward=0.213, pass_rate=0.070]Processing 230 groups (230 total rollouts):  75%|███████▍  | 172/230 [1:54:07<21:55, 22.68s/it, reward=0.213, pass_rate=0.070]Processing 230 groups (230 total rollouts):  75%|███████▍  | 172/230 [1:54:07<21:55, 22.68s/it, reward=0.212, pass_rate=0.070]Processing 230 groups (230 total rollouts):  75%|███████▌  | 173/230 [1:55:15<34:27, 36.27s/it, reward=0.212, pass_rate=0.070]Processing 230 groups (230 total rollouts):  75%|███████▌  | 173/230 [1:55:15<34:27, 36.27s/it, reward=0.211, pass_rate=0.069]Processing 230 groups (230 total rollouts):  76%|███████▌  | 174/230 [1:55:17<24:22, 26.11s/it, reward=0.211, pass_rate=0.069]Processing 230 groups (230 total rollouts):  76%|███████▌  | 174/230 [1:55:17<24:22, 26.11s/it, reward=0.210, pass_rate=0.069]Processing 230 groups (230 total rollouts):  76%|███████▌  | 175/230 [1:57:04<46:07, 50.32s/it, reward=0.210, pass_rate=0.069]Processing 230 groups (230 total rollouts):  76%|███████▌  | 175/230 [1:57:04<46:07, 50.32s/it, reward=0.208, pass_rate=0.069]Processing 230 groups (230 total rollouts):  77%|███████▋  | 176/230 [1:57:24<37:00, 41.12s/it, reward=0.208, pass_rate=0.069]Processing 230 groups (230 total rollouts):  77%|███████▋  | 176/230 [1:57:24<37:00, 41.12s/it, reward=0.207, pass_rate=0.068]Processing 230 groups (230 total rollouts):  77%|███████▋  | 177/230 [1:57:25<25:54, 29.33s/it, reward=0.207, pass_rate=0.068]Processing 230 groups (230 total rollouts):  77%|███████▋  | 177/230 [1:57:25<25:54, 29.33s/it, reward=0.206, pass_rate=0.068]Processing 230 groups (230 total rollouts):  77%|███████▋  | 178/230 [1:58:01<26:57, 31.10s/it, reward=0.206, pass_rate=0.068]Processing 230 groups (230 total rollouts):  77%|███████▋  | 178/230 [1:58:01<26:57, 31.10s/it, reward=0.205, pass_rate=0.067]Processing 230 groups (230 total rollouts):  78%|███████▊  | 179/230 [1:58:11<21:14, 25.00s/it, reward=0.205, pass_rate=0.067]Processing 230 groups (230 total rollouts):  78%|███████▊  | 179/230 [1:58:11<21:14, 25.00s/it, reward=0.207, pass_rate=0.067]Processing 230 groups (230 total rollouts):  78%|███████▊  | 180/230 [1:58:52<24:45, 29.72s/it, reward=0.207, pass_rate=0.067]Processing 230 groups (230 total rollouts):  78%|███████▊  | 180/230 [1:58:52<24:45, 29.72s/it, reward=0.209, pass_rate=0.067]Processing 230 groups (230 total rollouts):  79%|███████▊  | 181/230 [1:58:58<18:23, 22.52s/it, reward=0.209, pass_rate=0.067]Processing 230 groups (230 total rollouts):  79%|███████▊  | 181/230 [1:58:58<18:23, 22.52s/it, reward=0.208, pass_rate=0.066]Processing 230 groups (230 total rollouts):  79%|███████▉  | 182/230 [1:59:27<19:29, 24.37s/it, reward=0.208, pass_rate=0.066]Processing 230 groups (230 total rollouts):  79%|███████▉  | 182/230 [1:59:27<19:29, 24.37s/it, reward=0.207, pass_rate=0.066]Processing 230 groups (230 total rollouts):  80%|███████▉  | 183/230 [1:59:34<15:00, 19.17s/it, reward=0.207, pass_rate=0.066]Processing 230 groups (230 total rollouts):  80%|███████▉  | 183/230 [1:59:34<15:00, 19.17s/it, reward=0.206, pass_rate=0.066]Processing 230 groups (230 total rollouts):  80%|████████  | 184/230 [1:59:42<12:14, 15.97s/it, reward=0.206, pass_rate=0.066]Processing 230 groups (230 total rollouts):  80%|████████  | 184/230 [1:59:42<12:14, 15.97s/it, reward=0.205, pass_rate=0.065]Processing 230 groups (230 total rollouts):  80%|████████  | 185/230 [1:59:50<10:05, 13.46s/it, reward=0.205, pass_rate=0.065]Processing 230 groups (230 total rollouts):  80%|████████  | 185/230 [1:59:50<10:05, 13.46s/it, reward=0.204, pass_rate=0.065]Processing 230 groups (230 total rollouts):  81%|████████  | 186/230 [2:00:10<11:17, 15.40s/it, reward=0.204, pass_rate=0.065]Processing 230 groups (230 total rollouts):  81%|████████  | 186/230 [2:00:10<11:17, 15.40s/it, reward=0.203, pass_rate=0.065]Processing 230 groups (230 total rollouts):  81%|████████▏ | 187/230 [2:00:38<13:50, 19.32s/it, reward=0.203, pass_rate=0.065]Processing 230 groups (230 total rollouts):  81%|████████▏ | 187/230 [2:00:38<13:50, 19.32s/it, reward=0.202, pass_rate=0.064]Processing 230 groups (230 total rollouts):  82%|████████▏ | 188/230 [2:01:05<15:06, 21.59s/it, reward=0.202, pass_rate=0.064]Processing 230 groups (230 total rollouts):  82%|████████▏ | 188/230 [2:01:05<15:06, 21.59s/it, reward=0.201, pass_rate=0.064]Processing 230 groups (230 total rollouts):  82%|████████▏ | 189/230 [2:01:27<14:52, 21.76s/it, reward=0.201, pass_rate=0.064]Processing 230 groups (230 total rollouts):  82%|████████▏ | 189/230 [2:01:27<14:52, 21.76s/it, reward=0.200, pass_rate=0.063]Processing 230 groups (230 total rollouts):  83%|████████▎ | 190/230 [2:01:31<10:52, 16.32s/it, reward=0.200, pass_rate=0.063]Processing 230 groups (230 total rollouts):  83%|████████▎ | 190/230 [2:01:31<10:52, 16.32s/it, reward=0.199, pass_rate=0.063]Processing 230 groups (230 total rollouts):  83%|████████▎ | 191/230 [2:01:37<08:39, 13.32s/it, reward=0.199, pass_rate=0.063]Processing 230 groups (230 total rollouts):  83%|████████▎ | 191/230 [2:01:37<08:39, 13.32s/it, reward=0.198, pass_rate=0.063]Processing 230 groups (230 total rollouts):  83%|████████▎ | 192/230 [2:02:04<10:58, 17.34s/it, reward=0.198, pass_rate=0.063]Processing 230 groups (230 total rollouts):  83%|████████▎ | 192/230 [2:02:04<10:58, 17.34s/it, reward=0.197, pass_rate=0.062]Processing 230 groups (230 total rollouts):  84%|████████▍ | 193/230 [2:02:48<15:41, 25.45s/it, reward=0.197, pass_rate=0.062]Processing 230 groups (230 total rollouts):  84%|████████▍ | 193/230 [2:02:48<15:41, 25.45s/it, reward=0.196, pass_rate=0.062]Processing 230 groups (230 total rollouts):  84%|████████▍ | 194/230 [2:02:50<10:57, 18.25s/it, reward=0.196, pass_rate=0.062]Processing 230 groups (230 total rollouts):  84%|████████▍ | 194/230 [2:02:50<10:57, 18.25s/it, reward=0.195, pass_rate=0.062]Processing 230 groups (230 total rollouts):  85%|████████▍ | 195/230 [2:03:47<17:32, 30.07s/it, reward=0.195, pass_rate=0.062]Processing 230 groups (230 total rollouts):  85%|████████▍ | 195/230 [2:03:47<17:32, 30.07s/it, reward=0.194, pass_rate=0.062]Processing 230 groups (230 total rollouts):  85%|████████▌ | 196/230 [2:04:27<18:37, 32.86s/it, reward=0.194, pass_rate=0.062]Processing 230 groups (230 total rollouts):  85%|████████▌ | 196/230 [2:04:27<18:37, 32.86s/it, reward=0.193, pass_rate=0.061]Processing 230 groups (230 total rollouts):  86%|████████▌ | 197/230 [2:04:55<17:16, 31.42s/it, reward=0.193, pass_rate=0.061]Processing 230 groups (230 total rollouts):  86%|████████▌ | 197/230 [2:04:55<17:16, 31.42s/it, reward=0.192, pass_rate=0.061]Processing 230 groups (230 total rollouts):  86%|████████▌ | 198/230 [2:05:17<15:16, 28.65s/it, reward=0.192, pass_rate=0.061]Processing 230 groups (230 total rollouts):  86%|████████▌ | 198/230 [2:05:17<15:16, 28.65s/it, reward=0.191, pass_rate=0.061]Processing 230 groups (230 total rollouts):  87%|████████▋ | 199/230 [2:05:29<12:18, 23.82s/it, reward=0.191, pass_rate=0.061]Processing 230 groups (230 total rollouts):  87%|████████▋ | 199/230 [2:05:29<12:18, 23.82s/it, reward=0.190, pass_rate=0.060]Processing 230 groups (230 total rollouts):  87%|████████▋ | 200/230 [2:06:30<17:25, 34.85s/it, reward=0.190, pass_rate=0.060]Processing 230 groups (230 total rollouts):  87%|████████▋ | 200/230 [2:06:30<17:25, 34.85s/it, reward=0.189, pass_rate=0.060]Processing 230 groups (230 total rollouts):  87%|████████▋ | 201/230 [2:06:42<13:31, 27.98s/it, reward=0.189, pass_rate=0.060]Processing 230 groups (230 total rollouts):  87%|████████▋ | 201/230 [2:06:42<13:31, 27.98s/it, reward=0.188, pass_rate=0.060]Processing 230 groups (230 total rollouts):  88%|████████▊ | 202/230 [2:07:03<12:07, 25.99s/it, reward=0.188, pass_rate=0.060]Processing 230 groups (230 total rollouts):  88%|████████▊ | 202/230 [2:07:03<12:07, 25.99s/it, reward=0.187, pass_rate=0.059]Processing 230 groups (230 total rollouts):  88%|████████▊ | 203/230 [2:08:16<17:56, 39.88s/it, reward=0.187, pass_rate=0.059]Processing 230 groups (230 total rollouts):  88%|████████▊ | 203/230 [2:08:16<17:56, 39.88s/it, reward=0.186, pass_rate=0.059]Processing 230 groups (230 total rollouts):  89%|████████▊ | 204/230 [2:08:44<15:49, 36.52s/it, reward=0.186, pass_rate=0.059]Processing 230 groups (230 total rollouts):  89%|████████▊ | 204/230 [2:08:44<15:49, 36.52s/it, reward=0.185, pass_rate=0.059]Processing 230 groups (230 total rollouts):  89%|████████▉ | 205/230 [2:09:21<15:13, 36.56s/it, reward=0.185, pass_rate=0.059]Processing 230 groups (230 total rollouts):  89%|████████▉ | 205/230 [2:09:21<15:13, 36.56s/it, reward=0.184, pass_rate=0.059]Processing 230 groups (230 total rollouts):  90%|████████▉ | 206/230 [2:10:02<15:12, 38.03s/it, reward=0.184, pass_rate=0.059]Processing 230 groups (230 total rollouts):  90%|████████▉ | 206/230 [2:10:02<15:12, 38.03s/it, reward=0.183, pass_rate=0.058]Processing 230 groups (230 total rollouts):  90%|█████████ | 207/230 [2:10:30<13:24, 34.96s/it, reward=0.183, pass_rate=0.058]Processing 230 groups (230 total rollouts):  90%|█████████ | 207/230 [2:10:30<13:24, 34.96s/it, reward=0.182, pass_rate=0.058]Processing 230 groups (230 total rollouts):  90%|█████████ | 208/230 [2:11:11<13:28, 36.75s/it, reward=0.182, pass_rate=0.058]Processing 230 groups (230 total rollouts):  90%|█████████ | 208/230 [2:11:11<13:28, 36.75s/it, reward=0.183, pass_rate=0.058]Processing 230 groups (230 total rollouts):  91%|█████████ | 209/230 [2:11:15<09:23, 26.84s/it, reward=0.183, pass_rate=0.058]Processing 230 groups (230 total rollouts):  91%|█████████ | 209/230 [2:11:15<09:23, 26.84s/it, reward=0.182, pass_rate=0.057]Processing 230 groups (230 total rollouts):  91%|█████████▏| 210/230 [2:11:21<06:53, 20.66s/it, reward=0.182, pass_rate=0.057]Processing 230 groups (230 total rollouts):  91%|█████████▏| 210/230 [2:11:21<06:53, 20.66s/it, reward=0.182, pass_rate=0.057]Processing 230 groups (230 total rollouts):  92%|█████████▏| 211/230 [2:12:03<08:35, 27.13s/it, reward=0.182, pass_rate=0.057]Processing 230 groups (230 total rollouts):  92%|█████████▏| 211/230 [2:12:03<08:35, 27.13s/it, reward=0.181, pass_rate=0.057]Processing 230 groups (230 total rollouts):  92%|█████████▏| 212/230 [2:12:34<08:27, 28.20s/it, reward=0.181, pass_rate=0.057]Processing 230 groups (230 total rollouts):  92%|█████████▏| 212/230 [2:12:34<08:27, 28.20s/it, reward=0.182, pass_rate=0.057]Processing 230 groups (230 total rollouts):  93%|█████████▎| 213/230 [2:13:10<08:38, 30.47s/it, reward=0.182, pass_rate=0.057]Processing 230 groups (230 total rollouts):  93%|█████████▎| 213/230 [2:13:10<08:38, 30.47s/it, reward=0.181, pass_rate=0.056]Processing 230 groups (230 total rollouts):  93%|█████████▎| 214/230 [2:13:36<07:45, 29.11s/it, reward=0.181, pass_rate=0.056]Processing 230 groups (230 total rollouts):  93%|█████████▎| 214/230 [2:13:36<07:45, 29.11s/it, reward=0.180, pass_rate=0.056]Processing 230 groups (230 total rollouts):  93%|█████████▎| 215/230 [2:13:39<05:18, 21.25s/it, reward=0.180, pass_rate=0.056]Processing 230 groups (230 total rollouts):  93%|█████████▎| 215/230 [2:13:39<05:18, 21.25s/it, reward=0.179, pass_rate=0.056]Processing 230 groups (230 total rollouts):  94%|█████████▍| 216/230 [2:14:04<05:16, 22.61s/it, reward=0.179, pass_rate=0.056]Processing 230 groups (230 total rollouts):  94%|█████████▍| 216/230 [2:14:04<05:16, 22.61s/it, reward=0.181, pass_rate=0.056]Processing 230 groups (230 total rollouts):  94%|█████████▍| 217/230 [2:14:06<03:30, 16.22s/it, reward=0.181, pass_rate=0.056]Processing 230 groups (230 total rollouts):  94%|█████████▍| 217/230 [2:14:06<03:30, 16.22s/it, reward=0.181, pass_rate=0.055]Processing 230 groups (230 total rollouts):  95%|█████████▍| 218/230 [2:14:18<02:59, 14.95s/it, reward=0.181, pass_rate=0.055]Processing 230 groups (230 total rollouts):  95%|█████████▍| 218/230 [2:14:18<02:59, 14.95s/it, reward=0.181, pass_rate=0.055]Processing 230 groups (230 total rollouts):  95%|█████████▌| 219/230 [2:14:29<02:31, 13.74s/it, reward=0.181, pass_rate=0.055]Processing 230 groups (230 total rollouts):  95%|█████████▌| 219/230 [2:14:29<02:31, 13.74s/it, reward=0.180, pass_rate=0.055]Processing 230 groups (230 total rollouts):  96%|█████████▌| 220/230 [2:15:22<04:17, 25.75s/it, reward=0.180, pass_rate=0.055]Processing 230 groups (230 total rollouts):  96%|█████████▌| 220/230 [2:15:22<04:17, 25.75s/it, reward=0.179, pass_rate=0.055]Processing 230 groups (230 total rollouts):  96%|█████████▌| 221/230 [2:15:47<03:49, 25.53s/it, reward=0.179, pass_rate=0.055]Processing 230 groups (230 total rollouts):  96%|█████████▌| 221/230 [2:15:47<03:49, 25.53s/it, reward=0.178, pass_rate=0.054]Processing 230 groups (230 total rollouts):  97%|█████████▋| 222/230 [2:15:59<02:50, 21.30s/it, reward=0.178, pass_rate=0.054]Processing 230 groups (230 total rollouts):  97%|█████████▋| 222/230 [2:15:59<02:50, 21.30s/it, reward=0.181, pass_rate=0.054]Processing 230 groups (230 total rollouts):  97%|█████████▋| 223/230 [2:16:16<02:20, 20.11s/it, reward=0.181, pass_rate=0.054]Processing 230 groups (230 total rollouts):  97%|█████████▋| 223/230 [2:16:16<02:20, 20.11s/it, reward=0.180, pass_rate=0.054]Processing 230 groups (230 total rollouts):  97%|█████████▋| 224/230 [2:16:22<01:34, 15.75s/it, reward=0.180, pass_rate=0.054]Processing 230 groups (230 total rollouts):  97%|█████████▋| 224/230 [2:16:22<01:34, 15.75s/it, reward=0.179, pass_rate=0.054]Processing 230 groups (230 total rollouts):  98%|█████████▊| 225/230 [2:16:25<01:00, 12.13s/it, reward=0.179, pass_rate=0.054]Processing 230 groups (230 total rollouts):  98%|█████████▊| 225/230 [2:16:25<01:00, 12.13s/it, reward=0.178, pass_rate=0.053]Processing 230 groups (230 total rollouts):  98%|█████████▊| 226/230 [2:16:45<00:57, 14.43s/it, reward=0.178, pass_rate=0.053]Processing 230 groups (230 total rollouts):  98%|█████████▊| 226/230 [2:16:45<00:57, 14.43s/it, reward=0.178, pass_rate=0.053]Processing 230 groups (230 total rollouts):  99%|█████████▊| 227/230 [2:18:55<02:26, 48.94s/it, reward=0.178, pass_rate=0.053]Processing 230 groups (230 total rollouts):  99%|█████████▊| 227/230 [2:18:55<02:26, 48.94s/it, reward=0.177, pass_rate=0.053]Processing 230 groups (230 total rollouts):  99%|█████████▉| 228/230 [2:23:10<03:41, 110.74s/it, reward=0.177, pass_rate=0.053]Processing 230 groups (230 total rollouts):  99%|█████████▉| 228/230 [2:23:10<03:41, 110.74s/it, reward=0.176, pass_rate=0.053]Processing 230 groups (230 total rollouts): 100%|█████████▉| 229/230 [2:24:06<01:34, 94.47s/it, reward=0.176, pass_rate=0.053] Processing 230 groups (230 total rollouts): 100%|█████████▉| 229/230 [2:24:06<01:34, 94.47s/it, reward=0.175, pass_rate=0.052]Processing 230 groups (230 total rollouts): 100%|██████████| 230/230 [2:25:54<00:00, 98.36s/it, reward=0.175, pass_rate=0.052]Processing 230 groups (230 total rollouts): 100%|██████████| 230/230 [2:25:54<00:00, 98.36s/it, reward=0.174, pass_rate=0.052]
+                                  Token Usage                                   
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━┓
+┃ Task                         ┃    Tokens ┃                     In/Out ┃ Cost ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━┩
+│ 1.                           │   527,592 │     520,140 in / 7,452 out │  N/A │
+│ support.zendesk_gdpr_purge   │           │                            │      │
+│ 2.                           │ 1,329,506 │  1,317,079 in / 12,427 out │  N/A │
+│ support.reamaze_feedback_se… │           │                            │      │
+│ 3. support.zoho_risk_scoring │   244,928 │     239,446 in / 5,482 out │  N/A │
+│ 4.                           │   507,768 │     501,943 in / 5,825 out │  N/A │
+│ support.zoho_multitenant_is… │           │                            │      │
+│ 5.                           │   839,186 │    823,476 in / 15,710 out │  N/A │
+│ support.zoho_account_health  │           │                            │      │
+│ 6.                           │   584,739 │    571,950 in / 12,789 out │  N/A │
+│ support.helpcrunch_satisfac… │           │                            │      │
+│ 7.                           │ 1,225,330 │  1,209,007 in / 16,323 out │  N/A │
+│ support.hiver_cross_team_ha… │           │                            │      │
+│ 8.                           │   221,391 │     217,723 in / 3,668 out │  N/A │
+│ support.hiver_coaching_pipe… │           │                            │      │
+│ 9.                           │    80,788 │      76,908 in / 3,880 out │  N/A │
+│ support.zendesk_escalation_… │           │                            │      │
+│ 10.                          │ 2,416,140 │  2,402,589 in / 13,551 out │  N/A │
+│ support.freshdesk_csat_foll… │           │                            │      │
+│ 11.                          │   112,892 │     107,386 in / 5,506 out │  N/A │
+│ support.freshdesk_warranty_… │           │                            │      │
+│ 12.                          │   186,917 │     178,656 in / 8,261 out │  N/A │
+│ support.freshdesk_multi_que… │           │                            │      │
+│ 13.                          │   477,477 │     469,659 in / 7,818 out │  N/A │
+│ support.intercom_multi_prod… │           │                            │      │
+│ 14.                          │   439,109 │    428,418 in / 10,691 out │  N/A │
+│ support.intercom_reactivati… │           │                            │      │
+│ 15.                          │   118,632 │     113,801 in / 4,831 out │  N/A │
+│ support.intercom_conversati… │           │                            │      │
+│ 16.                          │ 1,322,356 │  1,307,800 in / 14,556 out │  N/A │
+│ support.helpscout_customer_… │           │                            │      │
+│ 17.                          │ 1,017,708 │   1,013,445 in / 4,263 out │  N/A │
+│ support.helpscout_kb_feedba… │           │                            │      │
+│ 18.                          │   236,960 │    225,006 in / 11,954 out │  N/A │
+│ support.helpscout_cross_tea… │           │                            │      │
+│ 19.                          │   144,145 │     138,083 in / 6,062 out │  N/A │
+│ support.gorgias_fraud_detec… │           │                            │      │
+│ 20.                          │   266,168 │     256,461 in / 9,707 out │  N/A │
+│ support.gorgias_inventory_r… │           │                            │      │
+│ 21.                          │   315,951 │    304,595 in / 11,356 out │  N/A │
+│ support.gorgias_loyalty_pro… │           │                            │      │
+│ 22.                          │   212,192 │     207,731 in / 4,461 out │  N/A │
+│ support.reamaze_multi_chann… │           │                            │      │
+│ 23.                          │   125,591 │     118,760 in / 6,831 out │  N/A │
+│ support.zoho_desk_capacity_… │           │                            │      │
+│ 24.                          │   252,780 │    241,389 in / 11,391 out │  N/A │
+│ support.zoho_desk_customer_… │           │                            │      │
+│ 25.                          │   644,343 │     635,368 in / 8,975 out │  N/A │
+│ support.zoho_desk_root_cause │           │                            │      │
+│ 26.                          │ 2,306,778 │  2,283,634 in / 23,144 out │  N/A │
+│ support.hiver_response_sla   │           │                            │      │
+│ 27.                          │   748,274 │    737,950 in / 10,324 out │  N/A │
+│ support.hiver_quality_coach… │           │                            │      │
+│ 28.                          │   510,155 │     504,305 in / 5,850 out │  N/A │
+│ support.zendesk_freshdesk_r… │           │                            │      │
+│ 29.                          │   469,958 │    459,913 in / 10,045 out │  N/A │
+│ support.intercom_zoho_custo… │           │                            │      │
+│ 30.                          │   932,837 │     924,982 in / 7,855 out │  N/A │
+│ support.reamaze_intercom_sy… │           │                            │      │
+│ 31.                          │   755,051 │    742,328 in / 12,723 out │  N/A │
+│ finance.invoice_email_extra… │           │                            │      │
+│ 32.                          │ 2,314,740 │   2,308,586 in / 6,154 out │  N/A │
+│ finance.expense_anomaly_det… │           │                            │      │
+│ 33.                          │ 1,355,638 │   1,349,925 in / 5,713 out │  N/A │
+│ finance.overdue_invoice_fol… │           │                            │      │
+│ 34.                          │   879,865 │     872,927 in / 6,938 out │  N/A │
+│ finance.weekly_expense_summ… │           │                            │      │
+│ 35.                          │ 1,412,626 │  1,399,825 in / 12,801 out │  N/A │
+│ finance.timesheet_to_invoice │           │                            │      │
+│ 36. finance.po_email_logging │   618,146 │     610,731 in / 7,415 out │  N/A │
+│ 37.                          │   364,267 │     358,819 in / 5,448 out │  N/A │
+│ finance.slack_receipt_captu… │           │                            │      │
+│ 38.                          │   571,514 │     566,374 in / 5,140 out │  N/A │
+│ finance.invoice_reconciliat… │           │                            │      │
+│ 39.                          │   153,017 │     148,234 in / 4,783 out │  N/A │
+│ finance.vendor_payment_appr… │           │                            │      │
+│ 40.                          │   701,444 │     695,820 in / 5,624 out │  N/A │
+│ finance.monthend_journal_en… │           │                            │      │
+│ 41.                          │   688,531 │     679,879 in / 8,652 out │  N/A │
+│ finance.qb_customer_onboard  │           │                            │      │
+│ 42.                          │   545,532 │     540,407 in / 5,125 out │  N/A │
+│ finance.qb_invoice_from_ord… │           │                            │      │
+│ 43. finance.xero_bill_entry  │   179,581 │     175,046 in / 4,535 out │  N/A │
+│ 44.                          │ 1,080,277 │   1,071,795 in / 8,482 out │  N/A │
+│ finance.wave_freelance_invo… │           │                            │      │
+│ 45.                          │   897,528 │     889,894 in / 7,634 out │  N/A │
+│ finance.payment_reconciliat… │           │                            │      │
+│ 46.                          │    50,276 │      46,598 in / 3,678 out │  N/A │
+│ finance.budget_variance_ana… │           │                            │      │
+│ 47.                          │   550,697 │     545,400 in / 5,297 out │  N/A │
+│ finance.multicurrency_invoi… │           │                            │      │
+│ 48.                          │   107,827 │      98,654 in / 9,173 out │  N/A │
+│ finance.xero_credit_allocat… │           │                            │      │
+│ 49.                          │ 1,408,984 │   1,400,017 in / 8,967 out │  N/A │
+│ finance.dept_expense_rollup  │           │                            │      │
+│ 50. finance.tax_prep_summary │   755,256 │     748,686 in / 6,570 out │  N/A │
+│ 51. finance.invoice_dispute  │ 1,799,981 │   1,793,912 in / 6,069 out │  N/A │
+│ 52.                          │    36,324 │      34,144 in / 2,180 out │  N/A │
+│ finance.xero_vendor_onboard  │           │                            │      │
+│ 53.                          │   196,559 │     193,023 in / 3,536 out │  N/A │
+│ finance.revenue_recognition  │           │                            │      │
+│ 54.                          │ 1,202,885 │   1,193,003 in / 9,882 out │  N/A │
+│ finance.petty_cash_reconcil… │           │                            │      │
+│ 55. finance.ap_aging_report  │   564,437 │     559,922 in / 4,515 out │  N/A │
+│ 56.                          │    50,284 │      44,196 in / 6,088 out │  N/A │
+│ finance.airtable_expense_ap… │           │                            │      │
+│ 57.                          │   245,079 │     238,660 in / 6,419 out │  N/A │
+│ finance.duplicate_payment_d… │           │                            │      │
+│ 58.                          │   458,181 │     452,177 in / 6,004 out │  N/A │
+│ finance.invoice_file_organi… │           │                            │      │
+│ 59.                          │   659,407 │     654,469 in / 4,938 out │  N/A │
+│ finance.payroll_variance_ch… │           │                            │      │
+│ 60.                          │ 2,111,333 │   2,103,640 in / 7,693 out │  N/A │
+│ finance.late_fee_calculation │           │                            │      │
+│ 61.                          │ 1,501,663 │   1,495,700 in / 5,963 out │  N/A │
+│ finance.vendor_spend_analys… │           │                            │      │
+│ 62.                          │   421,220 │     416,965 in / 4,255 out │  N/A │
+│ finance.intercompany_transf… │           │                            │      │
+│ 63.                          │   377,439 │     373,343 in / 4,096 out │  N/A │
+│ finance.qb_estimate_convers… │           │                            │      │
+│ 64.                          │ 1,347,215 │  1,335,767 in / 11,448 out │  N/A │
+│ finance.expense_reclassific… │           │                            │      │
+│ 65.                          │   585,878 │     580,924 in / 4,954 out │  N/A │
+│ finance.cash_flow_forecast   │           │                            │      │
+│ 66.                          │ 1,085,830 │  1,069,366 in / 16,464 out │  N/A │
+│ finance.xero_bank_reconcile  │           │                            │      │
+│ 67.                          │   417,563 │    403,478 in / 14,085 out │  N/A │
+│ finance.commission_calculat… │           │                            │      │
+│ 68.                          │    24,763 │      21,975 in / 2,788 out │  N/A │
+│ finance.wave_product_catalog │           │                            │      │
+│ 69. finance.contract_billing │   220,133 │     217,462 in / 2,671 out │  N/A │
+│ 70.                          │ 3,072,121 │  3,061,509 in / 10,612 out │  N/A │
+│ finance.financial_close_che… │           │                            │      │
+│ 71.                          │   615,023 │     609,285 in / 5,738 out │  N/A │
+│ finance.refund_processing    │           │                            │      │
+│ 72.                          │    85,549 │      82,930 in / 2,619 out │  N/A │
+│ finance.xero_batch_invoice_… │           │                            │      │
+│ 73.                          │   147,695 │     139,583 in / 8,112 out │  N/A │
+│ finance.wave_tax_compliance  │           │                            │      │
+│ 74.                          │   404,745 │     401,281 in / 3,464 out │  N/A │
+│ finance.po_three_way_match   │           │                            │      │
+│ 75.                          │ 2,532,539 │   2,522,887 in / 9,652 out │  N/A │
+│ finance.payment_terms_track… │           │                            │      │
+│ 76.                          │   451,956 │     448,413 in / 3,543 out │  N/A │
+│ finance.qb_sales_receipt_ba… │           │                            │      │
+│ 77.                          │ 1,031,146 │   1,023,893 in / 7,253 out │  N/A │
+│ finance.expense_policy_viol… │           │                            │      │
+│ 78.                          │ 1,538,604 │  1,517,118 in / 21,486 out │  N/A │
+│ finance.vendor_credit_appli… │           │                            │      │
+│ 79.                          │   351,442 │     345,668 in / 5,774 out │  N/A │
+│ finance.monday_project_bill… │           │                            │      │
+│ 80.                          │   676,776 │     670,855 in / 5,921 out │  N/A │
+│ finance.subscription_billing │           │                            │      │
+│ 81.                          │ 2,190,221 │  2,178,621 in / 11,600 out │  N/A │
+│ finance.credit_card_reconci… │           │                            │      │
+│ 82.                          │   270,776 │     261,800 in / 8,976 out │  N/A │
+│ finance.grant_expense_track… │           │                            │      │
+│ 83.                          │ 1,822,730 │   1,814,069 in / 8,661 out │  N/A │
+│ finance.wire_transfer_appro… │           │                            │      │
+│ 84.                          │   691,373 │     685,464 in / 5,909 out │  N/A │
+│ finance.depreciation_schedu… │           │                            │      │
+│ 85.                          │   389,966 │     383,491 in / 6,475 out │  N/A │
+│ finance.cost_center_allocat… │           │                            │      │
+│ 86.                          │ 1,176,227 │  1,165,658 in / 10,569 out │  N/A │
+│ finance.invoice_aging_follo… │           │                            │      │
+│ 87.                          │   810,394 │     803,916 in / 6,478 out │  N/A │
+│ finance.xero_multicurrency_… │           │                            │      │
+│ 88.                          │   387,566 │     383,658 in / 3,908 out │  N/A │
+│ finance.prepaid_amortization │           │                            │      │
+│ 89.                          │   640,040 │     634,321 in / 5,719 out │  N/A │
+│ finance.bad_debt_writeoff    │           │                            │      │
+│ 90. finance.vendor_1099_prep │ 1,437,573 │ 1,209,759 in / 227,814 out │  N/A │
+│ 91.                          │   281,528 │     275,264 in / 6,264 out │  N/A │
+│ finance.qb_bill_payment_bat… │           │                            │      │
+│ 92.                          │   614,268 │     608,951 in / 5,317 out │  N/A │
+│ finance.sales_tax_remittance │           │                            │      │
+│ 93.                          │ 1,371,480 │   1,366,291 in / 5,189 out │  N/A │
+│ finance.travel_advance_sett… │           │                            │      │
+│ 94.                          │   434,937 │     431,061 in / 3,876 out │  N/A │
+│ finance.inventory_valuation  │           │                            │      │
+│ 95.                          │ 1,110,351 │   1,101,745 in / 8,606 out │  N/A │
+│ finance.bank_fee_analysis    │           │                            │      │
+│ 96.                          │ 1,270,542 │   1,263,728 in / 6,814 out │  N/A │
+│ finance.lease_payment_sched… │           │                            │      │
+│ 97.                          │   116,292 │     112,834 in / 3,458 out │  N/A │
+│ finance.profit_margin_analy… │           │                            │      │
+│ 98.                          │ 1,052,268 │  1,040,945 in / 11,323 out │  N/A │
+│ finance.intercompany_invoice │           │                            │      │
+│ 99.                          │   114,666 │     112,299 in / 2,367 out │  N/A │
+│ finance.employee_reimbursem… │           │                            │      │
+│ 100.                         │   325,902 │     316,657 in / 9,245 out │  N/A │
+│ finance.gl_variance_analysis │           │                            │      │
+│ 101.                         │ 1,156,121 │   1,147,371 in / 8,750 out │  N/A │
+│ finance.qb_customer_balance… │           │                            │      │
+│ 102.                         │   313,292 │     307,139 in / 6,153 out │  N/A │
+│ finance.xero_po_matching     │           │                            │      │
+│ 103.                         │    72,153 │      67,056 in / 5,097 out │  N/A │
+│ finance.wave_client_stateme… │           │                            │      │
+│ 104.                         │   509,879 │     501,485 in / 8,394 out │  N/A │
+│ finance.closing_journal_aut… │           │                            │      │
+│ 105.                         │   556,228 │     548,252 in / 7,976 out │  N/A │
+│ finance.vendor_statement_re… │           │                            │      │
+│ 106.                         │   898,011 │    886,086 in / 11,925 out │  N/A │
+│ finance.qb_void_stale_invoi… │           │                            │      │
+│ 107.                         │   906,879 │     900,388 in / 6,491 out │  N/A │
+│ finance.project_profitabili… │           │                            │      │
+│ 108.                         │   362,139 │    351,237 in / 10,902 out │  N/A │
+│ finance.annual_budget_prep   │           │                            │      │
+│ 109. finance.escrow_tracking │   198,938 │     196,196 in / 2,742 out │  N/A │
+│ 110.                         │   867,282 │     861,731 in / 5,551 out │  N/A │
+│ finance.year_end_audit_prep  │           │                            │      │
+│ 111.                         │ 1,607,239 │   1,600,679 in / 6,560 out │  N/A │
+│ finance.credit_limit_review  │           │                            │      │
+│ 112.                         │   936,437 │     931,403 in / 5,034 out │  N/A │
+│ finance.vendor_early_pay_di… │           │                            │      │
+│ 113.                         │   323,247 │     319,849 in / 3,398 out │  N/A │
+│ finance.qb_recurring_journal │           │                            │      │
+│ 114.                         │ 2,940,176 │   2,931,441 in / 8,735 out │  N/A │
+│ finance.ap_turnover_analysis │           │                            │      │
+│ 115.                         │    77,659 │      72,902 in / 4,757 out │  N/A │
+│ finance.xero_quote_to_invoi… │           │                            │      │
+│ 116.                         │ 1,730,446 │  1,719,350 in / 11,096 out │  N/A │
+│ finance.wave_expense_catego… │           │                            │      │
+│ 117.                         │ 1,402,922 │  1,392,299 in / 10,623 out │  N/A │
+│ finance.quarterly_tax_estim… │           │                            │      │
+│ 118.                         │ 1,142,238 │   1,136,129 in / 6,109 out │  N/A │
+│ finance.intercompany_balanc… │           │                            │      │
+│ 119.                         │ 2,784,489 │   2,777,336 in / 7,153 out │  N/A │
+│ finance.vendor_insurance_ve… │           │                            │      │
+│ 120. finance.forex_gain_loss │ 1,096,848 │   1,088,749 in / 8,099 out │  N/A │
+│ 121. finance.capex_approval  │ 1,470,969 │  1,459,687 in / 11,282 out │  N/A │
+│ 122.                         │ 1,883,763 │   1,877,765 in / 5,998 out │  N/A │
+│ finance.expense_split_alloc… │           │                            │      │
+│ 123.                         │   703,017 │    692,158 in / 10,859 out │  N/A │
+│ finance.qb_undeposited_funds │           │                            │      │
+│ 124.                         │   315,058 │     311,345 in / 3,713 out │  N/A │
+│ finance.financial_ratio_ana… │           │                            │      │
+│ 125.                         │   230,725 │     228,636 in / 2,089 out │  N/A │
+│ finance.xero_expense_claim_… │           │                            │      │
+│ 126. finance.cash_sweep      │ 1,802,289 │   1,796,149 in / 6,140 out │  N/A │
+│ 127.                         │ 2,810,700 │   2,801,060 in / 9,640 out │  N/A │
+│ finance.payment_fraud_detec… │           │                            │      │
+│ 128.                         │ 2,587,947 │   2,578,585 in / 9,362 out │  N/A │
+│ finance.deferred_revenue_tr… │           │                            │      │
+│ 129.                         │   140,247 │     136,238 in / 4,009 out │  N/A │
+│ finance.audit_sample_select… │           │                            │      │
+│ 130.                         │   891,255 │    879,678 in / 11,577 out │  N/A │
+│ finance.fiscal_year_rollover │           │                            │      │
+│ 131.                         │   208,417 │     203,760 in / 4,657 out │  N/A │
+│ hr.offboarding_automation    │           │                            │      │
+│ 132. hr.training_compliance  │   467,249 │     461,071 in / 6,178 out │  N/A │
+│ 133.                         │   157,724 │     154,438 in / 3,286 out │  N/A │
+│ hr.performance_feedback_log… │           │                            │      │
+│ 134.                         │   204,132 │     200,053 in / 4,079 out │  N/A │
+│ hr.job_posting_distribution  │           │                            │      │
+│ 135. hr.job_board_monitoring │   693,519 │     687,492 in / 6,027 out │  N/A │
+│ 136. hr.interview_scheduling │   472,015 │     466,425 in / 5,590 out │  N/A │
+│ 137. hr.salary_band_audit    │   173,671 │     166,394 in / 7,277 out │  N/A │
+│ 138. hr.pto_balance_alert    │ 1,377,082 │   1,367,105 in / 9,977 out │  N/A │
+│ 139.                         │   559,293 │     554,931 in / 4,362 out │  N/A │
+│ hr.candidate_rejection_foll… │           │                            │      │
+│ 140.                         │ 2,317,404 │   2,309,387 in / 8,017 out │  N/A │
+│ hr.probation_review_reminder │           │                            │      │
+│ 141.                         │   523,210 │     516,335 in / 6,875 out │  N/A │
+│ hr.referral_bonus_tracking   │           │                            │      │
+│ 142.                         │ 1,641,885 │   1,637,013 in / 4,872 out │  N/A │
+│ hr.policy_update_distributi… │           │                            │      │
+│ 143.                         │   239,393 │     235,482 in / 3,911 out │  N/A │
+│ hr.offer_letter_generation   │           │                            │      │
+│ 144.                         │   626,220 │     620,619 in / 5,601 out │  N/A │
+│ hr.slack_channel_onboarding  │           │                            │      │
+│ 145. hr.visa_expiry_tracking │   885,471 │     877,746 in / 7,725 out │  N/A │
+│ 146.                         │   514,527 │     509,097 in / 5,430 out │  N/A │
+│ hr.employee_directory_update │           │                            │      │
+│ 147.                         │   519,180 │     511,682 in / 7,498 out │  N/A │
+│ hr.candidate_submittal_docs  │           │                            │      │
+│ 148.                         │   541,316 │     535,118 in / 6,198 out │  N/A │
+│ hr.mandatory_meeting_compli… │           │                            │      │
+│ 149.                         │   801,221 │     793,882 in / 7,339 out │  N/A │
+│ hr.performance_review_cycle  │           │                            │      │
+│ 150.                         │   861,078 │     854,805 in / 6,273 out │  N/A │
+│ hr.expense_policy_violation  │           │                            │      │
+│ 151.                         │   989,716 │     980,202 in / 9,514 out │  N/A │
+│ hr.candidate_pipeline_report │           │                            │      │
+│ 152.                         │ 1,854,505 │   1,847,726 in / 6,779 out │  N/A │
+│ hr.comp_review_preparation   │           │                            │      │
+│ 153.                         │   946,308 │     936,995 in / 9,313 out │  N/A │
+│ hr.monday_onboarding_pipeli… │           │                            │      │
+│ 154.                         │   389,596 │     380,131 in / 9,465 out │  N/A │
+│ hr.docusign_offer_letters    │           │                            │      │
+│ 155.                         │ 1,185,501 │  1,162,505 in / 22,996 out │  N/A │
+│ hr.candidate_research_dossi… │           │                            │      │
+│ 156. hr.jira_it_onboarding   │ 1,521,393 │   1,513,691 in / 7,702 out │  N/A │
+│ 157.                         │ 1,462,114 │   1,452,547 in / 9,567 out │  N/A │
+│ hr.twilio_interview_reminde… │           │                            │      │
+│ 158.                         │   776,971 │    764,458 in / 12,513 out │  N/A │
+│ hr.airtable_skills_matrix    │           │                            │      │
+│ 159.                         │   423,835 │     417,875 in / 5,960 out │  N/A │
+│ hr.calendly_exit_interviews  │           │                            │      │
+│ 160.                         │ 1,266,445 │   1,258,146 in / 8,299 out │  N/A │
+│ hr.bamboohr_promotion_update │           │                            │      │
+│ 161.                         │ 1,480,030 │   1,471,213 in / 8,817 out │  N/A │
+│ hr.asana_compliance_tasks    │           │                            │      │
+│ 162.                         │   509,013 │     499,103 in / 9,910 out │  N/A │
+│ hr.multi_app_new_hire_setup  │           │                            │      │
+│ 163.                         │ 2,174,393 │  2,153,252 in / 21,141 out │  N/A │
+│ hr.disciplinary_action_trac… │           │                            │      │
+│ 164.                         │   540,902 │     535,840 in / 5,062 out │  N/A │
+│ hr.zoom_orientation_sessions │           │                            │      │
+│ 165.                         │   871,451 │     862,054 in / 9,397 out │  N/A │
+│ hr.airtable_recruitment_ana… │           │                            │      │
+│ 166.                         │   667,173 │     659,070 in / 8,103 out │  N/A │
+│ hr.docusign_nda_collection   │           │                            │      │
+│ 167. hr.monday_pip_tracking  │   425,302 │    411,370 in / 13,932 out │  N/A │
+│ 168.                         │ 2,189,967 │  2,179,871 in / 10,096 out │  N/A │
+│ hr.trello_internal_transfers │           │                            │      │
+│ 169.                         │ 1,519,176 │   1,512,313 in / 6,863 out │  N/A │
+│ hr.slack_benefits_inquiry    │           │                            │      │
+│ 170.                         │   787,966 │     783,187 in / 4,779 out │  N/A │
+│ hr.intern_program_coordinat… │           │                            │      │
+│ 171. hr.notion_meeting_notes │   462,446 │     456,753 in / 5,693 out │  N/A │
+│ 172.                         │   859,366 │    843,541 in / 15,825 out │  N/A │
+│ hr.recruitment_dedup_alert   │           │                            │      │
+│ 173.                         │   917,898 │    903,616 in / 14,282 out │  N/A │
+│ hr.offboarding_multi_system  │           │                            │      │
+│ 174.                         │ 2,061,996 │   2,052,094 in / 9,902 out │  N/A │
+│ hr.standup_absence_tracking  │           │                            │      │
+│ 175.                         │ 2,158,434 │   2,152,586 in / 5,848 out │  N/A │
+│ hr.recruitment_channel_roi   │           │                            │      │
+│ 176. hr.return_from_leave    │ 1,102,258 │  1,088,757 in / 13,501 out │  N/A │
+│ 177.                         │ 1,477,410 │  1,465,019 in / 12,391 out │  N/A │
+│ hr.team_restructure_notific… │           │                            │      │
+│ 178.                         │   166,760 │     161,930 in / 4,830 out │  N/A │
+│ hr.docusign_policy_acknowle… │           │                            │      │
+│ 179.                         │   121,640 │     118,299 in / 3,341 out │  N/A │
+│ hr.twilio_emergency_notific… │           │                            │      │
+│ 180.                         │   885,787 │    869,797 in / 15,990 out │  N/A │
+│ hr.payroll_bonus_processing  │           │                            │      │
+│ 181.                         │   500,706 │     492,352 in / 8,354 out │  N/A │
+│ hr.workforce_planning_forec… │           │                            │      │
+│ 182.                         │ 1,610,116 │  1,595,413 in / 14,703 out │  N/A │
+│ hr.benefits_open_enrollment… │           │                            │      │
+│ 183.                         │   973,325 │    958,993 in / 14,332 out │  N/A │
+│ hr.candidate_offer_negotiat… │           │                            │      │
+│ 184.                         │ 1,411,974 │  1,398,171 in / 13,803 out │  N/A │
+│ hr.employee_transfer_approv… │           │                            │      │
+│ 185.                         │   676,969 │    660,892 in / 16,077 out │  N/A │
+│ hr.compliance_training_enro… │           │                            │      │
+│ 186.                         │   500,585 │    484,655 in / 15,930 out │  N/A │
+│ hr.docusign_severance_agree… │           │                            │      │
+│ 187.                         │   935,922 │    923,832 in / 12,090 out │  N/A │
+│ hr.jira_security_access_rev… │           │                            │      │
+│ 188.                         │ 1,127,681 │  1,102,138 in / 25,543 out │  N/A │
+│ hr.airtable_learning_path_a… │           │                            │      │
+│ 189.                         │   286,255 │     281,139 in / 5,116 out │  N/A │
+│ hr.monday_succession_planni… │           │                            │      │
+│ 190.                         │ 1,160,343 │  1,133,716 in / 26,627 out │  N/A │
+│ hr.trello_recruiting_event_… │           │                            │      │
+│ 191. hr.zoom_all_hands_setup │   811,641 │     806,926 in / 4,715 out │  N/A │
+│ 192.                         │   289,889 │     285,229 in / 4,660 out │  N/A │
+│ hr.break_schedule_processing │           │                            │      │
+│ 193.                         │   528,383 │    517,830 in / 10,553 out │  N/A │
+│ hr.employee_request_routing  │           │                            │      │
+│ 194.                         │   919,171 │     911,167 in / 8,004 out │  N/A │
+│ hr.calendly_manager_office_… │           │                            │      │
+│ 195.                         │   522,646 │     518,028 in / 4,618 out │  N/A │
+│ hr.confluence_policy_migrat… │           │                            │      │
+│ 196.                         │ 1,049,866 │   1,043,925 in / 5,941 out │  N/A │
+│ hr.salary_adjustment_proces… │           │                            │      │
+│ 197.                         │ 1,630,122 │   1,622,772 in / 7,350 out │  N/A │
+│ hr.benefits_enrollment_audit │           │                            │      │
+│ 198.                         │   573,378 │     569,338 in / 4,040 out │  N/A │
+│ hr.performance_review_kicko… │           │                            │      │
+│ 199. hr.payroll_discrepancy  │   699,143 │     693,261 in / 5,882 out │  N/A │
+│ 200.                         │   792,092 │     785,616 in / 6,476 out │  N/A │
+│ hr.anniversary_recognition   │           │                            │      │
+│ 201.                         │ 1,477,121 │  1,460,950 in / 16,171 out │  N/A │
+│ hr.compliance_training_enfo… │           │                            │      │
+│ 202.                         │   485,053 │     480,356 in / 4,697 out │  N/A │
+│ hr.equipment_provisioning    │           │                            │      │
+│ 203.                         │   375,609 │     370,266 in / 5,343 out │  N/A │
+│ hr.exit_interview_scheduling │           │                            │      │
+│ 204.                         │ 1,004,322 │    989,136 in / 15,186 out │  N/A │
+│ hr.referral_bonus_processing │           │                            │      │
+│ 205.                         │   589,728 │     583,214 in / 6,514 out │  N/A │
+│ hr.org_restructure_update    │           │                            │      │
+│ 206. hr.pto_reconciliation   │   880,412 │    870,261 in / 10,151 out │  N/A │
+│ 207.                         │   857,180 │     850,248 in / 6,932 out │  N/A │
+│ hr.promotion_announcement    │           │                            │      │
+│ 208.                         │ 1,842,984 │   1,834,903 in / 8,081 out │  N/A │
+│ hr.i9_verification_tracking  │           │                            │      │
+│ 209.                         │ 1,662,619 │   1,655,146 in / 7,473 out │  N/A │
+│ hr.termination_checklist     │           │                            │      │
+│ 210.                         │ 1,177,481 │   1,173,258 in / 4,223 out │  N/A │
+│ hr.diversity_metrics_report  │           │                            │      │
+│ 211. hr.buddy_assignment     │   570,266 │     565,098 in / 5,168 out │  N/A │
+│ 212. hr.grievance_routing    │   408,882 │    394,969 in / 13,913 out │  N/A │
+│ 213.                         │ 1,404,578 │   1,398,643 in / 5,935 out │  N/A │
+│ hr.visa_expiration_monitori… │           │                            │      │
+│ 214. hr.expense_report_audit │   989,267 │     982,539 in / 6,728 out │  N/A │
+│ 215.                         │ 1,038,752 │  1,024,755 in / 13,997 out │  N/A │
+│ hr.background_check_followup │           │                            │      │
+│ 216. hr.contractor_renewal   │ 2,096,705 │   2,089,178 in / 7,527 out │  N/A │
+│ 217. hr.survey_distribution  │   328,756 │     322,909 in / 5,847 out │  N/A │
+│ 218. hr.job_posting_refresh  │ 1,342,833 │  1,332,351 in / 10,482 out │  N/A │
+│ 219.                         │   116,507 │     112,880 in / 3,627 out │  N/A │
+│ hr.mandatory_meeting_schedu… │           │                            │      │
+│ 220.                         │   402,023 │     393,019 in / 9,004 out │  N/A │
+│ hr.data_migration_validation │           │                            │      │
+│ 221.                         │   989,284 │    978,187 in / 11,097 out │  N/A │
+│ hr.safety_incident_reporting │           │                            │      │
+│ 222.                         │ 1,084,611 │   1,077,638 in / 6,973 out │  N/A │
+│ hr.tuition_reimbursement     │           │                            │      │
+│ 223.                         │   481,009 │     471,299 in / 9,710 out │  N/A │
+│ hr.recognition_nominations   │           │                            │      │
+│ 224. hr.rto_compliance_check │   391,527 │     385,333 in / 6,194 out │  N/A │
+│ 225. hr.headcount_planning   │   185,907 │     181,443 in / 4,464 out │  N/A │
+│ 226.                         │ 1,117,478 │  1,104,702 in / 12,776 out │  N/A │
+│ hr.handbook_acknowledgment   │           │                            │      │
+│ 227.                         │ 1,442,639 │  1,424,549 in / 18,090 out │  N/A │
+│ hr.comp_adjustment_batch     │           │                            │      │
+│ 228.                         │   318,798 │     308,824 in / 9,974 out │  N/A │
+│ hr.intern_cohort_onboarding  │           │                            │      │
+│ 229.                         │   203,883 │     195,043 in / 8,840 out │  N/A │
+│ hr.benefits_enrollment_revi… │           │                            │      │
+│ 230.                         │   384,355 │     378,553 in / 5,802 out │  N/A │
+│ hr.quarterly_termination_qu… │           │                            │      │
+└──────────────────────────────┴───────────┴────────────────────────────┴──────┘
+Use --input-cost and --output-cost to specify pricing
+
+Total: 196,281,386 (194,173,826 in / 2,107,560 out)
+Estimated cost: N/A
+
+─────────────────────────────────── Results ────────────────────────────────────
+Average score (partial credit): 17%
+Pass rate (100% only): 5%
+  Task 1 (support.zendesk_gdpr_purge): FAIL
+  Task 2 (support.reamaze_feedback_sentiment): FAIL
+  Task 3 (support.zoho_risk_scoring): FAIL
+  Task 4 (support.zoho_multitenant_isolation): FAIL
+  Task 5 (support.zoho_account_health): FAIL
+  Task 6 (support.helpcrunch_satisfaction): FAIL
+  Task 7 (support.hiver_cross_team_handoff): FAIL
+  Task 8 (support.hiver_coaching_pipeline): FAIL
+  Task 9 (support.zendesk_escalation_waterfall): FAIL
+  Task 10 (support.freshdesk_csat_followup): FAIL
+  Task 11 (support.freshdesk_warranty_adjudication): FAIL
+  Task 12 (support.freshdesk_multi_queue_routing): FAIL
+  Task 13 (support.intercom_multi_product_routing): FAIL
+  Task 14 (support.intercom_reactivation_campaign): FAIL
+  Task 15 (support.intercom_conversation_quality): FAIL
+  Task 16 (support.helpscout_customer_effort): FAIL
+  Task 17 (support.helpscout_kb_feedback): FAIL
+  Task 18 (support.helpscout_cross_team_handoff): FAIL
+  Task 19 (support.gorgias_fraud_detection): FAIL
+  Task 20 (support.gorgias_inventory_routing): FAIL
+  Task 21 (support.gorgias_loyalty_program): PASS
+  Task 22 (support.reamaze_multi_channel_dedup): FAIL
+  Task 23 (support.zoho_desk_capacity_planning): FAIL
+  Task 24 (support.zoho_desk_customer_journey): FAIL
+  Task 25 (support.zoho_desk_root_cause): FAIL
+  Task 26 (support.hiver_response_sla): FAIL
+  Task 27 (support.hiver_quality_coaching): FAIL
+  Task 28 (support.zendesk_freshdesk_reconciliation): FAIL
+  Task 29 (support.intercom_zoho_customer_360): FAIL
+  Task 30 (support.reamaze_intercom_sync): FAIL
+  Task 31 (finance.invoice_email_extract): FAIL
+  Task 32 (finance.expense_anomaly_detection): FAIL
+  Task 33 (finance.overdue_invoice_followup): FAIL
+  Task 34 (finance.weekly_expense_summary): FAIL
+  Task 35 (finance.timesheet_to_invoice): FAIL
+  Task 36 (finance.po_email_logging): FAIL
+  Task 37 (finance.slack_receipt_capture): FAIL
+  Task 38 (finance.invoice_reconciliation): FAIL
+  Task 39 (finance.vendor_payment_approval): FAIL
+  Task 40 (finance.monthend_journal_entries): FAIL
+  Task 41 (finance.qb_customer_onboard): FAIL
+  Task 42 (finance.qb_invoice_from_orders): FAIL
+  Task 43 (finance.xero_bill_entry): FAIL
+  Task 44 (finance.wave_freelance_invoice): FAIL
+  Task 45 (finance.payment_reconciliation): FAIL
+  Task 46 (finance.budget_variance_analysis): FAIL
+  Task 47 (finance.multicurrency_invoice): FAIL
+  Task 48 (finance.xero_credit_allocation): FAIL
+  Task 49 (finance.dept_expense_rollup): PASS
+  Task 50 (finance.tax_prep_summary): FAIL
+  Task 51 (finance.invoice_dispute): FAIL
+  Task 52 (finance.xero_vendor_onboard): FAIL
+  Task 53 (finance.revenue_recognition): FAIL
+  Task 54 (finance.petty_cash_reconciliation): FAIL
+  Task 55 (finance.ap_aging_report): PASS
+  Task 56 (finance.airtable_expense_approval): PASS
+  Task 57 (finance.duplicate_payment_detection): FAIL
+  Task 58 (finance.invoice_file_organization): PASS
+  Task 59 (finance.payroll_variance_check): FAIL
+  Task 60 (finance.late_fee_calculation): FAIL
+  Task 61 (finance.vendor_spend_analysis): FAIL
+  Task 62 (finance.intercompany_transfer): FAIL
+  Task 63 (finance.qb_estimate_conversion): FAIL
+  Task 64 (finance.expense_reclassification): FAIL
+  Task 65 (finance.cash_flow_forecast): FAIL
+  Task 66 (finance.xero_bank_reconcile): FAIL
+  Task 67 (finance.commission_calculation): FAIL
+  Task 68 (finance.wave_product_catalog): FAIL
+  Task 69 (finance.contract_billing): FAIL
+  Task 70 (finance.financial_close_checklist): FAIL
+  Task 71 (finance.refund_processing): FAIL
+  Task 72 (finance.xero_batch_invoice_send): FAIL
+  Task 73 (finance.wave_tax_compliance): FAIL
+  Task 74 (finance.po_three_way_match): FAIL
+  Task 75 (finance.payment_terms_tracking): FAIL
+  Task 76 (finance.qb_sales_receipt_batch): FAIL
+  Task 77 (finance.expense_policy_violation): FAIL
+  Task 78 (finance.vendor_credit_application): FAIL
+  Task 79 (finance.monday_project_billing): FAIL
+  Task 80 (finance.subscription_billing): FAIL
+  Task 81 (finance.credit_card_reconciliation): FAIL
+  Task 82 (finance.grant_expense_tracking): FAIL
+  Task 83 (finance.wire_transfer_approval): FAIL
+  Task 84 (finance.depreciation_schedule): FAIL
+  Task 85 (finance.cost_center_allocation): PASS
+  Task 86 (finance.invoice_aging_followup): FAIL
+  Task 87 (finance.xero_multicurrency_payment): FAIL
+  Task 88 (finance.prepaid_amortization): FAIL
+  Task 89 (finance.bad_debt_writeoff): FAIL
+  Task 90 (finance.vendor_1099_prep): FAIL
+  Task 91 (finance.qb_bill_payment_batch): FAIL
+  Task 92 (finance.sales_tax_remittance): FAIL
+  Task 93 (finance.travel_advance_settlement): FAIL
+  Task 94 (finance.inventory_valuation): FAIL
+  Task 95 (finance.bank_fee_analysis): FAIL
+  Task 96 (finance.lease_payment_schedule): FAIL
+  Task 97 (finance.profit_margin_analysis): FAIL
+  Task 98 (finance.intercompany_invoice): FAIL
+  Task 99 (finance.employee_reimbursement): FAIL
+  Task 100 (finance.gl_variance_analysis): FAIL
+  Task 101 (finance.qb_customer_balance_review): FAIL
+  Task 102 (finance.xero_po_matching): FAIL
+  Task 103 (finance.wave_client_statement): FAIL
+  Task 104 (finance.closing_journal_automation): FAIL
+  Task 105 (finance.vendor_statement_reconciliation): PASS
+  Task 106 (finance.qb_void_stale_invoices): FAIL
+  Task 107 (finance.project_profitability): FAIL
+  Task 108 (finance.annual_budget_prep): FAIL
+  Task 109 (finance.escrow_tracking): FAIL
+  Task 110 (finance.year_end_audit_prep): FAIL
+  Task 111 (finance.credit_limit_review): FAIL
+  Task 112 (finance.vendor_early_pay_discount): FAIL
+  Task 113 (finance.qb_recurring_journal): FAIL
+  Task 114 (finance.ap_turnover_analysis): FAIL
+  Task 115 (finance.xero_quote_to_invoice): FAIL
+  Task 116 (finance.wave_expense_categorization): FAIL
+  Task 117 (finance.quarterly_tax_estimate): FAIL
+  Task 118 (finance.intercompany_balance_recon): FAIL
+  Task 119 (finance.vendor_insurance_verification): FAIL
+  Task 120 (finance.forex_gain_loss): FAIL
+  Task 121 (finance.capex_approval): FAIL
+  Task 122 (finance.expense_split_allocation): FAIL
+  Task 123 (finance.qb_undeposited_funds): FAIL
+  Task 124 (finance.financial_ratio_analysis): FAIL
+  Task 125 (finance.xero_expense_claim_review): FAIL
+  Task 126 (finance.cash_sweep): FAIL
+  Task 127 (finance.payment_fraud_detection): FAIL
+  Task 128 (finance.deferred_revenue_tracking): FAIL
+  Task 129 (finance.audit_sample_selection): PASS
+  Task 130 (finance.fiscal_year_rollover): FAIL
+  Task 131 (hr.offboarding_automation): FAIL
+  Task 132 (hr.training_compliance): FAIL
+  Task 133 (hr.performance_feedback_logging): FAIL
+  Task 134 (hr.job_posting_distribution): FAIL
+  Task 135 (hr.job_board_monitoring): FAIL
+  Task 136 (hr.interview_scheduling): FAIL
+  Task 137 (hr.salary_band_audit): FAIL
+  Task 138 (hr.pto_balance_alert): FAIL
+  Task 139 (hr.candidate_rejection_followup): FAIL
+  Task 140 (hr.probation_review_reminder): FAIL
+  Task 141 (hr.referral_bonus_tracking): FAIL
+  Task 142 (hr.policy_update_distribution): FAIL
+  Task 143 (hr.offer_letter_generation): FAIL
+  Task 144 (hr.slack_channel_onboarding): PASS
+  Task 145 (hr.visa_expiry_tracking): FAIL
+  Task 146 (hr.employee_directory_update): FAIL
+  Task 147 (hr.candidate_submittal_docs): FAIL
+  Task 148 (hr.mandatory_meeting_compliance): FAIL
+  Task 149 (hr.performance_review_cycle): FAIL
+  Task 150 (hr.expense_policy_violation): FAIL
+  Task 151 (hr.candidate_pipeline_report): PASS
+  Task 152 (hr.comp_review_preparation): FAIL
+  Task 153 (hr.monday_onboarding_pipeline): FAIL
+  Task 154 (hr.docusign_offer_letters): FAIL
+  Task 155 (hr.candidate_research_dossier): FAIL
+  Task 156 (hr.jira_it_onboarding): FAIL
+  Task 157 (hr.twilio_interview_reminders): FAIL
+  Task 158 (hr.airtable_skills_matrix): FAIL
+  Task 159 (hr.calendly_exit_interviews): FAIL
+  Task 160 (hr.bamboohr_promotion_update): FAIL
+  Task 161 (hr.asana_compliance_tasks): FAIL
+  Task 162 (hr.multi_app_new_hire_setup): FAIL
+  Task 163 (hr.disciplinary_action_tracking): FAIL
+  Task 164 (hr.zoom_orientation_sessions): FAIL
+  Task 165 (hr.airtable_recruitment_analytics): PASS
+  Task 166 (hr.docusign_nda_collection): FAIL
+  Task 167 (hr.monday_pip_tracking): FAIL
+  Task 168 (hr.trello_internal_transfers): FAIL
+  Task 169 (hr.slack_benefits_inquiry): FAIL
+  Task 170 (hr.intern_program_coordination): FAIL
+  Task 171 (hr.notion_meeting_notes): FAIL
+  Task 172 (hr.recruitment_dedup_alert): FAIL
+  Task 173 (hr.offboarding_multi_system): FAIL
+  Task 174 (hr.standup_absence_tracking): FAIL
+  Task 175 (hr.recruitment_channel_roi): FAIL
+  Task 176 (hr.return_from_leave): FAIL
+  Task 177 (hr.team_restructure_notification): FAIL
+  Task 178 (hr.docusign_policy_acknowledgment): FAIL
+  Task 179 (hr.twilio_emergency_notification): PASS
+  Task 180 (hr.payroll_bonus_processing): FAIL
+  Task 181 (hr.workforce_planning_forecast): FAIL
+  Task 182 (hr.benefits_open_enrollment_processing): FAIL
+  Task 183 (hr.candidate_offer_negotiation_tracking): FAIL
+  Task 184 (hr.employee_transfer_approval_workflow): FAIL
+  Task 185 (hr.compliance_training_enrollment): FAIL
+  Task 186 (hr.docusign_severance_agreements): FAIL
+  Task 187 (hr.jira_security_access_review): FAIL
+  Task 188 (hr.airtable_learning_path_assignment): FAIL
+  Task 189 (hr.monday_succession_planning): FAIL
+  Task 190 (hr.trello_recruiting_event_coordination): FAIL
+  Task 191 (hr.zoom_all_hands_setup): FAIL
+  Task 192 (hr.break_schedule_processing): FAIL
+  Task 193 (hr.employee_request_routing): FAIL
+  Task 194 (hr.calendly_manager_office_hours): FAIL
+  Task 195 (hr.confluence_policy_migration): FAIL
+  Task 196 (hr.salary_adjustment_processing): FAIL
+  Task 197 (hr.benefits_enrollment_audit): FAIL
+  Task 198 (hr.performance_review_kickoff): FAIL
+  Task 199 (hr.payroll_discrepancy): FAIL
+  Task 200 (hr.anniversary_recognition): FAIL
+  Task 201 (hr.compliance_training_enforcement): FAIL
+  Task 202 (hr.equipment_provisioning): FAIL
+  Task 203 (hr.exit_interview_scheduling): FAIL
+  Task 204 (hr.referral_bonus_processing): FAIL
+  Task 205 (hr.org_restructure_update): FAIL
+  Task 206 (hr.pto_reconciliation): FAIL
+  Task 207 (hr.promotion_announcement): FAIL
+  Task 208 (hr.i9_verification_tracking): FAIL
+  Task 209 (hr.termination_checklist): FAIL
+  Task 210 (hr.diversity_metrics_report): FAIL
+  Task 211 (hr.buddy_assignment): FAIL
+  Task 212 (hr.grievance_routing): FAIL
+  Task 213 (hr.visa_expiration_monitoring): FAIL
+  Task 214 (hr.expense_report_audit): FAIL
+  Task 215 (hr.background_check_followup): FAIL
+  Task 216 (hr.contractor_renewal): FAIL
+  Task 217 (hr.survey_distribution): FAIL
+  Task 218 (hr.job_posting_refresh): FAIL
+  Task 219 (hr.mandatory_meeting_scheduling): FAIL
+  Task 220 (hr.data_migration_validation): FAIL
+  Task 221 (hr.safety_incident_reporting): FAIL
+  Task 222 (hr.tuition_reimbursement): FAIL
+  Task 223 (hr.recognition_nominations): FAIL
+  Task 224 (hr.rto_compliance_check): FAIL
+  Task 225 (hr.headcount_planning): FAIL
+  Task 226 (hr.handbook_acknowledgment): FAIL
+  Task 227 (hr.comp_adjustment_batch): FAIL
+  Task 228 (hr.intern_cohort_onboarding): FAIL
+  Task 229 (hr.benefits_enrollment_review): FAIL
+  Task 230 (hr.quarterly_termination_queue): FAIL
+
+Results exported to: 
+/cpfs01/pnx/power_agent/artifacts/qwen35_evidence_priority_round593_20261114/rem
+aining_bench_controls609/jobs/auto_base_s222_round609/attempt2.json
+Processing 230 groups (230 total rollouts): 100%|██████████| 230/230 [2:25:55<00:00, 38.07s/it, reward=0.174, pass_rate=0.052]

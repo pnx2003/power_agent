@@ -1,0 +1,41 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_skillsbench_retry_round315.py", line 195, in prepare_and_run
+    r.get('worker')==identifier and r['phase']=='running' for r in base.manifest['rows']):
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_skillsbench_official_round310.py", line 69, in upload
+    if not response.success:raise RuntimeError('Small task archive transfer failed')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Small task archive transfer failed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_skillsbench_retry_round315.py", line 320, in <module>
+    base.update();STATE.update(phase='finished',finished_at=base.now());checkpoint()
+                    ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_skillsbench_retry_round315.py", line 308, in main
+    STATE['worker_targets']=targets;checkpoint()
+                         ^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_skillsbench_retry_round315.py", line 260, in prepare_with_retry
+    """Retry failed infrastructure preparation without dropping a worker slot."""
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_skillsbench_retry_round315.py", line 243, in prepare_and_run
+    raise RuntimeError(base.workers[identifier].get('error','SkillsBench worker transport failed'))
+                                                                                         ^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_skillsbench_retry_round315.py", line 70, in checkpoint
+    except (FileNotFoundError,ProcessLookupError,PermissionError):pass
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_skillsbench_official_round310.py", line 21, in save
+    path=D/name;path.parent.mkdir(parents=True,exist_ok=True);temp=path.with_suffix('.tmp');temp.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n');temp.replace(path)
+                                                                                                                                                                ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1378, in replace
+    os.replace(self, target)
+FileNotFoundError: [Errno 2] No such file or directory: '/cpfs01/pnx/power_agent/artifacts/paper_skills_round458_20261101/baseline/jobs/skillsbench_sentry_author_stream1/retry_controller_round315.tmp' -> '/cpfs01/pnx/power_agent/artifacts/paper_skills_round458_20261101/baseline/jobs/skillsbench_sentry_author_stream1/retry_controller_round315.json'

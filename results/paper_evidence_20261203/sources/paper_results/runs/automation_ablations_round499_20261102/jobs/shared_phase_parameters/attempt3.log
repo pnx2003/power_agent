@@ -1,0 +1,35 @@
+Filtering to 1 tasks: ['marketing.press_release_distribution']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.5-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:40700/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 1 groups (1 total rollouts):   0%|          | 0/1 [00:00<?, ?it/s, pass_rate=?, reward=?]Processing 1 groups (1 total rollouts): 100%|██████████| 1/1 [01:07<00:00, 67.64s/it, pass_rate=?, reward=?]Processing 1 groups (1 total rollouts): 100%|██████████| 1/1 [01:07<00:00, 67.64s/it, reward=0.000, pass_rate=0.000]
+                                  Token Usage                                   
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━┓
+┃ Task                          ┃    Tokens ┃                    In/Out ┃ Cost ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━┩
+│ 1.                            │ 1,167,174 │ 1,154,940 in / 12,234 out │  N/A │
+│ marketing.press_release_dist… │           │                           │      │
+└───────────────────────────────┴───────────┴───────────────────────────┴──────┘
+Use --input-cost and --output-cost to specify pricing
+
+Total: 1,167,174 (1,154,940 in / 12,234 out)
+Estimated cost: N/A
+
+─────────────────────────────────── Results ────────────────────────────────────
+Average score (partial credit): 0%
+Pass rate (100% only): 0%
+  Task 1 (marketing.press_release_distribution): FAIL
+
+Results exported to: 
+/cpfs01/pnx/power_agent/artifacts/automation_ablations_round499_20261102/jobs/sh
+ared_phase_parameters/attempt3.json
+Processing 1 groups (1 total rollouts): 100%|██████████| 1/1 [01:08<00:00, 68.46s/it, reward=0.000, pass_rate=0.000]

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 85, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_completion_job_round480.py", line 16, in main
+    if job['tag']=='glm':env['GLM145_API_KEY']=read('/cpfs01/pnx/.codex_lhy/glm145_probe_private.json')['key']
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/queue_skills_tuning_round416.py", line 39, in read
+    return json.loads(path.read_text()) if path.exists() else {}
+                                           ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'exists'

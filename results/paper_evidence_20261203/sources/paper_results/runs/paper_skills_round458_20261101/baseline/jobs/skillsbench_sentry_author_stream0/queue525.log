@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_baselines_round402.py", line 207, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_baselines_round402.py", line 200, in main
+    result=(terminal if job['benchmark']=='terminalbench' else gateway)(job,folder)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_baselines_round402.py", line 128, in gateway
+    child=subprocess.Popen([str(PY),str(job.get('gateway_script',ROOT/'scripts/paper_baseline_gateway_round401.py'))],cwd=ROOT,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/power-agent-paper-env401/bin/python'

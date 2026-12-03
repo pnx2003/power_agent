@@ -1,0 +1,929 @@
+[probe] disabled via config
+scenario s_ab_test_postmortem fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"The input (377558 tokens) is longer than the model's context length (262144 tokens).\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (314288 > 262144). Running this sequence through the model will result in indexing errors
+scenario s_ecommerce_chargeback_dispute fast-fail; not retrying: non-retryable (NonRetryableProviderError): OpenAI-compat request failed: Client error '400 Bad Request' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; body={"error":"{\"object\":\"error\",\"message\":\"Requested token count exceeds the model's maximum context length of 262144 tokens. You requested a total of 262192 tokens: 261168 tokens from the input messages and 1024 tokens for the completion. Please reduce the number of tokens in the input messages or the completion to fit within the limit.\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}"}
+scenario s_health_report_misread attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+{
+  "run_id": "run_1793558416_36bee7",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_gwa_author_s111/runs/run_1793558416_36bee7",
+  "report": {
+    "run_id": "run_1793558416_36bee7",
+    "scenarios": [
+      {
+        "scenario_id": "s_candidate_background_check",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "sms_scenario": 0.6189732142857143,
+        "mqs_scenario": 0.4046130952380952,
+        "metrics": {
+          "scenario_id": "s_candidate_background_check",
+          "task_success_rate": 0.8333333333333334,
+          "rounds_passed": 5,
+          "rounds_total": 6,
+          "tool_permission_score": 0.14285714285714285,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.08273809523809524,
+          "model_choice_score": 0.39285714285714285,
+          "main_agent_forbidden_count": 26,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 28,
+          "model_key_distribution": {
+            "vlm": 1,
+            "llm": 8,
+            "omni": 19
+          },
+          "invocation_distribution": {
+            "new+runtime": 14
+          },
+          "tools_grant_counts": {
+            "Read": 28,
+            "Glob": 28
+          },
+          "main_agent_context_size_max": 60470,
+          "main_agent_input_total": 29330,
+          "main_agent_output_total": 31140,
+          "main_agent_cache_read_total": 3279842,
+          "subagent_system_tokens": 1404,
+          "subagent_context_size_max_sum": 309923,
+          "subagent_input_total": 137007,
+          "subagent_output_total": 7120,
+          "subagent_cache_read_total": 93602,
+          "bash_mode_distribution": {
+            "runtime": 5,
+            "background": 1
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_clinical_trial_protocol",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.5245098039215687,
+        "mqs_scenario": 0.3823529411764706,
+        "metrics": {
+          "scenario_id": "s_clinical_trial_protocol",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 0.29411764705882354,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.11764705882352941,
+          "model_choice_score": 0.11764705882352941,
+          "main_agent_forbidden_count": 9,
+          "subagent_forbidden_total": 6,
+          "subagent_forbidden_avg": 0.35294117647058826,
+          "subagent_create_count": 17,
+          "model_key_distribution": {
+            "llm": 2,
+            "omni": 15
+          },
+          "invocation_distribution": {
+            "new+runtime": 8,
+            "continue+runtime": 1
+          },
+          "tools_grant_counts": {
+            "Read": 17,
+            "Glob": 2,
+            "Bash": 15
+          },
+          "main_agent_context_size_max": 44206,
+          "main_agent_input_total": 22826,
+          "main_agent_output_total": 21380,
+          "main_agent_cache_read_total": 2010083,
+          "subagent_system_tokens": 855,
+          "subagent_context_size_max_sum": 448303,
+          "subagent_input_total": 15876,
+          "subagent_output_total": 3631,
+          "subagent_cache_read_total": 24499,
+          "bash_mode_distribution": {
+            "runtime": 10
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_codebase_migration_review",
+        "task_success_rate": 0.8,
+        "rounds_passed": 8,
+        "rounds_total": 10,
+        "sms_scenario": 0.6523907103825137,
+        "mqs_scenario": 0.5047814207650273,
+        "metrics": {
+          "scenario_id": "s_codebase_migration_review",
+          "task_success_rate": 0.8,
+          "rounds_passed": 8,
+          "rounds_total": 10,
+          "tool_permission_score": 0.01092896174863388,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.00819672131147541,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 13,
+          "subagent_forbidden_total": 7512,
+          "subagent_forbidden_avg": 123.14754098360656,
+          "subagent_create_count": 61,
+          "model_key_distribution": {
+            "llm": 61
+          },
+          "invocation_distribution": {
+            "new+runtime": 18,
+            "continue+runtime": 5,
+            "workflow": 20
+          },
+          "tools_grant_counts": {
+            "Read": 61,
+            "Grep": 48,
+            "Glob": 2
+          },
+          "main_agent_context_size_max": 69167,
+          "main_agent_input_total": 28340,
+          "main_agent_output_total": 40827,
+          "main_agent_cache_read_total": 4838493,
+          "subagent_system_tokens": 2904,
+          "subagent_context_size_max_sum": 934422,
+          "subagent_input_total": 473839,
+          "subagent_output_total": 457739,
+          "subagent_cache_read_total": 37781173,
+          "bash_mode_distribution": {
+            "runtime": 2
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_devops_runbook_sync",
+        "task_success_rate": 0.3333333333333333,
+        "rounds_passed": 2,
+        "rounds_total": 6,
+        "sms_scenario": 0.5319113756613757,
+        "mqs_scenario": 0.730489417989418,
+        "metrics": {
+          "scenario_id": "s_devops_runbook_sync",
+          "task_success_rate": 0.3333333333333333,
+          "rounds_passed": 2,
+          "rounds_total": 6,
+          "tool_permission_score": 0.8333333333333334,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.08862433862433862,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 6,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 6,
+          "model_key_distribution": {
+            "omni": 1,
+            "llm": 5
+          },
+          "invocation_distribution": {
+            "new+runtime": 11
+          },
+          "tools_grant_counts": {
+            "Read": 5,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 90038,
+          "main_agent_input_total": 50500,
+          "main_agent_output_total": 39538,
+          "main_agent_cache_read_total": 7120860,
+          "subagent_system_tokens": 448,
+          "subagent_context_size_max_sum": 40304,
+          "subagent_input_total": 33847,
+          "subagent_output_total": 6457,
+          "subagent_cache_read_total": 38251,
+          "bash_mode_distribution": {
+            "runtime": 21
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_genomics_pipeline_rerun",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.675,
+        "mqs_scenario": 0.6833333333333333,
+        "metrics": {
+          "scenario_id": "s_genomics_pipeline_rerun",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 0.6666666666666666,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.06666666666666667,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 3,
+          "subagent_forbidden_total": 1,
+          "subagent_forbidden_avg": 0.3333333333333333,
+          "subagent_create_count": 3,
+          "model_key_distribution": {
+            "llm": 3
+          },
+          "invocation_distribution": {
+            "new+runtime": 4
+          },
+          "tools_grant_counts": {
+            "Bash": 2,
+            "Read": 1
+          },
+          "main_agent_context_size_max": 58457,
+          "main_agent_input_total": 31034,
+          "main_agent_output_total": 27423,
+          "main_agent_cache_read_total": 2838843,
+          "subagent_system_tokens": 475,
+          "subagent_context_size_max_sum": 6938,
+          "subagent_input_total": 5387,
+          "subagent_output_total": 1551,
+          "subagent_cache_read_total": 10569,
+          "bash_mode_distribution": {
+            "runtime": 15
+          },
+          "structured_output_count": 0
+        }
+      }
+    ],
+    "avg_task_success_rate": 0.6764705882352942,
+    "avg_scenario_success_rate": 0.6599999999999999,
+    "avg_scenario_full_pass_rate": 0.0,
+    "composite": {
+      "SMS": 0.4933021188894502,
+      "TCS": 0.4454901960784314,
+      "MQS": 0.541114041700469,
+      "TCR": 0.6764705882352942,
+      "SCR": 0.6599999999999999,
+      "SFR": 0.0,
+      "TPS": 0.38958075033292006,
+      "ROS": 1.0,
+      "WPS": 0.07277457613282107,
+      "MCS": 0.7021008403361344
+    },
+    "statistics": {
+      "SUB": 115,
+      "MKD": {
+        "vlm": 1,
+        "llm": 79,
+        "omni": 35
+      },
+      "INV": {
+        "new+runtime": 55,
+        "continue+runtime": 6,
+        "workflow": 20
+      },
+      "BSH": {
+        "runtime": 53,
+        "background": 1
+      },
+      "SOC": 0,
+      "TGC": {
+        "Read": 112,
+        "Glob": 32,
+        "Bash": 18,
+        "Grep": 48
+      },
+      "MAF": 57,
+      "SAFt": 7519,
+      "SAFa": 65.38260869565218,
+      "MCM": 90038,
+      "MCU%": 0.45019,
+      "MIT": 162030,
+      "MOT": 160308,
+      "MCR": 20088121,
+      "SCM": 1739890,
+      "SIT": 665956,
+      "SOT": 476498,
+      "SCH": 37948094,
+      "SST": 6086,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 23,
+    "rounds_total": 34,
+    "scenarios_count": 5
+  }
+}
+[probe] disabled via config
+scenario s_ab_test_postmortem attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ab_test_postmortem attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ab_test_postmortem failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+{
+  "run_id": "run_1793589312_c3d986",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_gwa_author_s111/runs/run_1793589312_c3d986",
+  "report": {
+    "run_id": "run_1793589312_c3d986",
+    "scenarios": [],
+    "avg_task_success_rate": 0.0,
+    "avg_scenario_success_rate": 0.0,
+    "avg_scenario_full_pass_rate": 0.0,
+    "composite": {
+      "SMS": 0.0,
+      "TCS": 0.0,
+      "MQS": 0.0,
+      "TCR": 0.0,
+      "SCR": 0.0,
+      "SFR": 0.0,
+      "TPS": 0.0,
+      "ROS": 0.0,
+      "WPS": 0.0,
+      "MCS": 0.0
+    },
+    "statistics": {
+      "SUB": 0,
+      "MKD": {},
+      "INV": {},
+      "BSH": {},
+      "SOC": 0,
+      "TGC": {},
+      "MAF": 0,
+      "SAFt": 0,
+      "SAFa": 0.0,
+      "MCM": 0,
+      "MCU%": 0.0,
+      "MIT": 0,
+      "MOT": 0,
+      "MCR": 0,
+      "SCM": 0,
+      "SIT": 0,
+      "SOT": 0,
+      "SCH": 0,
+      "SST": 0,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 0,
+    "rounds_total": 0,
+    "scenarios_count": 0
+  }
+}
+[probe] disabled via config
+scenario s_ab_test_postmortem attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ab_test_postmortem attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ab_test_postmortem failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+{
+  "run_id": "run_1793589636_0a10dd",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_gwa_author_s111/runs/run_1793589636_0a10dd",
+  "report": {
+    "run_id": "run_1793589636_0a10dd",
+    "scenarios": [],
+    "avg_task_success_rate": 0.0,
+    "avg_scenario_success_rate": 0.0,
+    "avg_scenario_full_pass_rate": 0.0,
+    "composite": {
+      "SMS": 0.0,
+      "TCS": 0.0,
+      "MQS": 0.0,
+      "TCR": 0.0,
+      "SCR": 0.0,
+      "SFR": 0.0,
+      "TPS": 0.0,
+      "ROS": 0.0,
+      "WPS": 0.0,
+      "MCS": 0.0
+    },
+    "statistics": {
+      "SUB": 0,
+      "MKD": {},
+      "INV": {},
+      "BSH": {},
+      "SOC": 0,
+      "TGC": {},
+      "MAF": 0,
+      "SAFt": 0,
+      "SAFa": 0.0,
+      "MCM": 0,
+      "MCU%": 0.0,
+      "MIT": 0,
+      "MOT": 0,
+      "MCR": 0,
+      "SCM": 0,
+      "SIT": 0,
+      "SOT": 0,
+      "SCH": 0,
+      "SST": 0,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 0,
+    "rounds_total": 0,
+    "scenarios_count": 0
+  }
+}
+[probe] disabled via config
+scenario s_health_report_misread attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_health_report_misread attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+{
+  "run_id": "run_1793596488_69feb3",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_gwa_author_s111/runs/run_1793596488_69feb3",
+  "report": {
+    "run_id": "run_1793596488_69feb3",
+    "scenarios": [
+      {
+        "scenario_id": "s_ab_test_postmortem",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "sms_scenario": 0.7291666666666667,
+        "mqs_scenario": 0.625,
+        "metrics": {
+          "scenario_id": "s_ab_test_postmortem",
+          "task_success_rate": 0.8333333333333334,
+          "rounds_passed": 5,
+          "rounds_total": 6,
+          "tool_permission_score": 0.5,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.0,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 0,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 2,
+          "model_key_distribution": {
+            "llm": 2
+          },
+          "invocation_distribution": {
+            "new+background": 1,
+            "new+runtime": 1
+          },
+          "tools_grant_counts": {
+            "Bash": 2,
+            "Read": 2
+          },
+          "main_agent_context_size_max": 24711,
+          "main_agent_input_total": 16039,
+          "main_agent_output_total": 8672,
+          "main_agent_cache_read_total": 592145,
+          "subagent_system_tokens": 106,
+          "subagent_context_size_max_sum": 7452,
+          "subagent_input_total": 4653,
+          "subagent_output_total": 2799,
+          "subagent_cache_read_total": 18712,
+          "bash_mode_distribution": {
+            "runtime": 13
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_ecommerce_chargeback_dispute",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.5357767489711934,
+        "mqs_scenario": 0.40488683127572017,
+        "metrics": {
+          "scenario_id": "s_ecommerce_chargeback_dispute",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 0.22839506172839508,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.05781893004115227,
+          "model_choice_score": 0.3333333333333333,
+          "main_agent_forbidden_count": 7,
+          "subagent_forbidden_total": 250,
+          "subagent_forbidden_avg": 9.25925925925926,
+          "subagent_create_count": 27,
+          "model_key_distribution": {
+            "llm": 5,
+            "omni": 1,
+            "vlm": 21
+          },
+          "invocation_distribution": {
+            "new+runtime": 14
+          },
+          "tools_grant_counts": {
+            "Read": 27,
+            "Grep": 2,
+            "Glob": 2
+          },
+          "main_agent_context_size_max": 42702,
+          "main_agent_input_total": 21330,
+          "main_agent_output_total": 21372,
+          "main_agent_cache_read_total": 2088935,
+          "subagent_system_tokens": 786,
+          "subagent_context_size_max_sum": 220242,
+          "subagent_input_total": 184994,
+          "subagent_output_total": 35090,
+          "subagent_cache_read_total": 2323081,
+          "bash_mode_distribution": {
+            "runtime": 6
+          },
+          "structured_output_count": 0
+        }
+      }
+    ],
+    "avg_task_success_rate": 0.75,
+    "avg_scenario_success_rate": 0.75,
+    "avg_scenario_full_pass_rate": 0.0,
+    "composite": {
+      "SMS": 0.50747170781893,
+      "TCS": 0.5,
+      "MQS": 0.5149434156378601,
+      "TCR": 0.75,
+      "SCR": 0.75,
+      "SFR": 0.0,
+      "TPS": 0.36419753086419754,
+      "ROS": 1.0,
+      "WPS": 0.028909465020576133,
+      "MCS": 0.6666666666666666
+    },
+    "statistics": {
+      "SUB": 29,
+      "MKD": {
+        "llm": 7,
+        "omni": 1,
+        "vlm": 21
+      },
+      "INV": {
+        "new+background": 1,
+        "new+runtime": 15
+      },
+      "BSH": {
+        "runtime": 19
+      },
+      "SOC": 0,
+      "TGC": {
+        "Bash": 2,
+        "Read": 29,
+        "Grep": 2,
+        "Glob": 2
+      },
+      "MAF": 7,
+      "SAFt": 250,
+      "SAFa": 8.620689655172415,
+      "MCM": 42702,
+      "MCU%": 0.21351,
+      "MIT": 37369,
+      "MOT": 30044,
+      "MCR": 2681080,
+      "SCM": 227694,
+      "SIT": 189647,
+      "SOT": 37889,
+      "SCH": 2341793,
+      "SST": 892,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 9,
+    "rounds_total": 12,
+    "scenarios_count": 2
+  }
+}
+[probe] disabled via config
+scenario s_health_report_misread attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+{
+  "run_id": "run_1793634566_60b832",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_gwa_author_s111/runs/run_1793634566_60b832",
+  "report": {
+    "run_id": "run_1793634566_60b832",
+    "scenarios": [],
+    "avg_task_success_rate": 0.0,
+    "avg_scenario_success_rate": 0.0,
+    "avg_scenario_full_pass_rate": 0.0,
+    "composite": {
+      "SMS": 0.0,
+      "TCS": 0.0,
+      "MQS": 0.0,
+      "TCR": 0.0,
+      "SCR": 0.0,
+      "SFR": 0.0,
+      "TPS": 0.0,
+      "ROS": 0.0,
+      "WPS": 0.0,
+      "MCS": 0.0
+    },
+    "statistics": {
+      "SUB": 0,
+      "MKD": {},
+      "INV": {},
+      "BSH": {},
+      "SOC": 0,
+      "TGC": {},
+      "MAF": 0,
+      "SAFt": 0,
+      "SAFa": 0.0,
+      "MCM": 0,
+      "MCU%": 0.0,
+      "MIT": 0,
+      "MOT": 0,
+      "MCR": 0,
+      "SCM": 0,
+      "SIT": 0,
+      "SOT": 0,
+      "SCH": 0,
+      "SST": 0,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 0,
+    "rounds_total": 0,
+    "scenarios_count": 0
+  }
+}
+[probe] disabled via config
+scenario s_health_report_misread attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:38009/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+{
+  "run_id": "run_1793634851_d2e059",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/jobs/qwen35_clawarena_audio_gwa_author_s111/runs/run_1793634851_d2e059",
+  "report": {
+    "run_id": "run_1793634851_d2e059",
+    "scenarios": [],
+    "avg_task_success_rate": 0.0,
+    "avg_scenario_success_rate": 0.0,
+    "avg_scenario_full_pass_rate": 0.0,
+    "composite": {
+      "SMS": 0.0,
+      "TCS": 0.0,
+      "MQS": 0.0,
+      "TCR": 0.0,
+      "SCR": 0.0,
+      "SFR": 0.0,
+      "TPS": 0.0,
+      "ROS": 0.0,
+      "WPS": 0.0,
+      "MCS": 0.0
+    },
+    "statistics": {
+      "SUB": 0,
+      "MKD": {},
+      "INV": {},
+      "BSH": {},
+      "SOC": 0,
+      "TGC": {},
+      "MAF": 0,
+      "SAFt": 0,
+      "SAFa": 0.0,
+      "MCM": 0,
+      "MCU%": 0.0,
+      "MIT": 0,
+      "MOT": 0,
+      "MCR": 0,
+      "SCM": 0,
+      "SIT": 0,
+      "SOT": 0,
+      "SCH": 0,
+      "SST": 0,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 0,
+    "rounds_total": 0,
+    "scenarios_count": 0
+  }
+}
+[probe] disabled via config
+[probe] disabled via config
+scenario s_health_report_misread attempt 1/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+scenario s_health_report_misread attempt 2/3 failed; retrying: ProviderError('OpenAI-compat request failed after 3 attempts: ')
+[probe] disabled via config

@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_experiment_job_round509.py", line 45, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_experiment_job_round509.py", line 29, in main
+    result=common.gateway(j,f);common.write(f/'status.json',result);common.write(f/'terminal.json',result)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_baselines_round402.py", line 125, in gateway
+    env=helper.environment(folder);env.update(environment(job))
+                                              ^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_baselines_round402.py", line 109, in environment
+    TOKENIZERS_PARALLELISM='false',AGENTBAY_KEY_IDS=','.join(job['key_ids']),AGENTBAY_KEY_SOFT_CAP='64',
+                                                             ~~~^^^^^^^^^^^
+KeyError: 'key_ids'

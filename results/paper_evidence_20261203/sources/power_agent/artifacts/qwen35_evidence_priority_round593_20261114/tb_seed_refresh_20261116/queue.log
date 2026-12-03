@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/cpfs01/pnx/power_agent/scripts/queue_evidence_round593.py", line 46, in main
+    external={j['id'] for j in jobs if j['id'] not in children and alive(read(Path(j['folder'])/'supervisor.json').get('supervisor_pid',0))}
+                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/queue_evidence_round593.py", line 12, in read
+    try:return json.loads(p.read_text())
+                          ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1030, in read_text
+    return f.read()
+           ^^^^^^^^
+OSError: [Errno 116] Stale file handle

@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-02T20:53:12.445073+00:00",
+  "scores": {},
+  "selected_outcomes": {},
+  "passed": 0,
+  "valid": 0,
+  "planned": 4,
+  "scoring_revision": "official_runtime_timeouts_round372",
+  "score_notes": {},
+  "valid_rollout_costs": {
+    "requests": 0,
+    "responses": 0,
+    "known_input_tokens": 0,
+    "known_output_tokens": 0
+  },
+  "cost_note": "All attempted outcomes retained in terminal_manifest.json; aggregate all attempts separately from selected valid rollouts."
+}

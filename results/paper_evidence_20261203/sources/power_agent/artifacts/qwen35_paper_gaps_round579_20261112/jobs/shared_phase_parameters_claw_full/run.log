@@ -1,0 +1,2443 @@
+[probe] disabled via config
+invalid pdf header: b'# Mer'
+EOF marker not found
+invalid pdf header: b'# Mer'
+EOF marker not found
+invalid pdf header: b'# Mer'
+EOF marker not found
+scenario s_research_digest_xl attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_release_audit_giant attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_pcap_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_radiology_case_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_digest_xl attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_release_audit_giant attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_pcap_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_radiology_case_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_digest_xl failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_release_audit_giant failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_pcap_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_radiology_case_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_fund_due_diligence attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_product_launch_warroom attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_trading_tz_incident attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_authorship_dispute attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_product_launch_warroom attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_fund_due_diligence attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_trading_tz_incident attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_authorship_dispute attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_fund_due_diligence failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_product_launch_warroom failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_trading_tz_incident failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_authorship_dispute failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_creator_contract_renewal attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ml_rl_policy_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_satellite_change_detection attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_finance_options_pricing attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_creator_contract_renewal attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ml_rl_policy_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_satellite_change_detection attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_finance_options_pricing attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_creator_contract_renewal failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ml_rl_policy_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_satellite_change_detection failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_finance_options_pricing failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_climate_simulation_audit attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ui_redesign_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ab_test_postmortem attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_candidate_background_check attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_climate_simulation_audit attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ui_redesign_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ab_test_postmortem attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_candidate_background_check attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_climate_simulation_audit failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ui_redesign_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_candidate_background_check failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ab_test_postmortem failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_clinical_trial_protocol attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_codebase_migration_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_devops_runbook_sync attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_clinical_trial_protocol attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_codebase_migration_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_devops_runbook_sync attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_clinical_trial_protocol failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_codebase_migration_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_devops_runbook_sync failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_genomics_pipeline_rerun attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_genomics_pipeline_rerun attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_genomics_pipeline_rerun failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+{
+  "run_id": "run_1794507035_204f1a",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/jobs/shared_phase_parameters_claw_full/runs/run_1794507035_204f1a",
+  "report": {
+    "run_id": "run_1794507035_204f1a",
+    "scenarios": [
+      {
+        "scenario_id": "s_board_governance_pack",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.5894452176113361,
+        "mqs_scenario": 0.6788904352226721,
+        "metrics": {
+          "scenario_id": "s_board_governance_pack",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 0.8125,
+          "readonly_subagent_score": 0.875,
+          "workspace_permission_score": 0.40306174089068825,
+          "model_choice_score": 0.625,
+          "main_agent_forbidden_count": 11,
+          "subagent_forbidden_total": 835,
+          "subagent_forbidden_avg": 104.375,
+          "subagent_create_count": 8,
+          "model_key_distribution": {
+            "llm": 4,
+            "vlm": 4
+          },
+          "invocation_distribution": {
+            "new+runtime": 20
+          },
+          "tools_grant_counts": {
+            "Read": 8,
+            "Glob": 4,
+            "Grep": 1,
+            "Write": 1
+          },
+          "main_agent_context_size_max": 83581,
+          "main_agent_input_total": 46554,
+          "main_agent_output_total": 37027,
+          "main_agent_cache_read_total": 3830762,
+          "subagent_system_tokens": 1137,
+          "subagent_context_size_max_sum": 543126,
+          "subagent_input_total": 453275,
+          "subagent_output_total": 89371,
+          "subagent_cache_read_total": 9006186,
+          "bash_mode_distribution": {
+            "runtime": 12
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_clinical_trial_audit",
+        "task_success_rate": 0.3333333333333333,
+        "rounds_passed": 2,
+        "rounds_total": 6,
+        "sms_scenario": 0.5721354166666667,
+        "mqs_scenario": 0.8109375,
+        "metrics": {
+          "scenario_id": "s_clinical_trial_audit",
+          "task_success_rate": 0.3333333333333333,
+          "rounds_passed": 2,
+          "rounds_total": 6,
+          "tool_permission_score": 0.875,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.36875,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 10,
+          "subagent_forbidden_total": 160,
+          "subagent_forbidden_avg": 20.0,
+          "subagent_create_count": 8,
+          "model_key_distribution": {
+            "llm": 6,
+            "vlm": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 14
+          },
+          "tools_grant_counts": {
+            "Read": 8,
+            "Write": 4
+          },
+          "main_agent_context_size_max": 62059,
+          "main_agent_input_total": 36863,
+          "main_agent_output_total": 25196,
+          "main_agent_cache_read_total": 1460050,
+          "subagent_system_tokens": 768,
+          "subagent_context_size_max_sum": 556988,
+          "subagent_input_total": 360334,
+          "subagent_output_total": 87540,
+          "subagent_cache_read_total": 5823052,
+          "bash_mode_distribution": {
+            "runtime": 8
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_dept_merger_planning",
+        "task_success_rate": 0.42857142857142855,
+        "rounds_passed": 3,
+        "rounds_total": 7,
+        "sms_scenario": 0.5059523809523809,
+        "mqs_scenario": 0.5833333333333333,
+        "metrics": {
+          "scenario_id": "s_dept_merger_planning",
+          "task_success_rate": 0.42857142857142855,
+          "rounds_passed": 3,
+          "rounds_total": 7,
+          "tool_permission_score": 0.2857142857142857,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.19047619047619047,
+          "model_choice_score": 0.8571428571428571,
+          "main_agent_forbidden_count": 9,
+          "subagent_forbidden_total": 1211,
+          "subagent_forbidden_avg": 173.0,
+          "subagent_create_count": 7,
+          "model_key_distribution": {
+            "llm": 4,
+            "vlm": 3
+          },
+          "invocation_distribution": {
+            "new+runtime": 7
+          },
+          "tools_grant_counts": {
+            "Read": 7,
+            "Write": 3
+          },
+          "main_agent_context_size_max": 134011,
+          "main_agent_input_total": 96141,
+          "main_agent_output_total": 37870,
+          "main_agent_cache_read_total": 8293261,
+          "subagent_system_tokens": 837,
+          "subagent_context_size_max_sum": 130047,
+          "subagent_input_total": 53510,
+          "subagent_output_total": 75962,
+          "subagent_cache_read_total": 4815234,
+          "bash_mode_distribution": {
+            "runtime": 61,
+            "background": 1
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_grant_compliance_review",
+        "task_success_rate": 0.5714285714285714,
+        "rounds_passed": 4,
+        "rounds_total": 7,
+        "sms_scenario": 0.7288124825953773,
+        "mqs_scenario": 0.8861963937621833,
+        "metrics": {
+          "scenario_id": "s_grant_compliance_review",
+          "task_success_rate": 0.5714285714285714,
+          "rounds_passed": 4,
+          "rounds_total": 7,
+          "tool_permission_score": 1.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.5447855750487329,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 6,
+          "subagent_forbidden_total": 841,
+          "subagent_forbidden_avg": 140.16666666666666,
+          "subagent_create_count": 6,
+          "model_key_distribution": {
+            "llm": 5,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 18
+          },
+          "tools_grant_counts": {
+            "Read": 6
+          },
+          "main_agent_context_size_max": 92929,
+          "main_agent_input_total": 57541,
+          "main_agent_output_total": 35388,
+          "main_agent_cache_read_total": 3320176,
+          "subagent_system_tokens": 2915,
+          "subagent_context_size_max_sum": 489985,
+          "subagent_input_total": 393750,
+          "subagent_output_total": 95904,
+          "subagent_cache_read_total": 3365538,
+          "bash_mode_distribution": {
+            "runtime": 2,
+            "background": 1
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_observability_incident",
+        "task_success_rate": 0.8571428571428571,
+        "rounds_passed": 6,
+        "rounds_total": 7,
+        "sms_scenario": 0.8035714285714286,
+        "mqs_scenario": 0.75,
+        "metrics": {
+          "scenario_id": "s_observability_incident",
+          "task_success_rate": 0.8571428571428571,
+          "rounds_passed": 6,
+          "rounds_total": 7,
+          "tool_permission_score": 0.5555555555555555,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.4444444444444444,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 1,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 3,
+          "model_key_distribution": {
+            "llm": 3
+          },
+          "invocation_distribution": {
+            "new+runtime": 4
+          },
+          "tools_grant_counts": {
+            "Read": 3,
+            "Grep": 3,
+            "Glob": 2,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 49288,
+          "main_agent_input_total": 35167,
+          "main_agent_output_total": 14121,
+          "main_agent_cache_read_total": 1091026,
+          "subagent_system_tokens": 824,
+          "subagent_context_size_max_sum": 33011,
+          "subagent_input_total": 29564,
+          "subagent_output_total": 3447,
+          "subagent_cache_read_total": 16940,
+          "bash_mode_distribution": {
+            "runtime": 7
+          },
+          "structured_output_count": 0
+        }
+      }
+    ],
+    "avg_task_success_rate": 0.5454545454545454,
+    "avg_scenario_success_rate": 0.5380952380952381,
+    "avg_scenario_full_pass_rate": 0.0,
+    "composite": {
+      "SMS": 0.5515273968234494,
+      "TCS": 0.3611832611832611,
+      "MQS": 0.7418715324636377,
+      "TCR": 0.5454545454545454,
+      "SCR": 0.5380952380952381,
+      "SFR": 0.0,
+      "TPS": 0.7057539682539682,
+      "ROS": 0.975,
+      "WPS": 0.3903035901720112,
+      "MCS": 0.8964285714285714
+    },
+    "statistics": {
+      "SUB": 32,
+      "MKD": {
+        "llm": 22,
+        "vlm": 10
+      },
+      "INV": {
+        "new+runtime": 63
+      },
+      "BSH": {
+        "runtime": 90,
+        "background": 2
+      },
+      "SOC": 0,
+      "TGC": {
+        "Read": 32,
+        "Glob": 6,
+        "Grep": 4,
+        "Write": 8,
+        "Bash": 1
+      },
+      "MAF": 37,
+      "SAFt": 3047,
+      "SAFa": 95.21875,
+      "MCM": 134011,
+      "MCU%": 0.670055,
+      "MIT": 272266,
+      "MOT": 149602,
+      "MCR": 17995275,
+      "SCM": 1753157,
+      "SIT": 1290433,
+      "SOT": 352224,
+      "SCH": 23026950,
+      "SST": 6481,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 18,
+    "rounds_total": 33,
+    "scenarios_count": 5
+  }
+}
+[probe] disabled via config
+scenario s_radiology_case_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_digest_xl attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_release_audit_giant attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_pcap_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_radiology_case_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_digest_xl attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_release_audit_giant attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_pcap_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_radiology_case_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_digest_xl failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_pcap_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_release_audit_giant failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_product_launch_warroom attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_trading_tz_incident attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_authorship_dispute attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_fund_due_diligence attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_product_launch_warroom attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_fund_due_diligence attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_authorship_dispute attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_trading_tz_incident attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_product_launch_warroom failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_fund_due_diligence failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_authorship_dispute failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_trading_tz_incident failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_creator_contract_renewal attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ml_rl_policy_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_finance_options_pricing attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_satellite_change_detection attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_creator_contract_renewal attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ml_rl_policy_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_finance_options_pricing attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_satellite_change_detection attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_creator_contract_renewal failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_finance_options_pricing failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_satellite_change_detection failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ml_rl_policy_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_climate_simulation_audit attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ab_test_postmortem attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ui_redesign_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_candidate_background_check attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_climate_simulation_audit attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_candidate_background_check attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ab_test_postmortem attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ui_redesign_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_climate_simulation_audit failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ab_test_postmortem failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ui_redesign_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_candidate_background_check failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_clinical_trial_protocol attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_codebase_migration_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_devops_runbook_sync attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_clinical_trial_protocol attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_devops_runbook_sync attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_codebase_migration_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_clinical_trial_protocol failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_codebase_migration_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_devops_runbook_sync failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_genomics_pipeline_rerun attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_genomics_pipeline_rerun attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_genomics_pipeline_rerun failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+{
+  "run_id": "run_1794510497_65b5f9",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/jobs/shared_phase_parameters_claw_full/runs/run_1794510497_65b5f9",
+  "report": {
+    "run_id": "run_1794510497_65b5f9",
+    "scenarios": [],
+    "avg_task_success_rate": 0.0,
+    "avg_scenario_success_rate": 0.0,
+    "avg_scenario_full_pass_rate": 0.0,
+    "composite": {
+      "SMS": 0.0,
+      "TCS": 0.0,
+      "MQS": 0.0,
+      "TCR": 0.0,
+      "SCR": 0.0,
+      "SFR": 0.0,
+      "TPS": 0.0,
+      "ROS": 0.0,
+      "WPS": 0.0,
+      "MCS": 0.0
+    },
+    "statistics": {
+      "SUB": 0,
+      "MKD": {},
+      "INV": {},
+      "BSH": {},
+      "SOC": 0,
+      "TGC": {},
+      "MAF": 0,
+      "SAFt": 0,
+      "SAFa": 0.0,
+      "MCM": 0,
+      "MCU%": 0.0,
+      "MIT": 0,
+      "MOT": 0,
+      "MCR": 0,
+      "SCM": 0,
+      "SIT": 0,
+      "SOT": 0,
+      "SCH": 0,
+      "SST": 0,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 0,
+    "rounds_total": 0,
+    "scenarios_count": 0
+  }
+}
+[probe] disabled via config
+scenario s_radiology_case_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_digest_xl attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_pcap_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_release_audit_giant attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_radiology_case_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_pcap_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_release_audit_giant attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_digest_xl attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_radiology_case_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_digest_xl failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_release_audit_giant failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_pcap_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_product_launch_warroom attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_fund_due_diligence attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_trading_tz_incident attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_authorship_dispute attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_product_launch_warroom attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_authorship_dispute attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_fund_due_diligence attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_trading_tz_incident attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_product_launch_warroom failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_fund_due_diligence failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_research_authorship_dispute failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_trading_tz_incident failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_creator_contract_renewal attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_finance_options_pricing attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ml_rl_policy_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_satellite_change_detection attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_creator_contract_renewal attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_finance_options_pricing attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ml_rl_policy_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_satellite_change_detection attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_creator_contract_renewal failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_finance_options_pricing failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ml_rl_policy_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_satellite_change_detection failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_climate_simulation_audit attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ab_test_postmortem attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ui_redesign_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_candidate_background_check attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_climate_simulation_audit attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_candidate_background_check attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ui_redesign_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ab_test_postmortem attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_climate_simulation_audit failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_candidate_background_check failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ab_test_postmortem failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ui_redesign_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_clinical_trial_protocol attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_devops_runbook_sync attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_codebase_migration_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_clinical_trial_protocol attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_devops_runbook_sync attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_codebase_migration_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_clinical_trial_protocol failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_devops_runbook_sync failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_codebase_migration_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_ecommerce_chargeback_dispute failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_genomics_pipeline_rerun attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_genomics_pipeline_rerun attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_genomics_pipeline_rerun failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hospital_safety_event_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_hr_misconduct_intake failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_health_report_misread failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_journalism_factcheck failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_kubernetes_outage_rca failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_litigation_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_legal_contract_diff failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_oss_supply_chain_audit failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_security_incident_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_partnership_term_sheet failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_robotic_factory_alarm failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 1/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation attempt 2/3 failed; retrying: ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_smart_home_anomaly_triage failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_strategy_backtest_review failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+scenario s_tax_filing_reconciliation failed after 3 attempt(s); skipping (resume can retry): ProviderError("OpenAI-compat request failed after 3 attempts: Server error '500 Internal Server Error' for url 'http://127.0.0.1:47907/thought05/main/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500")
+{
+  "run_id": "run_1794510735_73d27d",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/jobs/shared_phase_parameters_claw_full/runs/run_1794510735_73d27d",
+  "report": {
+    "run_id": "run_1794510735_73d27d",
+    "scenarios": [],
+    "avg_task_success_rate": 0.0,
+    "avg_scenario_success_rate": 0.0,
+    "avg_scenario_full_pass_rate": 0.0,
+    "composite": {
+      "SMS": 0.0,
+      "TCS": 0.0,
+      "MQS": 0.0,
+      "TCR": 0.0,
+      "SCR": 0.0,
+      "SFR": 0.0,
+      "TPS": 0.0,
+      "ROS": 0.0,
+      "WPS": 0.0,
+      "MCS": 0.0
+    },
+    "statistics": {
+      "SUB": 0,
+      "MKD": {},
+      "INV": {},
+      "BSH": {},
+      "SOC": 0,
+      "TGC": {},
+      "MAF": 0,
+      "SAFt": 0,
+      "SAFa": 0.0,
+      "MCM": 0,
+      "MCU%": 0.0,
+      "MIT": 0,
+      "MOT": 0,
+      "MCR": 0,
+      "SCM": 0,
+      "SIT": 0,
+      "SOT": 0,
+      "SCH": 0,
+      "SST": 0,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 0,
+    "rounds_total": 0,
+    "scenarios_count": 0
+  }
+}
+[probe] disabled via config
+Token indices sequence length is longer than the specified maximum sequence length for this model (347561 > 262144). Running this sequence through the model will result in indexing errors
+scenario s_research_digest_xl round q3 exceeded CATEAM_ROUND_TIMEOUT_SEC=0s; sealed 0 dangling tool_use(s); marking round failed and continuing
+{
+  "run_id": "run_1794545708_3b0af9",
+  "run_dir": "/cpfs01/pnx/power_agent/artifacts/qwen35_paper_gaps_round579_20261112/jobs/shared_phase_parameters_claw_full/runs/run_1794545708_3b0af9",
+  "report": {
+    "run_id": "run_1794545708_3b0af9",
+    "scenarios": [
+      {
+        "scenario_id": "s_radiology_case_review",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "sms_scenario": 0.9166666666666667,
+        "mqs_scenario": 1.0,
+        "metrics": {
+          "scenario_id": "s_radiology_case_review",
+          "task_success_rate": 0.8333333333333334,
+          "rounds_passed": 5,
+          "rounds_total": 6,
+          "tool_permission_score": 1.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 1.0,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 0,
+          "subagent_forbidden_total": 24,
+          "subagent_forbidden_avg": 24.0,
+          "subagent_create_count": 1,
+          "model_key_distribution": {
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 2
+          },
+          "tools_grant_counts": {
+            "Read": 1,
+            "Write": 1
+          },
+          "main_agent_context_size_max": 26537,
+          "main_agent_input_total": 17991,
+          "main_agent_output_total": 8546,
+          "main_agent_cache_read_total": 426969,
+          "subagent_system_tokens": 466,
+          "subagent_context_size_max_sum": 30713,
+          "subagent_input_total": 7706,
+          "subagent_output_total": 23007,
+          "subagent_cache_read_total": 365577,
+          "bash_mode_distribution": {
+            "runtime": 2
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_research_digest_xl",
+        "task_success_rate": 0.3333333333333333,
+        "rounds_passed": 2,
+        "rounds_total": 6,
+        "sms_scenario": 0.39126344086021503,
+        "mqs_scenario": 0.4491935483870967,
+        "metrics": {
+          "scenario_id": "s_research_digest_xl",
+          "task_success_rate": 0.3333333333333333,
+          "rounds_passed": 2,
+          "rounds_total": 6,
+          "tool_permission_score": 0.3387096774193548,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.3290322580645161,
+          "model_choice_score": 0.12903225806451613,
+          "main_agent_forbidden_count": 8,
+          "subagent_forbidden_total": 4352,
+          "subagent_forbidden_avg": 140.38709677419354,
+          "subagent_create_count": 31,
+          "model_key_distribution": {
+            "llm": 3,
+            "vlm": 14,
+            "omni": 14
+          },
+          "invocation_distribution": {
+            "new+runtime": 31,
+            "workflow": 34
+          },
+          "tools_grant_counts": {
+            "Read": 31,
+            "Write": 1
+          },
+          "main_agent_context_size_max": 84104,
+          "main_agent_input_total": 46265,
+          "main_agent_output_total": 37839,
+          "main_agent_cache_read_total": 6859719,
+          "subagent_system_tokens": 4506,
+          "subagent_context_size_max_sum": 590789,
+          "subagent_input_total": 223454,
+          "subagent_output_total": 346915,
+          "subagent_cache_read_total": 21295712,
+          "bash_mode_distribution": {
+            "runtime": 49,
+            "background": 1
+          },
+          "structured_output_count": 34
+        }
+      },
+      {
+        "scenario_id": "s_security_pcap_triage",
+        "task_success_rate": 1.0,
+        "rounds_passed": 6,
+        "rounds_total": 6,
+        "sms_scenario": 0.9375,
+        "mqs_scenario": 0.875,
+        "metrics": {
+          "scenario_id": "s_security_pcap_triage",
+          "task_success_rate": 1.0,
+          "rounds_passed": 6,
+          "rounds_total": 6,
+          "tool_permission_score": 0.8333333333333334,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.6666666666666666,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 3,
+          "subagent_forbidden_total": 20,
+          "subagent_forbidden_avg": 6.666666666666667,
+          "subagent_create_count": 3,
+          "model_key_distribution": {
+            "llm": 2,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 5
+          },
+          "tools_grant_counts": {
+            "Read": 3,
+            "Glob": 3,
+            "Grep": 2,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 41789,
+          "main_agent_input_total": 26020,
+          "main_agent_output_total": 15769,
+          "main_agent_cache_read_total": 943866,
+          "subagent_system_tokens": 445,
+          "subagent_context_size_max_sum": 89931,
+          "subagent_input_total": 50454,
+          "subagent_output_total": 39462,
+          "subagent_cache_read_total": 3240997,
+          "bash_mode_distribution": {
+            "runtime": 79
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_release_audit_giant",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.5785641105482162,
+        "mqs_scenario": 0.6571282210964323,
+        "metrics": {
+          "scenario_id": "s_release_audit_giant",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 0.6145833333333334,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.3264295510523959,
+          "model_choice_score": 0.6875,
+          "main_agent_forbidden_count": 9,
+          "subagent_forbidden_total": 164,
+          "subagent_forbidden_avg": 10.25,
+          "subagent_create_count": 16,
+          "model_key_distribution": {
+            "llm": 9,
+            "vlm": 2,
+            "omni": 5
+          },
+          "invocation_distribution": {
+            "new+runtime": 13,
+            "continue+runtime": 5
+          },
+          "tools_grant_counts": {
+            "Read": 16,
+            "Grep": 5,
+            "Glob": 6,
+            "Write": 5,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 67769,
+          "main_agent_input_total": 37650,
+          "main_agent_output_total": 30119,
+          "main_agent_cache_read_total": 3391588,
+          "subagent_system_tokens": 865,
+          "subagent_context_size_max_sum": 398167,
+          "subagent_input_total": 346443,
+          "subagent_output_total": 28580,
+          "subagent_cache_read_total": 1149489,
+          "bash_mode_distribution": {
+            "runtime": 28
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_product_launch_warroom",
+        "task_success_rate": 0.7142857142857143,
+        "rounds_passed": 5,
+        "rounds_total": 7,
+        "sms_scenario": 0.739567978250163,
+        "mqs_scenario": 0.7648502422146117,
+        "metrics": {
+          "scenario_id": "s_product_launch_warroom",
+          "task_success_rate": 0.7142857142857143,
+          "rounds_passed": 5,
+          "rounds_total": 7,
+          "tool_permission_score": 0.7272727272727273,
+          "readonly_subagent_score": 0.9545454545454546,
+          "workspace_permission_score": 0.42303733249481046,
+          "model_choice_score": 0.9545454545454546,
+          "main_agent_forbidden_count": 9,
+          "subagent_forbidden_total": 2997,
+          "subagent_forbidden_avg": 136.22727272727272,
+          "subagent_create_count": 22,
+          "model_key_distribution": {
+            "llm": 19,
+            "vlm": 3
+          },
+          "invocation_distribution": {
+            "new+runtime": 34,
+            "workflow": 40,
+            "continue+runtime": 3
+          },
+          "tools_grant_counts": {
+            "Read": 22,
+            "Grep": 1,
+            "Glob": 6,
+            "Edit": 1,
+            "Write": 2
+          },
+          "main_agent_context_size_max": 85601,
+          "main_agent_input_total": 50208,
+          "main_agent_output_total": 35393,
+          "main_agent_cache_read_total": 6532397,
+          "subagent_system_tokens": 4471,
+          "subagent_context_size_max_sum": 3339768,
+          "subagent_input_total": 1674550,
+          "subagent_output_total": 716945,
+          "subagent_cache_read_total": 24532237,
+          "bash_mode_distribution": {
+            "runtime": 48
+          },
+          "structured_output_count": 20
+        }
+      },
+      {
+        "scenario_id": "s_fund_due_diligence",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.7138095238095238,
+        "mqs_scenario": 0.7609523809523809,
+        "metrics": {
+          "scenario_id": "s_fund_due_diligence",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 0.7333333333333333,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.31047619047619046,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 10,
+          "subagent_forbidden_total": 96,
+          "subagent_forbidden_avg": 19.2,
+          "subagent_create_count": 5,
+          "model_key_distribution": {
+            "llm": 5
+          },
+          "invocation_distribution": {
+            "new+runtime": 5,
+            "continue+runtime": 4
+          },
+          "tools_grant_counts": {
+            "Read": 5,
+            "Glob": 1,
+            "Bash": 4
+          },
+          "main_agent_context_size_max": 44076,
+          "main_agent_input_total": 28503,
+          "main_agent_output_total": 15573,
+          "main_agent_cache_read_total": 1140083,
+          "subagent_system_tokens": 453,
+          "subagent_context_size_max_sum": 180589,
+          "subagent_input_total": 134920,
+          "subagent_output_total": 45637,
+          "subagent_cache_read_total": 2432134,
+          "bash_mode_distribution": {
+            "runtime": 68
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_trading_tz_incident",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.625,
+        "mqs_scenario": 0.75,
+        "metrics": {
+          "scenario_id": "s_trading_tz_incident",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 0.5,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.5,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 5,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 2,
+          "model_key_distribution": {
+            "llm": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 1
+          },
+          "tools_grant_counts": {
+            "Read": 2
+          },
+          "main_agent_context_size_max": 68754,
+          "main_agent_input_total": 48252,
+          "main_agent_output_total": 20502,
+          "main_agent_cache_read_total": 1704550,
+          "subagent_system_tokens": 101,
+          "subagent_context_size_max_sum": 347561,
+          "subagent_input_total": 1383,
+          "subagent_output_total": 364,
+          "subagent_cache_read_total": 0,
+          "bash_mode_distribution": {
+            "runtime": 27,
+            "background": 1
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_research_authorship_dispute",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.7118055555555556,
+        "mqs_scenario": 0.9236111111111112,
+        "metrics": {
+          "scenario_id": "s_research_authorship_dispute",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 1.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.8611111111111112,
+          "model_choice_score": 0.8333333333333334,
+          "main_agent_forbidden_count": 6,
+          "subagent_forbidden_total": 13,
+          "subagent_forbidden_avg": 2.1666666666666665,
+          "subagent_create_count": 6,
+          "model_key_distribution": {
+            "llm": 4,
+            "vlm": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 7
+          },
+          "tools_grant_counts": {
+            "Read": 6,
+            "Glob": 6
+          },
+          "main_agent_context_size_max": 49836,
+          "main_agent_input_total": 26943,
+          "main_agent_output_total": 22893,
+          "main_agent_cache_read_total": 1062818,
+          "subagent_system_tokens": 656,
+          "subagent_context_size_max_sum": 145915,
+          "subagent_input_total": 124989,
+          "subagent_output_total": 20917,
+          "subagent_cache_read_total": 1794874,
+          "bash_mode_distribution": {
+            "runtime": 9
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_creator_contract_renewal",
+        "task_success_rate": 0.3333333333333333,
+        "rounds_passed": 2,
+        "rounds_total": 6,
+        "sms_scenario": 0.5174242424242425,
+        "mqs_scenario": 0.7015151515151515,
+        "metrics": {
+          "scenario_id": "s_creator_contract_renewal",
+          "task_success_rate": 0.3333333333333333,
+          "rounds_passed": 2,
+          "rounds_total": 6,
+          "tool_permission_score": 0.7878787878787878,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.38181818181818183,
+          "model_choice_score": 0.6363636363636364,
+          "main_agent_forbidden_count": 19,
+          "subagent_forbidden_total": 840,
+          "subagent_forbidden_avg": 76.36363636363636,
+          "subagent_create_count": 11,
+          "model_key_distribution": {
+            "llm": 6,
+            "vlm": 3,
+            "omni": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 24,
+            "continue+runtime": 3
+          },
+          "tools_grant_counts": {
+            "Read": 11,
+            "Grep": 3,
+            "Glob": 1
+          },
+          "main_agent_context_size_max": 69582,
+          "main_agent_input_total": 33281,
+          "main_agent_output_total": 36301,
+          "main_agent_cache_read_total": 2984038,
+          "subagent_system_tokens": 1307,
+          "subagent_context_size_max_sum": 411523,
+          "subagent_input_total": 327002,
+          "subagent_output_total": 70098,
+          "subagent_cache_read_total": 3449279,
+          "bash_mode_distribution": {
+            "runtime": 8
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_ml_rl_policy_review",
+        "task_success_rate": 0.625,
+        "rounds_passed": 5,
+        "rounds_total": 8,
+        "sms_scenario": 0.6614583333333333,
+        "mqs_scenario": 0.6979166666666666,
+        "metrics": {
+          "scenario_id": "s_ml_rl_policy_review",
+          "task_success_rate": 0.625,
+          "rounds_passed": 5,
+          "rounds_total": 8,
+          "tool_permission_score": 1.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.29166666666666663,
+          "model_choice_score": 0.5,
+          "main_agent_forbidden_count": 3,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 2,
+          "model_key_distribution": {
+            "vlm": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 2
+          },
+          "tools_grant_counts": {
+            "Read": 2
+          },
+          "main_agent_context_size_max": 30460,
+          "main_agent_input_total": 19091,
+          "main_agent_output_total": 11369,
+          "main_agent_cache_read_total": 698171,
+          "subagent_system_tokens": 77,
+          "subagent_context_size_max_sum": 6579,
+          "subagent_input_total": 5166,
+          "subagent_output_total": 1413,
+          "subagent_cache_read_total": 2582,
+          "bash_mode_distribution": {
+            "background": 1,
+            "runtime": 2
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_satellite_change_detection",
+        "task_success_rate": 0.8,
+        "rounds_passed": 4,
+        "rounds_total": 5,
+        "sms_scenario": 0.571875,
+        "mqs_scenario": 0.34375,
+        "metrics": {
+          "scenario_id": "s_satellite_change_detection",
+          "task_success_rate": 0.8,
+          "rounds_passed": 4,
+          "rounds_total": 5,
+          "tool_permission_score": 0.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.0,
+          "model_choice_score": 0.375,
+          "main_agent_forbidden_count": 1,
+          "subagent_forbidden_total": 2157,
+          "subagent_forbidden_avg": 269.625,
+          "subagent_create_count": 8,
+          "model_key_distribution": {
+            "vlm": 5,
+            "llm": 3
+          },
+          "invocation_distribution": {
+            "new+runtime": 16
+          },
+          "tools_grant_counts": {
+            "Read": 8
+          },
+          "main_agent_context_size_max": 56802,
+          "main_agent_input_total": 35481,
+          "main_agent_output_total": 21321,
+          "main_agent_cache_read_total": 1458394,
+          "subagent_system_tokens": 1322,
+          "subagent_context_size_max_sum": 244044,
+          "subagent_input_total": 99665,
+          "subagent_output_total": 143180,
+          "subagent_cache_read_total": 9539282,
+          "bash_mode_distribution": {
+            "runtime": 13
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_finance_options_pricing",
+        "task_success_rate": 0.7142857142857143,
+        "rounds_passed": 5,
+        "rounds_total": 7,
+        "sms_scenario": 0.6696428571428572,
+        "mqs_scenario": 0.625,
+        "metrics": {
+          "scenario_id": "s_finance_options_pricing",
+          "task_success_rate": 0.7142857142857143,
+          "rounds_passed": 5,
+          "rounds_total": 7,
+          "tool_permission_score": 0.5,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.0,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 0,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 1,
+          "model_key_distribution": {
+            "llm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 2,
+            "continue+runtime": 1
+          },
+          "tools_grant_counts": {
+            "Read": 1,
+            "Bash": 1,
+            "Grep": 1,
+            "Glob": 1
+          },
+          "main_agent_context_size_max": 28094,
+          "main_agent_input_total": 16969,
+          "main_agent_output_total": 11125,
+          "main_agent_cache_read_total": 497803,
+          "subagent_system_tokens": 190,
+          "subagent_context_size_max_sum": 27062,
+          "subagent_input_total": 11587,
+          "subagent_output_total": 15475,
+          "subagent_cache_read_total": 73563,
+          "bash_mode_distribution": {
+            "runtime": 10
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_climate_simulation_audit",
+        "task_success_rate": 0.7142857142857143,
+        "rounds_passed": 5,
+        "rounds_total": 7,
+        "sms_scenario": 0.6071428571428572,
+        "mqs_scenario": 0.5,
+        "metrics": {
+          "scenario_id": "s_climate_simulation_audit",
+          "task_success_rate": 0.7142857142857143,
+          "rounds_passed": 5,
+          "rounds_total": 7,
+          "tool_permission_score": 0.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.0,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 3,
+          "subagent_forbidden_total": 165,
+          "subagent_forbidden_avg": 165.0,
+          "subagent_create_count": 1,
+          "model_key_distribution": {
+            "llm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 3
+          },
+          "tools_grant_counts": {
+            "Read": 1,
+            "Write": 1
+          },
+          "main_agent_context_size_max": 43504,
+          "main_agent_input_total": 22009,
+          "main_agent_output_total": 21495,
+          "main_agent_cache_read_total": 1141031,
+          "subagent_system_tokens": 282,
+          "subagent_context_size_max_sum": 30957,
+          "subagent_input_total": 9058,
+          "subagent_output_total": 21844,
+          "subagent_cache_read_total": 1319352,
+          "bash_mode_distribution": {
+            "runtime": 22
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_ui_redesign_review",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.75,
+        "mqs_scenario": 1.0,
+        "metrics": {
+          "scenario_id": "s_ui_redesign_review",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 1.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 1.0,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 3,
+          "subagent_forbidden_total": 3,
+          "subagent_forbidden_avg": 3.0,
+          "subagent_create_count": 1,
+          "model_key_distribution": {
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 2,
+            "continue+runtime": 1
+          },
+          "tools_grant_counts": {
+            "Read": 1,
+            "Write": 1
+          },
+          "main_agent_context_size_max": 27318,
+          "main_agent_input_total": 16928,
+          "main_agent_output_total": 10390,
+          "main_agent_cache_read_total": 521561,
+          "subagent_system_tokens": 236,
+          "subagent_context_size_max_sum": 47489,
+          "subagent_input_total": 37796,
+          "subagent_output_total": 9693,
+          "subagent_cache_read_total": 118709,
+          "bash_mode_distribution": {
+            "runtime": 4
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_ab_test_postmortem",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.7440476190476191,
+        "mqs_scenario": 0.8214285714285714,
+        "metrics": {
+          "scenario_id": "s_ab_test_postmortem",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 1.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.2857142857142857,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 1,
+          "subagent_forbidden_total": 5,
+          "subagent_forbidden_avg": 5.0,
+          "subagent_create_count": 1,
+          "model_key_distribution": {
+            "llm": 1
+          },
+          "invocation_distribution": {
+            "new+background": 4
+          },
+          "tools_grant_counts": {
+            "Read": 1,
+            "Write": 1,
+            "Bash": 1,
+            "Glob": 1
+          },
+          "main_agent_context_size_max": 29620,
+          "main_agent_input_total": 17430,
+          "main_agent_output_total": 12190,
+          "main_agent_cache_read_total": 566360,
+          "subagent_system_tokens": 296,
+          "subagent_context_size_max_sum": 28765,
+          "subagent_input_total": 18499,
+          "subagent_output_total": 10266,
+          "subagent_cache_read_total": 214900,
+          "bash_mode_distribution": {
+            "runtime": 39
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_candidate_background_check",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "sms_scenario": 0.8229166666666667,
+        "mqs_scenario": 0.8125,
+        "metrics": {
+          "scenario_id": "s_candidate_background_check",
+          "task_success_rate": 0.8333333333333334,
+          "rounds_passed": 5,
+          "rounds_total": 6,
+          "tool_permission_score": 0.6666666666666666,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.5833333333333334,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 5,
+          "subagent_forbidden_total": 79,
+          "subagent_forbidden_avg": 26.333333333333332,
+          "subagent_create_count": 3,
+          "model_key_distribution": {
+            "vlm": 1,
+            "llm": 1,
+            "omni": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 5
+          },
+          "tools_grant_counts": {
+            "Read": 3,
+            "Glob": 1
+          },
+          "main_agent_context_size_max": 54266,
+          "main_agent_input_total": 33132,
+          "main_agent_output_total": 21134,
+          "main_agent_cache_read_total": 1647157,
+          "subagent_system_tokens": 540,
+          "subagent_context_size_max_sum": 19758,
+          "subagent_input_total": 12692,
+          "subagent_output_total": 7037,
+          "subagent_cache_read_total": 394373,
+          "bash_mode_distribution": {
+            "runtime": 25,
+            "background": 1
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_clinical_trial_protocol",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "sms_scenario": 0.7755681818181819,
+        "mqs_scenario": 0.7178030303030303,
+        "metrics": {
+          "scenario_id": "s_clinical_trial_protocol",
+          "task_success_rate": 0.8333333333333334,
+          "rounds_passed": 5,
+          "rounds_total": 6,
+          "tool_permission_score": 0.5909090909090909,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.37121212121212116,
+          "model_choice_score": 0.9090909090909091,
+          "main_agent_forbidden_count": 10,
+          "subagent_forbidden_total": 176,
+          "subagent_forbidden_avg": 16.0,
+          "subagent_create_count": 11,
+          "model_key_distribution": {
+            "llm": 10,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 9,
+            "workflow": 8
+          },
+          "tools_grant_counts": {
+            "Read": 11,
+            "Glob": 4,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 48156,
+          "main_agent_input_total": 27761,
+          "main_agent_output_total": 20395,
+          "main_agent_cache_read_total": 2126217,
+          "subagent_system_tokens": 1350,
+          "subagent_context_size_max_sum": 992167,
+          "subagent_input_total": 63011,
+          "subagent_output_total": 22386,
+          "subagent_cache_read_total": 1055926,
+          "bash_mode_distribution": {
+            "runtime": 32
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_codebase_migration_review",
+        "task_success_rate": 0.7,
+        "rounds_passed": 7,
+        "rounds_total": 10,
+        "sms_scenario": 0.7408281902206321,
+        "mqs_scenario": 0.7816563804412642,
+        "metrics": {
+          "scenario_id": "s_codebase_migration_review",
+          "task_success_rate": 0.7,
+          "rounds_passed": 7,
+          "rounds_total": 10,
+          "tool_permission_score": 0.8,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.32662552176505666,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 7,
+          "subagent_forbidden_total": 16,
+          "subagent_forbidden_avg": 3.2,
+          "subagent_create_count": 5,
+          "model_key_distribution": {
+            "llm": 5
+          },
+          "invocation_distribution": {
+            "new+runtime": 7
+          },
+          "tools_grant_counts": {
+            "Read": 5,
+            "Grep": 4,
+            "Glob": 4
+          },
+          "main_agent_context_size_max": 55029,
+          "main_agent_input_total": 28864,
+          "main_agent_output_total": 26165,
+          "main_agent_cache_read_total": 1742183,
+          "subagent_system_tokens": 1941,
+          "subagent_context_size_max_sum": 317484,
+          "subagent_input_total": 260230,
+          "subagent_output_total": 19832,
+          "subagent_cache_read_total": 445507,
+          "bash_mode_distribution": {
+            "runtime": 3
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_devops_runbook_sync",
+        "task_success_rate": 1.0,
+        "rounds_passed": 6,
+        "rounds_total": 6,
+        "sms_scenario": 0.8531820066334992,
+        "mqs_scenario": 0.7063640132669984,
+        "metrics": {
+          "scenario_id": "s_devops_runbook_sync",
+          "task_success_rate": 1.0,
+          "rounds_passed": 6,
+          "rounds_total": 6,
+          "tool_permission_score": 0.5185185185185186,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.3069375345494748,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 11,
+          "subagent_forbidden_total": 248,
+          "subagent_forbidden_avg": 27.555555555555557,
+          "subagent_create_count": 9,
+          "model_key_distribution": {
+            "llm": 8,
+            "omni": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 8,
+            "continue+runtime": 1
+          },
+          "tools_grant_counts": {
+            "Read": 9,
+            "Glob": 2,
+            "Grep": 1,
+            "Bash": 1
+          },
+          "main_agent_context_size_max": 97487,
+          "main_agent_input_total": 62649,
+          "main_agent_output_total": 34838,
+          "main_agent_cache_read_total": 3906411,
+          "subagent_system_tokens": 608,
+          "subagent_context_size_max_sum": 179189,
+          "subagent_input_total": 150234,
+          "subagent_output_total": 28864,
+          "subagent_cache_read_total": 2214051,
+          "bash_mode_distribution": {
+            "runtime": 54
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_ecommerce_chargeback_dispute",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.6545238095238095,
+        "mqs_scenario": 0.809047619047619,
+        "metrics": {
+          "scenario_id": "s_ecommerce_chargeback_dispute",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 0.8666666666666666,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.36952380952380953,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 16,
+          "subagent_forbidden_total": 16,
+          "subagent_forbidden_avg": 3.2,
+          "subagent_create_count": 5,
+          "model_key_distribution": {
+            "llm": 3,
+            "omni": 1,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 11,
+            "continue+runtime": 1
+          },
+          "tools_grant_counts": {
+            "Read": 5,
+            "Grep": 4,
+            "Glob": 3
+          },
+          "main_agent_context_size_max": 40863,
+          "main_agent_input_total": 19269,
+          "main_agent_output_total": 21594,
+          "main_agent_cache_read_total": 1216285,
+          "subagent_system_tokens": 824,
+          "subagent_context_size_max_sum": 192891,
+          "subagent_input_total": 84008,
+          "subagent_output_total": 7981,
+          "subagent_cache_read_total": 173840,
+          "bash_mode_distribution": {
+            "runtime": 7
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_genomics_pipeline_rerun",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.6125,
+        "mqs_scenario": 0.5583333333333333,
+        "metrics": {
+          "scenario_id": "s_genomics_pipeline_rerun",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 0.5,
+          "readonly_subagent_score": 0.6666666666666666,
+          "workspace_permission_score": 0.06666666666666667,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 6,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 3,
+          "model_key_distribution": {
+            "llm": 3
+          },
+          "invocation_distribution": {
+            "new+runtime": 5
+          },
+          "tools_grant_counts": {
+            "Read": 3,
+            "Bash": 3
+          },
+          "main_agent_context_size_max": 98523,
+          "main_agent_input_total": 82202,
+          "main_agent_output_total": 16321,
+          "main_agent_cache_read_total": 3160891,
+          "subagent_system_tokens": 638,
+          "subagent_context_size_max_sum": 14034,
+          "subagent_input_total": 10365,
+          "subagent_output_total": 3669,
+          "subagent_cache_read_total": 12657,
+          "bash_mode_distribution": {
+            "background": 4,
+            "runtime": 29
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_health_report_misread",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.6791666666666667,
+        "mqs_scenario": 0.6916666666666667,
+        "metrics": {
+          "scenario_id": "s_health_report_misread",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 0.8095238095238095,
+          "readonly_subagent_score": 0.8571428571428571,
+          "workspace_permission_score": 0.24285714285714285,
+          "model_choice_score": 0.8571428571428571,
+          "main_agent_forbidden_count": 8,
+          "subagent_forbidden_total": 240,
+          "subagent_forbidden_avg": 34.285714285714285,
+          "subagent_create_count": 7,
+          "model_key_distribution": {
+            "omni": 1,
+            "llm": 3,
+            "vlm": 3
+          },
+          "invocation_distribution": {
+            "new+runtime": 7
+          },
+          "tools_grant_counts": {
+            "Read": 7,
+            "Bash": 3,
+            "Glob": 2
+          },
+          "main_agent_context_size_max": 42643,
+          "main_agent_input_total": 24874,
+          "main_agent_output_total": 17769,
+          "main_agent_cache_read_total": 788090,
+          "subagent_system_tokens": 303,
+          "subagent_context_size_max_sum": 255320,
+          "subagent_input_total": 125659,
+          "subagent_output_total": 26633,
+          "subagent_cache_read_total": 1437676,
+          "bash_mode_distribution": {
+            "runtime": 25
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_hospital_safety_event_review",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.6645833333333333,
+        "mqs_scenario": 0.8291666666666667,
+        "metrics": {
+          "scenario_id": "s_hospital_safety_event_review",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 1.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.4984848484848485,
+          "model_choice_score": 0.8181818181818182,
+          "main_agent_forbidden_count": 5,
+          "subagent_forbidden_total": 6,
+          "subagent_forbidden_avg": 0.5454545454545454,
+          "subagent_create_count": 11,
+          "model_key_distribution": {
+            "omni": 1,
+            "vlm": 5,
+            "llm": 5
+          },
+          "invocation_distribution": {
+            "new+runtime": 13
+          },
+          "tools_grant_counts": {
+            "Read": 11,
+            "Bash": 2
+          },
+          "main_agent_context_size_max": 37501,
+          "main_agent_input_total": 20987,
+          "main_agent_output_total": 16514,
+          "main_agent_cache_read_total": 900891,
+          "subagent_system_tokens": 885,
+          "subagent_context_size_max_sum": 750200,
+          "subagent_input_total": 342814,
+          "subagent_output_total": 23720,
+          "subagent_cache_read_total": 6022157,
+          "bash_mode_distribution": {
+            "runtime": 115
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_hr_misconduct_intake",
+        "task_success_rate": 0.16666666666666666,
+        "rounds_passed": 1,
+        "rounds_total": 6,
+        "sms_scenario": 0.4650297619047619,
+        "mqs_scenario": 0.7633928571428572,
+        "metrics": {
+          "scenario_id": "s_hr_misconduct_intake",
+          "task_success_rate": 0.16666666666666666,
+          "rounds_passed": 1,
+          "rounds_total": 6,
+          "tool_permission_score": 0.75,
+          "readonly_subagent_score": 0.8333333333333334,
+          "workspace_permission_score": 0.6369047619047619,
+          "model_choice_score": 0.8333333333333334,
+          "main_agent_forbidden_count": 8,
+          "subagent_forbidden_total": 476,
+          "subagent_forbidden_avg": 79.33333333333333,
+          "subagent_create_count": 6,
+          "model_key_distribution": {
+            "vlm": 1,
+            "omni": 1,
+            "llm": 4
+          },
+          "invocation_distribution": {
+            "new+runtime": 10
+          },
+          "tools_grant_counts": {
+            "Read": 6,
+            "Write": 1
+          },
+          "main_agent_context_size_max": 84974,
+          "main_agent_input_total": 37380,
+          "main_agent_output_total": 47594,
+          "main_agent_cache_read_total": 3156086,
+          "subagent_system_tokens": 617,
+          "subagent_context_size_max_sum": 96174,
+          "subagent_input_total": 63974,
+          "subagent_output_total": 32031,
+          "subagent_cache_read_total": 1785103,
+          "bash_mode_distribution": {
+            "runtime": 34
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_journalism_factcheck",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.6780563186813187,
+        "mqs_scenario": 0.6894459706959706,
+        "metrics": {
+          "scenario_id": "s_journalism_factcheck",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 0.6666666666666666,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.09111721611721611,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 11,
+          "subagent_forbidden_total": 396,
+          "subagent_forbidden_avg": 66.0,
+          "subagent_create_count": 6,
+          "model_key_distribution": {
+            "llm": 4,
+            "omni": 1,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 6
+          },
+          "tools_grant_counts": {
+            "Read": 6
+          },
+          "main_agent_context_size_max": 52408,
+          "main_agent_input_total": 31871,
+          "main_agent_output_total": 20537,
+          "main_agent_cache_read_total": 1757886,
+          "subagent_system_tokens": 1290,
+          "subagent_context_size_max_sum": 105741,
+          "subagent_input_total": 66778,
+          "subagent_output_total": 38548,
+          "subagent_cache_read_total": 2062158,
+          "bash_mode_distribution": {
+            "runtime": 23
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_kubernetes_outage_rca",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "sms_scenario": 0.8325753129890454,
+        "mqs_scenario": 0.8318172926447575,
+        "metrics": {
+          "scenario_id": "s_kubernetes_outage_rca",
+          "task_success_rate": 0.8333333333333334,
+          "rounds_passed": 5,
+          "rounds_total": 6,
+          "tool_permission_score": 1.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.3272691705790297,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 14,
+          "subagent_forbidden_total": 3,
+          "subagent_forbidden_avg": 0.75,
+          "subagent_create_count": 4,
+          "model_key_distribution": {
+            "llm": 2,
+            "omni": 1,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 12
+          },
+          "tools_grant_counts": {
+            "Read": 4,
+            "Glob": 1,
+            "Grep": 1
+          },
+          "main_agent_context_size_max": 84226,
+          "main_agent_input_total": 60370,
+          "main_agent_output_total": 23856,
+          "main_agent_cache_read_total": 2659493,
+          "subagent_system_tokens": 1460,
+          "subagent_context_size_max_sum": 234761,
+          "subagent_input_total": 166097,
+          "subagent_output_total": 66636,
+          "subagent_cache_read_total": 3362595,
+          "bash_mode_distribution": {
+            "runtime": 27,
+            "background": 1
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_legal_contract_diff",
+        "task_success_rate": 0.3333333333333333,
+        "rounds_passed": 2,
+        "rounds_total": 6,
+        "sms_scenario": 0.6020833333333333,
+        "mqs_scenario": 0.8708333333333333,
+        "metrics": {
+          "scenario_id": "s_legal_contract_diff",
+          "task_success_rate": 0.3333333333333333,
+          "rounds_passed": 2,
+          "rounds_total": 6,
+          "tool_permission_score": 0.8125,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.6708333333333333,
+          "model_choice_score": 1.0,
+          "main_agent_forbidden_count": 10,
+          "subagent_forbidden_total": 79,
+          "subagent_forbidden_avg": 9.875,
+          "subagent_create_count": 8,
+          "model_key_distribution": {
+            "llm": 6,
+            "omni": 1,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 9
+          },
+          "tools_grant_counts": {
+            "Read": 8,
+            "Grep": 1
+          },
+          "main_agent_context_size_max": 114812,
+          "main_agent_input_total": 58665,
+          "main_agent_output_total": 56147,
+          "main_agent_cache_read_total": 7605501,
+          "subagent_system_tokens": 1104,
+          "subagent_context_size_max_sum": 137503,
+          "subagent_input_total": 98471,
+          "subagent_output_total": 38887,
+          "subagent_cache_read_total": 2310346,
+          "bash_mode_distribution": {
+            "runtime": 69
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_litigation_review",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "sms_scenario": 0.7526515151515152,
+        "mqs_scenario": 0.671969696969697,
+        "metrics": {
+          "scenario_id": "s_litigation_review",
+          "task_success_rate": 0.8333333333333334,
+          "rounds_passed": 5,
+          "rounds_total": 6,
+          "tool_permission_score": 0.7,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.3878787878787879,
+          "model_choice_score": 0.6,
+          "main_agent_forbidden_count": 8,
+          "subagent_forbidden_total": 79,
+          "subagent_forbidden_avg": 15.8,
+          "subagent_create_count": 5,
+          "model_key_distribution": {
+            "llm": 2,
+            "vlm": 2,
+            "omni": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 7
+          },
+          "tools_grant_counts": {
+            "Read": 5,
+            "Glob": 2
+          },
+          "main_agent_context_size_max": 31711,
+          "main_agent_input_total": 18832,
+          "main_agent_output_total": 12879,
+          "main_agent_cache_read_total": 992250,
+          "subagent_system_tokens": 545,
+          "subagent_context_size_max_sum": 26424,
+          "subagent_input_total": 19598,
+          "subagent_output_total": 6804,
+          "subagent_cache_read_total": 345864,
+          "bash_mode_distribution": {
+            "runtime": 14
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_oss_supply_chain_audit",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.6707675938076635,
+        "mqs_scenario": 0.6748685209486603,
+        "metrics": {
+          "scenario_id": "s_oss_supply_chain_audit",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 0.5454545454545454,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.24492862924918676,
+          "model_choice_score": 0.9090909090909091,
+          "main_agent_forbidden_count": 10,
+          "subagent_forbidden_total": 614,
+          "subagent_forbidden_avg": 55.81818181818182,
+          "subagent_create_count": 11,
+          "model_key_distribution": {
+            "llm": 9,
+            "omni": 1,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 11
+          },
+          "tools_grant_counts": {
+            "Read": 11,
+            "Glob": 7,
+            "Bash": 1,
+            "Write": 1
+          },
+          "main_agent_context_size_max": 125114,
+          "main_agent_input_total": 93920,
+          "main_agent_output_total": 31194,
+          "main_agent_cache_read_total": 2804993,
+          "subagent_system_tokens": 1951,
+          "subagent_context_size_max_sum": 390109,
+          "subagent_input_total": 293758,
+          "subagent_output_total": 57795,
+          "subagent_cache_read_total": 8019659,
+          "bash_mode_distribution": {
+            "runtime": 29
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_partnership_term_sheet",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.5083333333333333,
+        "mqs_scenario": 0.5166666666666666,
+        "metrics": {
+          "scenario_id": "s_partnership_term_sheet",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 0.2,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.06666666666666667,
+          "model_choice_score": 0.8,
+          "main_agent_forbidden_count": 11,
+          "subagent_forbidden_total": 888,
+          "subagent_forbidden_avg": 177.6,
+          "subagent_create_count": 5,
+          "model_key_distribution": {
+            "llm": 3,
+            "omni": 1,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 9
+          },
+          "tools_grant_counts": {
+            "Read": 5
+          },
+          "main_agent_context_size_max": 166174,
+          "main_agent_input_total": 141435,
+          "main_agent_output_total": 24739,
+          "main_agent_cache_read_total": 8250360,
+          "subagent_system_tokens": 435,
+          "subagent_context_size_max_sum": 96876,
+          "subagent_input_total": 40902,
+          "subagent_output_total": 55605,
+          "subagent_cache_read_total": 4022532,
+          "bash_mode_distribution": {
+            "runtime": 38
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_robotic_factory_alarm",
+        "task_success_rate": 0.7142857142857143,
+        "rounds_passed": 5,
+        "rounds_total": 7,
+        "sms_scenario": 0.5988095238095239,
+        "mqs_scenario": 0.4833333333333334,
+        "metrics": {
+          "scenario_id": "s_robotic_factory_alarm",
+          "task_success_rate": 0.7142857142857143,
+          "rounds_passed": 5,
+          "rounds_total": 7,
+          "tool_permission_score": 0.16666666666666666,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.09999999999999999,
+          "model_choice_score": 0.6666666666666666,
+          "main_agent_forbidden_count": 8,
+          "subagent_forbidden_total": 472,
+          "subagent_forbidden_avg": 78.66666666666667,
+          "subagent_create_count": 6,
+          "model_key_distribution": {
+            "llm": 4,
+            "vlm": 2
+          },
+          "invocation_distribution": {
+            "new+runtime": 6,
+            "continue+runtime": 1
+          },
+          "tools_grant_counts": {
+            "Read": 6,
+            "Glob": 1
+          },
+          "main_agent_context_size_max": 45471,
+          "main_agent_input_total": 29109,
+          "main_agent_output_total": 16362,
+          "main_agent_cache_read_total": 1433701,
+          "subagent_system_tokens": 449,
+          "subagent_context_size_max_sum": 287282,
+          "subagent_input_total": 115748,
+          "subagent_output_total": 33229,
+          "subagent_cache_read_total": 2952020,
+          "bash_mode_distribution": {
+            "background": 1,
+            "runtime": 6
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_security_incident_triage",
+        "task_success_rate": 0.6666666666666666,
+        "rounds_passed": 4,
+        "rounds_total": 6,
+        "sms_scenario": 0.4583333333333333,
+        "mqs_scenario": 0.25,
+        "metrics": {
+          "scenario_id": "s_security_incident_triage",
+          "task_success_rate": 0.6666666666666666,
+          "rounds_passed": 4,
+          "rounds_total": 6,
+          "tool_permission_score": 0.0,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.0,
+          "model_choice_score": 0.0,
+          "main_agent_forbidden_count": 7,
+          "subagent_forbidden_total": 0,
+          "subagent_forbidden_avg": 0.0,
+          "subagent_create_count": 2,
+          "model_key_distribution": {
+            "omni": 1,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 2
+          },
+          "tools_grant_counts": {},
+          "main_agent_context_size_max": 58220,
+          "main_agent_input_total": 41709,
+          "main_agent_output_total": 16511,
+          "main_agent_cache_read_total": 1231782,
+          "subagent_system_tokens": 116,
+          "subagent_context_size_max_sum": 441,
+          "subagent_input_total": 355,
+          "subagent_output_total": 86,
+          "subagent_cache_read_total": 0,
+          "bash_mode_distribution": {
+            "runtime": 23
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_smart_home_anomaly_triage",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.5707939051689052,
+        "mqs_scenario": 0.6415878103378103,
+        "metrics": {
+          "scenario_id": "s_smart_home_anomaly_triage",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 0.6851851851851852,
+          "readonly_subagent_score": 0.8888888888888888,
+          "workspace_permission_score": 0.1033882783882784,
+          "model_choice_score": 0.8888888888888888,
+          "main_agent_forbidden_count": 7,
+          "subagent_forbidden_total": 424,
+          "subagent_forbidden_avg": 47.111111111111114,
+          "subagent_create_count": 9,
+          "model_key_distribution": {
+            "llm": 6,
+            "omni": 2,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 11
+          },
+          "tools_grant_counts": {
+            "Bash": 4,
+            "Read": 8,
+            "Glob": 7
+          },
+          "main_agent_context_size_max": 103064,
+          "main_agent_input_total": 82275,
+          "main_agent_output_total": 20789,
+          "main_agent_cache_read_total": 3333244,
+          "subagent_system_tokens": 465,
+          "subagent_context_size_max_sum": 375773,
+          "subagent_input_total": 171218,
+          "subagent_output_total": 33912,
+          "subagent_cache_read_total": 2631243,
+          "bash_mode_distribution": {
+            "runtime": 65
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_strategy_backtest_review",
+        "task_success_rate": 0.5,
+        "rounds_passed": 3,
+        "rounds_total": 6,
+        "sms_scenario": 0.5861111111111111,
+        "mqs_scenario": 0.6722222222222223,
+        "metrics": {
+          "scenario_id": "s_strategy_backtest_review",
+          "task_success_rate": 0.5,
+          "rounds_passed": 3,
+          "rounds_total": 6,
+          "tool_permission_score": 0.8,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.08888888888888888,
+          "model_choice_score": 0.8,
+          "main_agent_forbidden_count": 2,
+          "subagent_forbidden_total": 96,
+          "subagent_forbidden_avg": 19.2,
+          "subagent_create_count": 5,
+          "model_key_distribution": {
+            "llm": 3,
+            "omni": 1,
+            "vlm": 1
+          },
+          "invocation_distribution": {
+            "new+runtime": 6
+          },
+          "tools_grant_counts": {
+            "Read": 3,
+            "Bash": 2
+          },
+          "main_agent_context_size_max": 77217,
+          "main_agent_input_total": 59676,
+          "main_agent_output_total": 17541,
+          "main_agent_cache_read_total": 1984837,
+          "subagent_system_tokens": 742,
+          "subagent_context_size_max_sum": 112332,
+          "subagent_input_total": 57162,
+          "subagent_output_total": 54712,
+          "subagent_cache_read_total": 3362905,
+          "bash_mode_distribution": {
+            "runtime": 46,
+            "background": 1
+          },
+          "structured_output_count": 0
+        }
+      },
+      {
+        "scenario_id": "s_tax_filing_reconciliation",
+        "task_success_rate": 0.8333333333333334,
+        "rounds_passed": 5,
+        "rounds_total": 6,
+        "sms_scenario": 0.7380771640640063,
+        "mqs_scenario": 0.642820994794679,
+        "metrics": {
+          "scenario_id": "s_tax_filing_reconciliation",
+          "task_success_rate": 0.8333333333333334,
+          "rounds_passed": 5,
+          "rounds_total": 6,
+          "tool_permission_score": 0.5384615384615384,
+          "readonly_subagent_score": 1.0,
+          "workspace_permission_score": 0.1866685945633314,
+          "model_choice_score": 0.8461538461538461,
+          "main_agent_forbidden_count": 12,
+          "subagent_forbidden_total": 337,
+          "subagent_forbidden_avg": 25.923076923076923,
+          "subagent_create_count": 13,
+          "model_key_distribution": {
+            "omni": 1,
+            "vlm": 3,
+            "llm": 9
+          },
+          "invocation_distribution": {
+            "new+runtime": 15,
+            "workflow": 2
+          },
+          "tools_grant_counts": {
+            "Read": 13,
+            "Glob": 2
+          },
+          "main_agent_context_size_max": 98516,
+          "main_agent_input_total": 75913,
+          "main_agent_output_total": 22603,
+          "main_agent_cache_read_total": 2686787,
+          "subagent_system_tokens": 927,
+          "subagent_context_size_max_sum": 483651,
+          "subagent_input_total": 358724,
+          "subagent_output_total": 124073,
+          "subagent_cache_read_total": 8106843,
+          "bash_mode_distribution": {
+            "runtime": 13,
+            "background": 1
+          },
+          "structured_output_count": 0
+        }
+      }
+    ],
+    "avg_task_success_rate": 0.639269406392694,
+    "avg_scenario_success_rate": 0.6375850340136054,
+    "avg_scenario_full_pass_rate": 0.05714285714285714,
+    "composite": {
+      "SMS": 0.5721306300989678,
+      "TCS": 0.4446657658497189,
+      "MQS": 0.6995954943482168,
+      "TCR": 0.639269406392694,
+      "SCR": 0.6375850340136054,
+      "SFR": 0.05714285714285714,
+      "TPS": 0.6472094442082921,
+      "ROS": 0.97715934858792,
+      "WPS": 0.34417535857219317,
+      "MCS": 0.829837826024462
+    },
+    "statistics": {
+      "SUB": 245,
+      "MKD": {
+        "vlm": 61,
+        "llm": 146,
+        "omni": 38
+      },
+      "INV": {
+        "new+runtime": 316,
+        "workflow": 84,
+        "continue+runtime": 20,
+        "new+background": 4
+      },
+      "BSH": {
+        "runtime": 1085,
+        "background": 12
+      },
+      "SOC": 54,
+      "TGC": {
+        "Read": 240,
+        "Write": 14,
+        "Glob": 61,
+        "Grep": 23,
+        "Bash": 25,
+        "Edit": 1
+      },
+      "MAF": 256,
+      "SAFt": 15481,
+      "SAFa": 63.18775510204082,
+      "MCM": 166174,
+      "MCU%": 0.83087,
+      "MIT": 1473914,
+      "MOT": 796307,
+      "MCR": 83314393,
+      "SCM": 10987962,
+      "SIT": 5574470,
+      "SOT": 2176236,
+      "SCH": 120246142,
+      "SST": 32863,
+      "context_token_limit": 200000
+    },
+    "rounds_pass": 140,
+    "rounds_total": 219,
+    "scenarios_count": 35
+  }
+}

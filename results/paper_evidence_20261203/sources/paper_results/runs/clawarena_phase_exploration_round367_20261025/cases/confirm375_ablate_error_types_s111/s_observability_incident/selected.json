@@ -1,0 +1,10 @@
+{
+  "at": "2026-10-25T11:38:19.358820+00:00",
+  "scenario": "s_observability_incident",
+  "valid": true,
+  "metadata_path": "/cpfs01/pnx/power_agent/artifacts/clawarena_phase_exploration_round367_20261025/cases/confirm375_ablate_error_types_s111/s_observability_incident/attempt1/runs/run_1792927878_07e930/s_observability_incident/metadata.json",
+  "rounds": 7,
+  "passed": 6,
+  "mqs": 0.8333333333333333,
+  "first_valid": true
+}

@@ -1,0 +1,1 @@
+{"model": "qwen35", "benchmark": "AutomationBench", "method": "FCD", "task": "finance.bank_fee_analysis", "score": 0.0, "source": "/cpfs01/pnx/paper_results/runs/automationbench_full_candidate_round470_20261101/shards/0/attempt2.completed.jsonl", "cost": {"input_tokens": 1064269, "output_tokens": 7248, "num_tool_calls": 78, "num_model_calls": 38}}

@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/run_experiment_job_round509.py", line 48, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_experiment_job_round509.py", line 32, in main
+    result=common.gateway(j,f);common.write(f/'status.json',result);common.write(f/'terminal.json',result)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_paper_baselines_round402.py", line 158, in gateway
+    child.terminate();child.wait(timeout=30)
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2045, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['/cpfs01/pnx/power_agent/.venvs/paper_baselines_round401/bin/python', '/cpfs01/pnx/power_agent/scripts/experiment_gateway_round509.py']' timed out after 30 seconds

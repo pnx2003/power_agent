@@ -1,0 +1,27 @@
+{
+  "at": "2026-11-07T10:25:04.831388+00:00",
+  "scores": {
+    "torch-pipeline-parallelism": 0.0,
+    "torch-tensor-parallelism": 0.0,
+    "mteb-retrieve": 0.0,
+    "pytorch-model-recovery": 1.0
+  },
+  "selected_outcomes": {
+    "torch-pipeline-parallelism": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/tb_jobs/qwen35_ablate_tb_no_adaptive404/trials/tb21-ablate_tb_no_adaptive404-torch-pipeline-parallelism-s111-a14-terminal_research_round335/outcome.json",
+    "torch-tensor-parallelism": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/tb_jobs/qwen35_ablate_tb_no_adaptive404/trials/tb21-ablate_tb_no_adaptive404-torch-tensor-parallelism-s111-a14-terminal_research_round335/outcome.json",
+    "mteb-retrieve": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/tb_jobs/qwen35_ablate_tb_no_adaptive404/trials/tb21-ablate_tb_no_adaptive404-mteb-retrieve-s111-a14-terminal_research_round335/outcome.json",
+    "pytorch-model-recovery": "/cpfs01/pnx/power_agent/artifacts/experiment_completion_round480_20261101/tb_jobs/qwen35_ablate_tb_no_adaptive404/trials/tb21-ablate_tb_no_adaptive404-pytorch-model-recovery-s111-a14-terminal_research_round335/outcome.json"
+  },
+  "passed": 1,
+  "valid": 4,
+  "planned": 4,
+  "scoring_revision": "official_runtime_timeouts_round372",
+  "score_notes": {},
+  "valid_rollout_costs": {
+    "requests": 75,
+    "responses": 75,
+    "known_input_tokens": 484153,
+    "known_output_tokens": 28945
+  },
+  "cost_note": "All attempted outcomes retained in terminal_manifest.json; aggregate all attempts separately from selected valid rollouts."
+}

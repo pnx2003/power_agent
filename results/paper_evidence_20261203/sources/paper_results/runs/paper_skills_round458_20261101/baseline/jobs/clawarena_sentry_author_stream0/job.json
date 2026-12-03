@@ -1,0 +1,44 @@
+{
+  "id": "clawarena_sentry_author_stream0",
+  "benchmark": "clawarena",
+  "policy": "sentry_author",
+  "seed": 111,
+  "tasks": [
+    "s_board_governance_pack",
+    "s_release_audit_giant",
+    "s_security_pcap_triage",
+    "s_clinical_trial_audit",
+    "s_creator_contract_renewal",
+    "s_climate_simulation_audit",
+    "s_product_launch_warroom",
+    "s_finance_options_pricing",
+    "s_satellite_change_detection",
+    "s_research_digest_xl"
+  ],
+  "endpoint": "http://127.0.0.1:30804",
+  "key_ids": [
+    "600b0c",
+    "580916",
+    "798cc7"
+  ],
+  "actor_temperature": 0.7,
+  "total_output_budget": 1000000000,
+  "embedding_url": "http://127.0.0.1:19851/v1",
+  "port": 31258,
+  "sentry_playbook_path": "/cpfs01/pnx/power_agent/artifacts/paper_skills_round458_20261101/baseline/jobs/clawarena_sentry_author_stream0/playbook.json",
+  "calibration_path": "/cpfs01/pnx/power_agent/artifacts/paper_baselines_round402_20261027/calibration/clawarena/monitor.pkl",
+  "concurrency": 1,
+  "phase": "queued",
+  "model": "Qwen3.5-35B-A3B",
+  "environment_image": null,
+  "counted_in_nine_evaluations": true,
+  "memory_protocol": "two independent serial online streams, seed111; isolated playbooks",
+  "resume_infrastructure_round407": true,
+  "endpoints": [
+    "http://127.0.0.1:30804"
+  ],
+  "source_snapshot": "/cpfs01/pnx/power_agent/artifacts/paper_skills_round458_20261101/baseline/terminal_source",
+  "environment_preparation_limit": 1,
+  "gateway_script": "/cpfs01/pnx/power_agent/scripts/paper_baseline_gateway_round401.py",
+  "cache_transport_round448": true
+}

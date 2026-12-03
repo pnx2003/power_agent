@@ -1,0 +1,10 @@
+{
+  "at": "2026-10-25T12:05:30.964131+00:00",
+  "scenario": "s_creator_contract_renewal",
+  "valid": true,
+  "metadata_path": "/cpfs01/pnx/power_agent/artifacts/clawarena_phase_exploration_round367_20261025/cases/confirm375_ablate_error_types_s111/s_creator_contract_renewal/attempt1/runs/run_1792928276_9e86ea/s_creator_contract_renewal/metadata.json",
+  "rounds": 6,
+  "passed": 1,
+  "mqs": 0.6724537037037037,
+  "first_valid": true
+}

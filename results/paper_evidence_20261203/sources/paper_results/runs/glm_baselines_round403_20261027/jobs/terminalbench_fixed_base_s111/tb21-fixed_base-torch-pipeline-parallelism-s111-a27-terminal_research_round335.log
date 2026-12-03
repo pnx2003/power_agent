@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/artifacts/glm_baselines_round403_20261027/terminal_source/scripts/terminal_trial_entry_round335.py", line 14, in <module>
+    install_agentbay_key_pool_round395()
+  File "/cpfs01/pnx/power_agent/artifacts/glm_baselines_round403_20261027/terminal_source/power_agent/agentbay_key_pool_round395.py", line 31, in install
+    from agentbay import AgentBay
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/site-packages/agentbay/__init__.py", line 2, in <module>
+    from ._common.config import (
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/site-packages/agentbay/_common/__init__.py", line 8, in <module>
+    from .config import Config, _default_config, _load_config
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/site-packages/agentbay/_common/config.py", line 8, in <module>
+    from .logger import get_logger
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/site-packages/agentbay/_common/logger.py", line 352, in <module>
+    AgentBayLogger.setup(level=_env_log_level)
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/site-packages/agentbay/_common/logger.py", line 270, in setup
+    logger.add(
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/site-packages/loguru/_logger.py", line 995, in add
+    handler = Handler(
+              ^^^^^^^^
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/site-packages/loguru/_handler.py", line 105, in __init__
+    self._thread.start()
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/threading.py", line 994, in start
+    _start_new_thread(self._bootstrap, ())
+RuntimeError: can't start new thread

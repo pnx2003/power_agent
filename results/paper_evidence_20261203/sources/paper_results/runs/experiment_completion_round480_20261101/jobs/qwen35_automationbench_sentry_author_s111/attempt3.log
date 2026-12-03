@@ -1,0 +1,106 @@
+Filtering to 185 tasks: ['finance.budget_variance_analysis', 
+'finance.multicurrency_invoice', 'finance.xero_credit_allocation', 
+'finance.dept_expense_rollup', 'finance.tax_prep_summary', 
+'finance.invoice_dispute', 'finance.xero_vendor_onboard', 
+'finance.revenue_recognition', 'finance.petty_cash_reconciliation', 
+'finance.ap_aging_report', 'finance.airtable_expense_approval', 
+'finance.duplicate_payment_detection', 'finance.invoice_file_organization', 
+'finance.payroll_variance_check', 'finance.late_fee_calculation', 
+'finance.vendor_spend_analysis', 'finance.intercompany_transfer', 
+'finance.qb_estimate_conversion', 'finance.expense_reclassification', 
+'finance.cash_flow_forecast', 'finance.xero_bank_reconcile', 
+'finance.commission_calculation', 'finance.wave_product_catalog', 
+'finance.contract_billing', 'finance.financial_close_checklist', 
+'finance.refund_processing', 'finance.xero_batch_invoice_send', 
+'finance.wave_tax_compliance', 'finance.po_three_way_match', 
+'finance.payment_terms_tracking', 'finance.qb_sales_receipt_batch', 
+'finance.expense_policy_violation', 'finance.vendor_credit_application', 
+'finance.monday_project_billing', 'finance.subscription_billing', 
+'finance.credit_card_reconciliation', 'finance.grant_expense_tracking', 
+'finance.wire_transfer_approval', 'finance.depreciation_schedule', 
+'finance.cost_center_allocation', 'finance.invoice_aging_followup', 
+'finance.xero_multicurrency_payment', 'finance.prepaid_amortization', 
+'finance.bad_debt_writeoff', 'finance.vendor_1099_prep', 
+'finance.qb_bill_payment_batch', 'finance.sales_tax_remittance', 
+'finance.travel_advance_settlement', 'finance.inventory_valuation', 
+'finance.bank_fee_analysis', 'finance.lease_payment_schedule', 
+'finance.profit_margin_analysis', 'finance.intercompany_invoice', 
+'finance.employee_reimbursement', 'finance.gl_variance_analysis', 
+'finance.qb_customer_balance_review', 'finance.xero_po_matching', 
+'finance.wave_client_statement', 'finance.closing_journal_automation', 
+'finance.vendor_statement_reconciliation', 'finance.qb_void_stale_invoices', 
+'finance.project_profitability', 'finance.annual_budget_prep', 
+'finance.escrow_tracking', 'finance.year_end_audit_prep', 
+'finance.credit_limit_review', 'finance.vendor_early_pay_discount', 
+'finance.qb_recurring_journal', 'finance.ap_turnover_analysis', 
+'finance.xero_quote_to_invoice', 'finance.wave_expense_categorization', 
+'finance.quarterly_tax_estimate', 'finance.intercompany_balance_recon', 
+'finance.vendor_insurance_verification', 'finance.forex_gain_loss', 
+'finance.capex_approval', 'finance.expense_split_allocation', 
+'finance.qb_undeposited_funds', 'finance.financial_ratio_analysis', 
+'finance.xero_expense_claim_review', 'finance.cash_sweep', 
+'finance.payment_fraud_detection', 'finance.deferred_revenue_tracking', 
+'finance.audit_sample_selection', 'finance.fiscal_year_rollover', 
+'hr.offboarding_automation', 'hr.training_compliance', 
+'hr.performance_feedback_logging', 'hr.job_posting_distribution', 
+'hr.job_board_monitoring', 'hr.interview_scheduling', 'hr.salary_band_audit', 
+'hr.pto_balance_alert', 'hr.candidate_rejection_followup', 
+'hr.probation_review_reminder', 'hr.referral_bonus_tracking', 
+'hr.policy_update_distribution', 'hr.offer_letter_generation', 
+'hr.slack_channel_onboarding', 'hr.visa_expiry_tracking', 
+'hr.employee_directory_update', 'hr.candidate_submittal_docs', 
+'hr.mandatory_meeting_compliance', 'hr.performance_review_cycle', 
+'hr.expense_policy_violation', 'hr.candidate_pipeline_report', 
+'hr.comp_review_preparation', 'hr.monday_onboarding_pipeline', 
+'hr.docusign_offer_letters', 'hr.candidate_research_dossier', 
+'hr.jira_it_onboarding', 'hr.twilio_interview_reminders', 
+'hr.airtable_skills_matrix', 'hr.calendly_exit_interviews', 
+'hr.bamboohr_promotion_update', 'hr.asana_compliance_tasks', 
+'hr.multi_app_new_hire_setup', 'hr.disciplinary_action_tracking', 
+'hr.zoom_orientation_sessions', 'hr.airtable_recruitment_analytics', 
+'hr.docusign_nda_collection', 'hr.monday_pip_tracking', 
+'hr.trello_internal_transfers', 'hr.slack_benefits_inquiry', 
+'hr.intern_program_coordination', 'hr.notion_meeting_notes', 
+'hr.recruitment_dedup_alert', 'hr.offboarding_multi_system', 
+'hr.standup_absence_tracking', 'hr.recruitment_channel_roi', 
+'hr.return_from_leave', 'hr.team_restructure_notification', 
+'hr.docusign_policy_acknowledgment', 'hr.twilio_emergency_notification', 
+'hr.payroll_bonus_processing', 'hr.workforce_planning_forecast', 
+'hr.benefits_open_enrollment_processing', 
+'hr.candidate_offer_negotiation_tracking', 
+'hr.employee_transfer_approval_workflow', 'hr.compliance_training_enrollment', 
+'hr.docusign_severance_agreements', 'hr.jira_security_access_review', 
+'hr.airtable_learning_path_assignment', 'hr.monday_succession_planning', 
+'hr.trello_recruiting_event_coordination', 'hr.zoom_all_hands_setup', 
+'hr.break_schedule_processing', 'hr.employee_request_routing', 
+'hr.calendly_manager_office_hours', 'hr.confluence_policy_migration', 
+'hr.salary_adjustment_processing', 'hr.benefits_enrollment_audit', 
+'hr.performance_review_kickoff', 'hr.payroll_discrepancy', 
+'hr.anniversary_recognition', 'hr.compliance_training_enforcement', 
+'hr.equipment_provisioning', 'hr.exit_interview_scheduling', 
+'hr.referral_bonus_processing', 'hr.org_restructure_update', 
+'hr.pto_reconciliation', 'hr.promotion_announcement', 
+'hr.i9_verification_tracking', 'hr.termination_checklist', 
+'hr.diversity_metrics_report', 'hr.buddy_assignment', 'hr.grievance_routing', 
+'hr.visa_expiration_monitoring', 'hr.expense_report_audit', 
+'hr.background_check_followup', 'hr.contractor_renewal', 
+'hr.survey_distribution', 'hr.job_posting_refresh', 
+'hr.mandatory_meeting_scheduling', 'hr.data_migration_validation', 
+'hr.safety_incident_reporting', 'hr.tuition_reimbursement', 
+'hr.recognition_nominations', 'hr.rto_compliance_check', 
+'hr.headcount_planning', 'hr.handbook_acknowledgment', 
+'hr.comp_adjustment_batch', 'hr.intern_cohort_onboarding', 
+'hr.benefits_enrollment_review', 'hr.quarterly_termination_queue']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.5-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:38019/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 185 groups (185 total rollouts):   0%|          | 0/185 [00:00<?, ?it/s, pass_rate=?, reward=?]Processing 185 groups (185 total rollouts):   1%|          | 1/185 [03:17<10:05:41, 197.51s/it, pass_rate=?, reward=?]Processing 185 groups (185 total rollouts):   1%|          | 1/185 [03:17<10:05:41, 197.51s/it, reward=0.833, pass_rate=0.000]Processing 185 groups (185 total rollouts):   1%|          | 2/185 [20:47<35:32:40, 699.24s/it, reward=0.833, pass_rate=0.000]Processing 185 groups (185 total rollouts):   1%|          | 2/185 [20:47<35:32:40, 699.24s/it, reward=0.417, pass_rate=0.000]Processing 185 groups (185 total rollouts):   2%|▏         | 3/185 [27:43<28:47:47, 569.60s/it, reward=0.417, pass_rate=0.000]Processing 185 groups (185 total rollouts):   2%|▏         | 3/185 [27:43<28:47:47, 569.60s/it, reward=0.278, pass_rate=0.000]Processing 185 groups (185 total rollouts):   2%|▏         | 4/185 [1:33:07<95:13:08, 1893.86s/it, reward=0.278, pass_rate=0.000]Processing 185 groups (185 total rollouts):   2%|▏         | 4/185 [1:33:07<95:13:08, 1893.86s/it, reward=0.396, pass_rate=0.000]

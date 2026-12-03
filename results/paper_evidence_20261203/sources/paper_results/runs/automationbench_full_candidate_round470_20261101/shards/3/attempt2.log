@@ -1,0 +1,34 @@
+Filtering to 1 tasks: ['hr.docusign_policy_acknowledgment']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.5-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:27523/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 1 groups (1 total rollouts):   0%|          | 0/1 [00:00<?, ?it/s, pass_rate=?, reward=?]Processing 1 groups (1 total rollouts): 100%|██████████| 1/1 [00:51<00:00, 51.30s/it, pass_rate=?, reward=?]Processing 1 groups (1 total rollouts): 100%|██████████| 1/1 [00:51<00:00, 51.30s/it, reward=0.000, pass_rate=0.000]
+                                  Token Usage                                   
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━┓
+┃ Task                                 ┃ Tokens ┃                In/Out ┃ Cost ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━┩
+│ 1. hr.docusign_policy_acknowledgment │ 85,044 │ 81,251 in / 3,793 out │  N/A │
+└──────────────────────────────────────┴────────┴───────────────────────┴──────┘
+Use --input-cost and --output-cost to specify pricing
+
+Total: 85,044 (81,251 in / 3,793 out)
+Estimated cost: N/A
+
+─────────────────────────────────── Results ────────────────────────────────────
+Average score (partial credit): 0%
+Pass rate (100% only): 0%
+  Task 1 (hr.docusign_policy_acknowledgment): FAIL
+
+Results exported to: 
+/cpfs01/pnx/power_agent/artifacts/automationbench_full_candidate_round470_202611
+01/shards/3/attempt2.json
+Processing 1 groups (1 total rollouts): 100%|██████████| 1/1 [00:52<00:00, 52.03s/it, reward=0.000, pass_rate=0.000]

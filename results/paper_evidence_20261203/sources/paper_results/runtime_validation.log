@@ -1,0 +1,22 @@
+{
+  "n": 600,
+  "selected_runtime_replies": 15966,
+  "unfinished_thought_tasks": 85,
+  "unfinished_thought_fraction": 0.14166666666666666,
+  "unfinished_inactive": 69,
+  "unfinished_active": 16,
+  "unfinished_tokens_per_reply": 65536,
+  "step_limit_tasks": 95,
+  "empty_search_observations": 1046,
+  "tasks_with_empty_search": 216,
+  "failed_thought_mean_reward": 0.011960784313725489,
+  "join": "Selected first-valid outcome per task; runtime events matched to its source directory and generation time interval.",
+  "logical_usage_per_task": {
+    "input_tokens": 628510.96,
+    "output_tokens": 17926.671666666665
+  },
+  "physical_usage_per_task": {
+    "input_tokens": 904762.8833333333,
+    "output_tokens": 17926.671666666665
+  }
+}

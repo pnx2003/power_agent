@@ -1,0 +1,435 @@
+Filtering to 36 tasks: ['finance.vendor_insurance_verification', 
+'finance.qb_invoice_from_orders', 'finance.deferred_revenue_tracking', 
+'finance.dept_expense_rollup', 'finance.vendor_credit_application', 
+'finance.invoice_dispute', 'hr.rto_compliance_check', 
+'hr.payroll_bonus_processing', 'hr.candidate_research_dossier', 
+'hr.comp_adjustment_batch', 'hr.referral_bonus_tracking', 
+'hr.expense_report_audit', 'marketing.social_benchmark', 
+'marketing.newsletter_dedup', 'marketing.contact_data_cleanup', 
+'marketing.content_gap_analysis', 'marketing.seo_competitor_gap', 
+'marketing.featured_snippet', 'operations.server_capacity_threshold_alerts', 
+'operations.notion_gmail_checklist_update', 
+'operations.contract_renewal_pipeline', 
+'operations.contractor_onboarding_workflow', 
+'operations.salesforce_escalated_customer', 
+'operations.google_ads_budget_alert', 'sales.send_customer_email', 
+'sales.linkedin_event_promotion', 'sales.chatgpt_contract_summary', 
+'sales.chatgpt_lead_classification_pipeline', 'sales.qualify_lead', 
+'sales.docusign_compliance_template', 'support.zendesk_freshdesk_sync', 
+'support.intercom_zoho_customer_360', 'support.gorgias_inventory_routing', 
+'support.gorgias_order_lookup', 'support.zendesk_escalation_waterfall', 
+'support.helpscout_response_audit']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.6-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:46705/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 36 groups (36 total rollouts):   0%|          | 0/36 [00:00<?, ?it/s, pass_rate=?, reward=?]Filtering to 36 tasks: ['finance.vendor_insurance_verification', 
+'finance.qb_invoice_from_orders', 'finance.deferred_revenue_tracking', 
+'finance.dept_expense_rollup', 'finance.vendor_credit_application', 
+'finance.invoice_dispute', 'hr.rto_compliance_check', 
+'hr.payroll_bonus_processing', 'hr.candidate_research_dossier', 
+'hr.comp_adjustment_batch', 'hr.referral_bonus_tracking', 
+'hr.expense_report_audit', 'marketing.social_benchmark', 
+'marketing.newsletter_dedup', 'marketing.contact_data_cleanup', 
+'marketing.content_gap_analysis', 'marketing.seo_competitor_gap', 
+'marketing.featured_snippet', 'operations.server_capacity_threshold_alerts', 
+'operations.notion_gmail_checklist_update', 
+'operations.contract_renewal_pipeline', 
+'operations.contractor_onboarding_workflow', 
+'operations.salesforce_escalated_customer', 
+'operations.google_ads_budget_alert', 'sales.send_customer_email', 
+'sales.linkedin_event_promotion', 'sales.chatgpt_contract_summary', 
+'sales.chatgpt_lead_classification_pipeline', 'sales.qualify_lead', 
+'sales.docusign_compliance_template', 'support.zendesk_freshdesk_sync', 
+'support.intercom_zoho_customer_360', 'support.gorgias_inventory_routing', 
+'support.gorgias_order_lookup', 'support.zendesk_escalation_waterfall', 
+'support.helpscout_response_audit']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.6-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:46705/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 36 groups (36 total rollouts):   0%|          | 0/36 [00:00<?, ?it/s, pass_rate=?, reward=?]Processing 36 groups (36 total rollouts):   3%|▎         | 1/36 [02:36<1:31:16, 156.48s/it, pass_rate=?, reward=?]Processing 36 groups (36 total rollouts):   3%|▎         | 1/36 [02:36<1:31:16, 156.48s/it, reward=0.000, pass_rate=0.000]Processing 36 groups (36 total rollouts):   6%|▌         | 2/36 [07:51<2:21:32, 249.77s/it, reward=0.000, pass_rate=0.000]Processing 36 groups (36 total rollouts):   6%|▌         | 2/36 [07:51<2:21:32, 249.77s/it, reward=0.000, pass_rate=0.000]Processing 36 groups (36 total rollouts):   8%|▊         | 3/36 [18:17<3:51:45, 421.39s/it, reward=0.000, pass_rate=0.000]Processing 36 groups (36 total rollouts):   8%|▊         | 3/36 [18:17<3:51:45, 421.39s/it, reward=0.000, pass_rate=0.000]Processing 36 groups (36 total rollouts):  11%|█         | 4/36 [27:12<4:08:46, 466.45s/it, reward=0.000, pass_rate=0.000]Processing 36 groups (36 total rollouts):  11%|█         | 4/36 [27:12<4:08:46, 466.45s/it, reward=0.219, pass_rate=0.000]Processing 36 groups (36 total rollouts):  14%|█▍        | 5/36 [34:09<3:51:39, 448.38s/it, reward=0.219, pass_rate=0.000]Processing 36 groups (36 total rollouts):  14%|█▍        | 5/36 [34:09<3:51:39, 448.38s/it, reward=0.313, pass_rate=0.000]Processing 36 groups (36 total rollouts):  17%|█▋        | 6/36 [38:44<3:14:45, 389.51s/it, reward=0.313, pass_rate=0.000]Processing 36 groups (36 total rollouts):  17%|█▋        | 6/36 [38:44<3:14:45, 389.51s/it, reward=0.317, pass_rate=0.000]Processing 36 groups (36 total rollouts):  19%|█▉        | 7/36 [51:17<4:05:39, 508.27s/it, reward=0.317, pass_rate=0.000]Processing 36 groups (36 total rollouts):  19%|█▉        | 7/36 [51:17<4:05:39, 508.27s/it, reward=0.272, pass_rate=0.000]Processing 36 groups (36 total rollouts):  22%|██▏       | 8/36 [1:01:22<4:11:35, 539.13s/it, reward=0.272, pass_rate=0.000]Processing 36 groups (36 total rollouts):  22%|██▏       | 8/36 [1:01:22<4:11:35, 539.13s/it, reward=0.284, pass_rate=0.000]Processing 36 groups (36 total rollouts):  25%|██▌       | 9/36 [1:07:15<3:36:31, 481.15s/it, reward=0.284, pass_rate=0.000]Processing 36 groups (36 total rollouts):  25%|██▌       | 9/36 [1:07:15<3:36:31, 481.15s/it, reward=0.312, pass_rate=0.000]Processing 36 groups (36 total rollouts):  28%|██▊       | 10/36 [1:12:55<3:09:35, 437.52s/it, reward=0.312, pass_rate=0.000]Processing 36 groups (36 total rollouts):  28%|██▊       | 10/36 [1:12:55<3:09:35, 437.52s/it, reward=0.281, pass_rate=0.000]Processing 36 groups (36 total rollouts):  31%|███       | 11/36 [1:29:15<4:11:25, 603.44s/it, reward=0.281, pass_rate=0.000]Processing 36 groups (36 total rollouts):  31%|███       | 11/36 [1:29:15<4:11:25, 603.44s/it, reward=0.255, pass_rate=0.000]Processing 36 groups (36 total rollouts):  33%|███▎      | 12/36 [1:43:31<4:32:05, 680.25s/it, reward=0.255, pass_rate=0.000]Processing 36 groups (36 total rollouts):  33%|███▎      | 12/36 [1:43:31<4:32:05, 680.25s/it, reward=0.234, pass_rate=0.000]Processing 36 groups (36 total rollouts):  36%|███▌      | 13/36 [1:46:08<3:20:01, 521.79s/it, reward=0.234, pass_rate=0.000]Processing 36 groups (36 total rollouts):  36%|███▌      | 13/36 [1:46:08<3:20:01, 521.79s/it, reward=0.241, pass_rate=0.000]Processing 36 groups (36 total rollouts):  39%|███▉      | 14/36 [1:55:14<3:13:59, 529.06s/it, reward=0.241, pass_rate=0.000]Processing 36 groups (36 total rollouts):  39%|███▉      | 14/36 [1:55:14<3:13:59, 529.06s/it, reward=0.229, pass_rate=0.000]Processing 36 groups (36 total rollouts):  42%|████▏     | 15/36 [2:21:46<4:57:20, 849.53s/it, reward=0.229, pass_rate=0.000]Processing 36 groups (36 total rollouts):  42%|████▏     | 15/36 [2:21:46<4:57:20, 849.53s/it, reward=0.272, pass_rate=0.000]Processing 36 groups (36 total rollouts):  44%|████▍     | 16/36 [2:50:36<6:11:33, 1114.68s/it, reward=0.272, pass_rate=0.000]Processing 36 groups (36 total rollouts):  44%|████▍     | 16/36 [2:50:36<6:11:33, 1114.68s/it, reward=0.307, pass_rate=0.000]Processing 36 groups (36 total rollouts):  47%|████▋     | 17/36 [2:54:33<4:29:19, 850.51s/it, reward=0.307, pass_rate=0.000] Processing 36 groups (36 total rollouts):  47%|████▋     | 17/36 [2:54:33<4:29:19, 850.51s/it, reward=0.289, pass_rate=0.000]Processing 36 groups (36 total rollouts):  50%|█████     | 18/36 [3:02:01<3:38:55, 729.75s/it, reward=0.289, pass_rate=0.000]Processing 36 groups (36 total rollouts):  50%|█████     | 18/36 [3:02:01<3:38:55, 729.75s/it, reward=0.309, pass_rate=0.000]Processing 36 groups (36 total rollouts):  53%|█████▎    | 19/36 [3:05:21<2:41:39, 570.54s/it, reward=0.309, pass_rate=0.000]Processing 36 groups (36 total rollouts):  53%|█████▎    | 19/36 [3:05:21<2:41:39, 570.54s/it, reward=0.343, pass_rate=0.000]Processing 36 groups (36 total rollouts):  56%|█████▌    | 20/36 [3:07:10<1:55:10, 431.89s/it, reward=0.343, pass_rate=0.000]Processing 36 groups (36 total rollouts):  56%|█████▌    | 20/36 [3:07:10<1:55:10, 431.89s/it, reward=0.373, pass_rate=0.000]Processing 36 groups (36 total rollouts):  58%|█████▊    | 21/36 [3:09:50<1:27:37, 350.48s/it, reward=0.373, pass_rate=0.000]Processing 36 groups (36 total rollouts):  58%|█████▊    | 21/36 [3:09:50<1:27:37, 350.48s/it, reward=0.371, pass_rate=0.000]Processing 36 groups (36 total rollouts):  61%|██████    | 22/36 [3:11:07<1:02:35, 268.22s/it, reward=0.371, pass_rate=0.000]Processing 36 groups (36 total rollouts):  61%|██████    | 22/36 [3:11:07<1:02:35, 268.22s/it, reward=0.386, pass_rate=0.000]Processing 36 groups (36 total rollouts):  64%|██████▍   | 23/36 [3:16:37<1:02:07, 286.74s/it, reward=0.386, pass_rate=0.000]Processing 36 groups (36 total rollouts):  64%|██████▍   | 23/36 [3:16:37<1:02:07, 286.74s/it, reward=0.407, pass_rate=0.000]Processing 36 groups (36 total rollouts):  67%|██████▋   | 24/36 [3:20:04<52:35, 262.99s/it, reward=0.407, pass_rate=0.000]  Processing 36 groups (36 total rollouts):  67%|██████▋   | 24/36 [3:20:04<52:35, 262.99s/it, reward=0.415, pass_rate=0.000]Processing 36 groups (36 total rollouts):  69%|██████▉   | 25/36 [3:32:09<1:13:35, 401.44s/it, reward=0.415, pass_rate=0.000]Processing 36 groups (36 total rollouts):  69%|██████▉   | 25/36 [3:32:09<1:13:35, 401.44s/it, reward=0.398, pass_rate=0.000]Processing 36 groups (36 total rollouts):  72%|███████▏  | 26/36 [3:40:26<1:11:42, 430.21s/it, reward=0.398, pass_rate=0.000]Processing 36 groups (36 total rollouts):  72%|███████▏  | 26/36 [3:40:26<1:11:42, 430.21s/it, reward=0.412, pass_rate=0.000]Processing 36 groups (36 total rollouts):  75%|███████▌  | 27/36 [3:55:51<1:26:47, 578.66s/it, reward=0.412, pass_rate=0.000]Processing 36 groups (36 total rollouts):  75%|███████▌  | 27/36 [3:55:51<1:26:47, 578.66s/it, reward=0.397, pass_rate=0.000]Processing 36 groups (36 total rollouts):  78%|███████▊  | 28/36 [4:36:47<2:32:15, 1141.93s/it, reward=0.397, pass_rate=0.000]Processing 36 groups (36 total rollouts):  78%|███████▊  | 28/36 [4:36:47<2:32:15, 1141.93s/it, reward=0.408, pass_rate=0.000]Processing 36 groups (36 total rollouts):  81%|████████  | 29/36 [5:38:24<3:42:38, 1908.42s/it, reward=0.408, pass_rate=0.000]Processing 36 groups (36 total rollouts):  81%|████████  | 29/36 [5:38:24<3:42:38, 1908.42s/it, reward=0.394, pass_rate=0.000][retry] chat: attempt 5/40 after InternalServerError — sleeping ~16s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 6/40 after InternalServerError — sleeping ~32s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 7/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 8/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 9/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 10/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 11/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 12/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 13/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 14/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 15/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 16/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 17/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 18/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 19/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 20/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 21/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 22/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 23/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 24/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 25/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 26/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 27/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 28/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 29/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 30/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 31/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 32/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 33/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 34/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 35/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 36/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 37/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 38/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 39/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+Aborted rollout due to ModelError() -> InternalServerError('Internal Server Error')
+Processing 36 groups (36 total rollouts):  83%|████████▎ | 30/36 [6:56:27<4:34:05, 2740.96s/it, reward=0.394, pass_rate=0.000]Processing 36 groups (36 total rollouts):  83%|████████▎ | 30/36 [6:56:27<4:34:05, 2740.96s/it, reward=0.381, pass_rate=0.000][retry] chat: attempt 5/40 after InternalServerError — sleeping ~16s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 6/40 after InternalServerError — sleeping ~32s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 7/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 8/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 9/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 10/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 11/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 12/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 13/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 14/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 15/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 16/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 17/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 18/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 19/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 20/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 21/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 22/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 23/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 24/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 25/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 26/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 27/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 28/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 29/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 30/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 31/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 32/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 33/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 34/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 35/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 36/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 37/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 38/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 39/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+Aborted rollout due to ModelError() -> InternalServerError('Internal Server Error')
+Processing 36 groups (36 total rollouts):  86%|████████▌ | 31/36 [8:03:29<4:20:25, 3125.15s/it, reward=0.381, pass_rate=0.000]Processing 36 groups (36 total rollouts):  86%|████████▌ | 31/36 [8:03:29<4:20:25, 3125.15s/it, reward=0.368, pass_rate=0.000][retry] chat: attempt 5/40 after InternalServerError — sleeping ~16s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 6/40 after InternalServerError — sleeping ~32s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 7/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 8/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 9/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 10/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 11/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 12/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 13/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 14/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 15/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 16/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 17/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 18/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 19/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 20/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 21/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 22/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 23/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 24/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 25/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 26/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 27/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 28/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 29/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 30/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 31/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 32/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 33/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 34/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 35/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 36/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 37/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 38/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 39/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+Aborted rollout due to ModelError() -> InternalServerError('Internal Server Error')
+Processing 36 groups (36 total rollouts):  89%|████████▉ | 32/36 [9:10:44<3:46:32, 3398.01s/it, reward=0.368, pass_rate=0.000]Processing 36 groups (36 total rollouts):  89%|████████▉ | 32/36 [9:10:44<3:46:32, 3398.01s/it, reward=0.357, pass_rate=0.000][retry] chat: attempt 5/40 after InternalServerError — sleeping ~16s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 6/40 after InternalServerError — sleeping ~32s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 7/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 8/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 9/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 10/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 11/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 12/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 13/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 14/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 15/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 16/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 17/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 18/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 19/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 20/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 21/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 22/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 23/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 24/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 25/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 26/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 27/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 28/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 29/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 30/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 31/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 32/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 33/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 34/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 35/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 36/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 37/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 38/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 39/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+Aborted rollout due to ModelError() -> InternalServerError('Internal Server Error')
+Processing 36 groups (36 total rollouts):  92%|█████████▏| 33/36 [10:18:04<2:59:31, 3590.65s/it, reward=0.357, pass_rate=0.000]Processing 36 groups (36 total rollouts):  92%|█████████▏| 33/36 [10:18:04<2:59:31, 3590.65s/it, reward=0.346, pass_rate=0.000][retry] chat: attempt 5/40 after InternalServerError — sleeping ~16s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 6/40 after InternalServerError — sleeping ~32s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 7/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 8/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 9/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 10/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 11/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 12/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 13/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 14/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 15/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 16/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 17/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 18/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 19/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 20/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 21/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 22/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 23/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 24/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 25/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 26/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 27/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 28/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 29/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 30/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 31/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 32/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 33/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 34/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 35/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 36/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 37/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 38/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 39/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+Aborted rollout due to ModelError() -> InternalServerError('Internal Server Error')
+Processing 36 groups (36 total rollouts):  94%|█████████▍| 34/36 [11:25:21<2:04:08, 3724.46s/it, reward=0.346, pass_rate=0.000]Processing 36 groups (36 total rollouts):  94%|█████████▍| 34/36 [11:25:21<2:04:08, 3724.46s/it, reward=0.336, pass_rate=0.000][retry] chat: attempt 5/40 after InternalServerError — sleeping ~16s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 6/40 after InternalServerError — sleeping ~32s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 7/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 8/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 9/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 10/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 11/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 12/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 13/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 14/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 15/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 16/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 17/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 18/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 19/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 20/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 21/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 22/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 23/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 24/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 25/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 26/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 27/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 28/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 29/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 30/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 31/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 32/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 33/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 34/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 35/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 36/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 37/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 38/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 39/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+Aborted rollout due to ModelError() -> InternalServerError('Internal Server Error')
+Processing 36 groups (36 total rollouts):  97%|█████████▋| 35/36 [12:32:29<1:03:35, 3815.57s/it, reward=0.336, pass_rate=0.000]Processing 36 groups (36 total rollouts):  97%|█████████▋| 35/36 [12:32:29<1:03:35, 3815.57s/it, reward=0.326, pass_rate=0.000][retry] chat: attempt 5/40 after InternalServerError — sleeping ~16s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 6/40 after InternalServerError — sleeping ~32s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 7/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 8/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 9/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 10/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 11/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 12/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 13/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 14/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 15/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 16/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 17/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 18/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 19/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 20/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 21/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 22/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 23/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 24/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 25/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 26/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 27/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 28/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 29/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 30/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 31/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 32/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 33/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 34/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 35/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 36/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 37/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 38/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+[retry] chat: attempt 39/40 after InternalServerError — sleeping ~60s (a run can legitimately stall for minutes here; it is retrying, not hung)
+Aborted rollout due to ModelError() -> InternalServerError('Internal Server Error')
+Processing 36 groups (36 total rollouts): 100%|██████████| 36/36 [13:39:28<00:00, 3876.74s/it, reward=0.326, pass_rate=0.000]  Processing 36 groups (36 total rollouts): 100%|██████████| 36/36 [13:39:28<00:00, 3876.74s/it, reward=0.317, pass_rate=0.000]
+                                  Token Usage                                   
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━┓
+┃ Task                           ┃    Tokens ┃                   In/Out ┃ Cost ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━┩
+│ 1. sales.qualify_lead          │   260,243 │   255,906 in / 4,337 out │  N/A │
+│ 2. sales.send_customer_email   │   371,315 │   365,896 in / 5,419 out │  N/A │
+│ 3.                             │   162,625 │   152,774 in / 9,851 out │  N/A │
+│ sales.docusign_compliance_tem… │           │                          │      │
+│ 4.                             │   120,946 │   117,361 in / 3,585 out │  N/A │
+│ sales.linkedin_event_promotion │           │                          │      │
+│ 5.                             │   397,635 │  376,047 in / 21,588 out │  N/A │
+│ marketing.contact_data_cleanup │           │                          │      │
+│ 6. marketing.newsletter_dedup  │   145,780 │  133,656 in / 12,124 out │  N/A │
+│ 7.                             │    88,014 │    78,407 in / 9,607 out │  N/A │
+│ marketing.content_gap_analysis │           │                          │      │
+│ 8. marketing.social_benchmark  │    60,034 │    51,374 in / 8,660 out │  N/A │
+│ 9.                             │   572,541 │   562,706 in / 9,835 out │  N/A │
+│ marketing.seo_competitor_gap   │           │                          │      │
+│ 10. marketing.featured_snippet │   159,558 │   153,612 in / 5,946 out │  N/A │
+│ 11.                            │   254,690 │   248,093 in / 6,597 out │  N/A │
+│ sales.chatgpt_lead_classifica… │           │                          │      │
+│ 12.                            │   199,293 │   190,906 in / 8,387 out │  N/A │
+│ sales.chatgpt_contract_summary │           │                          │      │
+│ 13.                            │    84,166 │    81,230 in / 2,936 out │  N/A │
+│ operations.notion_gmail_check… │           │                          │      │
+│ 14.                            │   603,936 │  593,008 in / 10,928 out │  N/A │
+│ operations.salesforce_escalat… │           │                          │      │
+│ 15.                            │   815,056 │  799,183 in / 15,873 out │  N/A │
+│ operations.google_ads_budget_… │           │                          │      │
+│ 16.                            │   600,854 │  588,651 in / 12,203 out │  N/A │
+│ operations.contractor_onboard… │           │                          │      │
+│ 17.                            │    43,075 │    41,140 in / 1,935 out │  N/A │
+│ operations.server_capacity_th… │           │                          │      │
+│ 18.                            │   205,087 │   198,076 in / 7,011 out │  N/A │
+│ operations.contract_renewal_p… │           │                          │      │
+│ 19.                            │   123,806 │   117,725 in / 6,081 out │  N/A │
+│ support.gorgias_order_lookup   │           │                          │      │
+│ 20.                            │    79,344 │    75,593 in / 3,751 out │  N/A │
+│ support.zendesk_freshdesk_sync │           │                          │      │
+│ 21.                            │   188,227 │   180,659 in / 7,568 out │  N/A │
+│ support.helpscout_response_au… │           │                          │      │
+│ 22.                            │    61,409 │    56,718 in / 4,691 out │  N/A │
+│ support.zendesk_escalation_wa… │           │                          │      │
+│ 23.                            │   300,478 │  289,743 in / 10,735 out │  N/A │
+│ support.gorgias_inventory_rou… │           │                          │      │
+│ 24.                            │   353,491 │  342,216 in / 11,275 out │  N/A │
+│ support.intercom_zoho_custome… │           │                          │      │
+│ 25.                            │   545,884 │   540,884 in / 5,000 out │  N/A │
+│ finance.qb_invoice_from_orders │           │                          │      │
+│ 26.                            │   689,441 │   681,082 in / 8,359 out │  N/A │
+│ finance.dept_expense_rollup    │           │                          │      │
+│ 27. finance.invoice_dispute    │   749,900 │   744,552 in / 5,348 out │  N/A │
+│ 28.                            │   711,824 │  699,794 in / 12,030 out │  N/A │
+│ finance.vendor_credit_applica… │           │                          │      │
+│ 29.                            │ 1,355,914 │ 1,348,834 in / 7,080 out │  N/A │
+│ finance.vendor_insurance_veri… │           │                          │      │
+│ 30.                            │    81,517 │    80,017 in / 1,500 out │  N/A │
+│ finance.deferred_revenue_trac… │           │                          │      │
+│ 31. hr.referral_bonus_tracking │         0 │             0 in / 0 out │  N/A │
+│ 32.                            │         0 │             0 in / 0 out │  N/A │
+│ hr.candidate_research_dossier  │           │                          │      │
+│ 33.                            │         0 │             0 in / 0 out │  N/A │
+│ hr.payroll_bonus_processing    │           │                          │      │
+│ 34. hr.expense_report_audit    │         0 │             0 in / 0 out │  N/A │
+│ 35. hr.rto_compliance_check    │         0 │             0 in / 0 out │  N/A │
+│ 36. hr.comp_adjustment_batch   │         0 │             0 in / 0 out │  N/A │
+└────────────────────────────────┴───────────┴──────────────────────────┴──────┘
+Use --input-cost and --output-cost to specify pricing
+
+Total: 10,386,083 (10,145,843 in / 240,240 out)
+Estimated cost: N/A
+
+─────────────────────────────────── Results ────────────────────────────────────
+Average score (partial credit): 32%
+Pass rate (100% only): 0%
+  Task 1 (sales.qualify_lead): FAIL
+  Task 2 (sales.send_customer_email): FAIL
+  Task 3 (sales.docusign_compliance_template): FAIL
+  Task 4 (sales.linkedin_event_promotion): FAIL
+  Task 5 (marketing.contact_data_cleanup): FAIL
+  Task 6 (marketing.newsletter_dedup): FAIL
+  Task 7 (marketing.content_gap_analysis): FAIL
+  Task 8 (marketing.social_benchmark): FAIL
+  Task 9 (marketing.seo_competitor_gap): FAIL
+  Task 10 (marketing.featured_snippet): FAIL
+  Task 11 (sales.chatgpt_lead_classification_pipeline): FAIL
+  Task 12 (sales.chatgpt_contract_summary): FAIL
+  Task 13 (operations.notion_gmail_checklist_update): FAIL
+  Task 14 (operations.salesforce_escalated_customer): FAIL
+  Task 15 (operations.google_ads_budget_alert): FAIL
+  Task 16 (operations.contractor_onboarding_workflow): FAIL
+  Task 17 (operations.server_capacity_threshold_alerts): FAIL
+  Task 18 (operations.contract_renewal_pipeline): FAIL
+  Task 19 (support.gorgias_order_lookup): FAIL
+  Task 20 (support.zendesk_freshdesk_sync): FAIL
+  Task 21 (support.helpscout_response_audit): FAIL
+  Task 22 (support.zendesk_escalation_waterfall): FAIL
+  Task 23 (support.gorgias_inventory_routing): FAIL
+  Task 24 (support.intercom_zoho_customer_360): FAIL
+  Task 25 (finance.qb_invoice_from_orders): FAIL
+  Task 26 (finance.dept_expense_rollup): FAIL
+  Task 27 (finance.invoice_dispute): FAIL
+  Task 28 (finance.vendor_credit_application): FAIL
+  Task 29 (finance.vendor_insurance_verification): FAIL
+  Task 30 (finance.deferred_revenue_tracking): FAIL
+  Task 31 (hr.referral_bonus_tracking): FAIL
+  Task 32 (hr.candidate_research_dossier): FAIL
+  Task 33 (hr.payroll_bonus_processing): FAIL
+  Task 34 (hr.expense_report_audit): FAIL
+  Task 35 (hr.rto_compliance_check): FAIL
+  Task 36 (hr.comp_adjustment_batch): FAIL
+
+Results exported to: 
+/cpfs01/pnx/power_agent/artifacts/qwen36_automation_tuning_round567_20261110/job
+s/thought_diversity/pilot/attempt1.json
+Processing 36 groups (36 total rollouts): 100%|██████████| 36/36 [13:39:29<00:00, 1365.82s/it, reward=0.317, pass_rate=0.000]

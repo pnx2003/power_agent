@@ -1,0 +1,19 @@
+[92m16:57:21 - LiteLLM:WARNING[0m: get_model_cost_map.py:290 - LiteLLM: Failed to fetch remote model cost map from https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json: [Errno 101] Network is unreachable. Falling back to local backup.
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/artifacts/progress_exploration_round355_20261025/terminal_source_round360/scripts/terminal_trial_entry_round335.py", line 18, in <module>
+    asyncio.run(driver.trial(args.trial))
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/asyncio/runners.py", line 194, in run
+    with Runner(debug=debug, loop_factory=loop_factory) as runner:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/asyncio/runners.py", line 62, in __exit__
+    self.close()
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/asyncio/runners.py", line 72, in close
+    loop.run_until_complete(
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/asyncio/base_events.py", line 602, in shutdown_default_executor
+    thread.start()
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/threading.py", line 994, in start
+    _start_new_thread(self._bootstrap, ())
+RuntimeError: can't start new thread

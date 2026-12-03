@@ -1,0 +1,10 @@
+{
+  "at": "2026-10-25T11:53:35.473490+00:00",
+  "scenario": "s_release_audit_giant",
+  "valid": true,
+  "metadata_path": "/cpfs01/pnx/power_agent/artifacts/clawarena_phase_exploration_round367_20261025/cases/confirm375_ablate_error_types_s111/s_release_audit_giant/attempt1/runs/run_1792928644_515495/s_release_audit_giant/metadata.json",
+  "rounds": 6,
+  "passed": 5,
+  "mqs": 0.6079638752052545,
+  "first_valid": true
+}

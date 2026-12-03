@@ -1,0 +1,52 @@
+Filtering to 7 tasks: ['finance.deferred_revenue_tracking', 
+'hr.referral_bonus_tracking', 'hr.candidate_research_dossier', 
+'hr.payroll_bonus_processing', 'hr.expense_report_audit', 
+'hr.rto_compliance_check', 'hr.comp_adjustment_batch']
+Toolset: api
+API: chat_completions
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  AutomationBench                                                             │
+│  AI Business Workflow Benchmark by Zapier                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Model: Qwen/Qwen3.6-35B-A3B
+Domains: sales, marketing, operations, support, finance, hr
+Base URL: http://127.0.0.1:47811/thought05/automationbench/v1
+
+eval_dataset is not set, falling back to train dataset
+Processing 7 groups (7 total rollouts):   0%|          | 0/7 [00:00<?, ?it/s, pass_rate=?, reward=?]Processing 7 groups (7 total rollouts):  14%|█▍        | 1/7 [01:45<10:34, 105.79s/it, pass_rate=?, reward=?]Processing 7 groups (7 total rollouts):  14%|█▍        | 1/7 [01:45<10:34, 105.79s/it, reward=0.375, pass_rate=0.000]Processing 7 groups (7 total rollouts):  29%|██▊       | 2/7 [03:13<07:54, 94.93s/it, reward=0.375, pass_rate=0.000] Processing 7 groups (7 total rollouts):  29%|██▊       | 2/7 [03:13<07:54, 94.93s/it, reward=0.250, pass_rate=0.000]Processing 7 groups (7 total rollouts):  43%|████▎     | 3/7 [03:27<03:52, 58.08s/it, reward=0.250, pass_rate=0.000]Processing 7 groups (7 total rollouts):  43%|████▎     | 3/7 [03:27<03:52, 58.08s/it, reward=0.167, pass_rate=0.000]Processing 7 groups (7 total rollouts):  57%|█████▋    | 4/7 [05:18<03:56, 78.94s/it, reward=0.167, pass_rate=0.000]Processing 7 groups (7 total rollouts):  57%|█████▋    | 4/7 [05:18<03:56, 78.94s/it, reward=0.125, pass_rate=0.000]Processing 7 groups (7 total rollouts):  71%|███████▏  | 5/7 [06:29<02:32, 76.26s/it, reward=0.125, pass_rate=0.000]Processing 7 groups (7 total rollouts):  71%|███████▏  | 5/7 [06:29<02:32, 76.26s/it, reward=0.300, pass_rate=0.200]Processing 7 groups (7 total rollouts):  86%|████████▌ | 6/7 [08:21<01:28, 88.20s/it, reward=0.300, pass_rate=0.200]Processing 7 groups (7 total rollouts):  86%|████████▌ | 6/7 [08:21<01:28, 88.20s/it, reward=0.338, pass_rate=0.167]Processing 7 groups (7 total rollouts): 100%|██████████| 7/7 [08:28<00:00, 61.74s/it, reward=0.338, pass_rate=0.167]Processing 7 groups (7 total rollouts): 100%|██████████| 7/7 [08:28<00:00, 61.74s/it, reward=0.318, pass_rate=0.143]
+                                  Token Usage                                   
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━┓
+┃ Task                          ┃    Tokens ┃                    In/Out ┃ Cost ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━┩
+│ 1.                            │ 1,001,773 │   990,408 in / 11,365 out │  N/A │
+│ finance.deferred_revenue_tra… │           │                           │      │
+│ 2. hr.referral_bonus_tracking │ 1,497,347 │ 1,470,922 in / 26,425 out │  N/A │
+│ 3.                            │   462,141 │   451,635 in / 10,506 out │  N/A │
+│ hr.candidate_research_dossier │           │                           │      │
+│ 4.                            │   502,833 │   487,324 in / 15,509 out │  N/A │
+│ hr.payroll_bonus_processing   │           │                           │      │
+│ 5. hr.expense_report_audit    │ 1,086,630 │ 1,063,966 in / 22,664 out │  N/A │
+│ 6. hr.rto_compliance_check    │   909,131 │   883,849 in / 25,282 out │  N/A │
+│ 7. hr.comp_adjustment_batch   │   357,109 │   342,072 in / 15,037 out │  N/A │
+└───────────────────────────────┴───────────┴───────────────────────────┴──────┘
+Use --input-cost and --output-cost to specify pricing
+
+Total: 5,816,964 (5,690,176 in / 126,788 out)
+Estimated cost: N/A
+
+─────────────────────────────────── Results ────────────────────────────────────
+Average score (partial credit): 32%
+Pass rate (100% only): 14%
+  Task 1 (finance.deferred_revenue_tracking): FAIL
+  Task 2 (hr.referral_bonus_tracking): FAIL
+  Task 3 (hr.candidate_research_dossier): FAIL
+  Task 4 (hr.payroll_bonus_processing): FAIL
+  Task 5 (hr.expense_report_audit): PASS
+  Task 6 (hr.rto_compliance_check): FAIL
+  Task 7 (hr.comp_adjustment_batch): FAIL
+
+Results exported to: 
+/cpfs01/pnx/power_agent/artifacts/qwen35_latest_transfer_round578_20261112/qwen3
+6_backfill/thought_diversity/batch1/attempt1.json
+Processing 7 groups (7 total rollouts): 100%|██████████| 7/7 [08:29<00:00, 72.74s/it, reward=0.318, pass_rate=0.143]

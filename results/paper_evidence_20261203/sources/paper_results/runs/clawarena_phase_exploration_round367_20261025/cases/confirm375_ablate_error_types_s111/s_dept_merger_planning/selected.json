@@ -1,0 +1,10 @@
+{
+  "at": "2026-10-25T11:58:04.428451+00:00",
+  "scenario": "s_dept_merger_planning",
+  "valid": true,
+  "metadata_path": "/cpfs01/pnx/power_agent/artifacts/clawarena_phase_exploration_round367_20261025/cases/confirm375_ablate_error_types_s111/s_dept_merger_planning/attempt1/runs/run_1792928552_5a5c10/s_dept_merger_planning/metadata.json",
+  "rounds": 7,
+  "passed": 4,
+  "mqs": 0.8172077922077923,
+  "first_valid": true
+}

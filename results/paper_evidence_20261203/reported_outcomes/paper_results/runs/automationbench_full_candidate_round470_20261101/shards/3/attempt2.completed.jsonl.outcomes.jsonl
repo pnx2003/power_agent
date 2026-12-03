@@ -1,0 +1,1 @@
+{"model": "qwen35", "benchmark": "AutomationBench", "method": "FCD", "task": "hr.docusign_policy_acknowledgment", "score": 0.0, "source": "/cpfs01/pnx/paper_results/runs/automationbench_full_candidate_round470_20261101/shards/3/attempt2.completed.jsonl", "cost": {"input_tokens": 81251, "output_tokens": 3793, "num_tool_calls": 16, "num_model_calls": 11}}

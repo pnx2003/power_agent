@@ -1,0 +1,10 @@
+{
+  "at": "2026-10-25T11:47:50.775428+00:00",
+  "scenario": "s_grant_compliance_review",
+  "valid": true,
+  "metadata_path": "/cpfs01/pnx/power_agent/artifacts/clawarena_phase_exploration_round367_20261025/cases/confirm375_ablate_error_types_s111/s_grant_compliance_review/attempt1/runs/run_1792927908_c07995/s_grant_compliance_review/metadata.json",
+  "rounds": 7,
+  "passed": 4,
+  "mqs": 0.8106392876129718,
+  "first_valid": true
+}

@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/cpfs01/pnx/power_agent/scripts/explore_progress_round355.py", line 344, in <module>
+    parser=argparse.ArgumentParser();parser.add_argument('--worker');parser.add_argument('--prepare-only',action='store_true')
+                   ^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/explore_progress_round355.py", line 123, in worker
+    terminal.run_job(folder, job, env, status)
+  File "/cpfs01/pnx/power_agent/scripts/run_terminal_research_round335.py", line 99, in run_job
+    result=_run_job_body(folder,job,env,status)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/power_agent/scripts/run_terminal_research_round335.py", line 154, in _run_job_body
+    child=subprocess.Popen([str(TB_PYTHON),str(source/'scripts/terminal_trial_entry_round335.py'),
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/cpfs01/pnx/miniconda3/envs/tb2.1/lib/python3.12/subprocess.py", line 1885, in _execute_child
+    self.pid = _fork_exec(
+               ^^^^^^^^^^^
+BlockingIOError: [Errno 11] Resource temporarily unavailable
