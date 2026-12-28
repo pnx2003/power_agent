@@ -1,76 +1,74 @@
 \section{Distributional Properties}
 \label{sec:theory}
-The local formulation characterizes how sampling adaptation changes the executed policy: its induced preference, its allocation across phases, and its coverage along a trajectory. We analyze the distribution in Eq.~\eqref{eq:tilt} before optional top-$k$/top-$p$ filtering. Histories include the controller state, and generation is bounded by the task's finite token budget. These properties describe distributional change; they do not guarantee that the change improves task reward.
+To clarify how online reweighting alters an interactive policy, we analyze the pre-truncation distribution in Eq.~\eqref{eq:tilt} along three axes: its induced local preference, its allocation across thought and action phases, and its trajectory-level divergence budget. Histories include the controller state, and episode length is bounded by the task's finite token budget. Throughout, these identities characterize \emph{distributional change} rather than guaranteeing task-reward improvement. Proofs appear in Appendix~\ref{app:proofs}.
 
 \subsection{The induced local preference}
-Define the dimensionless log reweighting
+Define the dimensionless per-token log reweighting
 \begin{equation}
- g_\phi(h,v)=(\alpha(h)-1)\log p_0(v\mid h)-\lambda(h)c(v,h).
+ g_\phi(h,v)=(\alpha(h)-1)\log p_0(v\mid h)-\lambda(h)c(v,h),
  \label{eq:score}
 \end{equation}
-Then $q_\phi(v\mid h)=p_0(v\mid h)\exp(g_\phi(h,v))/Z_\phi(h)$.
+so that $q_\phi(v\mid h)=p_0(v\mid h)\exp(g_\phi(h,v))/Z_\phi(h)$.
+
 \begin{proposition}[Local variational characterization]
 \label{prop:variational}
-For a fixed history $h$ with positive reference probabilities, $q_\phi$ is the unique maximizer of
+For any history $h$ with strictly positive reference probabilities $p_0(\cdot\mid h)>0$, $q_\phi(\cdot\mid h)$ is the unique maximizer of
 \begin{equation}
- \max_q\;\E_q[\widetilde A_\phi(h,v)]-\beta\KL(q\Vert p_0),
- \qquad \widetilde A_\phi(h,v)=\beta g_\phi(h,v).
+ \max_{q\in\Delta(\mathcal V)}\;\E_q[\widetilde A_\phi(h,v)]-\beta\KL(q\Vert p_0),
+ \qquad \widetilde A_\phi(h,v)=\beta g_\phi(h,v),
  \label{eq:surrogate}
 \end{equation}
-The optimum equals $\beta\log Z_\phi(h)$.
+with optimal value $\beta\log Z_\phi(h)$.
 \end{proposition}
-This gives the controller a variational interpretation: feedback selects an induced preference, and decoding realizes its local optimizer. For a desired continuation preference $A$, let $J_A$ denote Eq.~\eqref{eq:kl_objective} and $q_A^*$ its optimizer. The same identity yields
+For any target preference $A$ with regularized objective $J_A$ (Eq.~\eqref{eq:kl_objective}) and optimizer $q_A^*$, the same identity yields the exact suboptimality gap
 \begin{equation}
  J_A(q_A^*)-J_A(q_\phi)=\beta\KL(q_\phi\Vert q_A^*).
  \label{eq:regret}
 \end{equation}
-Thus matching a desired reweighted policy and reducing its regularized objective gap are equivalent at a fixed history. \method\ uses feedback to select a tractable policy in this family. Its induced preference is a sampling surrogate, not an estimate of task-return advantage; the identity supplies no guarantee of improved execution reward.
+Proposition~\ref{prop:variational} gives \method\ a clean variational interpretation: public feedback selects a tractable surrogate preference $\widetilde A_\phi$ (broadening or sharpening likelihoods and penalizing token recurrence), and the serving decoder realizes its exact KL-regularized local optimizer without requiring a fitted critic.
 
 \subsection{Phase-wise allocation of distributional change}
-The decoder factorizes a reply into thought and action:
-\begin{equation}
- q(z,a\mid h)=q_z(z\mid h)q_a(a\mid h,z).
-\end{equation}
+Because each turn factorizes into thought and action, $q(z,a\mid h)=q_z(z\mid h)\,q_a(a\mid h,z)$, the chain rule of KL divergence isolates where an intervention spends its divergence budget.
+
 \begin{proposition}[Thought--action divergence decomposition]
 \label{prop:phase}
-For any two such reply policies,
+For any two factorized reply policies $q$ and $p_0$,
 \begin{equation}
- \KL(q(z,a\mid h)\Vert p_0(z,a\mid h))
+ \KL\big(q(z,a\mid h)\Vert p_0(z,a\mid h)\big)
  =\KL(q_z\Vert p_{0,z})+
- \E_{z\sim q_z}\big[\KL(q_a(\cdot\mid h,z)\Vert p_{0,a}(\cdot\mid h,z))\big].
+ \E_{z\sim q_z}\Big[\KL\big(q_a(\cdot\mid h,z)\Vert p_{0,a}(\cdot\mid h,z)\big)\Big].
  \label{eq:phase_kl}
 \end{equation}
-Consequently, an anchored action channel makes the second term zero for every generated thought.
+In particular, anchoring the action channel ($q_a=p_{0,a}$) forces the second term to vanish identically for every sampled thought $z$.
 \end{proposition}
-The proposition identifies where a recovery intervention spends its distributional change. Thought-only exploration changes which plans are sampled while retaining the reference conditional realization of each sampled plan. It can still change the marginal action distribution through $z$; the retained object is the action policy \emph{conditional on that thought}. Precision repair allocates the intervention to the action channel instead.
+During thought-only exploratory recovery, all distributional change goes into $\KL(q_z\Vert p_{0,z})$: the agent explores different reasoning paths (and thereby shifts the marginal action distribution $q(a\mid h)=\sum_z q_z(z\mid h)p_{0,a}(a\mid h,z)$) while preserving the reference conditional execution of each sampled plan. Conversely, precision repair channels the divergence exclusively into the conditional action policy.
 
-\subsection{The induced trajectory distribution}
-Let $j$ index generated tokens across the interactive trajectory, and let $h_j$ include all observations available before token $y_j$. Because both policies interact with the same environment kernel, its factors cancel in their likelihood ratio:
+\subsection{Trajectory-level likelihood ratio and bounded drift}
+Indexing all generated tokens across an episode by $j$, both $q_\phi$ and $p_0$ share the same environment transition kernel $P(o_t\mid h_t,z_t,a_t)$, which cancels in the trajectory likelihood ratio:
 \begin{equation}
  \log\frac{q_\phi(\tau\mid x)}{p_0(\tau\mid x)}
  =\sum_j\left[g_\phi(h_j,y_j)-\log Z_\phi(h_j)\right].
  \label{eq:path_ratio}
 \end{equation}
-This is the trajectory distribution induced by the local decoder. Its normalizers depend on the encountered histories, so its probabilistic description retains them rather than replacing their product with a trajectory-independent constant. The corresponding KL decomposition is
+Unlike globally normalized sequence-level power targets \citep{karan2026sampling}, an interactive local decoder retains history-dependent normalizers $Z_\phi(h_j)$ that evolve with every observation. Taking expectations under $q_\phi$ gives the additive trajectory divergence
 \begin{equation}
- \KL(q_\phi(\tau)\Vert p_0(\tau))
+ \KL\big(q_\phi(\tau)\Vert p_0(\tau)\big)
  =\E_{\tau\sim q_\phi}\sum_j\KL\big(q_\phi(\cdot\mid h_j)\Vert p_0(\cdot\mid h_j)\big).
  \label{eq:path_kl}
 \end{equation}
-Feedback therefore controls not only a local sampling parameter but also the amount and location of distributional change along the executed trajectory.
 
-\begin{proposition}[Local reweighting and intervention bounds]
+\begin{proposition}[Local reweighting and finite-window trajectory bounds]
 \label{prop:bounds}
-Let $B(h)=\max_v g_\phi(h,v)-\min_v g_\phi(h,v)$. Then
+Let $B(h)=\max_v g_\phi(h,v)-\min_v g_\phi(h,v)$. Then every token step obeys
 \begin{equation}
- \KL(q_\phi(\cdot\mid h)\Vert p_0(\cdot\mid h))\leq\frac{B(h)^2}{8}.
+ \KL\big(q_\phi(\cdot\mid h)\Vert p_0(\cdot\mid h)\big)\leq\frac{B(h)^2}{8}.
  \label{eq:local_bound}
 \end{equation}
-For $H$ decisions and $N_e$ triggering feedback events, the window update in Eq.~\eqref{eq:state} activates at most $\min(H,WN_e)$ decisions. If each active decision generates at most $M$ tokens and $B(h)\leq B$ on active histories, then
+Over $H$ decisions with $N_e$ triggering feedback events, the window update in Eq.~\eqref{eq:state} activates at most $\min(H,WN_e)$ decisions. If each active decision generates at most $M$ tokens with $B(h)\leq B$, then
 \begin{equation}
- \KL(q_\phi(\tau)\Vert p_0(\tau))
+ \KL\big(q_\phi(\tau)\Vert p_0(\tau)\big)
  \leq\frac{MB^2}{8}\,\E_{q_\phi}[\min(H,WN_e)].
  \label{eq:global_bound}
 \end{equation}
 \end{proposition}
-This separates intervention \emph{dose}, measured by the local log reweighting range, from intervention \emph{coverage}, measured by the active window. The bound is a diagnostic quantity: it describes the divergence budget that a given range of local scores and a given intervention frequency can produce. The implemented controller bounds its coefficients and duration. Proofs appear in Appendix~\ref{app:proofs}.
+Proposition~\ref{prop:bounds} cleanly separates intervention \emph{dose} (local log-reweighting range $B$) from intervention \emph{coverage} (window length $W$ and trigger count $N_e$): clean episodes ($N_e=0$) incur zero drift from $p_0$, while active episodes remain bounded by a finite exposure budget.

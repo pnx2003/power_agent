@@ -53,12 +53,12 @@ For the intervention count, each trigger at decision $t$ can activate only decis
 
 \section{Fixed Controller Configurations}
 \label{app:configuration}
-\begin{table}[h]
+\begin{table*}[t]
  \centering
  \caption{Primary controller parameters. An anchor is listed as (temperature, presence penalty). Within each comparison, Base, the matched static control where reported, and FCD share the listed thought and action anchors. Precision repair applies only when the corresponding typed error is detected. Recovery intensity uses $u_t$ from Eq.~\eqref{eq:state}.}
  \label{tab:configuration}
- \small\setlength{\tabcolsep}{3pt}
- \resizebox{\linewidth}{!}{%
+ \small\setlength{\tabcolsep}{5pt}
+ \resizebox{\textwidth}{!}{%
  \begin{tabular}{lllll}
  \toprule
  Deployment & Thought anchor & Action anchor & Thought recovery & Precision action\\
@@ -69,12 +69,12 @@ For the intervention count, each trigger at decision $t$ can activate only decis
  SkillsBench: Qwen3.5 / GLM & $(0.6,0)$ & $(0.6,0)$ & $(0.6+0.6u,\,0.3u)$ & $(0.4,0)$\\
  SkillsBench: Qwen3.6 & $(0.8,0.5)$ & $(0.6,0)$ & $(0.8+0.25u,\,0.5+0.75u)$ & $(0.4,0)$\\
  AutomationBench: Qwen3.5 reference & $(0.6,0)$ & $(0.6,0)$ & $(0.6+0.45u,\,0.25u)$ & $(0.2,0)$\\
-AutomationBench: Qwen3.5 three-seed & $(0.6,0.3)$ & $(0.6,0)$ & $(0.6+0.45u,\,0.3+0.5u)$ & $(0.4,0)$\\
+ AutomationBench: Qwen3.5 three-seed & $(0.6,0.3)$ & $(0.6,0)$ & $(0.6+0.45u,\,0.3+0.5u)$ & $(0.4,0)$\\
  AutomationBench: Qwen3.6 & $(0.6,0.3)$ & $(0.6,0)$ & $(0.6+0.45u,\,0.3+0.5u)$ & $(0.4,0)$\\
  \bottomrule
  \end{tabular}
  }
-\end{table}
+\end{table*}
 
 The selected Qwen3.5 and GLM SkillsBench controllers use action temperature $0.6-0.2u$ during exploratory recovery; the Qwen3.6 action anchor remains fixed during exploration. The selected GLM AutomationBench controller uses thought/action anchors $(0.9,0.05)$ and $(0.4,0)$, thought increments $(0.3u,0.2u)$, and precision action $(0.3,0)$.
 
@@ -107,14 +107,14 @@ Each fixed policy contributes one primary outcome per task and seed. The Qwen3.5
 
 \paragraph{Three-seed Qwen3.5 results.}
 \label{app:three_seed}
-Table~\ref{tab:three_seed_details} specifies the three-seed summaries used in the main result and uncertainty tables, for the common seed set (111, 222, and 333), fixed before the runs. The paired intervals condition on the prespecified seeds. Base trajectories are reused from the corresponding saved seeds with the same reference sampling parameters as the paired FCD configuration. Documented execution-fault repairs replace the affected method outcomes regardless of whether the replacement reward increases or decreases. Main ClawArena-Team results use window3.
-\begin{table}[h]
+Table~\ref{tab:three_seed_details} specifies the three-seed summaries used in the main result and uncertainty tables, for the common seed set (111, 222, and 333), fixed before the runs. The paired intervals condition on the prespecified seeds. Base trajectories are reused from the corresponding saved seeds with the same reference sampling parameters as the paired FCD configuration. Documented execution-fault repairs replace the affected method outcomes regardless of whether the replacement reward increases or decreases. Main ClawArena-Team results use $W=3$.
+\begin{table*}[t]
  \centering
  \caption{Three-seed Qwen3.5 results and paired task-level 95\% BCa intervals. Scores and differences are in percent and percentage points, respectively.}
  \label{tab:three_seed_details}
- \small\setlength{\tabcolsep}{4pt}
- \resizebox{\linewidth}{!}{\input{tables/three_seed_details}}
-\end{table}
+ \small\setlength{\tabcolsep}{6pt}
+ \input{tables/three_seed_details}
+\end{table*}
 The three-seed intervals use 50,000 paired bootstrap replicates over task IDs, or whole scenarios for ClawArena-Team with its round-weighted score recomputed in every replicate. The prespecified seeds are kept fixed, so these intervals quantify task or scenario uncertainty conditional on those seeds. The table reports the paired intervals for the main comparisons.
 
 \section{Recovery Baseline Integration}
@@ -128,42 +128,42 @@ The author behavioral monitor and recovery interface are retained. The monitor i
 \paragraph{Global Workspace Agents.}
 We retain the author architecture's attention, generator, critic, arbitration, response, workspace, and memory components. Its original entropy-based temperature mechanism remains active. The response node receives the host environment's action schema; internal cognitive nodes use their original prompts. The response-node cap is 80,000 tokens, and semantic memory uses the fixed Qwen3-Embedding-4B checkpoint. Auxiliary generation and retrieval are part of the baseline's execution.
 
-\section{Additional Completed Results}
+\section{Additional Results}
 \subsection{ClawArena-Team by modality}
 \label{app:claw}
-\begin{table}[h]
+\begin{table}[t]
  \centering
  \caption{Execution success by modality and over the full fixed ClawArena-Team roster. The Qwen3.5 FCD aggregate is the three-seed mean. Values are percentages; denominators are shown in the column headers.}
  \small\setlength{\tabcolsep}{4pt}
- \resizebox{\linewidth}{!}{\input{tables/claw_breakdown}}
+ \resizebox{\columnwidth}{!}{\input{tables/claw_breakdown}}
 \end{table}
 The reported FCD success rates improve over Base for both modalities across all three models. Across the full 40 scenarios, the counts of higher, lower, and tied scenario success are 15/8/17 for GLM-5.3 and 15/13/12 for Qwen3.6.
 
 \subsection{AutomationBench by domain}
 \label{app:domains}
-\begin{table}[h]
+\begin{table}[t]
  \centering
  \caption{Single-run Qwen3.5 domain results on AutomationBench. Each domain contains 100 tasks. Reward values are percentages; successes are strict full-task counts.}
- \small\setlength{\tabcolsep}{5pt}
- \resizebox{\linewidth}{!}{\input{tables/automation_domains}}
+ \small\setlength{\tabcolsep}{4pt}
+ \resizebox{\columnwidth}{!}{\input{tables/automation_domains}}
 \end{table}
 The mean-reward increase is largest in finance, where the score rises from 15.91\% to 20.34\% and strict successes rise from three to eight. Sales and marketing also improve on both measures. Operations has a lower mean reward and one fewer strict success, while support has a lower mean reward but three more strict successes. These differences explain why a change in the mean assertion score and a change in full-task completion should be reported separately.
 
 \subsection{Paired task-level uncertainty}
-\begin{table}[h]
+\begin{table}[t]
  \centering
  \caption{Paired FCD-minus-Base differences in percentage points. Qwen3.5 reports 3-seed means and 95\% BCa intervals from 50,000 paired task/scenario bootstrap replicates, conditional on the prespecified seeds. Other backbones retain single-run 95\% percentile intervals from 5,000 replicates. ClawArena-Team resamples whole scenarios and recomputes round success.}
- \small\setlength{\tabcolsep}{5pt}
- \input{tables/paired_uncertainty}
+ \small\setlength{\tabcolsep}{4pt}
+ \resizebox{\columnwidth}{!}{\input{tables/paired_uncertainty}}
 \end{table}
 
 \subsection{AutomationBench execution diagnostics}
 \label{app:auto_diagnostics}
-\begin{table}[h]
+\begin{table}[t]
  \centering
  \caption{Execution diagnostics for the fixed Qwen3.5 main method on all 600 AutomationBench tasks. Cutoff-state percentages are conditional on the 85 unfinished-thought cases; other task percentages use the full roster.}
- \small\setlength{\tabcolsep}{6pt}
- \input{tables/automation_diagnostics}
+ \small\setlength{\tabcolsep}{4pt}
+ \resizebox{\columnwidth}{!}{\input{tables/automation_diagnostics}}
 \end{table}
 The diagnostics use the first-valid task outcomes from the separate single-run reference evaluation. We match inference records by task identity, source directory, and the selected trajectory's generation interval, yielding 15,966 logical replies. All 85 unfinished-thought cases generate 65,536 tokens without reaching the reasoning delimiter. There are 1,046 empty search observations across 216 tasks. Their presence distinguishes low-information observations from explicit tool failures, which are already covered by the controller's error signal.
 

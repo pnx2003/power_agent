@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 292" width="560" height="292">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="552" height="284" rx="10" fill="#FFFFFF" stroke="#C9D1DC" stroke-width="1"/>
+  <rect x="64" y="48" width="472" height="198" fill="#F8F9FB"/>
+
+  <text x="54" y="250.0" class="sans" font-size="11" fill="#526071" text-anchor="end">0</text><line x1="64" y1="200.0" x2="536" y2="200.0" stroke="#C9D1DC" stroke-width="0.8" stroke-dasharray="3,3"/><text x="54" y="204.0" class="sans" font-size="11" fill="#526071" text-anchor="end">20</text><line x1="64" y1="153.9" x2="536" y2="153.9" stroke="#C9D1DC" stroke-width="0.8" stroke-dasharray="3,3"/><text x="54" y="157.9" class="sans" font-size="11" fill="#526071" text-anchor="end">40</text><line x1="64" y1="107.9" x2="536" y2="107.9" stroke="#C9D1DC" stroke-width="0.8" stroke-dasharray="3,3"/><text x="54" y="111.9" class="sans" font-size="11" fill="#526071" text-anchor="end">60</text><line x1="64" y1="61.8" x2="536" y2="61.8" stroke="#C9D1DC" stroke-width="0.8" stroke-dasharray="3,3"/><text x="54" y="65.8" class="sans" font-size="11" fill="#526071" text-anchor="end">80</text>
+  <rect x="95.7" y="115.9" width="44" height="130.1" rx="3" fill="#A7B5C4" stroke="#8B9BAC" stroke-width="0.8"/><text x="117.7" y="109.9" class="sans" font-size="11" fill="#526071" font-weight="600" text-anchor="middle">56.5</text><rect x="145.7" y="100.1" width="44" height="145.9" rx="3" fill="#2D4468" stroke="#1E304B" stroke-width="0.8"/><text x="167.7" y="94.1" class="sans" font-size="11.3" fill="#2D4468" font-weight="700" text-anchor="middle">63.4</text><rect x="110.7" y="66.1" width="64" height="20" rx="10" fill="#ECF7F3" stroke="#A7D4C5" stroke-width="0.9"/><text x="142.7" y="79.9" class="sans" font-size="10.5" font-weight="700" fill="#2B7A62" text-anchor="middle">+6.9 pp</text><text x="142.7" y="270" class="serif" font-size="13" font-weight="700" fill="#1E293B" text-anchor="middle">Qwen3.5</text><rect x="253.0" y="105.4" width="44" height="140.6" rx="3" fill="#A7B5C4" stroke="#8B9BAC" stroke-width="0.8"/><text x="275.0" y="99.4" class="sans" font-size="11" fill="#526071" font-weight="600" text-anchor="middle">61.1</text><rect x="303.0" y="98.4" width="44" height="147.6" rx="3" fill="#2D4468" stroke="#1E304B" stroke-width="0.8"/><text x="325.0" y="92.4" class="sans" font-size="11.3" fill="#2D4468" font-weight="700" text-anchor="middle">64.1</text><rect x="268.0" y="64.4" width="64" height="20" rx="10" fill="#ECF7F3" stroke="#A7D4C5" stroke-width="0.9"/><text x="300.0" y="78.2" class="sans" font-size="10.5" font-weight="700" fill="#2B7A62" text-anchor="middle">+3.1 pp</text><text x="300.0" y="270" class="serif" font-size="13" font-weight="700" fill="#1E293B" text-anchor="middle">Qwen3.6</text><rect x="410.3" y="94.9" width="44" height="151.1" rx="3" fill="#A7B5C4" stroke="#8B9BAC" stroke-width="0.8"/><text x="432.3" y="88.9" class="sans" font-size="11" fill="#526071" font-weight="600" text-anchor="middle">65.7</text><rect x="460.3" y="84.3" width="44" height="161.7" rx="3" fill="#2D4468" stroke="#1E304B" stroke-width="0.8"/><text x="482.3" y="78.3" class="sans" font-size="11.3" fill="#2D4468" font-weight="700" text-anchor="middle">70.2</text><rect x="425.3" y="50.3" width="64" height="20" rx="10" fill="#ECF7F3" stroke="#A7D4C5" stroke-width="0.9"/><text x="457.3" y="64.1" class="sans" font-size="10.5" font-weight="700" fill="#2B7A62" text-anchor="middle">+4.6 pp</text><text x="457.3" y="270" class="serif" font-size="13" font-weight="700" fill="#1E293B" text-anchor="middle">GLM-5.3</text>
+
+  <!-- Axes -->
+  <line x1="64" y1="48" x2="64" y2="246" stroke="#94A3B8" stroke-width="1.1"/>
+  <line x1="64" y1="246" x2="536" y2="246" stroke="#94A3B8" stroke-width="1.1"/>
+
+  <!-- Y label -->
+  <text x="22" y="147.0" class="serif" font-size="12.5" font-weight="700" fill="#2D4468" text-anchor="middle" transform="rotate(-90 22 147.0)">Audio Execution Success (%)</text>
+
+  <!-- Legend -->
+  <rect x="72" y="14" width="290" height="25" rx="6" fill="#F8F9FB" stroke="#C9D1DC" stroke-width="0.8"/>
+  <rect x="82" y="21" width="14" height="11" rx="2" fill="#A7B5C4" stroke="#8B9BAC" stroke-width="0.7"/>
+  <text x="102" y="30.5" class="sans" font-size="11" fill="#1E293B">Base (fixed)</text>
+  <rect x="196" y="21" width="14" height="11" rx="2" fill="#2D4468" stroke="#1E304B" stroke-width="0.7"/>
+  <text x="216" y="30.5" class="sans" font-size="11" font-weight="600" fill="#2D4468">FCD (manager only)</text>
+</svg>
