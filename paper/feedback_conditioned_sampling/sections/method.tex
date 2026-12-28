@@ -4,38 +4,37 @@ We instantiate online sampling adaptation as a lightweight feedback controller w
 
 \subsection{Interactive generation and the reference policy}
 An agent receives a task $x$ and interacts with an environment over $H$ decision steps. At step $t$, the history $h_t$ comprises the task prompt, prior assistant generations, and public environment observations. Each assistant turn consists of thought tokens $z_t$ followed by an executable action $a_t$, after which the environment emits observation $o_t$:
-\begin{equation}
+\begin{align}
  p_0(\tau\mid x)
- =\prod_{t=1}^{H}p_0(z_t\mid h_t)\,p_0(a_t\mid h_t,z_t)\,
- P(o_t\mid h_t,z_t,a_t).
+ =\prod_{t=1}^{H}&p_0(z_t\mid h_t)\,p_0(a_t\mid h_t,z_t)\nonumber\\
+ &\times P(o_t\mid h_t,z_t,a_t).
  \label{eq:trajectory}
-\end{equation}
+\end{align}
 Here $p_0$ denotes the \emph{reference policy} defined by the frozen model under its reference temperature and presence penalty for each phase. Within any comparison, Base, the matched static control (where reported), and \method\ share these exact reference parameters, as well as the environment, task prompt, tool schema, and stopping budget. Whereas fixed decoding adapts to observations solely through the context $h_t$, \method\ additionally lets public feedback govern the sampling transformation applied to the conditional token distribution.
 
 \subsection{A tractable family of exponential policy reweightings}
 At a fixed token history $h$ with continuation preference $A(h,v)$ over vocabulary $\mathcal V$, consider the local KL-regularized policy-improvement objective
-\begin{equation}
+\begin{multline}
  \max_{q\in\Delta(\mathcal V)}
- \E_{v\sim q}[A(h,v)]-\beta\KL\big(q(\cdot\mid h)\Vert p_0(\cdot\mid h)\big),
- \qquad \beta>0,
+ \E_{v\sim q}[A(h,v)]\\
+ -\beta\KL\big(q(\cdot\mid h)\Vert p_0(\cdot\mid h)\big),\quad \beta>0,
  \label{eq:kl_objective}
-\end{equation}
+\end{multline}
 whose closed-form optimizer is the exponential tilt $q^*(v\mid h)\propto p_0(v\mid h)\exp(A(h,v)/\beta)$ \citep{rafailov2023dpo}. Without a learned action-value function $A(h,v)$, we restrict attention to a two-parameter exponential reweighting family whose coefficients are driven online by execution feedback:
-\begin{equation}
+\begin{align}
  q_\phi(v\mid h)
- =\frac{p_0(v\mid h)^{\alpha(h)}\exp[-\lambda(h)c(v,h)]}{Z_\phi(h)},
- \quad
- Z_\phi(h)=\sum_{w\in\mathcal V}p_0(w\mid h)^{\alpha(h)}\exp[-\lambda(h)c(w,h)].
- \label{eq:tilt}
-\end{equation}
+ &=\frac{p_0(v\mid h)^{\alpha(h)}\exp[-\lambda(h)c(v,h)]}{Z_\phi(h)},
+ \label{eq:tilt}\\
+ Z_\phi(h)&=\sum_{w\in\mathcal V}p_0(w\mid h)^{\alpha(h)}\exp[-\lambda(h)c(w,h)].\nonumber
+\end{align}
 Equation~\eqref{eq:tilt} preserves the underlying model logits while rescaling probabilities through two orthogonal controls before renormalization: $\alpha(h)>0$ adjusts \emph{likelihood contrast} ($\alpha<1$ broadens the distribution relative to $p_0$; $\alpha>1$ sharpens it), and $\lambda(h)$ weights the serving engine's binary token-occurrence indicator $c(v,h)\in\{0,1\}$ (presence penalty). Differentiating the log-normalizer confirms their distinct moment effects:
-\begin{equation}
+\begin{align}
  \frac{\partial}{\partial\alpha}\E_q[\log p_0(v\mid h)]
- =\operatorname{Var}_q[\log p_0(v\mid h)],\qquad
+ &=\operatorname{Var}_q[\log p_0(v\mid h)],\nonumber\\
  \frac{\partial}{\partial\lambda}\E_q[c(v,h)]
- =-\operatorname{Var}_q[c(v,h)].
+ &=-\operatorname{Var}_q[c(v,h)].
  \label{eq:sensitivity}
-\end{equation}
+\end{align}
 Increasing $\alpha$ concentrates probability mass on already-likely tokens without changing token rankings, whereas increasing $\lambda$ suppresses previously emitted tokens and can reorder candidates.
 
 Crucially, Eq.~\eqref{eq:tilt} maps directly onto standard decoding parameters. Letting $\ell_v(h)$ be the raw model logit and $(T_0,\rho_0)$ the reference temperature and presence penalty for the current phase, the pre-truncation distributions
@@ -67,8 +66,7 @@ The controller inspects each newly completed action--observation cycle once and 
 
 Let $e_t=e_t^{\mathrm{err}}\lor e_t^{\mathrm{loop}}$. The intervention state tracks a remaining window $r_t\in\{0,\dots,W\}$, a bounded pressure scalar $u_t\in[0,1]$, and the most recent active error type $\kappa_t$:
 \begin{align}
- r_t&=\begin{cases}W,&e_t=1,\\\max(0,r_{t-1}-1),&e_t=0,\end{cases}
- &
+ r_t&=\begin{cases}W,&e_t=1,\\\max(0,r_{t-1}-1),&e_t=0,\end{cases}\nonumber\\
  u_t&=\begin{cases}\min(1,u_{t-1}+\eta),&e_t=1,\\\gamma u_{t-1},&e_t=0.\end{cases}
  \label{eq:state}
 \end{align}
@@ -79,13 +77,12 @@ When typed feedback is available, \emph{precision errors} (malformed arguments, 
 \subsection{Allocating adaptation between thought and action}
 \label{sec:channels}
 Let $(T_z^0,\rho_z^0)$ and $(T_a^0,\rho_a^0)$ denote the reference anchors for thought and action. When $r_t=0$, both channels decode at their anchors. During active exploratory recovery ($r_t>0$), phase-separated deployments broaden thought proportionally to $u_t$ while anchoring the action channel:
-\begin{equation}
- T_{z,t}=T_z^0+\Delta_Tu_t,\qquad
- \rho_{z,t}=\rho_z^0+\Delta_\rho u_t,
- \qquad
- (T_{a,t},\rho_{a,t})=(T_a^0,\rho_a^0).
+\begin{align}
+ T_{z,t}&=T_z^0+\Delta_Tu_t,\qquad
+ \rho_{z,t}=\rho_z^0+\Delta_\rho u_t,\nonumber\\
+ (T_{a,t},\rho_{a,t})&=(T_a^0,\rho_a^0).
  \label{eq:explore}
-\end{equation}
+\end{align}
 Terminal and orchestration deployments use anchor $(1.0,0.5)$ with $(\Delta_T,\Delta_\rho)=(0.25,0.75)$; the single-run Qwen3.5 AutomationBench reference uses $(0.6,0)$ for both anchors with $(\Delta_T,\Delta_\rho)=(0.45,0.25)$. For the three-seed Qwen3.5 AutomationBench evaluation, we use thought/action anchors $(0.6,0.3)$ and $(0.6,0)$ with increments $(0.45u,0.5u)$ and \emph{coupled} recovery (applying exploratory thought parameters to both channels during exploration, and $(0.4,0)$ to both during precision repair), alongside a bounded trigger after three consecutive API-search-only cycles.
 
 Under phase-separated typed precision repair, thought stays at its anchor while the action channel shifts to a lower-temperature setting $(T_a^{\mathrm{prec}},\rho_a^{\mathrm{prec}})$---$(0.8,0.25)$ for terminal tasks and $(0.2,0)$ for reference AutomationBench---concentrating mass on syntactically valid tool calls. Comparing phase-separated versus coupled control is an explicit empirical question we evaluate in Section~\ref{sec:ablation}.

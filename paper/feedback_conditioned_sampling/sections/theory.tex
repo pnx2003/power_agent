@@ -13,11 +13,11 @@ so that $q_\phi(v\mid h)=p_0(v\mid h)\exp(g_\phi(h,v))/Z_\phi(h)$.
 \begin{proposition}[Local variational characterization]
 \label{prop:variational}
 For any history $h$ with strictly positive reference probabilities $p_0(\cdot\mid h)>0$, $q_\phi(\cdot\mid h)$ is the unique maximizer of
-\begin{equation}
- \max_{q\in\Delta(\mathcal V)}\;\E_q[\widetilde A_\phi(h,v)]-\beta\KL(q\Vert p_0),
- \qquad \widetilde A_\phi(h,v)=\beta g_\phi(h,v),
+\begin{align}
+ \max_{q\in\Delta(\mathcal V)}\;&\E_q[\widetilde A_\phi(h,v)]-\beta\KL(q\Vert p_0),\nonumber\\
+ &\widetilde A_\phi(h,v)=\beta g_\phi(h,v),
  \label{eq:surrogate}
-\end{equation}
+\end{align}
 with optimal value $\beta\log Z_\phi(h)$.
 \end{proposition}
 For any target preference $A$ with regularized objective $J_A$ (Eq.~\eqref{eq:kl_objective}) and optimizer $q_A^*$, the same identity yields the exact suboptimality gap
@@ -33,12 +33,11 @@ Because each turn factorizes into thought and action, $q(z,a\mid h)=q_z(z\mid h)
 \begin{proposition}[Thought--action divergence decomposition]
 \label{prop:phase}
 For any two factorized reply policies $q$ and $p_0$,
-\begin{equation}
- \KL\big(q(z,a\mid h)\Vert p_0(z,a\mid h)\big)
- =\KL(q_z\Vert p_{0,z})+
- \E_{z\sim q_z}\Big[\KL\big(q_a(\cdot\mid h,z)\Vert p_{0,a}(\cdot\mid h,z)\big)\Big].
- \label{eq:phase_kl}
-\end{equation}
+\begin{align}
+ &\KL\big(q(z,a\mid h)\Vert p_0(z,a\mid h)\big)
+ =\KL(q_z\Vert p_{0,z})\label{eq:phase_kl}\\
+ &\quad+\E_{z\sim q_z}\Big[\KL\big(q_a(\cdot\mid h,z)\Vert p_{0,a}(\cdot\mid h,z)\big)\Big].\nonumber
+\end{align}
 In particular, anchoring the action channel ($q_a=p_{0,a}$) forces the second term to vanish identically for every sampled thought $z$.
 \end{proposition}
 During thought-only exploratory recovery, all distributional change goes into $\KL(q_z\Vert p_{0,z})$: the agent explores different reasoning paths (and thereby shifts the marginal action distribution $q(a\mid h)=\sum_z q_z(z\mid h)p_{0,a}(a\mid h,z)$) while preserving the reference conditional execution of each sampled plan. Conversely, precision repair channels the divergence exclusively into the conditional action policy.
@@ -51,11 +50,11 @@ Indexing all generated tokens across an episode by $j$, both $q_\phi$ and $p_0$ 
  \label{eq:path_ratio}
 \end{equation}
 Unlike globally normalized sequence-level power targets \citep{karan2026sampling}, an interactive local decoder retains history-dependent normalizers $Z_\phi(h_j)$ that evolve with every observation. Taking expectations under $q_\phi$ gives the additive trajectory divergence
-\begin{equation}
- \KL\big(q_\phi(\tau)\Vert p_0(\tau)\big)
+\begin{multline}
+ \KL\big(q_\phi(\tau)\Vert p_0(\tau)\big)\\
  =\E_{\tau\sim q_\phi}\sum_j\KL\big(q_\phi(\cdot\mid h_j)\Vert p_0(\cdot\mid h_j)\big).
  \label{eq:path_kl}
-\end{equation}
+\end{multline}
 
 \begin{proposition}[Local reweighting and finite-window trajectory bounds]
 \label{prop:bounds}

@@ -3,7 +3,7 @@
 \subsection{Proof of Proposition~\ref{prop:variational}}
 Fix a history and write $p(v)=p_0(v\mid h)$, $g(v)=g_\phi(h,v)$, and $Z=\sum_vp(v)e^{g(v)}$. For $q^*(v)=p(v)e^{g(v)}/Z$, direct expansion gives
 \begin{align}
- \E_q[\beta g(v)]-\beta\KL(q\Vert p)
+ \E_q[\beta g(v)]&-\beta\KL(q\Vert p)\nonumber\\
  &=\beta\sum_v q(v)\left[g(v)-\log\frac{q(v)}{p(v)}\right]\\
  &=\beta\log Z-\beta\KL(q\Vert q^*).
 \end{align}
@@ -18,17 +18,17 @@ For $F(\alpha,\lambda)=\log\sum_vp_0(v)^\alpha e^{-\lambda c(v)}$, its derivativ
 \subsection{Proof of Proposition~\ref{prop:phase}}
 Expanding the factorized reply density yields
 \begin{align}
- \KL(q(z,a)\Vert p(z,a))
+ &\KL(q(z,a)\Vert p(z,a))\nonumber\\
  &=\sum_{z,a}q_z(z)q_a(a\mid z)
  \left[\log\frac{q_z(z)}{p_z(z)}+\log\frac{q_a(a\mid z)}{p_a(a\mid z)}\right]\\
- &=\KL(q_z\Vert p_z)+\sum_zq_z(z)\KL(q_a(\cdot\mid z)\Vert p_a(\cdot\mid z)).
+ &=\KL(q_z\Vert p_z)+\!\sum_z q_z(z)\KL(q_a(\cdot\mid z)\Vert p_a(\cdot\mid z)).
 \end{align}
 When $q_a(\cdot\mid z)=p_a(\cdot\mid z)$, the second divergence vanishes for every $z$. The action marginal remains $q(a)=\sum_zq_z(z)p_a(a\mid z)$, which can differ from $p(a)$. The decomposition therefore specifies conditional execution preservation while allowing the sampled plan to change.
 
 \subsection{Trajectory ratio and chain rule}
 Represent termination by an absorbing end state and use the finite maximum token horizon. At every generated token, $q_\phi(y_j\mid h_j)/p_0(y_j\mid h_j)=\exp(g_\phi(h_j,y_j))/Z_\phi(h_j)$. Both policies use the same initial task distribution and environment conditional transitions. Multiplying the token ratios gives Eq.~\eqref{eq:path_ratio}; taking logarithms and expectation under $q_\phi$ gives
 \begin{align}
- \KL(q_\phi(\tau)\Vert p_0(\tau))
+ &\KL(q_\phi(\tau)\Vert p_0(\tau))\nonumber\\
  &=\E_{q_\phi}\sum_j\log\frac{q_\phi(y_j\mid h_j)}{p_0(y_j\mid h_j)}\\
  &=\E_{q_\phi}\sum_j\E_{y_j\sim q_\phi(\cdot\mid h_j)}
  \log\frac{q_\phi(y_j\mid h_j)}{p_0(y_j\mid h_j)},
@@ -175,4 +175,4 @@ The released result snapshot stores a single score and source record for each ta
 \section{Reproducibility Details}
 The implementation requires next-token sampling controls, access to public action outcomes, and a reasoning boundary for phase-specific decoding. It uses a bounded numerical recovery state and a task-local map of observed action--output signatures. Inference logs record the triggering event, active error type, pressure, remaining window, phase, parameters, generated tokens, and task identity. These fields support reconstruction of every intervention from the executed history. The controller itself performs no additional language-model call.
 
-To regenerate the manuscript's numerical assets, run \texttt{scripts/collect\_results.py}, \texttt{scripts/collect\_runtime.py}, \texttt{scripts/collect\_trace\_costs.py}, \texttt{scripts/collect\_baseline\_trace\_costs.py}, \texttt{scripts/collect\_uncertainty.py}, and \texttt{scripts/render\_assets.py} from the paper directory. The resulting snapshot contains complete results, pending cells, selected task-level outcomes, and the fixed task rosters. The LaTeX tables and scalar values are generated from that snapshot. The manuscript can then be built with a standard LaTeX/BibTeX toolchain or the supplied build script.
+To regenerate the manuscript's numerical assets, run the collection and rendering scripts in \texttt{scripts/} (\texttt{collect\_results.py}, \texttt{collect\_runtime.py}, \texttt{collect\_trace\_costs.py}, \texttt{collect\_baseline\_trace\_costs.py}, \texttt{collect\_uncertainty.py}, and \texttt{render\_assets.py}) from the paper directory. The resulting snapshot contains complete results, pending cells, selected task-level outcomes, and the fixed task rosters. The LaTeX tables and scalar values are generated from that snapshot. The manuscript can then be built with a standard LaTeX/BibTeX toolchain or the supplied build script.
