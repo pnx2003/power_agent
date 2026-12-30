@@ -288,30 +288,30 @@ def build_method_overview():
   <!-- =================================================================== -->
   <rect x="12" y="216" width="688" height="214" rx="12" fill="{ICE_BLUE}"/>
 
-  <!-- LEFT inside blue zone: Pale Cream "How (T, ρ) Are Adjusted" (3 crystal-clear cases!) -->
+  <!-- LEFT inside blue zone: Pale Cream Phase-Separated Channel Routing (clear + exact formulas!) -->
   <rect x="24" y="228" width="320" height="190" rx="8" fill="{CREAM}" stroke="#DFC883" stroke-width="0.95"/>
-  <text x="184" y="250" class="lbl-b" font-size="13.5" text-anchor="middle">How Decoding (<tspan class="math" font-size="14">T</tspan>, <tspan class="math" font-size="14">ρ</tspan>) Is Adjusted</text>
+  <text x="184" y="250" class="lbl-b" font-size="13.5" text-anchor="middle">Phase-Separated Channel Routing</text>
   <line x1="36" y1="260" x2="332" y2="260" stroke="#BFA96A" stroke-width="0.85"/>
 
-  <!-- Case 1: Error / Loop -> Broaden Thought, Anchor Action -->
-  <rect x="34" y="270" width="88" height="48" rx="4" fill="{CORAL_BG}" stroke="{DARK}" stroke-width="0.9"/>
-  <text x="78" y="290" class="lbl-b" font-size="12" text-anchor="middle">Error / Loop</text>
-  <text x="78" y="307" class="lbl" font-size="11" text-anchor="middle">Explore mode</text>
+  <!-- Case 1: Exploratory Recovery -->
+  <rect x="34" y="270" width="84" height="48" rx="4" fill="{CORAL_BG}" stroke="{DARK}" stroke-width="0.9"/>
+  <text x="76" y="290" class="lbl-b" font-size="12" text-anchor="middle">Exploratory</text>
+  <text x="76" y="307" class="lbl" font-size="10.8" text-anchor="middle">Error / Loop</text>
 
-  <text x="130" y="289" class="lbl" font-size="12.2"><tspan class="lbl-b">Thought:</tspan> <tspan class="lbl-b" style="fill:{RED_TXT}">Raise </tspan><tspan class="math" font-size="13" style="fill:{RED_TXT}">T</tspan><tspan class="lbl-b" style="fill:{RED_TXT}">↑, </tspan><tspan class="math" font-size="13" style="fill:{RED_TXT}">ρ</tspan><tspan class="lbl-b" style="fill:{RED_TXT}">↑</tspan> (+<tspan class="math" font-size="12.5">u</tspan><tspan dy="2" font-size="8.5" class="math-rm">t</tspan><tspan dy="-2">)</tspan></text>
-  <text x="130" y="310" class="lbl" font-size="12.2"><tspan class="lbl-b">Action:</tspan> Keep default anchor <tspan class="math" font-size="13">p</tspan><tspan dy="2" font-size="8.5" class="math-rm">0</tspan></text>
+  <text x="125" y="289" class="lbl" font-size="11.8"><tspan class="lbl-b">Thought:</tspan> <tspan class="math" font-size="12.6">T</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">z</tspan><tspan dy="-4.2" font-size="8.2" class="math-rm">0</tspan><tspan dy="2.4" class="math-rm">+Δ</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">T</tspan><tspan dy="-1.8" class="math" font-size="12.6">u</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">t</tspan><tspan dy="-1.8" class="math-rm">, </tspan><tspan class="math" font-size="12.6">ρ</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">z</tspan><tspan dy="-4.2" font-size="8.2" class="math-rm">0</tspan><tspan dy="2.4" class="math-rm">+Δ</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">ρ</tspan><tspan dy="-1.8" class="math" font-size="12.6">u</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">t</tspan></text>
+  <text x="125" y="310" class="lbl" font-size="11.8"><tspan class="lbl-b">Action:</tspan> Anchor (<tspan class="math" font-size="12.6">T</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">a</tspan><tspan dy="-4.2" font-size="8.2" class="math-rm">0</tspan><tspan dy="2.4" class="math-rm">, </tspan><tspan class="math" font-size="12.6">ρ</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">a</tspan><tspan dy="-4.2" font-size="8.2" class="math-rm">0</tspan><tspan dy="2.4">)</tspan></text>
 
-  <!-- Case 2: Syntax Error -> Anchor Thought, Sharpen Action -->
-  <rect x="34" y="328" width="88" height="48" rx="4" fill="{MINT}" stroke="{DARK}" stroke-width="0.9"/>
-  <text x="78" y="348" class="lbl-b" font-size="12" text-anchor="middle">Syntax Error</text>
-  <text x="78" y="365" class="lbl" font-size="11" text-anchor="middle">Precision mode</text>
+  <!-- Case 2: Precision Repair -->
+  <rect x="34" y="328" width="84" height="48" rx="4" fill="{MINT}" stroke="{DARK}" stroke-width="0.9"/>
+  <text x="76" y="348" class="lbl-b" font-size="12" text-anchor="middle">Precision</text>
+  <text x="76" y="365" class="lbl" font-size="10.8" text-anchor="middle">Syntax <tspan class="math" font-size="12">κ</tspan><tspan dy="1.8" font-size="8" class="math-rm">t</tspan></text>
 
-  <text x="130" y="347" class="lbl" font-size="12.2"><tspan class="lbl-b">Thought:</tspan> Keep default anchor <tspan class="math" font-size="13">p</tspan><tspan dy="2" font-size="8.5" class="math-rm">0</tspan></text>
-  <text x="130" y="368" class="lbl" font-size="12.2"><tspan class="lbl-b">Action:</tspan> <tspan class="lbl-b" style="fill:{GREEN_TXT}">Lower </tspan><tspan class="math" font-size="13" style="fill:{GREEN_TXT}">T</tspan><tspan class="lbl-b" style="fill:{GREEN_TXT}">↓</tspan> (strict format)</text>
+  <text x="125" y="347" class="lbl" font-size="11.8"><tspan class="lbl-b">Thought:</tspan> Anchor (<tspan class="math" font-size="12.6">T</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">z</tspan><tspan dy="-4.2" font-size="8.2" class="math-rm">0</tspan><tspan dy="2.4" class="math-rm">, </tspan><tspan class="math" font-size="12.6">ρ</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">z</tspan><tspan dy="-4.2" font-size="8.2" class="math-rm">0</tspan><tspan dy="2.4">)</tspan></text>
+  <text x="125" y="368" class="lbl" font-size="11.8"><tspan class="lbl-b">Action:</tspan> Sharpen (<tspan class="math" font-size="12.6">T</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">a</tspan><tspan dy="-4.2" font-size="8.2" class="math-rm">prec</tspan><tspan dy="2.4" class="math-rm">, </tspan><tspan class="math" font-size="12.6">ρ</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">a</tspan><tspan dy="-4.2" font-size="8.2" class="math-rm">prec</tspan><tspan dy="2.4">)</tspan></text>
 
   <!-- Case 3: Clean Turn -->
   <rect x="34" y="384" width="300" height="24" rx="4" fill="{WHITE}" stroke="#DFC883" stroke-width="0.85"/>
-  <text x="184" y="400.5" class="lbl" font-size="12" text-anchor="middle"><tspan class="lbl-b">Clean (</tspan><tspan class="math" font-size="13">r</tspan><tspan dy="2" font-size="8.5" class="math-rm">t</tspan><tspan dy="-2" class="lbl-b">=0):</tspan> Default anchor (<tspan class="math" font-size="13">T</tspan><tspan dy="2" font-size="8.5" class="math-rm">0</tspan><tspan dy="-2">, </tspan><tspan class="math" font-size="13">ρ</tspan><tspan dy="2" font-size="8.5" class="math-rm">0</tspan><tspan dy="-2">) · 1 call</tspan></text>
+  <text x="184" y="400.5" class="lbl" font-size="11.8" text-anchor="middle"><tspan class="lbl-b">Clean (</tspan><tspan class="math" font-size="12.8">r</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">t</tspan><tspan dy="-1.8" class="lbl-b">=0):</tspan> Both channels at anchor (<tspan class="math" font-size="12.8">T</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">0</tspan><tspan dy="-1.8">, </tspan><tspan class="math" font-size="12.8">ρ</tspan><tspan dy="1.8" font-size="8.2" class="math-rm">0</tspan><tspan dy="-1.8">)</tspan></text>
 
   <!-- Arrow LEFT: Bounded State -> Adjustment Rules -->
   <line x1="366" y1="322" x2="348" y2="322" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
@@ -337,9 +337,9 @@ def build_method_overview():
   <text x="488" y="324" class="lbl" font-size="11" text-anchor="middle">clean: ×γ</text>
   <text x="493" y="346" class="lbl-b" font-size="10.8" style="fill:{GREEN_TXT}" text-anchor="middle">reset p<tspan dy="1.5" font-size="8">0</tspan></text>
 
-  <!-- Simple, human-readable 2-line summary (no ugly min/max equations!) -->
-  <text x="449" y="379" class="lbl" font-size="11.2" text-anchor="middle"><tspan class="lbl-b">Error:</tspan> raise <tspan class="math" font-size="12">u</tspan><tspan dy="1.5" font-size="8" class="math-rm">t</tspan><tspan dy="-1.5">, set window </tspan><tspan class="math" font-size="12">W</tspan></text>
-  <text x="449" y="399" class="lbl" font-size="11.2" text-anchor="middle"><tspan class="lbl-b">Clean:</tspan> decay <tspan class="math" font-size="12">u</tspan><tspan dy="1.5" font-size="8" class="math-rm">t</tspan><tspan dy="-1.5"> → 0 (zero drift)</tspan></text>
+  <!-- Formal bounded-state update equations -->
+  <text x="449" y="379" class="math-rm" font-size="11.6" text-anchor="middle"><tspan class="math">e</tspan><tspan dy="1.8" font-size="8.2">t</tspan><tspan dy="-1.8">=1: </tspan><tspan class="math">r</tspan><tspan dy="1.8" font-size="8.2">t</tspan><tspan dy="-1.8">←</tspan><tspan class="math">W</tspan>, <tspan class="math">u</tspan><tspan dy="1.8" font-size="8.2">t</tspan><tspan dy="-1.8">←min(1,</tspan><tspan class="math">u</tspan><tspan dy="1.8" font-size="8.2">t−1</tspan><tspan dy="-1.8">+</tspan><tspan class="math">η</tspan>)</text>
+  <text x="449" y="400" class="math-rm" font-size="11.6" text-anchor="middle"><tspan class="math">e</tspan><tspan dy="1.8" font-size="8.2">t</tspan><tspan dy="-1.8">=0: </tspan><tspan class="math">r</tspan><tspan dy="1.8" font-size="8.2">t</tspan><tspan dy="-1.8">←max(0,</tspan><tspan class="math">r</tspan><tspan dy="1.8" font-size="8.2">t−1</tspan><tspan dy="-1.8">−1), </tspan><tspan class="math">γu</tspan><tspan dy="1.8" font-size="8.2">t−1</tspan></text>
 
   <!-- Arrow LEFT: Public Feedback -> Controller -->
   <line x1="554" y1="322" x2="536" y2="322" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
@@ -359,7 +359,7 @@ def build_method_overview():
   <text x="622" y="368" class="lbl-b" font-size="12" text-anchor="middle">Syntax Type (<tspan class="math" font-size="12.5">κ</tspan><tspan dy="1.5" font-size="8" class="math-rm">t</tspan><tspan dy="-1.5">)</tspan></text>
   <text x="622" y="384" class="lbl" font-size="11" text-anchor="middle">bad JSON / args</text>
 
-  <text x="622" y="410" class="lbl" font-size="11.2" text-anchor="middle">Public outputs only</text>
+  <text x="622" y="411" class="math-rm" font-size="12.2" text-anchor="middle"><tspan class="math">e</tspan><tspan dy="1.8" font-size="8.5">t</tspan><tspan dy="-1.8"> = </tspan><tspan class="math">e</tspan><tspan dy="1.8" font-size="8.5">t</tspan><tspan dy="-4.2" font-size="8.5">err</tspan><tspan dy="2.4"> ∨ </tspan><tspan class="math">e</tspan><tspan dy="1.8" font-size="8.5">t</tspan><tspan dy="-4.2" font-size="8.5">loop</tspan></text>
 
   <!-- Vertical control/feedback arrows rendered ON TOP of pale-blue box -->
   <line x1="257" y1="228" x2="257" y2="143" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
@@ -372,7 +372,7 @@ def build_method_overview():
   <text x="724" y="24" class="hdr" font-size="16.5">(b) Distribution Shaping</text>
 
   <!-- Graph 1: Exploratory Recovery -->
-  <text x="726" y="51" class="lbl-b" font-size="12.8">Error / Loop → Broaden Thought (<tspan class="math" font-size="13.5">T</tspan>↑, <tspan class="math" font-size="13.5">ρ</tspan>↑)</text>
+  <text x="726" y="51" class="lbl-b" font-size="12.8">Exploratory (Thought, <tspan class="math" font-size="13.8">α</tspan>&lt;1, <tspan class="math" font-size="13.8">λ</tspan>&gt;0)</text>
   <line x1="732" y1="134" x2="976" y2="134" stroke="{BLK}" stroke-width="1.2" marker-end="url(#arr-sm)"/>
   <line x1="732" y1="134" x2="732" y2="60" stroke="{BLK}" stroke-width="1.2" marker-end="url(#arr-sm)"/>
 
@@ -386,7 +386,7 @@ def build_method_overview():
   <line x1="908" y1="86" x2="908" y2="134" stroke="{BLK}" stroke-width="0.95" stroke-dasharray="3,2.5"/>
   <line x1="908" y1="120" x2="908" y2="97" stroke="{RED_TXT}" stroke-width="1.7" marker-end="url(#arr-red)"/>
 
-  <text x="854" y="75" class="lbl" font-size="11.5" text-anchor="middle">Static <tspan class="math" font-size="12.5">T</tspan>↓ (stuck)</text>
+  <text x="854" y="75" class="lbl" font-size="11.5" text-anchor="middle">Static <tspan class="math" font-size="12.5">α</tspan>&gt;1</text>
   <line x1="818" y1="72" x2="806" y2="76" stroke="{DARK}" stroke-width="0.95"/>
   <text x="942" y="84" class="lbl-b" font-size="11.5" style="fill:{RED_TXT}" text-anchor="middle">lifts fix</text>
 
@@ -394,7 +394,7 @@ def build_method_overview():
   <text x="908" y="151" class="lbl" font-size="12" text-anchor="middle"><tspan class="math" font-size="13">z</tspan><tspan dy="2" font-size="8.5" class="math-rm">repair</tspan><tspan dy="-2"> (new)</tspan></text>
 
   <!-- Graph 2: Precision Repair -->
-  <text x="726" y="182" class="lbl-b" font-size="12.8">Syntax Error → Sharpen Action (<tspan class="math" font-size="13.5">T</tspan>↓)</text>
+  <text x="726" y="182" class="lbl-b" font-size="12.8">Precision (Action, <tspan class="math" font-size="13.8">α</tspan>&gt;1)</text>
   <line x1="732" y1="258" x2="976" y2="258" stroke="{BLK}" stroke-width="1.2" marker-end="url(#arr-sm)"/>
   <line x1="732" y1="258" x2="732" y2="192" stroke="{BLK}" stroke-width="1.2" marker-end="url(#arr-sm)"/>
 
