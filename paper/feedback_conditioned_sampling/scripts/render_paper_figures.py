@@ -94,11 +94,11 @@ def density_curve_paths(x0: float, y0: float, w: float, h: float, fn):
 
 def build_method_overview():
     """Render Figure 1 in authentic academic Illustrator style with:
+    - Concrete, self-explanatory labels (no cryptic symbol soup)
     - Unified Helvetica Neue (labels) + STIXGeneral (LaTeX-grade math)
-    - Uniformly larger ACL-compliant font sizes (min 12px on 980px canvas)
     - 100% planar clockwise loop with ZERO crossing lines
     """
-    W, H = 980, 434
+    W, H = 990, 442
 
     BLK = "#111111"
     DARK = "#2B2B2B"
@@ -112,20 +112,23 @@ def build_method_overview():
     GAUSS_RED = "#F27970"
     GAUSS_GREEN = "#62B88B"
     SNOW_BLUE = "#2E6FD1"
+    RED_TXT = "#B91C1C"
+    BLUE_TXT = "#1D4ED8"
+    GREEN_TXT = "#15803D"
 
-    # Panel (a) Sparkline in Bounded State (x=378..510, baseline y=346, peak y=306)
+    # Panel (a) Sparkline in Bounded State (x=384..514, baseline y=354, peak y=312)
     spark_pts = [
-        (380, 346), (392, 346),
-        (392, 326), (408, 326),
-        (408, 306), (428, 306),
-        (428, 320), (444, 320),
-        (444, 333), (460, 333),
-        (460, 346), (504, 346),
+        (386, 354), (398, 354),
+        (398, 333), (414, 333),
+        (414, 312), (434, 312),
+        (434, 327), (450, 327),
+        (450, 340), (466, 340),
+        (466, 354), (510, 354),
     ]
     spark_d = "M " + " L ".join(f"{x},{y}" for x, y in spark_pts)
-    spark_fill = "M 380,346 L " + " L ".join(f"{x},{y}" for x, y in spark_pts) + " L 504,346 Z"
+    spark_fill = "M 386,354 L " + " L ".join(f"{x},{y}" for x, y in spark_pts) + " L 510,354 Z"
 
-    # Panel (b) Top Graph: Exploratory Recovery (x=728..960, w=232, baseline y=134, h=64)
+    # Panel (b) Top Graph: Exploratory Recovery (x=736..968, w=232, baseline y=134, h=64)
     def p0_exp(u):
         return 0.88 * math.exp(-((u - 0.28) / 0.12) ** 2) + 0.18 * math.exp(-((u - 0.74) / 0.13) ** 2)
 
@@ -135,19 +138,19 @@ def build_method_overview():
     def stat_exp(u):
         return 0.99 * math.exp(-((u - 0.28) / 0.068) ** 2) + 0.03 * math.exp(-((u - 0.74) / 0.09) ** 2)
 
-    p0_e_s, p0_e_f = density_curve_paths(728, 134, 232, 64, p0_exp)
-    fq_e_s, fq_e_f = density_curve_paths(728, 134, 232, 64, fcd_exp)
-    st_e_s, _ = density_curve_paths(728, 134, 232, 64, stat_exp)
+    p0_e_s, p0_e_f = density_curve_paths(736, 134, 232, 64, p0_exp)
+    fq_e_s, fq_e_f = density_curve_paths(736, 134, 232, 64, fcd_exp)
+    st_e_s, _ = density_curve_paths(736, 134, 232, 64, stat_exp)
 
-    # Panel (b) Middle Graph: Precision Repair (x=728..960, w=232, baseline y=256, h=62)
+    # Panel (b) Middle Graph: Precision Repair (x=736..968, w=232, baseline y=258, h=62)
     def p0_prc(u):
         return 0.56 * math.exp(-((u - 0.30) / 0.15) ** 2) + 0.30 * math.exp(-((u - 0.68) / 0.17) ** 2)
 
     def fcd_prc(u):
         return 0.96 * math.exp(-((u - 0.30) / 0.078) ** 2) + 0.05 * math.exp(-((u - 0.68) / 0.13) ** 2)
 
-    p0_p_s, p0_p_f = density_curve_paths(728, 256, 232, 62, p0_prc)
-    fq_p_s, fq_p_f = density_curve_paths(728, 256, 232, 62, fcd_prc)
+    p0_p_s, p0_p_f = density_curve_paths(736, 258, 232, 62, p0_prc)
+    fq_p_s, fq_p_f = density_curve_paths(736, 258, 232, 62, fcd_prc)
 
     def snowflake_svg(cx, cy, r=7.0):
         lines = []
@@ -181,7 +184,7 @@ def build_method_overview():
       <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="{BLK}"/>
     </marker>
     <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#C0392B"/>
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="{RED_TXT}"/>
     </marker>
   </defs>
 
@@ -189,17 +192,17 @@ def build_method_overview():
   <rect x="0" y="0" width="{W}" height="{H}" fill="{WHITE}"/>
 
   <!-- Vertical panel divider -->
-  <line x1="704" y1="8" x2="704" y2="426" stroke="#B0B7C3" stroke-width="1.0"/>
+  <line x1="712" y1="8" x2="712" y2="434" stroke="#B0B7C3" stroke-width="1.0"/>
 
   <!-- =================================================================== -->
   <!-- PANEL (a): Online Feedback-Conditioned Decoding                     -->
   <!-- =================================================================== -->
   <text x="12" y="24" class="hdr" font-size="16.5">(a) Online Feedback-Conditioned Decoding (FCD)</text>
 
-  <!-- Clean top return loop: o_t -> History h_t+1 (generous headroom, zero crowding) -->
-  <path d="M 615 88 L 615 46 L 68 46 L 68 72" fill="none" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
-  <rect x="266" y="36" width="166" height="20" fill="{WHITE}"/>
-  <text x="349" y="50.5" class="lbl" font-size="12.5" text-anchor="middle">Append (<tspan class="math" font-size="13.5">z</tspan><tspan dy="2" font-size="9.5" class="math-rm">t</tspan><tspan dy="-2">, </tspan><tspan class="math" font-size="13.5">a</tspan><tspan dy="2" font-size="9.5" class="math-rm">t</tspan><tspan dy="-2">, </tspan><tspan class="math" font-size="13.5">o</tspan><tspan dy="2" font-size="9.5" class="math-rm">t</tspan><tspan dy="-2">) → </tspan><tspan class="math" font-size="13.5">h</tspan><tspan dy="2" font-size="9.5" class="math-rm">t+1</tspan></text>
+  <!-- Clean top return loop: o_t -> History h_t+1 -->
+  <path d="M 622 88 L 622 46 L 68 46 L 68 72" fill="none" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
+  <rect x="262" y="36" width="176" height="20" fill="{WHITE}"/>
+  <text x="350" y="50.5" class="lbl" font-size="12.5" text-anchor="middle">Append (<tspan class="math" font-size="13.5">z</tspan><tspan dy="2" font-size="9.5" class="math-rm">t</tspan><tspan dy="-2">, </tspan><tspan class="math" font-size="13.5">a</tspan><tspan dy="2" font-size="9.5" class="math-rm">t</tspan><tspan dy="-2">, </tspan><tspan class="math" font-size="13.5">o</tspan><tspan dy="2" font-size="9.5" class="math-rm">t</tspan><tspan dy="-2">) → </tspan><tspan class="math" font-size="13.5">h</tspan><tspan dy="2" font-size="9.5" class="math-rm">t+1</tspan></text>
 
   <!-- 1. Input History Strip -->
   <text x="68" y="87" class="lbl-b" font-size="13" text-anchor="middle">History <tspan class="math" font-size="14">h</tspan><tspan dy="2" font-size="9.5" class="math-rm">t</tspan></text>
@@ -233,137 +236,145 @@ def build_method_overview():
   <line x1="266" y1="117" x2="248" y2="135" stroke="{BLK}" stroke-width="1.15"/>
   <text x="255" y="96" class="lbl-b" font-size="12.5" text-anchor="middle">Reweight <tspan class="math" font-size="13.5">q</tspan><tspan dy="2" font-size="9.5" class="math">φ</tspan></text>
 
-  <!-- Arrow Reweight -> Single-Turn Generation -->
-  <line x1="270.5" y1="126" x2="290" y2="126" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
+  <!-- Arrow Reweight -> Phase-Separated Generation -->
+  <line x1="270.5" y1="126" x2="292" y2="126" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
 
-  <!-- 4. Phase-Separated Decoding Output -->
-  <text x="396" y="87" class="lbl-b" font-size="13" text-anchor="middle">Single-Turn Generation (Prefix Reuse)</text>
-  <rect x="294" y="95" width="204" height="68" rx="6" fill="none" stroke="{DASH_GRAY}" stroke-width="1.05" stroke-dasharray="4,3"/>
+  <!-- 4. Phase-Separated Decoding Output (explicit 2-stage split at </think>) -->
+  <text x="398" y="87" class="lbl-b" font-size="13" text-anchor="middle">Split at &lt;/think&gt; (Reuse Prefix)</text>
+  <rect x="296" y="95" width="204" height="68" rx="6" fill="none" stroke="{DASH_GRAY}" stroke-width="1.05" stroke-dasharray="4,3"/>
 
-  <rect x="302" y="107" width="22" height="27" fill="{ICE_BLUE}" stroke="{DARK}" stroke-width="0.95"/>
-  <text x="313" y="125" class="math" font-size="13" text-anchor="middle">z<tspan dy="2" font-size="9" class="math-rm">1</tspan></text>
-  <text x="333" y="124" class="lbl" font-size="13" text-anchor="middle">…</text>
-  <rect x="342" y="107" width="24" height="27" fill="{ICE_BLUE}" stroke="{DARK}" stroke-width="0.95"/>
-  <text x="354" y="125" class="math" font-size="13" text-anchor="middle">z<tspan dy="2" font-size="9" class="math-rm">m</tspan></text>
-  <text x="334" y="152" class="lbl" font-size="12" text-anchor="middle">Thought <tspan class="math" font-size="13">z</tspan><tspan dy="2" font-size="9" class="math-rm">t</tspan></text>
+  <rect x="304" y="107" width="22" height="27" fill="{ICE_BLUE}" stroke="{DARK}" stroke-width="0.95"/>
+  <text x="315" y="125" class="math" font-size="13" text-anchor="middle">z<tspan dy="2" font-size="9" class="math-rm">1</tspan></text>
+  <text x="335" y="124" class="lbl" font-size="13" text-anchor="middle">…</text>
+  <rect x="344" y="107" width="24" height="27" fill="{ICE_BLUE}" stroke="{DARK}" stroke-width="0.95"/>
+  <text x="356" y="125" class="math" font-size="13" text-anchor="middle">z<tspan dy="2" font-size="9" class="math-rm">m</tspan></text>
+  <text x="336" y="152" class="lbl" font-size="12" text-anchor="middle">Thought <tspan class="math" font-size="13">z</tspan><tspan dy="2" font-size="9" class="math-rm">t</tspan></text>
 
-  <line x1="396" y1="99" x2="396" y2="159" stroke="{BLK}" stroke-width="1.15" stroke-dasharray="3,2.5"/>
-  <rect x="370" y="111" width="52" height="19" rx="3" fill="{WHITE}" stroke="{BLK}" stroke-width="0.95"/>
-  <text x="396" y="124" class="mono" font-size="9.5" font-weight="700" text-anchor="middle">&lt;/think&gt;</text>
+  <line x1="398" y1="99" x2="398" y2="159" stroke="{BLK}" stroke-width="1.15" stroke-dasharray="3,2.5"/>
+  <rect x="372" y="111" width="52" height="19" rx="3" fill="{WHITE}" stroke="{BLK}" stroke-width="0.95"/>
+  <text x="398" y="124" class="mono" font-size="9.5" font-weight="700" text-anchor="middle">&lt;/think&gt;</text>
 
-  <rect x="426" y="107" width="22" height="27" fill="{MINT}" stroke="{DARK}" stroke-width="0.95"/>
-  <text x="437" y="125" class="math" font-size="13" text-anchor="middle">a<tspan dy="2" font-size="9" class="math-rm">1</tspan></text>
-  <text x="457" y="124" class="lbl" font-size="13" text-anchor="middle">…</text>
-  <rect x="466" y="107" width="24" height="27" fill="{MINT}" stroke="{DARK}" stroke-width="0.95"/>
-  <text x="478" y="125" class="math" font-size="13" text-anchor="middle">a<tspan dy="2" font-size="9" class="math-rm">k</tspan></text>
-  <text x="458" y="152" class="lbl" font-size="12" text-anchor="middle">Action <tspan class="math" font-size="13">a</tspan><tspan dy="2" font-size="9" class="math-rm">t</tspan></text>
+  <rect x="428" y="107" width="22" height="27" fill="{MINT}" stroke="{DARK}" stroke-width="0.95"/>
+  <text x="439" y="125" class="math" font-size="13" text-anchor="middle">a<tspan dy="2" font-size="9" class="math-rm">1</tspan></text>
+  <text x="459" y="124" class="lbl" font-size="13" text-anchor="middle">…</text>
+  <rect x="468" y="107" width="24" height="27" fill="{MINT}" stroke="{DARK}" stroke-width="0.95"/>
+  <text x="480" y="125" class="math" font-size="13" text-anchor="middle">a<tspan dy="2" font-size="9" class="math-rm">k</tspan></text>
+  <text x="460" y="152" class="lbl" font-size="12" text-anchor="middle">Action <tspan class="math" font-size="13">a</tspan><tspan dy="2" font-size="9" class="math-rm">t</tspan></text>
 
   <!-- Arrow Generation -> Sandbox -->
-  <line x1="498" y1="126" x2="516" y2="126" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
+  <line x1="500" y1="126" x2="517" y2="126" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
 
-  <!-- 5. Sandbox + Stacked Observation Cards (aligned at x=615 directly over Public Feedback!) -->
-  <rect x="514" y="104" width="66" height="44" rx="5" fill="{WHITE}" stroke="{BLK}" stroke-width="1.2"/>
-  <text x="547" y="123" class="lbl-b" font-size="12.5" text-anchor="middle">Sandbox</text>
-  <text x="547" y="140" class="lbl" font-size="12" text-anchor="middle">Exec <tspan class="math" font-size="13">a</tspan><tspan dy="2" font-size="9" class="math-rm">t</tspan></text>
+  <!-- 5. Sandbox + Stacked Observation Cards (aligned at x=622 directly over Public Feedback!) -->
+  <rect x="521" y="104" width="66" height="44" rx="5" fill="{WHITE}" stroke="{BLK}" stroke-width="1.2"/>
+  <text x="554" y="123" class="lbl-b" font-size="12.5" text-anchor="middle">Sandbox</text>
+  <text x="554" y="140" class="lbl" font-size="12" text-anchor="middle">Exec <tspan class="math" font-size="13">a</tspan><tspan dy="2" font-size="9" class="math-rm">t</tspan></text>
 
-  <line x1="580" y1="126" x2="594" y2="126" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
+  <line x1="587" y1="126" x2="601" y2="126" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
 
-  <!-- Stacked observation cards centered at x=615 -->
-  <rect x="604" y="96" width="38" height="44" rx="4" fill="{WHITE}" stroke="{DARK}" stroke-width="0.95"/>
-  <rect x="600" y="100" width="38" height="44" rx="4" fill="#FFF8DC" stroke="{DARK}" stroke-width="0.95"/>
-  <rect x="596" y="104" width="38" height="44" rx="4" fill="{GOLD}" stroke="{DARK}" stroke-width="1.05"/>
-  <text x="615" y="131" class="math" font-size="15.5" font-weight="700" text-anchor="middle">o<tspan dy="2" font-size="10.5" class="math-rm">t</tspan></text>
-  <text x="615" y="164" class="lbl" font-size="12" text-anchor="middle">Public Obs</text>
+  <rect x="611" y="96" width="38" height="44" rx="4" fill="{WHITE}" stroke="{DARK}" stroke-width="0.95"/>
+  <rect x="607" y="100" width="38" height="44" rx="4" fill="#FFF8DC" stroke="{DARK}" stroke-width="0.95"/>
+  <rect x="603" y="104" width="38" height="44" rx="4" fill="{GOLD}" stroke="{DARK}" stroke-width="1.05"/>
+  <text x="622" y="131" class="math" font-size="15.5" font-weight="700" text-anchor="middle">o<tspan dy="2" font-size="10.5" class="math-rm">t</tspan></text>
+  <text x="622" y="164" class="lbl" font-size="12" text-anchor="middle">Public Obs</text>
 
-  <!-- Formula strip nestled cleanly in open pocket between x=272..596 -->
-  <rect x="272" y="176" width="324" height="28" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
-  <text x="434" y="194.5" class="math-rm" font-size="13" text-anchor="middle">
+  <!-- Formula strip nestled cleanly in open pocket between x=272..602 -->
+  <rect x="272" y="176" width="330" height="28" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="437" y="194.5" class="math-rm" font-size="13" text-anchor="middle">
     <tspan class="math">q</tspan><tspan dy="2" font-size="9" class="math">φ</tspan><tspan dy="-2">(</tspan><tspan class="math">v</tspan>|<tspan class="math">h</tspan>) ∝ <tspan class="math">p</tspan><tspan dy="2" font-size="9">0</tspan><tspan dy="-2">(</tspan><tspan class="math">v</tspan>|<tspan class="math">h</tspan>)<tspan dy="-4.5" font-size="9.5" class="math">α</tspan><tspan dy="4.5"> exp[−</tspan><tspan class="math">λc</tspan>(<tspan class="math">v</tspan>,<tspan class="math">h</tspan>)],  <tspan class="math">α</tspan>=<tspan class="math">T</tspan><tspan dy="2" font-size="9">0</tspan><tspan dy="-2">/</tspan><tspan class="math">T</tspan>, <tspan class="math">λ</tspan>=(<tspan class="math">ρ</tspan>−<tspan class="math">ρ</tspan><tspan dy="2" font-size="9">0</tspan><tspan dy="-2">)/</tspan><tspan class="math">T</tspan>
   </text>
 
   <!-- =================================================================== -->
   <!-- BOTTOM PALE-BLUE HIGHLIGHT ZONE (Right -> Left Clockwise Flow!)     -->
   <!-- =================================================================== -->
-  <rect x="12" y="214" width="680" height="208" rx="12" fill="{ICE_BLUE}"/>
+  <rect x="12" y="216" width="688" height="214" rx="12" fill="{ICE_BLUE}"/>
 
-  <!-- LEFT inside blue zone: Pale Cream Channel Routing (directly under Reweight!) -->
-  <rect x="24" y="226" width="314" height="184" rx="8" fill="{CREAM}" stroke="#DFC883" stroke-width="0.95"/>
-  <text x="181" y="248" class="lbl-b" font-size="13.5" text-anchor="middle">Phase-Separated Channel Routing</text>
-  <line x1="36" y1="258" x2="326" y2="258" stroke="#BFA96A" stroke-width="0.85"/>
+  <!-- LEFT inside blue zone: Pale Cream "How (T, ρ) Are Adjusted" (3 crystal-clear cases!) -->
+  <rect x="24" y="228" width="320" height="190" rx="8" fill="{CREAM}" stroke="#DFC883" stroke-width="0.95"/>
+  <text x="184" y="250" class="lbl-b" font-size="13.5" text-anchor="middle">How Decoding (<tspan class="math" font-size="14">T</tspan>, <tspan class="math" font-size="14">ρ</tspan>) Is Adjusted</text>
+  <line x1="36" y1="260" x2="332" y2="260" stroke="#BFA96A" stroke-width="0.85"/>
 
-  <!-- Row 1: Exploratory -->
-  <rect x="34" y="268" width="84" height="48" rx="4" fill="{ICE_BLUE}" stroke="{DARK}" stroke-width="0.9"/>
-  <text x="76" y="289" class="lbl-b" font-size="12" text-anchor="middle">Exploratory</text>
-  <text x="76" y="306" class="math-rm" font-size="11.5" text-anchor="middle">(<tspan class="math">e</tspan><tspan dy="2" font-size="8">t</tspan><tspan dy="-4.5" font-size="8">err</tspan><tspan dy="2.5"> / </tspan><tspan class="math">e</tspan><tspan dy="2" font-size="8">t</tspan><tspan dy="-4.5" font-size="8">loop</tspan><tspan dy="2.5">)</tspan></text>
+  <!-- Case 1: Error / Loop -> Broaden Thought, Anchor Action -->
+  <rect x="34" y="270" width="88" height="48" rx="4" fill="{CORAL_BG}" stroke="{DARK}" stroke-width="0.9"/>
+  <text x="78" y="290" class="lbl-b" font-size="12" text-anchor="middle">Error / Loop</text>
+  <text x="78" y="307" class="lbl" font-size="11" text-anchor="middle">Explore mode</text>
 
-  <text x="126" y="287" class="lbl" font-size="12.2"><tspan class="lbl-b">Thought:</tspan> <tspan class="math" font-size="13">T</tspan><tspan dy="2" font-size="8.5" class="math-rm">z</tspan><tspan dy="-4.5" font-size="8.5" class="math-rm">0</tspan><tspan dy="2.5" class="math-rm">+Δ</tspan><tspan dy="2" font-size="8.5" class="math-rm">T</tspan><tspan dy="-2" class="math" font-size="13">u</tspan><tspan dy="2" font-size="8.5" class="math-rm">t</tspan><tspan dy="-2" class="math-rm">, </tspan><tspan class="math" font-size="13">ρ</tspan><tspan dy="2" font-size="8.5" class="math-rm">z</tspan><tspan dy="-4.5" font-size="8.5" class="math-rm">0</tspan><tspan dy="2.5" class="math-rm">+Δ</tspan><tspan dy="2" font-size="8.5" class="math-rm">ρ</tspan><tspan dy="-2" class="math" font-size="13">u</tspan><tspan dy="2" font-size="8.5" class="math-rm">t</tspan></text>
-  <text x="126" y="308" class="lbl" font-size="12.2"><tspan class="lbl-b">Action:</tspan> Anchor (<tspan class="math" font-size="13">T</tspan><tspan dy="2" font-size="8.5" class="math-rm">a</tspan><tspan dy="-4.5" font-size="8.5" class="math-rm">0</tspan><tspan dy="2.5" class="math-rm">, </tspan><tspan class="math" font-size="13">ρ</tspan><tspan dy="2" font-size="8.5" class="math-rm">a</tspan><tspan dy="-4.5" font-size="8.5" class="math-rm">0</tspan><tspan dy="2.5">)</tspan></text>
+  <text x="130" y="289" class="lbl" font-size="12.2"><tspan class="lbl-b">Thought:</tspan> <tspan class="lbl-b" style="fill:{RED_TXT}">Raise </tspan><tspan class="math" font-size="13" style="fill:{RED_TXT}">T</tspan><tspan class="lbl-b" style="fill:{RED_TXT}">↑, </tspan><tspan class="math" font-size="13" style="fill:{RED_TXT}">ρ</tspan><tspan class="lbl-b" style="fill:{RED_TXT}">↑</tspan> (+<tspan class="math" font-size="12.5">u</tspan><tspan dy="2" font-size="8.5" class="math-rm">t</tspan><tspan dy="-2">)</tspan></text>
+  <text x="130" y="310" class="lbl" font-size="12.2"><tspan class="lbl-b">Action:</tspan> Keep default anchor <tspan class="math" font-size="13">p</tspan><tspan dy="2" font-size="8.5" class="math-rm">0</tspan></text>
 
-  <!-- Row 2: Precision -->
-  <rect x="34" y="326" width="84" height="48" rx="4" fill="{MINT}" stroke="{DARK}" stroke-width="0.9"/>
-  <text x="76" y="347" class="lbl-b" font-size="12" text-anchor="middle">Precision</text>
-  <text x="76" y="364" class="lbl" font-size="11.5" text-anchor="middle">(syntax <tspan class="math" font-size="12.5">κ</tspan><tspan dy="2" font-size="8.5" class="math-rm">t</tspan><tspan dy="-2">)</tspan></text>
+  <!-- Case 2: Syntax Error -> Anchor Thought, Sharpen Action -->
+  <rect x="34" y="328" width="88" height="48" rx="4" fill="{MINT}" stroke="{DARK}" stroke-width="0.9"/>
+  <text x="78" y="348" class="lbl-b" font-size="12" text-anchor="middle">Syntax Error</text>
+  <text x="78" y="365" class="lbl" font-size="11" text-anchor="middle">Precision mode</text>
 
-  <text x="126" y="345" class="lbl" font-size="12.2"><tspan class="lbl-b">Thought:</tspan> Anchor (<tspan class="math" font-size="13">T</tspan><tspan dy="2" font-size="8.5" class="math-rm">z</tspan><tspan dy="-4.5" font-size="8.5" class="math-rm">0</tspan><tspan dy="2.5" class="math-rm">, </tspan><tspan class="math" font-size="13">ρ</tspan><tspan dy="2" font-size="8.5" class="math-rm">z</tspan><tspan dy="-4.5" font-size="8.5" class="math-rm">0</tspan><tspan dy="2.5">)</tspan></text>
-  <text x="126" y="366" class="lbl" font-size="12.2"><tspan class="lbl-b">Action:</tspan> Sharpen (<tspan class="math" font-size="13">T</tspan><tspan dy="2" font-size="8.5" class="math-rm">a</tspan><tspan dy="-4.5" font-size="8.5" class="math-rm">prec</tspan><tspan dy="2.5" class="math-rm">, </tspan><tspan class="math" font-size="13">ρ</tspan><tspan dy="2" font-size="8.5" class="math-rm">a</tspan><tspan dy="-4.5" font-size="8.5" class="math-rm">prec</tspan><tspan dy="2.5">)</tspan></text>
+  <text x="130" y="347" class="lbl" font-size="12.2"><tspan class="lbl-b">Thought:</tspan> Keep default anchor <tspan class="math" font-size="13">p</tspan><tspan dy="2" font-size="8.5" class="math-rm">0</tspan></text>
+  <text x="130" y="368" class="lbl" font-size="12.2"><tspan class="lbl-b">Action:</tspan> <tspan class="lbl-b" style="fill:{GREEN_TXT}">Lower </tspan><tspan class="math" font-size="13" style="fill:{GREEN_TXT}">T</tspan><tspan class="lbl-b" style="fill:{GREEN_TXT}">↓</tspan> (strict format)</text>
 
-  <text x="181" y="397" class="lbl" font-size="12" text-anchor="middle">When <tspan class="math" font-size="13">r</tspan><tspan dy="2" font-size="9" class="math-rm">t</tspan><tspan dy="-2">=0: revert both channels to anchor </tspan><tspan class="math" font-size="13">p</tspan><tspan dy="2" font-size="9" class="math-rm">0</tspan></text>
+  <!-- Case 3: Clean Turn -->
+  <rect x="34" y="384" width="300" height="24" rx="4" fill="{WHITE}" stroke="#DFC883" stroke-width="0.85"/>
+  <text x="184" y="400.5" class="lbl" font-size="12" text-anchor="middle"><tspan class="lbl-b">Clean (</tspan><tspan class="math" font-size="13">r</tspan><tspan dy="2" font-size="8.5" class="math-rm">t</tspan><tspan dy="-2" class="lbl-b">=0):</tspan> Default anchor (<tspan class="math" font-size="13">T</tspan><tspan dy="2" font-size="8.5" class="math-rm">0</tspan><tspan dy="-2">, </tspan><tspan class="math" font-size="13">ρ</tspan><tspan dy="2" font-size="8.5" class="math-rm">0</tspan><tspan dy="-2">) · 1 call</tspan></text>
 
-  <!-- Arrow LEFT: Bounded State -> Channel Routing -->
-  <line x1="360" y1="318" x2="342" y2="318" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
+  <!-- Arrow LEFT: Bounded State -> Adjustment Rules -->
+  <line x1="366" y1="322" x2="348" y2="322" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
 
-  <!-- CENTER inside blue zone: Bounded State (r_t, u_t) -->
-  <rect x="360" y="226" width="166" height="184" rx="8" fill="{WHITE}" stroke="#9BB5D6" stroke-width="0.95"/>
-  <text x="443" y="248" class="lbl-b" font-size="13.5" text-anchor="middle">Bounded State (<tspan class="math" font-size="14">r</tspan><tspan dy="2" font-size="9.5" class="math-rm">t</tspan><tspan dy="-2">, </tspan><tspan class="math" font-size="14">u</tspan><tspan dy="2" font-size="9.5" class="math-rm">t</tspan><tspan dy="-2">)</tspan></text>
+  <!-- CENTER inside blue zone: Bounded State (r_t, u_t) — Plain self-explanatory sparkline! -->
+  <rect x="366" y="228" width="166" height="190" rx="8" fill="{WHITE}" stroke="#9BB5D6" stroke-width="0.95"/>
+  <text x="449" y="250" class="lbl-b" font-size="13.5" text-anchor="middle">Controller (<tspan class="math" font-size="14">r</tspan><tspan dy="2" font-size="9.5" class="math-rm">t</tspan><tspan dy="-2">, </tspan><tspan class="math" font-size="14">u</tspan><tspan dy="2" font-size="9.5" class="math-rm">t</tspan><tspan dy="-2">)</tspan></text>
 
-  <line x1="376" y1="346" x2="514" y2="346" stroke="{BLK}" stroke-width="1.1" marker-end="url(#arr-sm)"/>
-  <line x1="376" y1="346" x2="376" y2="278" stroke="{BLK}" stroke-width="1.1" marker-end="url(#arr-sm)"/>
-  <text x="371" y="286" class="math" font-size="12.5" text-anchor="end">u<tspan dy="2" font-size="8.5" class="math-rm">t</tspan></text>
-  <text x="516" y="350" class="math" font-size="12">t</text>
+  <line x1="382" y1="354" x2="520" y2="354" stroke="{BLK}" stroke-width="1.1" marker-end="url(#arr-sm)"/>
+  <line x1="382" y1="354" x2="382" y2="282" stroke="{BLK}" stroke-width="1.1" marker-end="url(#arr-sm)"/>
+  <text x="377" y="290" class="math" font-size="12.5" text-anchor="end">u<tspan dy="2" font-size="8.5" class="math-rm">t</tspan></text>
+  <text x="522" y="358" class="math" font-size="12">t</text>
 
-  <rect x="392" y="298" width="68" height="48" fill="{ICE_BLUE}" opacity="0.65"/>
+  <rect x="398" y="304" width="68" height="50" fill="{ICE_BLUE}" opacity="0.65"/>
   <path d="{spark_fill}" fill="{GAUSS_BLUE}" opacity="0.35"/>
   <path d="{spark_d}" fill="none" stroke="#2C5AA0" stroke-width="1.9" stroke-linejoin="round"/>
-  <circle cx="392" cy="326" r="2.9" fill="#D9534F"/>
-  <circle cx="408" cy="306" r="2.9" fill="#D9534F"/>
-  <circle cx="460" cy="346" r="2.9" fill="#2E8B57"/>
-  <text x="426" y="294" class="lbl" font-size="11.2" text-anchor="middle">window <tspan class="math" font-size="12">r</tspan><tspan dy="1.5" font-size="8" class="math-rm">t</tspan><tspan dy="-1.5">&gt;0</tspan></text>
-  <text x="486" y="338" class="lbl" font-size="11" text-anchor="middle">anchor <tspan class="math" font-size="12">p</tspan><tspan dy="1.5" font-size="8" class="math-rm">0</tspan></text>
+  <circle cx="398" cy="333" r="3.0" fill="#D9534F"/>
+  <circle cx="414" cy="312" r="3.0" fill="#D9534F"/>
+  <circle cx="466" cy="354" r="3.0" fill="#2E8B57"/>
 
-  <text x="443" y="370" class="math-rm" font-size="11.8" text-anchor="middle"><tspan class="math">e</tspan><tspan dy="2" font-size="8.5">t</tspan><tspan dy="-2">=1: </tspan><tspan class="math">r</tspan><tspan dy="2" font-size="8.5">t</tspan><tspan dy="-2">←</tspan><tspan class="math">W</tspan>, <tspan class="math">u</tspan><tspan dy="2" font-size="8.5">t</tspan><tspan dy="-2">←min(1,</tspan><tspan class="math">u</tspan><tspan dy="2" font-size="8.5">t−1</tspan><tspan dy="-2">+</tspan><tspan class="math">η</tspan>)</text>
-  <text x="443" y="392" class="math-rm" font-size="11.8" text-anchor="middle"><tspan class="math">e</tspan><tspan dy="2" font-size="8.5">t</tspan><tspan dy="-2">=0: </tspan><tspan class="math">r</tspan><tspan dy="2" font-size="8.5">t</tspan><tspan dy="-2">←max(0,</tspan><tspan class="math">r</tspan><tspan dy="2" font-size="8.5">t−1</tspan><tspan dy="-2">−1), </tspan><tspan class="math">γu</tspan><tspan dy="2" font-size="8.5">t−1</tspan></text>
+  <!-- Direct plain-English annotations on the curve -->
+  <text x="424" y="299" class="lbl-b" font-size="11" style="fill:{RED_TXT}" text-anchor="middle">error: +η</text>
+  <text x="488" y="324" class="lbl" font-size="11" text-anchor="middle">clean: ×γ</text>
+  <text x="493" y="346" class="lbl-b" font-size="10.8" style="fill:{GREEN_TXT}" text-anchor="middle">reset p<tspan dy="1.5" font-size="8">0</tspan></text>
 
-  <!-- Arrow LEFT: Public Feedback -> Bounded State -->
-  <line x1="548" y1="318" x2="530" y2="318" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
+  <!-- Simple, human-readable 2-line summary (no ugly min/max equations!) -->
+  <text x="449" y="379" class="lbl" font-size="11.2" text-anchor="middle"><tspan class="lbl-b">Error:</tspan> raise <tspan class="math" font-size="12">u</tspan><tspan dy="1.5" font-size="8" class="math-rm">t</tspan><tspan dy="-1.5">, set window </tspan><tspan class="math" font-size="12">W</tspan></text>
+  <text x="449" y="399" class="lbl" font-size="11.2" text-anchor="middle"><tspan class="lbl-b">Clean:</tspan> decay <tspan class="math" font-size="12">u</tspan><tspan dy="1.5" font-size="8" class="math-rm">t</tspan><tspan dy="-1.5"> → 0 (zero drift)</tspan></text>
 
-  <!-- RIGHT inside blue zone: Public Feedback (directly under Public Obs o_t!) -->
-  <text x="615" y="246" class="lbl-b" font-size="13.5" text-anchor="middle">Public Feedback</text>
+  <!-- Arrow LEFT: Public Feedback -> Controller -->
+  <line x1="554" y1="322" x2="536" y2="322" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
 
-  <rect x="550" y="258" width="130" height="34" rx="4" fill="{CORAL_BG}" stroke="{DARK}" stroke-width="0.95"/>
-  <text x="615" y="280" class="lbl" font-size="12.5" text-anchor="middle">Error <tspan class="math" font-size="13.5">e</tspan><tspan dy="2" font-size="9" class="math-rm">t</tspan><tspan dy="-5" font-size="9" class="math-rm">err</tspan></text>
+  <!-- RIGHT inside blue zone: Public Feedback (concrete examples!) -->
+  <text x="622" y="248" class="lbl-b" font-size="13.5" text-anchor="middle">Public Feedback</text>
 
-  <rect x="550" y="300" width="130" height="34" rx="4" fill="{GOLD}" stroke="{DARK}" stroke-width="0.95"/>
-  <text x="615" y="322" class="lbl" font-size="12.5" text-anchor="middle">Loop <tspan class="math" font-size="13.5">e</tspan><tspan dy="2" font-size="9" class="math-rm">t</tspan><tspan dy="-5" font-size="9" class="math-rm">loop</tspan></text>
+  <rect x="556" y="260" width="132" height="38" rx="4" fill="{CORAL_BG}" stroke="{DARK}" stroke-width="0.95"/>
+  <text x="622" y="276" class="lbl-b" font-size="12" text-anchor="middle">Tool Error (<tspan class="math" font-size="12.5">e</tspan><tspan dy="1.5" font-size="8" class="math-rm">t</tspan><tspan dy="-4" font-size="8" class="math-rm">err</tspan><tspan dy="2.5">)</tspan></text>
+  <text x="622" y="292" class="lbl" font-size="11" text-anchor="middle">exit ≠ 0 · 404 · fail</text>
 
-  <rect x="550" y="342" width="130" height="34" rx="4" fill="{WHITE}" stroke="{DARK}" stroke-width="0.95"/>
-  <text x="615" y="364" class="lbl" font-size="12.5" text-anchor="middle">Type <tspan class="math" font-size="13.5">κ</tspan><tspan dy="2" font-size="9" class="math-rm">t</tspan></text>
+  <rect x="556" y="306" width="132" height="38" rx="4" fill="{GOLD}" stroke="{DARK}" stroke-width="0.95"/>
+  <text x="622" y="322" class="lbl-b" font-size="12" text-anchor="middle">Stuck Loop (<tspan class="math" font-size="12.5">e</tspan><tspan dy="1.5" font-size="8" class="math-rm">t</tspan><tspan dy="-4" font-size="8" class="math-rm">loop</tspan><tspan dy="2.5">)</tspan></text>
+  <text x="622" y="338" class="lbl" font-size="11" text-anchor="middle">repeated (a, o) pair</text>
 
-  <text x="615" y="400" class="math-rm" font-size="12.5" text-anchor="middle"><tspan class="math">e</tspan><tspan dy="2" font-size="8.5">t</tspan><tspan dy="-2"> = </tspan><tspan class="math">e</tspan><tspan dy="2" font-size="8.5">t</tspan><tspan dy="-4.5" font-size="8.5">err</tspan><tspan dy="2.5"> ∨ </tspan><tspan class="math">e</tspan><tspan dy="2" font-size="8.5">t</tspan><tspan dy="-4.5" font-size="8.5">loop</tspan></text>
+  <rect x="556" y="352" width="132" height="38" rx="4" fill="{WHITE}" stroke="{DARK}" stroke-width="0.95"/>
+  <text x="622" y="368" class="lbl-b" font-size="12" text-anchor="middle">Syntax Type (<tspan class="math" font-size="12.5">κ</tspan><tspan dy="1.5" font-size="8" class="math-rm">t</tspan><tspan dy="-1.5">)</tspan></text>
+  <text x="622" y="384" class="lbl" font-size="11" text-anchor="middle">bad JSON / args</text>
 
-  <!-- Vertical control/feedback arrows rendered ON TOP of pale-blue box so arrowheads are 100% crisp! -->
-  <line x1="257" y1="226" x2="257" y2="143" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
+  <text x="622" y="410" class="lbl" font-size="11.2" text-anchor="middle">Public outputs only</text>
+
+  <!-- Vertical control/feedback arrows rendered ON TOP of pale-blue box -->
+  <line x1="257" y1="228" x2="257" y2="143" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
   <text x="247" y="191" class="lbl" font-size="12" text-anchor="end">(<tspan class="math" font-size="13">T</tspan>,<tspan class="math" font-size="13">ρ</tspan>)→(<tspan class="math" font-size="13">α</tspan>,<tspan class="math" font-size="13">λ</tspan>)</text>
-  <line x1="615" y1="169" x2="615" y2="228" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
+  <line x1="622" y1="169" x2="622" y2="230" stroke="{BLK}" stroke-width="1.35" marker-end="url(#arr)"/>
 
   <!-- =================================================================== -->
   <!-- PANEL (b): Distribution Shaping & Legend                            -->
   <!-- =================================================================== -->
-  <text x="716" y="24" class="hdr" font-size="16.5">(b) Distribution Shaping</text>
+  <text x="724" y="24" class="hdr" font-size="16.5">(b) Distribution Shaping</text>
 
   <!-- Graph 1: Exploratory Recovery -->
-  <text x="718" y="51" class="lbl-b" font-size="13">Exploratory (Thought, <tspan class="math" font-size="14">α</tspan>&lt;1, <tspan class="math" font-size="14">λ</tspan>&gt;0)</text>
-  <line x1="724" y1="134" x2="968" y2="134" stroke="{BLK}" stroke-width="1.2" marker-end="url(#arr-sm)"/>
-  <line x1="724" y1="134" x2="724" y2="60" stroke="{BLK}" stroke-width="1.2" marker-end="url(#arr-sm)"/>
+  <text x="726" y="51" class="lbl-b" font-size="12.8">Error / Loop → Broaden Thought (<tspan class="math" font-size="13.5">T</tspan>↑, <tspan class="math" font-size="13.5">ρ</tspan>↑)</text>
+  <line x1="732" y1="134" x2="976" y2="134" stroke="{BLK}" stroke-width="1.2" marker-end="url(#arr-sm)"/>
+  <line x1="732" y1="134" x2="732" y2="60" stroke="{BLK}" stroke-width="1.2" marker-end="url(#arr-sm)"/>
 
   <path d="{p0_e_f}" fill="{GAUSS_BLUE}" opacity="0.45"/>
   <path d="{fq_e_f}" fill="{GAUSS_RED}" opacity="0.42"/>
@@ -371,62 +382,62 @@ def build_method_overview():
   <path d="{fq_e_s}" fill="none" stroke="#D9534F" stroke-width="1.8"/>
   <path d="{st_e_s}" fill="none" stroke="{DARK}" stroke-width="1.25" stroke-dasharray="3.5,2.5"/>
 
-  <line x1="793" y1="66" x2="793" y2="134" stroke="{BLK}" stroke-width="0.95" stroke-dasharray="3,2.5"/>
-  <line x1="900" y1="86" x2="900" y2="134" stroke="{BLK}" stroke-width="0.95" stroke-dasharray="3,2.5"/>
-  <line x1="900" y1="120" x2="900" y2="97" stroke="#C0392B" stroke-width="1.7" marker-end="url(#arr-red)"/>
+  <line x1="801" y1="66" x2="801" y2="134" stroke="{BLK}" stroke-width="0.95" stroke-dasharray="3,2.5"/>
+  <line x1="908" y1="86" x2="908" y2="134" stroke="{BLK}" stroke-width="0.95" stroke-dasharray="3,2.5"/>
+  <line x1="908" y1="120" x2="908" y2="97" stroke="{RED_TXT}" stroke-width="1.7" marker-end="url(#arr-red)"/>
 
-  <text x="844" y="76" class="lbl" font-size="12" text-anchor="middle">Static <tspan class="math" font-size="13">α</tspan>&gt;1</text>
-  <line x1="813" y1="73" x2="799" y2="77" stroke="{DARK}" stroke-width="0.95"/>
-  <text x="926" y="86" class="lbl-b" font-size="12" style="fill:#C0392B" text-anchor="middle">lift</text>
+  <text x="854" y="75" class="lbl" font-size="11.5" text-anchor="middle">Static <tspan class="math" font-size="12.5">T</tspan>↓ (stuck)</text>
+  <line x1="818" y1="72" x2="806" y2="76" stroke="{DARK}" stroke-width="0.95"/>
+  <text x="942" y="84" class="lbl-b" font-size="11.5" style="fill:{RED_TXT}" text-anchor="middle">lifts fix</text>
 
-  <text x="793" y="151" class="math-rm" font-size="13" text-anchor="middle"><tspan class="math">z</tspan><tspan dy="2" font-size="9">repeat</tspan></text>
-  <text x="900" y="151" class="math-rm" font-size="13" text-anchor="middle"><tspan class="math">z</tspan><tspan dy="2" font-size="9">repair</tspan></text>
+  <text x="801" y="151" class="lbl" font-size="12" text-anchor="middle"><tspan class="math" font-size="13">z</tspan><tspan dy="2" font-size="8.5" class="math-rm">repeat</tspan><tspan dy="-2"> (old)</tspan></text>
+  <text x="908" y="151" class="lbl" font-size="12" text-anchor="middle"><tspan class="math" font-size="13">z</tspan><tspan dy="2" font-size="8.5" class="math-rm">repair</tspan><tspan dy="-2"> (new)</tspan></text>
 
   <!-- Graph 2: Precision Repair -->
-  <text x="718" y="180" class="lbl-b" font-size="13">Precision (Action, <tspan class="math" font-size="14">α</tspan>&gt;1)</text>
-  <line x1="724" y1="256" x2="968" y2="256" stroke="{BLK}" stroke-width="1.2" marker-end="url(#arr-sm)"/>
-  <line x1="724" y1="256" x2="724" y2="190" stroke="{BLK}" stroke-width="1.2" marker-end="url(#arr-sm)"/>
+  <text x="726" y="182" class="lbl-b" font-size="12.8">Syntax Error → Sharpen Action (<tspan class="math" font-size="13.5">T</tspan>↓)</text>
+  <line x1="732" y1="258" x2="976" y2="258" stroke="{BLK}" stroke-width="1.2" marker-end="url(#arr-sm)"/>
+  <line x1="732" y1="258" x2="732" y2="192" stroke="{BLK}" stroke-width="1.2" marker-end="url(#arr-sm)"/>
 
   <path d="{p0_p_f}" fill="{GAUSS_BLUE}" opacity="0.45"/>
   <path d="{fq_p_f}" fill="{GAUSS_GREEN}" opacity="0.45"/>
   <path d="{p0_p_s}" fill="none" stroke="#2E6FD1" stroke-width="1.5"/>
   <path d="{fq_p_s}" fill="none" stroke="#2E8B57" stroke-width="1.8"/>
-  <line x1="798" y1="194" x2="798" y2="256" stroke="{BLK}" stroke-width="0.95" stroke-dasharray="3,2.5"/>
+  <line x1="806" y1="196" x2="806" y2="258" stroke="{BLK}" stroke-width="0.95" stroke-dasharray="3,2.5"/>
 
-  <text x="890" y="211" class="lbl" font-size="12" text-anchor="middle">concentrates mass</text>
-  <line x1="836" y1="208" x2="809" y2="211" stroke="#2E8B57" stroke-width="1.1"/>
+  <text x="898" y="213" class="lbl-b" font-size="11.5" style="fill:{GREEN_TXT}" text-anchor="middle">valid tool syntax</text>
+  <line x1="846" y1="210" x2="817" y2="213" stroke="#2E8B57" stroke-width="1.1"/>
 
-  <text x="798" y="273" class="math-rm" font-size="13" text-anchor="middle"><tspan class="math">a</tspan><tspan dy="2" font-size="9">valid</tspan></text>
-  <text x="890" y="273" class="math-rm" font-size="13" text-anchor="middle"><tspan class="math">a</tspan><tspan dy="2" font-size="9">malformed</tspan></text>
+  <text x="806" y="275" class="lbl" font-size="12" text-anchor="middle"><tspan class="math" font-size="13">a</tspan><tspan dy="2" font-size="8.5" class="math-rm">valid</tspan></text>
+  <text x="898" y="275" class="lbl" font-size="12" text-anchor="middle"><tspan class="math" font-size="13">a</tspan><tspan dy="2" font-size="8.5" class="math-rm">malformed</tspan></text>
 
   <!-- Bottom-Right Dashed Legend Box -->
-  <rect x="716" y="292" width="254" height="130" rx="6" fill="{WHITE}" stroke="{DASH_GRAY}" stroke-width="1.05" stroke-dasharray="4,3"/>
+  <rect x="724" y="294" width="254" height="136" rx="6" fill="{WHITE}" stroke="{DASH_GRAY}" stroke-width="1.05" stroke-dasharray="4,3"/>
 
-  {snowflake_svg(733, 313, 6.2)}
-  <text x="748" y="317.5" class="lbl" font-size="12">Frozen LLM</text>
+  {snowflake_svg(741, 316, 6.2)}
+  <text x="756" y="320.5" class="lbl" font-size="12">Frozen LLM</text>
 
-  <rect x="725" y="332" width="16" height="14" fill="{ICE_BLUE}" stroke="{DARK}" stroke-width="0.85"/>
-  <text x="748" y="343.5" class="lbl" font-size="12">Thought <tspan class="math" font-size="13">z</tspan><tspan dy="2" font-size="8.5" class="math-rm">t</tspan></text>
+  <rect x="733" y="336" width="16" height="14" fill="{ICE_BLUE}" stroke="{DARK}" stroke-width="0.85"/>
+  <text x="756" y="347.5" class="lbl" font-size="12">Thought <tspan class="math" font-size="13">z</tspan><tspan dy="2" font-size="8.5" class="math-rm">t</tspan></text>
 
-  <rect x="725" y="358" width="16" height="14" fill="{MINT}" stroke="{DARK}" stroke-width="0.85"/>
-  <text x="748" y="369.5" class="lbl" font-size="12">Action <tspan class="math" font-size="13">a</tspan><tspan dy="2" font-size="8.5" class="math-rm">t</tspan></text>
+  <rect x="733" y="363" width="16" height="14" fill="{MINT}" stroke="{DARK}" stroke-width="0.85"/>
+  <text x="756" y="374.5" class="lbl" font-size="12">Action <tspan class="math" font-size="13">a</tspan><tspan dy="2" font-size="8.5" class="math-rm">t</tspan></text>
 
-  <rect x="725" y="384" width="16" height="14" fill="{GOLD}" stroke="{DARK}" stroke-width="0.85"/>
-  <text x="748" y="395.5" class="lbl" font-size="12">Public obs <tspan class="math" font-size="13">o</tspan><tspan dy="2" font-size="8.5" class="math-rm">t</tspan></text>
+  <rect x="733" y="390" width="16" height="14" fill="{GOLD}" stroke="{DARK}" stroke-width="0.85"/>
+  <text x="756" y="401.5" class="lbl" font-size="12">Public obs <tspan class="math" font-size="13">o</tspan><tspan dy="2" font-size="8.5" class="math-rm">t</tspan></text>
 
-  <circle cx="854" cy="313" r="7.5" fill="{WHITE}" stroke="{BLK}" stroke-width="1.05"/>
-  <line x1="849" y1="308" x2="859" y2="318" stroke="{BLK}" stroke-width="0.95"/>
-  <line x1="859" y1="308" x2="849" y2="318" stroke="{BLK}" stroke-width="0.95"/>
-  <text x="868" y="317.5" class="lbl" font-size="12">Reweight <tspan class="math" font-size="13">q</tspan><tspan dy="2" font-size="8.5" class="math">φ</tspan></text>
+  <circle cx="862" cy="316" r="7.5" fill="{WHITE}" stroke="{BLK}" stroke-width="1.05"/>
+  <line x1="857" y1="311" x2="867" y2="321" stroke="{BLK}" stroke-width="0.95"/>
+  <line x1="867" y1="311" x2="857" y2="321" stroke="{BLK}" stroke-width="0.95"/>
+  <text x="876" y="320.5" class="lbl" font-size="12">Reweight <tspan class="math" font-size="13">q</tspan><tspan dy="2" font-size="8.5" class="math">φ</tspan></text>
 
-  <rect x="846" y="333" width="16" height="12" fill="{GAUSS_BLUE}" opacity="0.6" stroke="#2E6FD1" stroke-width="0.85"/>
-  <text x="868" y="343.5" class="lbl" font-size="12">Reference <tspan class="math" font-size="13">p</tspan><tspan dy="2" font-size="8.5" class="math-rm">0</tspan></text>
+  <rect x="854" y="337" width="16" height="12" fill="{GAUSS_BLUE}" opacity="0.6" stroke="#2E6FD1" stroke-width="0.85"/>
+  <text x="876" y="347.5" class="lbl" font-size="12">Anchor <tspan class="math" font-size="13">p</tspan><tspan dy="2" font-size="8.5" class="math-rm">0</tspan></text>
 
-  <rect x="846" y="359" width="16" height="12" fill="{GAUSS_RED}" opacity="0.6" stroke="#D9534F" stroke-width="0.85"/>
-  <text x="868" y="369.5" class="lbl" font-size="12">Explore <tspan class="math" font-size="13">q</tspan><tspan dy="2" font-size="8.5" class="math">φ</tspan></text>
+  <rect x="854" y="364" width="16" height="12" fill="{GAUSS_RED}" opacity="0.6" stroke="#D9534F" stroke-width="0.85"/>
+  <text x="876" y="374.5" class="lbl" font-size="12">Explore <tspan class="math" font-size="13">q</tspan><tspan dy="2" font-size="8.5" class="math">φ</tspan></text>
 
-  <rect x="846" y="385" width="16" height="12" fill="{GAUSS_GREEN}" opacity="0.6" stroke="#2E8B57" stroke-width="0.85"/>
-  <text x="868" y="395.5" class="lbl" font-size="12">Precision <tspan class="math" font-size="13">q</tspan><tspan dy="2" font-size="8.5" class="math">φ</tspan></text>
+  <rect x="854" y="391" width="16" height="12" fill="{GAUSS_GREEN}" opacity="0.6" stroke="#2E8B57" stroke-width="0.85"/>
+  <text x="876" y="401.5" class="lbl" font-size="12">Precision <tspan class="math" font-size="13">q</tspan><tspan dy="2" font-size="8.5" class="math">φ</tspan></text>
 </svg>"""
     svg_to_pdf_and_png(svg, "method_overview", W, H)
 
