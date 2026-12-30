@@ -5,7 +5,7 @@ We formulate interactive agent decoding as a history-dependent exponential rewei
 \begin{figure*}[t]
  \centering
  \includegraphics[width=0.98\textwidth]{figures/method_overview.pdf}
- \caption{Overview of feedback-conditioned decoding (\method). \textbf{Left:} Under interactive failure, static sharpening ($\alpha>1$) amplifies the high-likelihood failure loop ($z_{\mathrm{repeat}}$) while static broadening degrades action syntax. \textbf{Right:} \method\ wraps a frozen LLM in a single-rollout feedback loop, mapping public errors and repetition into a bounded, self-decaying state $(r_t,u_t)$ that broadens thought ($\alpha<1,\lambda>0$) to escape loops and sharpens actions ($\alpha>1$) on syntax errors across the reasoning delimiter.}
+ \caption{Overview of feedback-conditioned decoding (\method). \textbf{(a)}~Online single-rollout loop wrapping a frozen LLM: public tool errors ($e_t^{\mathrm{err}}$), recurrence ($e_t^{\mathrm{loop}}$), and error types ($\kappa_t$) update a bounded, self-decaying state $(r_t,u_t)$ that routes decoding parameters $(T,\rho)$ across thought ($z_t$) and action ($a_t$) phases separated at \texttt{</think>}. \textbf{(b)}~Resulting exponential reweighting $q_\phi$ lifts valid repair thoughts under stagnation ($\alpha<1,\lambda>0$, whereas static sharpening $\alpha>1$ entrenches $z_{\mathrm{repeat}}$) and concentrates valid tool syntax under typed precision errors ($\alpha>1$).}
  \label{fig:overview}
 \end{figure*}
 
