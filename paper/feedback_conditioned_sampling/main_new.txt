@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+% Change [review] to [final] or [preprint] for camera-ready / arXiv.
+\usepackage[review]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{graphicx,booktabs,multirow}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{algorithm,algpseudocode}
+\usepackage{enumitem,xcolor,url}
+\newcommand{\method}{\textsc{FCD}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\KL}{D_{\mathrm{KL}}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\softmax}{\operatorname{softmax}}
+\newcommand{\range}{\operatorname{range}}
+\newcommand{\blank}{\phantom{00.00}}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem{example}{Example}
+\input{numbers}
+\input{numbers_three_seed}
+\title{Acting with Sampling:\\Feedback-Conditioned Distribution Shaping for Language Agents}
+\author{Anonymous Authors}
+\begin{document}
+\maketitle
+\begin{abstract}
+Adapting language agents at inference time currently splits into two disconnected paradigms: external scaffolds modify prompts or memory while holding the sampler fixed, whereas test-time sampling statically sharpens distributions toward high-likelihood paths. In interactive environments, however, high likelihood often diverges from task progress after a failure---static sharpening entrenches error loops, while static broadening degrades action precision. We introduce \emph{feedback-conditioned decoding} (\method), turning the decoding distribution itself into a training-free, online adaptation layer. Driven solely by public tool errors and repetition, \method\ applies bounded, reversible temperature and presence-penalty shifts while separating thought exploration from action precision. Formalized as a history-dependent exponential tilt, \method\ admits an exact local variational form, a thought--action divergence decomposition, and a finite trajectory drift bound. Across four executable benchmarks and three reasoning backbones, \method\ outperforms fixed decoding in all 12 evaluations, establishing feedback calibration and complementarity with process-level recovery as core principles of adaptive agent sampling.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+Large language models are increasingly deployed as \emph{interactive language agents} that debug code, operate enterprise software, and coordinate specialist tools across multi-step workflows. Unlike single-turn question answering, interactive execution is inherently uncertain: the valid API endpoint, failing test cause, or command constraint often emerges only \emph{after} the agent acts. Because deployed agents typically run with fixed weights, reliable autonomy hinges on a basic question: \emph{how can a language agent adapt its behavior online, at inference time, as execution feedback arrives?}
+
+Two active lines of inference-time research address this question from opposite sides, leaving a blind spot between them. Agent frameworks focus almost exclusively on \emph{external scaffolds}---injecting reflections, episodic memory, or retrieved rollouts into the prompt \citep{shinn2023reflexion,cai2025trainingfree,li2026jitrl}---while holding the \emph{decoding distribution} fixed throughout an episode. Meanwhile, test-time sampling methods such as power sampling improve reasoning by statically sharpening probability mass toward high-likelihood continuations \citep{karan2026sampling}. Yet scaffolds adapt context without touching the sampler, while sampling methods reshape distributions without listening to environment feedback.
+
+Interactive execution exposes why static distribution shaping cannot simply transfer from single-turn reasoning: \emph{once an action fails, high reference likelihood often diverges from task progress}. Within a single episode, an agent routinely alternates between two opposite failure regimes. When a tool rejects a malformed argument or syntax error, the plan may be sound while its realization is noisy---calling for a \emph{more concentrated} distribution. Conversely, when repeated attempts trigger the same failure, high likelihood reflects a stubborn misconception; static sharpening then amplifies the mistake and entrenches the loop, whereas escaping stagnation demands a \emph{broader, less repetitive} distribution. Any fixed decoding rule forces a compromise across both regimes.
+
+We argue that \emph{the decoding distribution itself should act as a lightweight, online adaptation layer} driven directly by public execution feedback. We instantiate this in \emph{feedback-conditioned decoding} (\method), a training-free, single-trajectory controller that wraps an agent without altering its weights, prompts, tools, or budgets. After each tool cycle, \method\ maps public errors and repeated action--outcome pairs into a bounded, self-decaying state governed by two principles: (i) \emph{bidirectional, bounded reweighting} via temperature and presence penalties inside finite windows, guaranteeing zero drift on clean runs; and (ii) \emph{thought--action allocation}, focusing exploratory broadening on reasoning while anchoring action execution, or sharpening actions on typed precision errors. Formalized as a history-dependent exponential tilt, \method\ yields an exact local variational characterization, a thought--action KL decomposition, and a finite trajectory drift bound.
+
+Across four executable benchmarks---Terminal-Bench 2.1, ClawArena-Team, SkillsBench, and AutomationBench---and three reasoning backbones (Qwen3.5-35B-A3B, Qwen3.6-35B-A3B, and GLM-5.3), \method\ outperforms fixed decoding under identical reference parameters in all 12 evaluations, with three-seed Qwen3.5 paired bootstrap intervals excluding zero on ClawArena-Team ($+\QThreeClawGain$~pp), SkillsBench ($+\QThreeSkillsGain$~pp), and AutomationBench ($\QThreeAutoBase\% \to \QThreeAutoOurs\%$), alongside a $+3.00$~pp gain on Terminal-Bench 2.1. Shaping only the manager's decoder even improves multimodal audio delegation across all backbones with the audio specialist frozen. Comparisons against matched static controls, external recovery systems (Sentry, Sentinel, and Global Workspace Agents), and full ablations reveal two lessons: \emph{feedback calibration matters as much as distribution shaping}---explicit errors transfer universally whereas repetition triggers split sharply by modality---and \emph{decoder shaping complements process-level memory}, excelling at zero-memory within-episode recovery.
+
+Our contributions are threefold:
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=3pt]
+\item \textbf{Decoding as an online adaptation layer.} We identify why static sharpening fails under interactive stagnation and formulate bidirectional, feedback-conditioned sampling as an inference-time channel orthogonal to prompt and memory scaffolds.
+\item \textbf{Minimal controller and distributional bounds.} We introduce \method\ around bounded reversible reweighting and thought--action allocation, establishing its local variational form, phase-wise KL decomposition, and finite trajectory drift bound.
+\item \textbf{Empirical and diagnostic characterization.} Across four benchmarks, three backbones, matched static controls, three external recovery systems, and ablations, we map where decoder shaping succeeds, how feedback calibration depends on modality, and where it complements process-level recovery.
+\end{itemize}
+
+\section{Related Work}
+\label{sec:related}
+\paragraph{Inference-time sampling and distribution sharpening.}
+Recent work demonstrates that reshaping a frozen model's output distribution at test time can substantially improve reasoning without parameter updates. Power sampling reallocates probability mass toward high-likelihood sequences \citep{karan2026sampling}, and follow-up studies develop scalable autoregressive approximations, low-latency sequential Monte Carlo samplers, and theoretical bridges connecting power targets to self-reward reinforcement learning and self-distillation \citep{ji2026scalable,azizi2026powersmc,tomihari2026bridges}. These methods focus on non-interactive generation, where a fixed sharpening exponent consistently favors higher-quality solutions. In interactive agents, however, high reference likelihood often diverges from task progress after a failed tool call; \method\ departs from static sharpening by conditioning both the direction and phase of reweighting on live execution feedback.
+
+\paragraph{Adaptive decoding and KL-regularized tilting.}
+Classical decoding controls---such as temperature scaling, nucleus sampling, and locally typical sampling---statically trade off likelihood concentration against diversity \citep{holtzman2020degeneration,meister2023typical}. More recently, context-conditioned decoding adapts temperature based on the input prompt before generation begins \citep{kong2026room}, while preference optimization frameworks interpret exponential tilting as the closed-form solution to KL-regularized policy improvement \citep{rafailov2023dpo}. \method\ brings this exponential-tilting perspective to multi-turn agents: rather than fixing parameters globally or conditioning solely on the initial input, it dynamically adjusts both temperature (likelihood contrast) and presence penalties (token recurrence) over a bounded window while separating thought exploration from action precision.
+
+\paragraph{Training-free agent adaptation via scaffolds.}
+Most training-free adaptation methods for language agents operate at the prompt or memory layer. Reasoning-and-acting scaffolds interleave environment observations with verbal reflection or iterative self-critique \citep{yao2023react,shinn2023reflexion,madaan2023selfrefine}. Beyond single-episode reflection, Training-Free GRPO refines experiential prompts across groups of rewarded rollouts \citep{cai2025trainingfree}, and Just-In-Time RL retrieves stored trajectories to estimate action advantages and apply KL-regularized logit updates \citep{li2026jitrl}. In contrast, \method\ operates strictly within a single episode and single trajectory: it requires no cross-task trajectory store, auxiliary rollout budget, or reward-model advantage estimator, adapting purely through task-local public feedback at the decoder layer.
+
+\paragraph{Process-level agent failure recovery.}
+A complementary line of work builds dedicated external architectures to monitor and repair agent failures at test time. Sentry detects execution errors, retrieves recovery lessons, and maintains an evolving playbook across tasks \citep{ji2026sentry}; Sentinel pairs a trained behavioral telemetry monitor with real-time intervention \citep{dubey2026sentinel}; and Global Workspace Agents (GWA) coordinate multi-node cognitive modules with semantic memory and entropy-modulated generation \citep{shang2026theater}. Rather than introducing an external scaffold or cross-task memory, \method\ preserves the host agent's original prompt and tool interface and acts solely on the decoding distribution. As we show in Section~\ref{sec:other_channels}, this makes decoder-level shaping orthogonal and complementary to process-level recovery systems.
+
+\input{sections/method}
+\input{sections/theory}
+\input{sections/experiments}
+
+\section{Conclusion}
+We showed that adapting language agents at inference time does not have to rely solely on external prompts or memory: the decoding distribution itself can serve as a lightweight, online adaptation layer driven directly by public execution feedback. Through feedback-conditioned decoding (\method), a constant-state controller translates explicit tool errors and action--outcome repetition into bounded, reversible adjustments over temperature and presence penalties, allocating exploration and precision repair across thought and action phases. Formalizing this mechanism as a history-dependent exponential reweighting yields exact local variational, thought--action divergence, and finite-window trajectory drift guarantees. Empirically, \method\ improves over fixed decoding under matched reference parameters in all 12 backbone--benchmark evaluations, with statistically significant three-seed gains on ClawArena-Team, SkillsBench, and AutomationBench and consistent gains even in multimodal delegation when only the manager's decoder is shaped. At the same time, our ablations and diagnostics clarify what governs this layer: explicit errors transfer reliably across environments whereas repetition triggers require modality-aware calibration, and zero-memory decoder shaping naturally complements---rather than replaces---process-level recovery systems that transfer knowledge across tasks.
+
+\section*{Limitations}
+\label{sec:limitations}
+Several limitations qualify our conclusions and highlight directions for future work:
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=3pt]
+\item \textbf{Statistical precision across seeds and backbones.} Although all 12 backbone--benchmark comparisons show positive point estimates and three of the four three-seed Qwen3.5 BCa intervals exclude zero, the Qwen3.5 Terminal-Bench interval ($[-0.37, +7.12]$~pp) and seven of the eight single-run Qwen3.6/GLM-5.3 intervals cross zero. In addition, the paired bootstrap intervals quantify task/scenario uncertainty conditional on the prespecified seeds (111, 222, 333) rather than variance over fresh seed draws.
+\item \textbf{Deployment-specific configurations.} Controller anchors, phase coupling, and window lengths are fixed per benchmark interface (Appendix~\ref{app:configuration}) rather than unified into a single universal tuple across all four environments, and a matched-frequency random-schedule control was not evaluated.
+\item \textbf{Coverage gaps and serving overhead.} \method\ does not trigger on silent, valid-but-uninformative observations (such as empty search responses) or unclosed thought-budget cutoffs. Moreover, splitting thought and action into two physical requests when their parameters differ increases cumulative input tokens and physical calls relative to Base on AutomationBench (Table~\ref{tab:cost}), even though output tokens decrease; realized-budget-matched comparisons and prefix-caching latency measurements remain open.
+\item \textbf{Interface assumptions and qualitative examples.} Phase-separated decoding requires serving-API access to per-turn temperature/presence controls and an explicit reasoning delimiter. Finally, our paired execution traces (Figures~\ref{fig:success_cases} and~\ref{fig:credit_review_case}) run independently from task start and illustrate end-to-end behavioral divergence rather than isolating the causal effect of a single isolated trigger.
+\end{itemize}
+
+\section*{Ethical Considerations}
+\label{sec:ethics}
+All experiments in this study are conducted on publicly available executable benchmarks in isolated, containerized, or sandboxed environments using open-weight language models; no human subjects or private personal data are collected or processed. \method\ relies exclusively on public tool outputs and never accesses hidden test verifiers. Because exploratory recovery temporarily increases sampling diversity (via higher temperature and presence penalties) after tool failures, deploying adaptive decoding in unconstrained real-world environments could increase the likelihood of unexpected tool invocations. Practical deployments should therefore retain standard permission checks, human confirmation gates for high-impact actions, and execution sandboxing.
+
+\bibliographystyle{acl_natbib}
+\bibliography{references}
+\clearpage
+\appendix
+\input{sections/appendix}
+\end{document}
