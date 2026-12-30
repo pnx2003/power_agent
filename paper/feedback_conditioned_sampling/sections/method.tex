@@ -5,7 +5,7 @@ We formulate interactive agent decoding as a history-dependent exponential rewei
 \begin{figure*}[t]
  \centering
  \includegraphics[width=0.98\textwidth]{figures/method_overview.pdf}
- \caption{Overview of feedback-conditioned decoding (\method). \textbf{(a)}~Exponential policy reweighting lifts valid repair thoughts under stagnation ($\alpha<1,\lambda>0$)—where static sharpening ($\alpha>1$) entrenches loops—while sharpening action tokens ($\alpha>1$) on typed syntax errors. \textbf{(b)}~Closed-loop single-rollout controller updating a bounded, reversible state $(r_t,u_t)$ from public feedback and routing decoding across the native reasoning delimiter.}
+ \caption{Overview of feedback-conditioned decoding (\method). \textbf{Left:} Under interactive failure, static sharpening ($\alpha>1$) amplifies the high-likelihood failure loop ($z_{\mathrm{repeat}}$) while static broadening degrades action syntax. \textbf{Right:} \method\ wraps a frozen LLM in a single-rollout feedback loop, mapping public errors and repetition into a bounded, self-decaying state $(r_t,u_t)$ that broadens thought ($\alpha<1,\lambda>0$) to escape loops and sharpens actions ($\alpha>1$) on syntax errors across the reasoning delimiter.}
  \label{fig:overview}
 \end{figure*}
 
