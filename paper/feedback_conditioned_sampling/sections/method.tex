@@ -4,8 +4,8 @@ We formulate interactive agent decoding as a history-dependent exponential rewei
 
 \begin{figure*}[t]
  \centering
- \includegraphics[width=0.90\textwidth]{figures/method_overview.pdf}
- \caption{Overview of feedback-conditioned decoding (\method). Public execution feedback updates a bounded intervention state that routes sampling adjustments across thought and action generation within a single trajectory.}
+ \includegraphics[width=0.98\textwidth]{figures/method_overview.pdf}
+ \caption{Overview of feedback-conditioned decoding (\method). \textbf{(a)}~Exponential policy reweighting lifts valid repair thoughts under stagnation ($\alpha<1,\lambda>0$)—where static sharpening ($\alpha>1$) entrenches loops—while sharpening action tokens ($\alpha>1$) on typed syntax errors. \textbf{(b)}~Closed-loop single-rollout controller updating a bounded, reversible state $(r_t,u_t)$ from public feedback and routing decoding across the native reasoning delimiter.}
  \label{fig:overview}
 \end{figure*}
 
