@@ -1,112 +1,82 @@
-\section{Feedback-Conditioned Distribution Shaping}
+\section{Feedback-Conditioned Decoding}
 \label{sec:method}
-We instantiate online sampling adaptation as a lightweight feedback controller wrapping a frozen language model (Figure~\ref{fig:overview}). At each decision step, the controller maps newly completed public tool cycles to a bounded intervention state and selects the next-turn decoding parameters. Adaptation is strictly task-local: the controller state is reinitialized at the start of every episode.
-
-\subsection{Interactive generation and the reference policy}
-An agent receives a task $x$ and interacts with an environment over $H$ decision steps. At step $t$, the history $h_t$ comprises the task prompt, prior assistant generations, and public environment observations. Each assistant turn consists of thought tokens $z_t$ followed by an executable action $a_t$, after which the environment emits observation $o_t$:
-\begin{align}
- p_0(\tau\mid x)
- =\prod_{t=1}^{H}&p_0(z_t\mid h_t)\,p_0(a_t\mid h_t,z_t)\nonumber\\
- &\times P(o_t\mid h_t,z_t,a_t).
- \label{eq:trajectory}
-\end{align}
-Here $p_0$ denotes the \emph{reference policy} defined by the frozen model under its reference temperature and presence penalty for each phase. Within any comparison, Base, the matched static control (where reported), and \method\ share these exact reference parameters, as well as the environment, task prompt, tool schema, and stopping budget. Whereas fixed decoding adapts to observations solely through the context $h_t$, \method\ additionally lets public feedback govern the sampling transformation applied to the conditional token distribution.
-
-\subsection{A tractable family of exponential policy reweightings}
-At a fixed token history $h$ with continuation preference $A(h,v)$ over vocabulary $\mathcal V$, consider the local KL-regularized policy-improvement objective
-\begin{multline}
- \max_{q\in\Delta(\mathcal V)}
- \E_{v\sim q}[A(h,v)]\\
- -\beta\KL\big(q(\cdot\mid h)\Vert p_0(\cdot\mid h)\big),\quad \beta>0,
- \label{eq:kl_objective}
-\end{multline}
-whose closed-form optimizer is the exponential tilt $q^*(v\mid h)\propto p_0(v\mid h)\exp(A(h,v)/\beta)$ \citep{rafailov2023dpo}. Without a learned action-value function $A(h,v)$, we restrict attention to a two-parameter exponential reweighting family whose coefficients are driven online by execution feedback:
-\begin{align}
- q_\phi(v\mid h)
- &=\frac{p_0(v\mid h)^{\alpha(h)}\exp[-\lambda(h)c(v,h)]}{Z_\phi(h)},
- \label{eq:tilt}\\
- Z_\phi(h)&=\sum_{w\in\mathcal V}p_0(w\mid h)^{\alpha(h)}\exp[-\lambda(h)c(w,h)].\nonumber
-\end{align}
-Equation~\eqref{eq:tilt} preserves the underlying model logits while rescaling probabilities through two orthogonal controls before renormalization: $\alpha(h)>0$ adjusts \emph{likelihood contrast} ($\alpha<1$ broadens the distribution relative to $p_0$; $\alpha>1$ sharpens it), and $\lambda(h)$ weights the serving engine's binary token-occurrence indicator $c(v,h)\in\{0,1\}$ (presence penalty). Differentiating the log-normalizer confirms their distinct moment effects:
-\begin{align}
- \frac{\partial}{\partial\alpha}\E_q[\log p_0(v\mid h)]
- &=\operatorname{Var}_q[\log p_0(v\mid h)],\nonumber\\
- \frac{\partial}{\partial\lambda}\E_q[c(v,h)]
- &=-\operatorname{Var}_q[c(v,h)].
- \label{eq:sensitivity}
-\end{align}
-Increasing $\alpha$ concentrates probability mass on already-likely tokens without changing token rankings, whereas increasing $\lambda$ suppresses previously emitted tokens and can reorder candidates.
-
-Crucially, Eq.~\eqref{eq:tilt} maps directly onto standard decoding parameters. Letting $\ell_v(h)$ be the raw model logit and $(T_0,\rho_0)$ the reference temperature and presence penalty for the current phase, the pre-truncation distributions
-\begin{align}
- p_0(v\mid h)&\propto\exp\big((\ell_v(h)-\rho_0c(v,h))/T_0\big),\\
- q_\phi(v\mid h)&\propto\exp\big((\ell_v(h)-\rho c(v,h))/T\big)
-\end{align}
-realize Eq.~\eqref{eq:tilt} with exact coefficients
-\begin{equation}
- \alpha(h)=\frac{T_0}{T},\qquad
- \lambda(h)=\frac{\rho-\rho_0}{T}.
- \label{eq:implementation}
-\end{equation}
-In deployment, ordinary top-$k$ and top-$p$ truncation filters are applied afterward with identical settings across all compared policies.
-
-\paragraph{Why an interaction-dependent direction matters.}
-Consider a stalled state with two thought continuations: $z_{\mathrm{repeat}}$ (repeating a failed action, reference probability $0.9$) and $z_{\mathrm{repair}}$ (switching to a valid fix, reference probability $0.1$). Static power sharpening ($\alpha=2$) compresses the repair probability from $0.10$ down to $0.1^2/(0.9^2+0.1^2)\approx0.0122$, reinforcing the failure loop. By contrast, a feedback-triggered broadening reweighting ($\alpha=0.5$) lifts the repair probability to $0.25$. Because high reference likelihood can diverge from task progress after an observable failure, the direction of reweighting must be conditioned on interaction feedback.
+We formulate interactive agent decoding as a history-dependent exponential reweighting of a frozen reference policy, then instantiate it as a lightweight, task-local controller (\method, Figure~\ref{fig:overview}) that resets cleanly between episodes.
 
 \begin{figure*}[t]
  \centering
- \includegraphics[width=\textwidth]{figures/method_overview.pdf}
- \caption{Overview of feedback-conditioned decoding (\method). Public execution feedback updates a bounded intervention state that routes sampling adjustments across thought and action generation. Every episode executes a single trajectory with the host agent's original prompts and tools.}
+ \includegraphics[width=0.90\textwidth]{figures/method_overview.pdf}
+ \caption{Overview of feedback-conditioned decoding (\method). Public execution feedback updates a bounded intervention state that routes sampling adjustments across thought and action generation within a single trajectory.}
  \label{fig:overview}
 \end{figure*}
 
+\subsection{Problem setup and exponential reweighting}
+An agent receives a task $x$ and interacts with an environment over $H$ decision steps. At step $t$, history $h_t$ comprises the task prompt, prior turns, and public observations. Each turn emits thought tokens $z_t$ followed by an executable action $a_t$, yielding observation $o_t$:
+\begin{equation}
+ p_0(\tau\mid x)=\prod_{t=1}^{H} p_0(z_t\mid h_t)\,p_0(a_t\mid h_t,z_t)\,P(o_t\mid h_t,z_t,a_t).
+ \label{eq:trajectory}
+\end{equation}
+Here $p_0$ denotes the \emph{reference policy} induced by the frozen model under fixed phase-wise reference temperature and presence penalty $(T_0,\rho_0)$. Within every evaluation, Base, matched static controls, and \method\ share identical weights, prompts, tools, step/token budgets, and $(T_0,\rho_0)$.
+
+At a fixed token history $h$ with continuation preference $A(h,v)$ over vocabulary $\mathcal V$, the local KL-regularized policy-improvement objective
+\begin{equation}
+ \max_{q\in\Delta(\mathcal V)} \E_{v\sim q}[A(h,v)] - \beta\KL\big(q(\cdot\mid h)\Vert p_0(\cdot\mid h)\big),\quad \beta>0,
+ \label{eq:kl_objective}
+\end{equation}
+admits the unique closed-form optimizer $q^*(v\mid h)\propto p_0(v\mid h)\exp(A(h,v)/\beta)$ \citep{rafailov2023dpo}. Without a learned critic $A$, we adopt a two-parameter exponential reweighting family driven online by execution feedback:
+\begin{equation}
+ q_\phi(v\mid h) = \frac{p_0(v\mid h)^{\alpha(h)}\exp[-\lambda(h)c(v,h)]}{Z_\phi(h)},
+ \label{eq:tilt}
+\end{equation}
+where $Z_\phi(h)=\sum_{w\in\mathcal V}p_0(w\mid h)^{\alpha(h)}\exp[-\lambda(h)c(w,h)]$, $\alpha(h)>0$ scales \emph{likelihood contrast} ($\alpha<1$ broadens; $\alpha>1$ sharpens), and $\lambda(h)$ weights the binary token-occurrence indicator $c(v,h)\in\{0,1\}$. Differentiating $\log Z_\phi(h)$ confirms their orthogonal moment effects:
+\begin{align}
+ \frac{\partial}{\partial\alpha}\E_q[\log p_0(v\mid h)] &= \operatorname{Var}_q[\log p_0(v\mid h)],\nonumber\\
+ \frac{\partial}{\partial\lambda}\E_q[c(v,h)] &= -\operatorname{Var}_q[c(v,h)].
+ \label{eq:sensitivity}
+\end{align}
+Increasing $\alpha$ concentrates mass on already-likely tokens without reordering them, whereas increasing $\lambda$ suppresses previously emitted tokens and can reorder candidates. Standard decoding parameters $(T,\rho)$ applied to raw logits $\ell_v(h)$ realize Eq.~\eqref{eq:tilt} pre-truncation with exact coefficients
+\begin{equation}
+ \alpha(h)=\frac{T_0}{T},\qquad \lambda(h)=\frac{\rho-\rho_0}{T},
+ \label{eq:implementation}
+\end{equation}
+followed by identical top-$k$ and top-$p$ truncation filters across all policies.
+
+\paragraph{Why static sharpening fails under stagnation.}
+Suppose a stalled agent faces two thought continuations: $z_{\mathrm{repeat}}$ (repeating a failed action, reference probability $0.9$) and $z_{\mathrm{repair}}$ (switching to a valid fix, probability $0.1$). Static power sharpening ($\alpha=2$) compresses repair probability from $0.10$ down to $0.1^2/(0.9^2+0.1^2)\approx0.0122$, entrenching the failure loop. By contrast, feedback-triggered broadening ($\alpha=0.5$) lifts repair probability to $0.25$. Because high reference likelihood diverges from task progress after a failure, reweighting direction must be conditioned on live execution feedback.
+
 \subsection{Public feedback and bounded intervention state}
 \label{sec:state}
-The controller inspects each newly completed action--observation cycle once and extracts two binary indicators from public outputs: an explicit error signal $e_t^{\mathrm{err}}$ and a repetition signal $e_t^{\mathrm{loop}}$, along with a coarse error type $\kappa_t$ when available. Explicit errors cover tool exceptions, nonzero exit codes, invalid-argument responses, and public assertion failures. Repetition flags recurring (action, output) pairs (total recurrence count $\ge 2$ in terminal/orchestration adapters; two consecutive normalized matches in the business API adapter).
-
-Let $e_t=e_t^{\mathrm{err}}\lor e_t^{\mathrm{loop}}$. The intervention state tracks a remaining window $r_t\in\{0,\dots,W\}$, a bounded pressure scalar $u_t\in[0,1]$, and the most recent active error type $\kappa_t$:
-\begin{align}
- r_t&=\begin{cases}W,&e_t=1,\\\max(0,r_{t-1}-1),&e_t=0,\end{cases}\nonumber\\
- u_t&=\begin{cases}\min(1,u_{t-1}+\eta),&e_t=1,\\\gamma u_{t-1},&e_t=0.\end{cases}
+After each completed action--observation cycle, \method\ extracts two binary indicators from public outputs: an explicit error signal $e_t^{\mathrm{err}}$ (tool exceptions, nonzero exit codes, invalid arguments, or public assertion failures) and a repetition signal $e_t^{\mathrm{loop}}$ (recurring action--output pairs), alongside a coarse error type $\kappa_t$ when available. Let $e_t=e_t^{\mathrm{err}}\lor e_t^{\mathrm{loop}}$. The controller tracks a remaining window $r_t\in\{0,\dots,W\}$, a bounded pressure scalar $u_t\in[0,1]$, and active error type $\kappa_t$:
+\begin{equation}
+ r_t=\begin{cases}W,&e_t=1,\\\max(0,r_{t-1}-1),&e_t=0,\end{cases}\quad
+ u_t=\begin{cases}\min(1,u_{t-1}+\eta),&e_t=1,\\\gamma u_{t-1},&e_t=0.\end{cases}
  \label{eq:state}
-\end{align}
-Reference configurations use $W=2$, $\eta=0.35$, and $\gamma=0.5$, while the three-seed Qwen3.5 ClawArena-Team evaluation uses $W=3$. Each new trigger refreshes $r_t$ and $\kappa_t$ and escalates $u_t$; clean cycles decay $u_t$ geometrically and clear $\kappa_t$ once $r_t=0$. This state summarizes visible interaction history without estimating hidden verifier rewards.
+\end{equation}
+Each new trigger refreshes $r_t$ and escalates $u_t$ by $\eta$; clean cycles decay $u_t$ geometrically by $\gamma$ and clear $\kappa_t$ once $r_t=0$. When typed feedback is available, \emph{precision errors} (malformed arguments, syntax, or format errors) route to precision repair, while general errors and repetition loops route to exploratory recovery.
 
-When typed feedback is available, \emph{precision errors} (malformed arguments, syntax errors, or command-format failures) route to precision repair, whereas general execution errors and loops route to exploratory recovery. Terminal and API deployments enable typed precision repair; Qwen ClawArena-Team and fixed Qwen3.5 SkillsBench configurations route all triggers to exploratory recovery (full per-deployment settings in Appendix~\ref{app:configuration}).
-
-\subsection{Allocating adaptation between thought and action}
+\subsection{Thought--action allocation and runtime execution}
 \label{sec:channels}
-Let $(T_z^0,\rho_z^0)$ and $(T_a^0,\rho_a^0)$ denote the reference anchors for thought and action. When $r_t=0$, both channels decode at their anchors. During active exploratory recovery ($r_t>0$), phase-separated deployments broaden thought proportionally to $u_t$ while anchoring the action channel:
-\begin{align}
- T_{z,t}&=T_z^0+\Delta_Tu_t,\qquad
- \rho_{z,t}=\rho_z^0+\Delta_\rho u_t,\nonumber\\
- (T_{a,t},\rho_{a,t})&=(T_a^0,\rho_a^0).
+Let $(T_z^0,\rho_z^0)$ and $(T_a^0,\rho_a^0)$ denote the reference anchors for thought and action. When $r_t=0$, both channels decode at their anchors. During active exploratory recovery ($r_t>0$), phase-separated control broadens thought proportionally to $u_t$ while anchoring action:
+\begin{equation}
+ T_{z,t}=T_z^0+\Delta_T u_t,\quad \rho_{z,t}=\rho_z^0+\Delta_\rho u_t,\quad (T_{a,t},\rho_{a,t})=(T_a^0,\rho_a^0).
  \label{eq:explore}
-\end{align}
-Terminal and orchestration deployments use anchor $(1.0,0.5)$ with $(\Delta_T,\Delta_\rho)=(0.25,0.75)$; the single-run Qwen3.5 AutomationBench reference uses $(0.6,0)$ for both anchors with $(\Delta_T,\Delta_\rho)=(0.45,0.25)$. For the three-seed Qwen3.5 AutomationBench evaluation, we use thought/action anchors $(0.6,0.3)$ and $(0.6,0)$ with increments $(0.45u,0.5u)$ and \emph{coupled} recovery (applying exploratory thought parameters to both channels during exploration, and $(0.4,0)$ to both during precision repair), alongside a bounded trigger after three consecutive API-search-only cycles.
-
-Under phase-separated typed precision repair, thought stays at its anchor while the action channel shifts to a lower-temperature setting $(T_a^{\mathrm{prec}},\rho_a^{\mathrm{prec}})$---$(0.8,0.25)$ for terminal tasks and $(0.2,0)$ for reference AutomationBench---concentrating mass on syntactically valid tool calls. Comparing phase-separated versus coupled control is an explicit empirical question we evaluate in Section~\ref{sec:ablation}.
+\end{equation}
+Under typed precision repair, thought remains anchored while action shifts to a lower temperature $(T_a^{\mathrm{prec}},\rho_a^{\mathrm{prec}})$ to concentrate mass on syntactically valid calls. In coupled deployments, exploratory or precision parameters are shared across both channels (per-benchmark settings in Section~\ref{sec:setup} and Appendix~\ref{app:configuration}).
 
 \begin{algorithm}[t]
  \caption{Feedback-conditioned decoding (\method)}
  \label{alg:fcd}
+ \small
  \begin{algorithmic}[1]
- \Require Model logits $\ell_\theta$; task history $h$; anchors; window $W$; task budget
- \State Initialize pressure $u\gets0$, remaining window $r\gets0$, type $\kappa\gets\varnothing$
- \While{the agent has not terminated and budget remains}
-   \State Consume each newly completed tool cycle once
-   \State $(e,\kappa')\gets\textsc{PublicFeedback}(h)$
-   \State Update $(u,r,\kappa)$ via Eq.~\eqref{eq:state}
-   \State Select thought/action parameters from $(r,u,\kappa)$ and Eq.~\eqref{eq:explore}
-   \State Sample thought $z\sim q_z(\cdot\mid h)$
-   \State Sample action $a\sim q_a(\cdot\mid h,z)$ within the remaining response budget
+ \Require Model logits $\ell_\theta$; history $h$; anchors; window $W$; budget
+ \State Initialize $u\gets0$, $r\gets0$, $\kappa\gets\varnothing$
+ \While{not terminated and budget remains}
+   \State $(e,\kappa')\gets\textsc{PublicFeedback}(h)$ \Comment{new tool cycles}
+   \State Update $(u,r,\kappa)$ via Eq.~\eqref{eq:state}; select $(q_z,q_a)$ via Eq.~\eqref{eq:explore}
+   \State Sample thought $z\sim q_z(\cdot\mid h)$ and action $a\sim q_a(\cdot\mid h,z)$
    \State Execute $a$, observe $o$, and append $(z,a,o)$ to $h$
  \EndWhile
  \State \Return Final artifact and trajectory
  \end{algorithmic}
 \end{algorithm}
 
-\subsection{Runtime integration}
-\method\ switches decoding parameters at the model's native reasoning delimiter. Whenever thought and action share parameters (during clean execution or coupled recovery), generation runs in a single serving request. When they differ, the decoder stops at the delimiter and resumes from the exact generated token prefix under the action parameters, sharing the original response token cap. Every emitted token belongs to the executed trajectory, with no auxiliary language model, extra candidate rollout, or private verifier call.
-
-In ClawArena-Team, \method\ controls only the manager while keeping all specialist workers (including the shared Gemma-4-E2B audio specialist) fixed within each backbone comparison. In Terminal-Bench 2.1, SkillsBench, and AutomationBench, \method\ wraps the existing agent's language-model interface directly.
+\method\ switches parameters at the model's native reasoning delimiter (Algorithm~\ref{alg:fcd}). When thought and action share parameters (clean turns or coupled recovery), generation completes in a single request; when they differ, decoding pauses at the delimiter and resumes from the exact generated prefix under action parameters within the original token cap, requiring no auxiliary model or extra rollouts.

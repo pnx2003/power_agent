@@ -150,6 +150,14 @@ The reported FCD success rates improve over Base for both modalities across all 
 The mean-reward increase is largest in finance, where the score rises from 15.91\% to 20.34\% and strict successes rise from three to eight. Sales and marketing also improve on both measures. Operations has a lower mean reward and one fewer strict success, while support has a lower mean reward but three more strict successes. These differences explain why a change in the mean assertion score and a change in full-task completion should be reported separately.
 
 \subsection{Paired task-level uncertainty}
+\label{app:paired}
+\begin{table}[h]
+ \centering
+ \caption{Paired FCD$-$Base differences (percentage points) with 95\% confidence intervals. Qwen3.5 uses three-seed means and BCa intervals over 50,000 paired task/scenario bootstrap replicates conditional on seeds 111, 222, and 333; Qwen3.6 and GLM-5.3 use single-run 95\% percentile intervals.}
+ \label{tab:paired}
+ \small\setlength{\tabcolsep}{4pt}
+ \resizebox{\columnwidth}{!}{\input{tables/paired_uncertainty}}
+\end{table}
 \begin{table}[t]
  \centering
  \caption{Paired FCD-minus-Base differences in percentage points. Qwen3.5 reports 3-seed means and 95\% BCa intervals from 50,000 paired task/scenario bootstrap replicates, conditional on the prespecified seeds. Other backbones retain single-run 95\% percentile intervals from 5,000 replicates. ClawArena-Team resamples whole scenarios and recomputes round success.}
@@ -168,6 +176,32 @@ The mean-reward increase is largest in finance, where the score rises from 15.91
 The diagnostics use the first-valid task outcomes from the separate single-run reference evaluation. We match inference records by task identity, source directory, and the selected trajectory's generation interval, yielding 15,966 logical replies. All 85 unfinished-thought cases generate 65,536 tokens without reaching the reasoning delimiter. There are 1,046 empty search observations across 216 tasks. Their presence distinguishes low-information observations from explicit tool failures, which are already covered by the controller's error signal.
 
 Generation costs are reconstructed from these matched runtime records. A phase continuation resubmits the sampled prefix and contributes its own model input; all emitted tokens contribute to output consumption, including unfinished thought. For Sentinel, 319 controller-only termination replies generate no model tokens and are excluded from physical model-call counts. The supplied data retain both the original exporter counters and the complete runtime accounting used in Table~\ref{tab:cost}.
+
+\begin{table*}[t]
+ \centering
+ \caption{Per-task generation accounting on the 600-task single-run Qwen3.5 AutomationBench evaluation (tokens in thousands). Base and FCD share reference sampling parameters. Physical generation calls include auxiliary requests and thought/action continuations; tool calls count executed API invocations.}
+ \label{tab:cost}
+ \small\setlength{\tabcolsep}{6pt}
+ \input{tables/cost}
+\end{table*}
+
+\subsection{Execution case studies}
+\label{app:cases}
+Figures~\ref{fig:success_cases} and~\ref{fig:credit_review_case} show full paired same-task, same-seed execution traces referenced in Section~\ref{sec:analysis}.
+
+\begin{figure*}[t]
+ \centering
+ \includegraphics[width=\textwidth]{figures/success_cases.pdf}
+ \caption{Successful FCD executions on Qwen3.5. (a) AutomationBench expense reclassification (seed 222): final table rows, executable checks, and thought-temperature trace (shading marks active intervention). (b) ClawArena-Team product launch (seed 2070): public tool error, thought-only sampling adjustment, saved artifacts, and 7/7 round checks.}
+ \label{fig:success_cases}
+\end{figure*}
+
+\begin{figure*}[t]
+ \centering
+ \includegraphics[width=\textwidth]{figures/credit_review_case.pdf}
+ \caption{Stagnant failure loop versus alternative resource discovery on AutomationBench credit-limit review (Qwen3.5, seed 3102) under shared reference parameters. Left: the matched static control repeats an identical 404 API call 34 times (0/5 checks). Right: the paired FCD run locates the spreadsheet via Drive and completes 3/5 checks in 25 steps.}
+ \label{fig:credit_review_case}
+\end{figure*}
 
 \subsection{Task outcome accounting}
 The released result snapshot stores a single score and source record for each task or scenario. Aggregation checks the complete roster and applies the evaluation rule for missing outcomes, then computes task means, strict success, or round success as defined above. Tables and numerical macros are generated from the same snapshot. Blank result cells contain no intermediate task count or provisional score. AutomationBench model input/output measurements use the matched complete runtime traces; physical inference requests and executed tool calls are reported separately.

@@ -1,123 +1,77 @@
 \section{Experiments}
 \label{sec:experiments}
-We organize our empirical evaluation around four questions: (1) Does online feedback-conditioned sampling improve end-to-end execution over fixed decoding? (2) Which feedback signals and sampling axes drive the gains? (3) How should interventions be allocated across thought and action? (4) How does decoder-level adaptation compare with process-level recovery systems in both accuracy and cost? Qwen3.5 main comparisons and ablations average three prespecified seeds (111, 222, and 333); trace and cost analyses follow the protocols noted in their respective subsections.
+We evaluate whether \method\ improves end-to-end execution over fixed decoding across diverse interactive environments and how decoder-level adaptation compares with matched static controls and process-level recovery systems.
 
 \subsection{Experimental setup}
-\paragraph{Benchmarks and metrics.}
-We evaluate across four executable agent benchmarks:
-\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=3pt]
-\item \textbf{Terminal-Bench 2.1} \citep{merrill2026terminal}: 89 containerized command-line engineering tasks scored by executable verifiers (task pass rate).
-\item \textbf{ClawArena-Team} \citep{xiong2026claw}: 40 multi-round manager--specialist orchestration scenarios (252 rounds total: 19 non-audio scenarios / 121 rounds and 21 audio scenarios / 131 rounds; micro-averaged round execution success).
-\item \textbf{SkillsBench} \citep{li2026skills}: an 81-task snapshot of skill-augmented tool use with deterministic verifiers (mean task reward).
-\item \textbf{AutomationBench} \citep{shepard2026automation}: all 600 public business-workflow tasks across six enterprise domains (mean assertion reward and strict full-task success).
-\end{itemize}
+\label{sec:setup}
+\paragraph{Benchmarks and backbones.}
+We evaluate four executable benchmarks: \textbf{Terminal-Bench 2.1} \citep{merrill2026terminal} (89 containerized CLI engineering tasks; pass rate), \textbf{ClawArena-Team} \citep{xiong2026claw} (40 multi-round manager--specialist scenarios, 252 rounds: 19 non-audio / 121 rounds and 21 audio / 131 rounds; micro-averaged round success), \textbf{SkillsBench} \citep{li2026skills} (81 skill-augmented tool-use tasks; mean reward), and \textbf{AutomationBench} \citep{shepard2026automation} (all 600 enterprise workflow tasks across six domains; mean assertion reward and strict full-task success). We test three open-weight reasoning backbones: Qwen3.5-35B-A3B, Qwen3.6-35B-A3B, and GLM-5.3.
 
-\paragraph{Backbones, runtimes, and protocol.}
-We test three open-weight reasoning backbones: Qwen3.5-35B-A3B, Qwen3.6-35B-A3B, and GLM-5.3. Within every comparison, Base, the matched static control (where reported), and \method\ share identical weights, task prompts, tool interfaces, execution harnesses, top-$p=0.95$, top-$k=20$, step/token limits (80k response cap on Terminal-Bench, 24k per role on ClawArena-Team, 65,536 response cap and 50-step limit on AutomationBench), and phase-wise reference parameters $(T_0,\rho_0)$ (Appendix~\ref{app:configuration}). Base and matched static hold $(T_0,\rho_0)$ fixed throughout execution, whereas \method\ departs from them only inside active intervention windows. We also benchmark three author-implemented external recovery frameworks---Sentry \citep{ji2026sentry}, Sentinel \citep{dubey2026sentinel}, and Global Workspace Agents (GWA) \citep{shang2026theater} (Appendix~\ref{app:baselines}). On ClawArena-Team, all methods control only the manager while holding the worker pool fixed. All scores use full task rosters (missing outcomes up to five tasks receive zero reward). For Qwen3.5 three-seed results, paired 95\% BCa bootstrap intervals quantify task/scenario uncertainty conditional on the prespecified seeds (Appendix~\ref{app:three_seed}).
+\paragraph{Protocol, baselines, and configurations.}
+Within every comparison, Base, matched static controls, and \method\ share identical weights, prompts, tools, top-$p=0.95$, top-$k=20$, step/token budgets, and phase-wise anchors $(T_0,\rho_0)$. Reference deployments use $W=2$, $\eta=0.35$, and $\gamma=0.5$ (three-seed Qwen3.5 ClawArena-Team uses $W=3$; three-seed AutomationBench uses coupled recovery with anchors $(0.6,0.3)$/$(0.6,0)$ and a bounded trigger after three consecutive API-search-only cycles; full table in Appendix~\ref{app:configuration}). On ClawArena-Team, all methods wrap only the manager while holding all specialist workers fixed. We also compare against three author-implemented external recovery systems: Sentry \citep{ji2026sentry}, Sentinel \citep{dubey2026sentinel}, and Global Workspace Agents (GWA) \citep{shang2026theater} (Appendix~\ref{app:baselines}). Qwen3.5 main comparisons and ablations average prespecified seeds (111, 222, 333) with 50,000 paired BCa bootstrap replicates (Appendix~\ref{app:three_seed}); full task rosters are scored (missing outcomes up to five tasks score zero).
 
-\subsection{End-to-end execution}
+\subsection{Main results}
 \label{sec:main_results}
 \begin{table*}[t]
  \centering
- \caption{Main results across four benchmarks and three backbones (all values in \%). Base and FCD share identical reference sampling parameters within each comparison. Terminal-Bench 2.1 (89 tasks) and ClawArena-Team (252 rounds) report execution success; SkillsBench (81 tasks) and AutomationBench (600 tasks) report mean reward. Qwen3.5 averages prespecified seeds 111, 222, and 333; Qwen3.6 and GLM-5.3 report single-run scores.}
+ \caption{Main results across four benchmarks and three backbones (\%). Base and FCD share identical reference sampling parameters within each comparison. Qwen3.5 averages seeds 111, 222, and 333; Qwen3.6 and GLM-5.3 report single runs.}
  \label{tab:main}
  \small\setlength{\tabcolsep}{6pt}
  \input{tables/main_results}
 \end{table*}
 
-Table~\ref{tab:main} shows that \method\ outperforms Base in \textbf{all 12 backbone--benchmark comparisons}, and Table~\ref{tab:paired} reports the corresponding paired differences and 95\% confidence intervals. On Qwen3.5 averaged over three seeds, \textbf{three of the four paired intervals exclude zero}: ClawArena-Team ($+\QThreeClawGain$~pp, $[+0.40,+7.17]$), SkillsBench ($+\QThreeSkillsGain$~pp, $[+1.29,+6.27]$), and AutomationBench ($+\QThreeAutoGain$~pp, $[+2.78,+5.70]$). Terminal-Bench 2.1 shows a $+3.00$~pp point gain whose interval crosses zero ($[-0.37,+7.12]$), so we do not claim statistical significance on that benchmark alone. Single-run comparisons on Qwen3.6 and GLM-5.3 show consistent positive direction across every benchmark, with wider intervals that exclude zero on Qwen3.6 AutomationBench ($+3.24$~pp, $[+0.69,+5.84]$).
-
-\begin{table}[t]
- \centering
- \caption{Paired FCD$-$Base differences (percentage points) with 95\% confidence intervals. Qwen3.5 uses three-seed means and BCa intervals over 50,000 paired task/scenario bootstrap replicates conditional on seeds 111, 222, and 333; Qwen3.6 and GLM-5.3 use single-run 95\% percentile intervals.}
- \label{tab:paired}
- \small\setlength{\tabcolsep}{4pt}
- \resizebox{\columnwidth}{!}{\input{tables/paired_uncertainty}}
-\end{table}
-
-\paragraph{Multi-agent orchestration and multimodal delegation.}
-On ClawArena-Team, \method\ improves three-seed Qwen3.5 round success from \QThreeClawBase\% to \QThreeClawOurs\% ($+\QThreeClawGain$~pp), GLM-5.3 from 165 to 176/252 rounds ($+4.37$~pp), and Qwen3.6 from 149 to 154 rounds ($+1.98$~pp). Because all worker models remain fixed, these gains arise purely from shaping the manager's decoding distribution. Figure~\ref{fig:audio} isolates the 21 audio scenarios (131 rounds) with a fixed Gemma-4-E2B specialist: \method\ raises audio execution success across all three backbones (Qwen3.5: 56.49\% to \QAudioOurs\%; Qwen3.6: 61.07\% to 64.12\%; GLM-5.3: 65.65\% to 70.23\%; full modality split in Appendix~\ref{app:claw}).
+Table~\ref{tab:main} shows that \method\ outperforms Base in \textbf{all 12 backbone--benchmark evaluations} (full paired intervals in Table~\ref{tab:paired}, Appendix~\ref{app:paired}). On three-seed Qwen3.5, \textbf{three of four 95\% BCa intervals exclude zero}: ClawArena-Team ($+\QThreeClawGain$~pp, $[+0.40,+7.17]$), SkillsBench ($+\QThreeSkillsGain$~pp, $[+1.29,+6.27]$), and AutomationBench ($\QThreeAutoBase\% \to \QThreeAutoOurs\%$, $+\QThreeAutoGain$~pp, $[+2.78,+5.70]$). Terminal-Bench 2.1 shows a $+3.00$~pp point gain whose interval crosses zero ($[-0.37,+7.12]$), so we do not claim significance there. Single-run Qwen3.6 and GLM-5.3 evaluations are uniformly positive, with Qwen3.6 AutomationBench excluding zero ($+3.24$~pp, $[+0.69,+5.84]$, raising strict completions from 45 to 50/600).
 
 \begin{figure}[t]
  \centering
- \includegraphics[width=\columnwidth]{figures/audio_results.pdf}
- \caption{ClawArena-Team execution success on the 21 audio scenarios (131 rounds) with a fixed Gemma-4-E2B audio specialist. Base and FCD share identical manager reference parameters; shaping only the manager improves multimodal delegation across all three backbones.}
+ \includegraphics[width=0.95\columnwidth]{figures/audio_results.pdf}
+ \caption{ClawArena-Team success on the 21 audio scenarios (131 rounds) with a fixed Gemma-4-E2B specialist. Shaping only the manager's decoder improves multimodal delegation across all three backbones.}
  \label{fig:audio}
 \end{figure}
 
-\paragraph{Terminal engineering, business workflows, and skills.}
-On Terminal-Bench 2.1, \method\ improves GLM-5.3 from \GTBBase\% to \GTBOurs\% (38 to 42/89 tasks), three-seed Qwen3.5 from \QThreeTBBase\% to \QThreeTBOurs\%, and Qwen3.6 from \VTBBase\% to \VTBOurs\% (31 to 33/89). On AutomationBench, three-seed Qwen3.5 improves from \QThreeAutoBase\% to \QThreeAutoOurs\% ($+\QThreeAutoGain$~pp) under a shared reference thought presence penalty of 0.3 with coupled recovery; Qwen3.6 increases mean reward from \VAutoBase\% to \VAutoOurs\% and strict full-task completions from 45 to 50/600 (\VAutoBaseSuccess\% to \VAutoOursSuccess\%); and GLM-5.3 improves from 85.99\% to 86.33\% (domain breakdown of the single-run diagnostic evaluation in Appendix~\ref{app:domains}). On SkillsBench, \method\ improves three-seed Qwen3.5 from \QThreeSkillsBase\% to \QThreeSkillsOurs\%, Qwen3.6 from \VSkillsBase\% to \VSkillsOurs\% (8/81 full successes), and GLM-5.3 from \GSkillsBase\% to \GSkillsOurs\% (16/81 full successes).
+On ClawArena-Team, shaping only the manager lifts three-seed Qwen3.5 from \QThreeClawBase\% to \QThreeClawOurs\%, GLM-5.3 from 165 to 176/252 rounds ($+4.37$~pp), and Qwen3.6 from 149 to 154 rounds ($+1.98$~pp). Figure~\ref{fig:audio} isolates the 21 audio scenarios (131 rounds) with a fixed Gemma-4-E2B specialist: shaping only the manager raises audio delegation success across all three backbones (Qwen3.5: 56.49\%$\to$\QAudioOurs\%; Qwen3.6: 61.07\%$\to$64.12\%; GLM-5.3: 65.65\%$\to$70.23\%; modality split in Appendix~\ref{app:claw}).
 
-\subsection{Component ablations: which feedback signals and axes matter}
-\label{sec:ablation}
-\begin{table*}[t]
- \centering
- \caption{Component ablations on the Qwen3.5 reference controller (values in \%; averages over prespecified seeds 111, 222, and 333). Removing one trigger leaves the complementary trigger active; temperature-only and presence-only keep the other parameter fixed at its reference value.}
- \label{tab:ablation}
- \small\setlength{\tabcolsep}{6pt}
- \input{tables/ablations}
-\end{table*}
-
-Table~\ref{tab:ablation} dissects the Qwen3.5 reference controller across all four benchmarks.
-
-\paragraph{Explicit errors are the most reliable trigger.}
-Disabling the explicit-error trigger causes the largest drop on every benchmark: Terminal-Bench falls from 37.08\% to 21.35\%, ClawArena-Team from 64.29\% to 58.73\%, SkillsBench from \SkillsAblationReference\% to 6.28\%, and AutomationBench from 29.21\% to 25.65\%. Public execution failures are thus a robust, cross-interface signal for distributional recovery.
-
-\paragraph{Recurrence triggers exhibit a modality trade-off.}
-Removing loop detection reduces performance on Terminal-Bench (37.08\% to 31.46\%), SkillsBench (\SkillsAblationReference\% to \SkillsNoLoop\%), and ClawArena-Team non-audio rounds, confirming its value for escaping repetitive tool loops. On ClawArena-Team audio rounds, however, removing loop detection \emph{raises} success from 63.36\% to 71.76\% (lifting the aggregate to 65.87\%), and on AutomationBench it yields a slightly higher mean reward (\AutoNoLoopMean\% vs.\ \QAutoOurs\%). Legitimate iterative querying of an audio specialist can resemble repetition, making loop-trigger calibration interface-dependent.
-
-\paragraph{Temperature and presence control are complementary.}
-Neither sampling axis alone matches the full controller: temperature-only drops to 24.72\% on Terminal-Bench, 60.71\% on ClawArena-Team, \SkillsTemperatureOnly\% on SkillsBench, and \AutoTemperatureMean\% on AutomationBench; presence-only drops to 31.46\%, 59.92\%, \SkillsPresenceOnly\%, and 26.62\%, respectively. Consistent with Eq.~\eqref{eq:sensitivity}, rescaling likelihood contrast and suppressing token recurrence act along distinct dimensions and work best together.
-
-\paragraph{Adaptive pressure, error typing, and phase separation.}
-Removing adaptive pressure lowers Terminal-Bench to 29.21\%, ClawArena-Team to 63.49\%, and SkillsBench to \SkillsNoAdaptive\%, while slightly raising AutomationBench mean reward (\AutoNoAdaptiveMean\%). Disabling error typing reduces Terminal-Bench sharply to 28.09\% (with smaller effects elsewhere: 63.89\% Claw, 11.56\% Skills, 29.03\% Auto). Coupling thought and action (\texttt{shared phase parameters} in Table~\ref{tab:ablation}) degrades Terminal-Bench to 30.34\%, ClawArena-Team to 62.70\%, and AutomationBench to 27.90\%, while slightly improving SkillsBench (11.99\%). Overall, the full controller outperforms every ablated variant across the majority of benchmarks.
-
-\subsection{Intervention coverage in business workflows}
-\label{sec:coverage}
-Diagnostic analysis of the 600-task single-run Qwen3.5 AutomationBench evaluation (Appendix~\ref{app:auto_diagnostics}) reveals two boundaries of the current feedback signals. First, \AutoUnfinished/600 tasks (\AutoUnfinishedPct\%) exhaust the 65,536-token response cap before closing their thought block, and recovery is inactive at cutoff in \AutoUnfinishedInactive/85 (81.18\%) of those cases. Second, empty search results occur in \AutoEmptySearchTasks/600 tasks (36.00\%, 1,046 observations); because these are syntactically valid responses with slightly varied queries, neither explicit-error nor exact-recurrence triggers fire. Detecting silent, low-information progress stalls is therefore a concrete avenue for improving coverage.
-
-\subsection{Execution traces of within-task adaptation}
-\label{sec:success_cases}
-Figures~\ref{fig:success_cases} and~\ref{fig:credit_review_case} illustrate observed execution behavior on paired same-task, same-seed runs. In Figure~\ref{fig:success_cases}(a) (AutomationBench expense reclassification, seed 222), public API errors open a temporary intervention window before the agent retrieves the actual request and chart-of-accounts rows, updates categories/statuses, and sends the confirmation email---passing all 4/4 checks versus 0/4 for Base, with the thought-temperature trace returning cleanly to its reference anchor before final updates. In Figure~\ref{fig:success_cases}(b) (ClawArena-Team product launch, seed 2070), a public scope error triggers thought-only exploration while keeping the action anchor fixed, and \method\ passes all 7/7 round checks versus 4/7 for Base.
-
-\begin{figure*}[t]
- \centering
- \includegraphics[width=\textwidth]{figures/success_cases.pdf}
- \caption{Successful FCD executions on Qwen3.5. (a) AutomationBench expense reclassification (seed 222): final table rows, executable checks, and thought-temperature trace (shading marks active intervention). (b) ClawArena-Team product launch (seed 2070): public tool error, thought-only sampling adjustment, saved artifacts, and 7/7 round checks. Tool excerpts are abbreviated; verifier outcomes are measured post-hoc and never observed by the controller.}
- \label{fig:success_cases}
-\end{figure*}
-
-Figure~\ref{fig:credit_review_case} contrasts \method\ against the matched static control on AutomationBench credit-limit review (seed 3102) under identical reference parameters. The static control repeats the exact same failing request to an unknown contacts endpoint 34 times (receiving identical 404 errors) and exhausts all 50 steps with 0/5 checks passed. The paired \method\ run instead discovers the customer-credit spreadsheet via Drive search, updates the sheet, and sends the committee notification, passing 3/5 checks in 25 steps (with part of the notification text remaining imperfect). Because both runs execute independently from task start, these traces illustrate qualitative divergence in resource-discovery paths rather than isolating the causal effect of a single step.
-
-\begin{figure*}[t]
- \centering
- \includegraphics[width=\textwidth]{figures/credit_review_case.pdf}
- \caption{Stagnant failure loop versus alternative resource discovery on AutomationBench credit-limit review (Qwen3.5, seed 3102) under shared reference parameters. Left: the matched static control repeats an identical 404 API call 34 times (0/5 checks). Right: the paired FCD run locates the spreadsheet via Drive and completes 3/5 checks in 25 steps. Intervening calls are omitted.}
- \label{fig:credit_review_case}
-\end{figure*}
-
-\subsection{Decoder-level versus process-level adaptation}
+\subsection{Comparison with static controls and external recovery systems}
 \label{sec:other_channels}
 \begin{table*}[t]
  \centering
- \caption{Qwen3.5 comparison against the matched static control and external recovery systems (values in \%). Full-roster ClawArena-Team scores for Matched static and FCD average prespecified seeds 111, 222, and 333. Base, Matched static, and FCD share identical reference parameters within each benchmark.}
+ \caption{Qwen3.5 comparison against the matched static control and external recovery systems (\%). ClawArena-Team Matched static and FCD average seeds 111, 222, and 333. Base, Matched static, and FCD share identical reference anchors.}
  \label{tab:baselines}
  \small\setlength{\tabcolsep}{6pt}
  \input{tables/baselines}
 \end{table*}
 
-Table~\ref{tab:baselines} compares \method\ against the matched static control and three external recovery frameworks on Qwen3.5. Against \textbf{Matched static} under identical reference settings, \method\ improves on every benchmark: $+4.50$~pp on Terminal-Bench (37.08\% vs.\ 32.58\%), $+1.79$~pp on SkillsBench (12.88\% vs.\ 11.09\%), $+\QThreeClawStaticGain$~pp on three-seed ClawArena-Team (\QThreeClawOurs\% vs.\ \QThreeClawStatic\%), and $+0.69$~pp reward / $+1.50$~pp strict success on AutomationBench (45 vs.\ 36/600).
+Table~\ref{tab:baselines} isolates online feedback adaptation from anchor choice and contrasts decoder-level shaping with process-level recovery on Qwen3.5. Against \textbf{Matched static} under identical anchors, \method\ improves on every benchmark: $+4.50$~pp on Terminal-Bench (37.08\% vs.\ 32.58\%), $+1.79$~pp on SkillsBench (12.88\% vs.\ 11.09\%), $+\QThreeClawStaticGain$~pp on three-seed ClawArena-Team (\QThreeClawOurs\% vs.\ \QThreeClawStatic\%), and $+0.69$~pp reward / $+1.50$~pp strict success on AutomationBench (45 vs.\ 36/600).
 
-Against \textbf{external recovery systems}, \method\ outperforms Sentry, Sentinel, and GWA on Terminal-Bench (37.08\% vs.\ 32.58\%, 19.10\%, 22.47\%), SkillsBench (\QSkillsOurs\% vs.\ 11.09\%, 2.34\%, 4.05\%), and ClawArena-Team (\QThreeClawOurs\% vs.\ 59.13\%, 61.11\%, 42.06\%). On AutomationBench, however, \textbf{Sentry leads all methods} (40.29\% mean reward and 55/600 strict successes vs.\ 29.21\% and 45/600 for \method), while \method\ still outperforms Base (28.52\%, 36/600), Sentinel (22.44\%, 28/600), and GWA (7.49\%, 3/600). This split reflects their distinct mechanisms: Sentry transfers API-discovery lessons across tasks via a persistent playbook, whereas \method\ operates strictly within a single episode at the decoder layer.
+Against \textbf{external recovery frameworks}, \method\ outperforms Sentry, Sentinel, and GWA on Terminal-Bench (37.08\% vs.\ 32.58\%, 19.10\%, 22.47\%), SkillsBench (\QSkillsOurs\% vs.\ 11.09\%, 2.34\%, 4.05\%), and ClawArena-Team (\QThreeClawOurs\% vs.\ 59.13\%, 61.11\%, 42.06\%). On AutomationBench, however, \textbf{Sentry leads all methods} (40.29\% mean reward and 55/600 strict successes vs.\ 29.21\% and 45/600 for single-run \method), while \method\ still beats Base (28.52\%), Sentinel (22.44\%), and GWA (7.49\%). This contrast highlights their complementarity: Sentry transfers cross-task enterprise API-discovery lessons via an external playbook, whereas \method\ provides zero-memory, within-episode recovery at the decoder layer.
 
-\subsection{Generation cost}
-\label{sec:cost}
+\section{Analysis}
+\label{sec:analysis}
+We now analyze which signals and design choices drive \method, where public-feedback triggers succeed or stall, and what serving overhead phase-separated decoding incurs.
+
+\subsection{Ablation study: feedback calibration and phase allocation}
+\label{sec:ablation}
 \begin{table*}[t]
  \centering
- \caption{Per-task generation accounting on the 600-task single-run Qwen3.5 AutomationBench evaluation (tokens in thousands). Base and FCD share reference sampling parameters. Physical generation calls include auxiliary requests and thought/action continuations; tool calls count executed API invocations.}
- \label{tab:cost}
+ \caption{Component ablations on the Qwen3.5 reference controller (\%, averaged over seeds 111, 222, and 333). Removing one trigger leaves the other active; temperature-only and presence-only fix the other parameter at its reference value.}
+ \label{tab:ablation}
  \small\setlength{\tabcolsep}{6pt}
- \input{tables/cost}
+ \input{tables/ablations}
 \end{table*}
 
-\method\ maintains only a constant-size numerical state and a task-local table of action--output signatures, invoking no auxiliary model or extra rollouts. Its cost footprint therefore comes from trajectory length and from splitting thought and action into two physical requests when their decoding parameters differ. Table~\ref{tab:cost} reports matched runtime accounting across all 600 AutomationBench tasks. Relative to Base (639.70k input, 23.35k output, 27.16 generation calls, 50.22 tool calls), \method\ emits \emph{fewer} output tokens (\QAutoCostOutput k) with virtually identical tool calls (50.16), but incurs more physical generation calls (\QAutoCostCalls\ across \QAutoCostReplies\ logical replies) and higher cumulative input tokens (\QAutoCostInput k) due to prefix resubmission during phase splits. By contrast, GWA consumes 1,413.30k input tokens and 121.17 calls for 0.50\% success, while Sentry uses 353.30k input tokens, 8.10k output tokens, and 22.23 calls alongside its higher AutomationBench score. Equal task and token caps therefore do not imply equal realized cost, and neither \method\ nor Base dominates on every resource axis; in serving stacks with prefix caching, the wall-clock overhead of resubmitted prefixes during phase splits can be substantially amortized.
+Table~\ref{tab:ablation} dissects the Qwen3.5 reference controller across all four benchmarks, revealing three design principles:
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+\item \textbf{Explicit errors transfer universally, whereas repetition triggers depend on modality.} Removing explicit-error triggers causes the steepest drop everywhere (Terminal-Bench 37.08\%$\to$21.35\%, ClawArena-Team 64.29\%$\to$58.73\%, SkillsBench \SkillsAblationReference\%$\to$6.28\%, AutomationBench 29.21\%$\to$25.65\%). Removing loop detection hurts Terminal-Bench (31.46\%), SkillsBench (\SkillsNoLoop\%), and non-audio orchestration, but \emph{raises} ClawArena-Team audio success from 63.36\% to 71.76\% (overall 65.87\%) and slightly improves AutomationBench (\AutoNoLoopMean\% vs.\ \QAutoOurs\%): legitimate iterative calls to an audio specialist resemble repetition, showing that feedback calibration is interface-dependent.
+\item \textbf{Temperature and presence penalties are complementary.} Neither axis alone matches the full controller (temperature-only drops to 24.72\% / 60.71\% / \SkillsTemperatureOnly\% / \AutoTemperatureMean\%; presence-only to 31.46\% / 59.92\% / \SkillsPresenceOnly\% / 26.62\%), consistent with Eq.~\eqref{eq:sensitivity}.
+\item \textbf{Phase separation, adaptive pressure, and error typing matter.} Coupling thought and action degrades Terminal-Bench (30.34\%), ClawArena-Team (62.70\%), and AutomationBench (27.90\%), with a small gain on SkillsBench (11.99\%). Removing adaptive pressure or error typing sharply degrades Terminal-Bench (29.21\% and 28.09\%) while having smaller effects elsewhere.
+\end{itemize}
+
+\subsection{Case studies and coverage boundaries}
+\paragraph{Execution traces.}
+Paired same-seed trajectories (Figures~\ref{fig:success_cases} and~\ref{fig:credit_review_case}, Appendix~\ref{app:cases}) illustrate how \method\ diverges from fixed decoding. On AutomationBench credit-limit review (seed 3102), the matched static control repeats an identical 404 call to a nonexistent contacts endpoint 34 times and exhausts all 50 steps (0/5 checks), whereas the paired \method\ run discovers the customer-credit spreadsheet via Drive search and passes 3/5 checks in 25 steps. On expense reclassification (seed 222) and ClawArena-Team product launch (seed 2070), public tool errors open bounded thought-exploration windows that resolve the task (4/4 and 7/7 checks vs.\ 0/4 and 4/7 for Base) before reverting cleanly to the anchor.
+
+\paragraph{Coverage boundaries.}
+Diagnostics on the 600-task single-run Qwen3.5 AutomationBench evaluation (Appendix~\ref{app:auto_diagnostics}) pinpoint two blind spots of pure public-error triggers: \AutoUnfinished/600 tasks (\AutoUnfinishedPct\%) exhaust the 65,536-token cap before closing the thought delimiter (with recovery inactive in \AutoUnfinishedInactive/85 cases), and \AutoEmptySearchTasks/600 tasks (36.00\%) encounter syntactically valid but empty search results that fire neither error nor exact-repetition triggers.
+
+\subsection{Inference cost and efficiency}
+\method\ adds no auxiliary model or extra rollouts; overhead arises solely from prefix resubmission when phase splits require two physical requests (full accounting in Table~\ref{tab:cost}, Appendix~\ref{app:auto_diagnostics}). Across 600 AutomationBench tasks, \method\ emits \emph{fewer} output tokens than Base (\QAutoCostOutput k vs.\ 23.35k) with matching tool calls (50.16 vs.\ 50.22), at the cost of more physical generation calls (\QAutoCostCalls\ vs.\ 27.16) and higher cumulative input tokens (\QAutoCostInput k vs.\ 639.70k)---overhead substantially amortized under prefix caching. By contrast, GWA uses 1,413.30k input tokens and 121.17 calls for 0.50\% success, while Sentry uses 353.30k input tokens and 22.23 calls alongside its cross-task playbook.
