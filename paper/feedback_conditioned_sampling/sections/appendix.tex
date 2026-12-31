@@ -105,12 +105,12 @@ The public suite contains 100 tasks in each of sales, marketing, operations, sup
 \paragraph{Primary evaluations.}
 Each fixed policy contributes one primary outcome per task and seed. The Qwen3.5 main results, ClawArena-Team matched static comparison, and component ablations average seeds 111, 222, and 333, fixed before evaluation. Registered single-run policy evaluations use sampling seed 111. Completed results are retained at the task or scenario level; the manuscript reports full-roster scores using the evaluation rule in Section~\ref{sec:experiments}. The three-seed main comparisons use complete paired task rosters. The supplementary data include the task rosters, selected per-task results, and their source records.
 
-\paragraph{Three-seed Qwen3.5 results.}
+\paragraph{Multi-seed Qwen3.5 results.}
 \label{app:three_seed}
-Table~\ref{tab:three_seed_details} specifies the three-seed summaries used in the main result and uncertainty tables, for the common seed set (111, 222, and 333), fixed before the runs. The paired intervals condition on the prespecified seeds. Base trajectories are reused from the corresponding saved seeds with the same reference sampling parameters as the paired FCD configuration. Documented execution-fault repairs replace the affected method outcomes regardless of whether the replacement reward increases or decreases. Main ClawArena-Team results use $W=3$.
+Table~\ref{tab:three_seed_details} specifies the multi-seed summaries used in the main result and uncertainty tables, together with the exact seed set per benchmark. The paired intervals condition on the reported seeds. Base trajectories are reused from the corresponding saved seeds with the same reference sampling parameters as the paired FCD configuration. Documented execution-fault repairs replace the affected method outcomes regardless of whether the replacement reward increases or decreases. Main ClawArena-Team results use $W=3$.
 \begin{table*}[t]
  \centering
- \caption{Three-seed Qwen3.5 results and paired task-level 95\% BCa intervals. Scores and differences are in percent and percentage points, respectively.}
+ \caption{Multi-seed Qwen3.5 results and paired task-level 95\% bootstrap intervals. Scores and differences are in percent and percentage points, respectively.}
  \label{tab:three_seed_details}
  \small\setlength{\tabcolsep}{6pt}
  \input{tables/three_seed_details}
@@ -153,14 +153,14 @@ The mean-reward increase is largest in finance, where the score rises from 15.91
 \label{app:paired}
 \begin{table}[h]
  \centering
- \caption{Paired FCD$-$Base differences (percentage points) with 95\% confidence intervals. Qwen3.5 uses three-seed means and BCa intervals over 50,000 paired task/scenario bootstrap replicates conditional on seeds 111, 222, and 333; Qwen3.6 and GLM-5.3 use single-run 95\% percentile intervals.}
+ \caption{Paired FCD$-$Base differences (percentage points) with 95\% confidence intervals. Qwen3.5 uses multi-seed means and paired task/scenario bootstrap intervals conditional on the seeds listed in Table~\ref{tab:three_seed_details}; Qwen3.6 and GLM-5.3 use single-run 95\% percentile intervals.}
  \label{tab:paired}
  \small\setlength{\tabcolsep}{4pt}
  \resizebox{\columnwidth}{!}{\input{tables/paired_uncertainty}}
 \end{table}
 \begin{table}[t]
  \centering
- \caption{Paired FCD-minus-Base differences in percentage points. Qwen3.5 reports 3-seed means and 95\% BCa intervals from 50,000 paired task/scenario bootstrap replicates, conditional on the prespecified seeds. Other backbones retain single-run 95\% percentile intervals from 5,000 replicates. ClawArena-Team resamples whole scenarios and recomputes round success.}
+ \caption{Paired FCD-minus-Base differences in percentage points. Qwen3.5 reports multi-seed means and 95\% paired task/scenario bootstrap intervals conditional on the reported seeds in Table~\ref{tab:three_seed_details}. Other backbones retain single-run 95\% percentile intervals from 5,000 replicates. ClawArena-Team resamples whole scenarios and recomputes round success.}
  \small\setlength{\tabcolsep}{4pt}
  \resizebox{\columnwidth}{!}{\input{tables/paired_uncertainty}}
 \end{table}
