@@ -49,6 +49,13 @@ Against \textbf{external recovery frameworks}, \method\ outperforms Sentry, Sent
 \label{sec:analysis}
 We now analyze which signals and design choices drive \method, where public-feedback triggers succeed or stall, and what serving overhead phase-separated decoding incurs.
 
+\begin{figure*}[t]
+ \centering
+ \includegraphics[width=\textwidth]{figures/expense_case.pdf}
+ \caption{\textbf{From guessing spreadsheet IDs to searching by name.} On AutomationBench (Qwen3.5, seed 222), Base makes 59 unsuccessful spreadsheet lookups in 50 turns, which can each contain multiple calls. \method\ finds the file through Drive and passes all four checks. The inset shows the shared thought and action temperature around discovery (zero-based turns). The two runs start independently from the same task and seed.}
+ \label{fig:expense_case}
+\end{figure*}
+
 \subsection{Ablation study: feedback calibration and phase allocation}
 \label{sec:ablation}
 \begin{table*}[t]
@@ -67,8 +74,8 @@ Table~\ref{tab:ablation} dissects the Qwen3.5 reference controller across all fo
 \end{itemize}
 
 \subsection{Case studies and coverage boundaries}
-\paragraph{Execution traces.}
-Paired same-seed trajectories (Figures~\ref{fig:success_cases} and~\ref{fig:credit_review_case}, Appendix~\ref{app:cases}) illustrate how \method\ diverges from fixed decoding. On AutomationBench credit-limit review (seed 3102), the matched static control repeats an identical 404 call to a nonexistent contacts endpoint 34 times and exhausts all 50 steps (0/5 checks), whereas the paired \method\ run discovers the customer-credit spreadsheet via Drive search and passes 3/5 checks in 25 steps. On expense reclassification (seed 222) and ClawArena-Team product launch (seed 2070), public tool errors open bounded thought-exploration windows that resolve the task (4/4 and 7/7 checks vs.\ 0/4 and 4/7 for Base) before reverting cleanly to the anchor.
+\paragraph{Expense reclassification.}
+Figure~\ref{fig:expense_case} illustrates a change in search strategy. Base keeps changing the spreadsheet ID without verifying it. After repeated lookup errors, \method\ queries Drive by filename at turn 24 with both phases at $(T,\rho)=(1.05,0.80)$. The query returns \texttt{ss\_reclass}. By turn 26, both phases have returned to their reference settings. The agent checks the chart of accounts, applies two valid changes, rejects the unlisted category, and emails the controller (4/4 checks vs.\ 0/4). Appendix~\ref{app:cases} reports two further paired runs.
 
 \paragraph{Coverage boundaries.}
 Diagnostics on the 600-task single-run Qwen3.5 AutomationBench evaluation (Appendix~\ref{app:auto_diagnostics}) pinpoint two blind spots of pure public-error triggers: \AutoUnfinished/600 tasks (\AutoUnfinishedPct\%) exhaust the 65,536-token cap before closing the thought delimiter (with recovery inactive in \AutoUnfinishedInactive/85 cases), and \AutoEmptySearchTasks/600 tasks (36.00\%) encounter syntactically valid but empty search results that fire neither error nor exact-repetition triggers.

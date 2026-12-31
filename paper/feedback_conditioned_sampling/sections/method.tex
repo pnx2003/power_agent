@@ -4,8 +4,8 @@ We formulate interactive agent decoding as a history-dependent exponential rewei
 
 \begin{figure*}[t]
  \centering
- \includegraphics[width=0.98\textwidth]{figures/method_overview.pdf}
- \caption{Overview of feedback-conditioned decoding (\method). \textbf{(a)}~Online single-rollout loop around a frozen LLM: after executing action $a_t$, a lightweight \emph{Feedback Parser} extracts tool errors ($e_t^{\mathrm{err}}$), recurrence ($e_t^{\mathrm{loop}}$), and syntax error types ($\kappa_t$) solely from public observations $o_t$ to update a bounded state $(r_t,u_t)$ (escalating by $+\eta$ on triggers and decaying by $\times\gamma$ back to anchor $p_0$ at $r_t=0$). \emph{Phase-Separated Routing} maps $(r_t,u_t)$ to decoding parameters $(T,\rho)\!\to\!(\alpha,\lambda)$ for exponential reweighting $q_\phi$ across thought ($z_t$) and action ($a_t$) tokens split at \texttt{</think>} with prefix reuse. \textbf{(b)}~Resulting distribution shaping: exploratory recovery ($\alpha<1,\lambda>0$) lifts probability mass onto repair thoughts $z_{\mathrm{repair}}$ where static sharpening ($\alpha>1$) entrenches $z_{\mathrm{repeat}}$, while precision repair ($\alpha>1$) concentrates mass onto valid tool calls $a_{\mathrm{valid}}$.}
+ \includegraphics[width=0.98\textwidth]{figures/fcd_overview.pdf}
+ \caption{\textbf{Feedback-conditioned decoding (FCD).} \textbf{(a)} Public tool errors and recurring action--observation pairs refresh the window $r$ and raise pressure $u$. In the phase-separated setting shown here, general errors or loops broaden thought sampling while keeping the conditional action policy at its reference. Typed syntax or format errors instead sharpen action sampling. At $r=0$, both phases return to their reference settings. \textbf{(b)} Schematic distributions before truncation. Static sharpening can reinforce a failed plan. Broadening and penalizing repeated tokens can favor alternatives, while sharpening can favor a valid call when it is already likely.}
  \label{fig:overview}
 \end{figure*}
 

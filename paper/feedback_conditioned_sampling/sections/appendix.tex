@@ -181,20 +181,13 @@ Generation costs are reconstructed from these matched runtime records. A phase c
 
 \subsection{Execution case studies}
 \label{app:cases}
-Figures~\ref{fig:success_cases} and~\ref{fig:credit_review_case} show full paired same-task, same-seed execution traces referenced in Section~\ref{sec:analysis}.
+Figure~\ref{fig:additional_cases} contrasts successful delegation with partial recovery. In the product launch task, the manager delegates a blocked read to a specialist. In the credit review, the matched static run repeats the same failed call 34 times. \method\ finds the spreadsheet, but the email recommends \$35,000 instead of \$31,000 for NovaTech and incorrectly includes Sterling.
 
 \begin{figure*}[t]
  \centering
- \includegraphics[width=\textwidth]{figures/success_cases.pdf}
- \caption{Successful FCD executions on Qwen3.5. (a) AutomationBench expense reclassification (seed 222): final table rows, executable checks, and thought-temperature trace (shading marks active intervention). (b) ClawArena-Team product launch (seed 2070): public tool error, thought-only sampling adjustment, saved artifacts, and 7/7 round checks.}
- \label{fig:success_cases}
-\end{figure*}
-
-\begin{figure*}[t]
- \centering
- \includegraphics[width=\textwidth]{figures/credit_review_case.pdf}
- \caption{Stagnant failure loop versus alternative resource discovery on AutomationBench credit-limit review (Qwen3.5, seed 3102) under shared reference parameters. Left: the matched static control repeats an identical 404 API call 34 times (0/5 checks). Right: the paired FCD run locates the spreadsheet via Drive and completes 3/5 checks in 25 steps.}
- \label{fig:credit_review_case}
+ \includegraphics[width=\textwidth]{figures/additional_cases.pdf}
+ \caption{\textbf{Additional paired executions on Qwen3.5.} (a) ClawArena-Team product launch (seed 2070). The manager broadens thought sampling while preserving action settings and passes all seven rounds. (b) AutomationBench credit review (seed 3102). \method\ passes three of five checks in 25 turns. The traces show selected actions from independent runs with the same task and seed. Verifier checks are scored after execution and never supplied to the controller.}
+ \label{fig:additional_cases}
 \end{figure*}
 
 \subsection{Task outcome accounting}

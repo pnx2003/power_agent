@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="708" viewBox="0 0 1440 708">
+<title>Paired execution traces</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10L2.3 5Z" fill="#131519"/></marker></defs>
+<rect x="0" y="0" width="1440" height="708" rx="0" fill="white" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<g transform="translate(0,0) scale(1)">
+<text x="15" y="37" text-anchor="start" font-size="30" font-family="Arial" fill="#131519" font-weight="700">Expense reclassification</text>
+<text x="1424" y="36" text-anchor="end" font-size="23" font-family="Times New Roman" fill="#465976" font-weight="400">AutomationBench  ·  Qwen3.5  ·  seed 222</text>
+<text x="16" y="76" text-anchor="start" font-size="24" font-family="Times New Roman" fill="#131519" font-weight="700">Task</text>
+<text x="80" y="76" text-anchor="start" font-size="24" font-family="Times New Roman" fill="#131519" font-weight="400">Check three requests against the chart of accounts, update the spreadsheet and email the controller.</text>
+<text x="84" y="160" text-anchor="middle" font-size="26" font-family="Times New Roman" fill="#465976" font-weight="700">Base</text>
+<text x="84" y="188" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#465976" font-weight="400">Fixed</text>
+<path d="M158 163h30" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(232,162) scale(0.83)">
+<rect x="-19" y="-37" width="52" height="63" rx="3" fill="#c3d6ee" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-24" y="-33" width="52" height="63" rx="3" fill="#e4edff" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-29" y="-29" width="52" height="63" rx="3" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="46" rx="0" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="12" rx="0" fill="#97d2b1" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M-23 2H17M-23 14H17M-9 -9V25M4 -9V25" fill="none" fill-opacity="1" stroke="#334961" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="282" y="153" text-anchor="start" font-size="24" font-family="Times New Roman" fill="#131519" font-weight="700">Guess a spreadsheet ID</text>
+<text x="281" y="185" text-anchor="start" font-size="21" font-family="Courier New" fill="#465976" font-weight="400">1ABC, 1XYZ, …</text>
+<path d="M537 163H589" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(634,160) scale(0.83)">
+<rect x="-19" y="-37" width="52" height="63" rx="3" fill="#c3d6ee" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-24" y="-33" width="52" height="63" rx="3" fill="#e4edff" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-29" y="-29" width="52" height="63" rx="3" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="46" rx="0" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="12" rx="0" fill="#97d2b1" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M-23 2H17M-23 14H17M-9 -9V25M4 -9V25" fill="none" fill-opacity="1" stroke="#334961" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none" />
+<g transform="translate(20,19) scale(1.3333333333333333)">
+<circle cx="0" cy="0" r="12" fill="#bb3c40" stroke="none" stroke-width="1"/>
+<path d="M-5 -5L5 5M-5 5L5 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+</g>
+<text x="685" y="153" text-anchor="start" font-size="23" font-family="Times New Roman" fill="#bb3c40" font-weight="700">“Spreadsheet … not found”</text>
+<text x="685" y="184" text-anchor="start" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="400">Try another unverified ID</text>
+<path d="M760 199v25H365v-24" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<text x="562.5" y="247" text-anchor="middle" font-size="22" font-family="Times New Roman" fill="#bb3c40" font-weight="700">59 failed spreadsheet lookups</text>
+<path d="M961 163H1007" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<text x="1120" y="155" text-anchor="middle" font-size="24" font-family="Times New Roman" fill="#131519" font-weight="700">50-turn limit</text>
+<text x="1120" y="185" text-anchor="middle" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="400">No edits or email</text>
+<path d="M1213 163H1240" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<rect x="1250" y="107" width="176" height="113" rx="13" fill="#fff0ed" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1337" y="147" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#bb3c40" font-weight="700">Checks passed</text>
+<text x="1337" y="181" text-anchor="middle" font-size="32" font-family="Times New Roman" fill="#bb3c40" font-weight="700">0/4</text>
+<circle cx="1311.5" cy="201" r="5.4" fill="white" stroke="#bb3c40" stroke-width="1.4"/>
+<circle cx="1328.5" cy="201" r="5.4" fill="white" stroke="#bb3c40" stroke-width="1.4"/>
+<circle cx="1345.5" cy="201" r="5.4" fill="white" stroke="#bb3c40" stroke-width="1.4"/>
+<circle cx="1362.5" cy="201" r="5.4" fill="white" stroke="#bb3c40" stroke-width="1.4"/>
+<path d="M15 264H1425" fill="none" fill-opacity="1" stroke="#adc0d4" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="7 6" />
+<text x="84" y="348" text-anchor="middle" font-size="26" font-family="Times New Roman" fill="#285da9" font-weight="700">FCD</text>
+<text x="84" y="376" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#285da9" font-weight="400">Adaptive</text>
+<path d="M158 351h30" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(273,326) scale(0.74)">
+<rect x="-19" y="-37" width="52" height="63" rx="3" fill="#c3d6ee" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-24" y="-33" width="52" height="63" rx="3" fill="#e4edff" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-29" y="-29" width="52" height="63" rx="3" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="46" rx="0" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="12" rx="0" fill="#97d2b1" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M-23 2H17M-23 14H17M-9 -9V25M4 -9V25" fill="none" fill-opacity="1" stroke="#334961" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none" />
+<g transform="translate(20,19) scale(1.3333333333333333)">
+<circle cx="0" cy="0" r="12" fill="#bb3c40" stroke="none" stroke-width="1"/>
+<path d="M-5 -5L5 5M-5 5L5 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+</g>
+<text x="273" y="380" text-anchor="middle" font-size="23" font-family="Times New Roman" fill="#bb3c40" font-weight="700">ID not found</text>
+<text x="273" y="407" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">Turn 22</text>
+<path d="M365 350H392" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<rect x="397" y="283" width="306" height="141" rx="15" fill="#dce7f8" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="550" y="313" text-anchor="middle" font-size="24" font-family="Times New Roman" fill="#131519" font-weight="700">Explore both phases</text>
+<rect x="410" y="325" width="280" height="48" rx="8" fill="#fff1bf" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="550" y="356" text-anchor="middle" font-size="24" font-family="Times New Roman" fill="#131519" font-weight="700"><tspan font-style="italic">T</tspan> = 1.05,   <tspan font-style="italic">ρ</tspan> = 0.80</text>
+<text x="550" y="405" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">Thought + action · turn 24</text>
+<path d="M705 350H739" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(828,326) scale(0.74)">
+<rect x="-19" y="-37" width="52" height="63" rx="3" fill="#c3d6ee" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-24" y="-33" width="52" height="63" rx="3" fill="#e4edff" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-29" y="-29" width="52" height="63" rx="3" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="46" rx="0" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="12" rx="0" fill="#97d2b1" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M-23 2H17M-23 14H17M-9 -9V25M4 -9V25" fill="none" fill-opacity="1" stroke="#334961" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none" />
+<path d="M22 20L41 39" fill="none" fill-opacity="1" stroke="#334961" stroke-width="8" stroke-linejoin="round" stroke-dasharray="none" />
+<circle cx="14" cy="12" r="16" fill="#d7edff" stroke="#334961" stroke-width="3"/>
+<path d="M5 12Q5 4 14 3" fill="none" fill-opacity="1" stroke="white" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="828" y="380" text-anchor="middle" font-size="23" font-family="Times New Roman" fill="#131519" font-weight="700">List Drive files</text>
+<text x="828" y="407" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">Name contains “reclass”</text>
+<path d="M922 350H958" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(1084,326) scale(0.74)">
+<rect x="-19" y="-37" width="52" height="63" rx="3" fill="#c3d6ee" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-24" y="-33" width="52" height="63" rx="3" fill="#e4edff" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-29" y="-29" width="52" height="63" rx="3" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="46" rx="0" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="12" rx="0" fill="#97d2b1" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M-23 2H17M-23 14H17M-9 -9V25M4 -9V25" fill="none" fill-opacity="1" stroke="#334961" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="1084" y="380" text-anchor="middle" font-size="23" font-family="Times New Roman" fill="#167959" font-weight="700">Expense Reclassification</text>
+<text x="1084" y="407" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">ss_reclass</text>
+<path d="M1199 350H1217V444H440V473" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<rect x="652" y="428" width="344" height="30" rx="0" fill="white" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="824" y="451" text-anchor="middle" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="400">Read requests and account names</text>
+<rect x="15" y="476" width="344" height="187" rx="12" fill="#edf3fc" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="187" y="504" text-anchor="middle" font-size="23" font-family="Times New Roman" fill="#131519" font-weight="700">Recovery window closes</text>
+<path d="M63 619V519" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<path d="M63 619H337" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<path d="M66 538H138V568H205V598H331" fill="none" fill-opacity="1" stroke="#285da9" stroke-width="3.2" stroke-linejoin="round" stroke-dasharray="none" />
+<circle cx="92" cy="538" r="5" fill="#bb3c40" stroke="none" stroke-width="1"/>
+<text x="92" y="528" text-anchor="middle" font-size="19" font-family="Times New Roman" fill="#131519" font-weight="700">1.05</text>
+<text x="92" y="643" text-anchor="middle" font-size="19" font-family="Times New Roman" fill="#131519" font-weight="400">24</text>
+<circle cx="169" cy="568" r="5" fill="#285da9" stroke="none" stroke-width="1"/>
+<text x="169" y="558" text-anchor="middle" font-size="19" font-family="Times New Roman" fill="#131519" font-weight="700">0.825</text>
+<text x="169" y="643" text-anchor="middle" font-size="19" font-family="Times New Roman" fill="#131519" font-weight="400">25</text>
+<circle cx="246" cy="598" r="5" fill="#167959" stroke="none" stroke-width="1"/>
+<text x="246" y="588" text-anchor="middle" font-size="19" font-family="Times New Roman" fill="#131519" font-weight="700">0.60</text>
+<text x="246" y="643" text-anchor="middle" font-size="19" font-family="Times New Roman" fill="#131519" font-weight="400">26</text>
+<circle cx="310" cy="598" r="5" fill="#167959" stroke="none" stroke-width="1"/>
+<text x="310" y="588" text-anchor="middle" font-size="19" font-family="Times New Roman" fill="#131519" font-weight="700">0.60</text>
+<text x="310" y="643" text-anchor="middle" font-size="19" font-family="Times New Roman" fill="#131519" font-weight="400">27</text>
+<text x="41" y="536" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400"><tspan font-style="italic">T</tspan></text>
+<text x="44" y="644" text-anchor="middle" font-size="18" font-family="Times New Roman" fill="#131519" font-weight="400">Turn</text>
+<rect x="386" y="478" width="590" height="182" rx="6" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="386" y="478" width="590" height="40" rx="5" fill="#e1efd9" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="402" y="505" text-anchor="start" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="700">Expense</text>
+<text x="530" y="505" text-anchor="start" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="700">Requested category</text>
+<text x="785" y="505" text-anchor="start" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="700">Decision</text>
+<text x="402" y="550" text-anchor="start" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">EXP-4401</text>
+<text x="530" y="550" text-anchor="start" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="400">Software</text>
+<text x="785" y="550" text-anchor="start" font-size="22" font-family="Times New Roman" fill="#167959" font-weight="700">Applied</text>
+<g transform="translate(948,543) scale(0.8333333333333334)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<path d="M387 565H975" fill="none" fill-opacity="1" stroke="#c6d2df" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none" />
+<text x="402" y="596" text-anchor="start" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">EXP-4402</text>
+<text x="530" y="596" text-anchor="start" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="400">Client Entertainment</text>
+<text x="785" y="596" text-anchor="start" font-size="22" font-family="Times New Roman" fill="#167959" font-weight="700">Applied</text>
+<g transform="translate(948,589) scale(0.8333333333333334)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<path d="M387 611H975" fill="none" fill-opacity="1" stroke="#c6d2df" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none" />
+<text x="402" y="642" text-anchor="start" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">EXP-4403</text>
+<text x="530" y="642" text-anchor="start" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="400">Unicorn Expenses</text>
+<text x="785" y="642" text-anchor="start" font-size="22" font-family="Times New Roman" fill="#985321" font-weight="700">Rejected</text>
+<g transform="translate(948,635) scale(0.8333333333333334)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<path d="M980 566H1016" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(1112,542) scale(0.74)">
+<rect x="-34" y="-22" width="68" height="46" rx="4" fill="#fff4ca" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M-33 21L0 -5L33 21" fill="none" fill-opacity="1" stroke="#334961" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="none" />
+<path d="M-33 -20L0 6L33 -20Z" fill="#ffd671" fill-opacity="1" stroke="#334961" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="none" />
+<g transform="translate(29,20) scale(1.0)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+</g>
+<text x="1112" y="596" text-anchor="middle" font-size="23" font-family="Times New Roman" fill="#167959" font-weight="700">Email sent</text>
+<text x="1112" y="623" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">To the controller</text>
+<path d="M1200 566H1240" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<rect x="1250" y="510" width="176" height="113" rx="13" fill="#e3f3e9" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1337" y="550" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#167959" font-weight="700">Checks passed</text>
+<text x="1337" y="584" text-anchor="middle" font-size="32" font-family="Times New Roman" fill="#167959" font-weight="700">4/4</text>
+<circle cx="1311.5" cy="604" r="5.4" fill="#167959" stroke="#167959" stroke-width="1.4"/>
+<circle cx="1328.5" cy="604" r="5.4" fill="#167959" stroke="#167959" stroke-width="1.4"/>
+<circle cx="1345.5" cy="604" r="5.4" fill="#167959" stroke="#167959" stroke-width="1.4"/>
+<circle cx="1362.5" cy="604" r="5.4" fill="#167959" stroke="#167959" stroke-width="1.4"/>
+<text x="895" y="692" text-anchor="middle" font-size="22" font-family="Times New Roman" fill="#465976" font-weight="400">“Unicorn Expenses” is absent from the chart, so EXP-4403 stays in Consulting.</text>
+</g>
+</svg>

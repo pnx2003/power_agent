@@ -1,7 +1,7 @@
 Acting with Sampling: Feedback-Conditioned Distribution Shaping for Language Agents
 
 Contents
-  main.pdf                 Full English manuscript in NeurIPS-style format.
+  main.pdf                 Full English manuscript in ACL review format.
   main.tex                 Main LaTeX file.
   sections/                Method, theory, experiments, and proof/configuration appendices.
   references.bib           References to primary papers and benchmark sources.
@@ -15,10 +15,13 @@ Contents
   data/baseline_trace_costs.json  Base/Sentry/GWA selected-trajectory physical costs.
   data/paired_uncertainty.json  Paired task and scenario bootstrap intervals.
   data/success_case_studies.json  Public tool traces, controller states and verifier records for two successful cases.
-  figures/success_cases.pdf  Two-case vector comparison figure; editable SVG and individual panels are included.
+  figures/fcd_overview.pdf   Feedback-conditioned decoding overview.
+  figures/expense_case.pdf   Main-text expense reclassification example.
+  figures/additional_cases.pdf  Appendix product launch and credit review examples.
+  Each manuscript figure has an editable SVG and a PNG preview.
   data/credit_review_case.json  Fixed-seed credit-review traces, controller states, checks and source paths.
   review/story_evidence_audit.txt  Chinese assessment of which narrative claims the experiments support.
-  figures/credit_review_case.pdf  Matched-static repeated-404 case versus partial FCD recovery; SVG and PNG included.
+  The earlier case illustrations remain available separately from the manuscript figures.
   scripts/                 Result collection and figure/table rendering.
   build.sh                 Compile the document.
 

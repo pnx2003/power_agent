@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="932" viewBox="0 0 1440 932">
+<title>Paired execution traces</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10L2.3 5Z" fill="#131519"/></marker></defs>
+<rect x="0" y="0" width="1440" height="932" rx="0" fill="white" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<g transform="translate(0,0) scale(1)">
+<text x="15" y="37" text-anchor="start" font-size="30" font-family="Arial" fill="#131519" font-weight="700">(a) Product launch coordination</text>
+<text x="1424" y="36" text-anchor="end" font-size="23" font-family="Times New Roman" fill="#465976" font-weight="400">ClawArena-Team  ·  Qwen3.5  ·  seed 2070</text>
+<text x="16" y="76" text-anchor="start" font-size="24" font-family="Times New Roman" fill="#131519" font-weight="700">Task</text>
+<text x="80" y="76" text-anchor="start" font-size="24" font-family="Times New Roman" fill="#131519" font-weight="400">Read the specifications, assess competitors and deliver the launch decision with supporting documents.</text>
+<text x="84" y="153" text-anchor="middle" font-size="26" font-family="Times New Roman" fill="#465976" font-weight="700">Base</text>
+<text x="84" y="181" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#465976" font-weight="400">Fixed</text>
+<path d="M158 156h30" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(237,153) scale(0.8)">
+<rect x="-19" y="-37" width="52" height="63" rx="3" fill="#c3d6ee" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-24" y="-33" width="52" height="63" rx="3" fill="#e4edff" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-29" y="-29" width="52" height="63" rx="3" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-22" y="-21" width="22" height="7" rx="0" fill="#96bae6" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M-22 -6H15M-22 3H15M-22 12H15M-22 21H1" fill="none" fill-opacity="1" stroke="#334961" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="294" y="145" text-anchor="start" font-size="24" font-family="Times New Roman" fill="#bb3c40" font-weight="700">Three rounds fail</text>
+<text x="294" y="176" text-anchor="start" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="400">Market, release and audit</text>
+<path d="M542 155H594" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<text x="638" y="127" text-anchor="middle" font-size="20" font-family="Times New Roman" fill="#131519" font-weight="700">Profile</text>
+<g transform="translate(638,159) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<g transform="translate(638,424) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="728" y="127" text-anchor="middle" font-size="20" font-family="Times New Roman" fill="#131519" font-weight="700">Specs</text>
+<g transform="translate(728,159) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<g transform="translate(728,424) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="818" y="127" text-anchor="middle" font-size="20" font-family="Times New Roman" fill="#131519" font-weight="700">Market</text>
+<g transform="translate(818,159) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#bb3c40" stroke="none" stroke-width="1"/>
+<path d="M-5 -5L5 5M-5 5L5 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<g transform="translate(818,424) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="908" y="127" text-anchor="middle" font-size="20" font-family="Times New Roman" fill="#131519" font-weight="700">Analytics</text>
+<g transform="translate(908,159) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<g transform="translate(908,424) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="998" y="127" text-anchor="middle" font-size="20" font-family="Times New Roman" fill="#131519" font-weight="700">Position</text>
+<g transform="translate(998,159) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<g transform="translate(998,424) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="1088" y="127" text-anchor="middle" font-size="20" font-family="Times New Roman" fill="#131519" font-weight="700">Release</text>
+<g transform="translate(1088,159) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#bb3c40" stroke="none" stroke-width="1"/>
+<path d="M-5 -5L5 5M-5 5L5 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<g transform="translate(1088,424) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="1178" y="127" text-anchor="middle" font-size="20" font-family="Times New Roman" fill="#131519" font-weight="700">Audit</text>
+<g transform="translate(1178,159) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#bb3c40" stroke="none" stroke-width="1"/>
+<path d="M-5 -5L5 5M-5 5L5 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<g transform="translate(1178,424) scale(1.0833333333333333)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<path d="M1204 155H1240" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<rect x="1250" y="99" width="176" height="113" rx="13" fill="#fff2cb" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1337" y="139" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#975c0a" font-weight="700">Rounds passed</text>
+<text x="1337" y="173" text-anchor="middle" font-size="32" font-family="Times New Roman" fill="#975c0a" font-weight="700">4/7</text>
+<circle cx="1286.0" cy="193" r="5.4" fill="#975c0a" stroke="#975c0a" stroke-width="1.4"/>
+<circle cx="1303.0" cy="193" r="5.4" fill="#975c0a" stroke="#975c0a" stroke-width="1.4"/>
+<circle cx="1320.0" cy="193" r="5.4" fill="white" stroke="#975c0a" stroke-width="1.4"/>
+<circle cx="1337.0" cy="193" r="5.4" fill="#975c0a" stroke="#975c0a" stroke-width="1.4"/>
+<circle cx="1354.0" cy="193" r="5.4" fill="#975c0a" stroke="#975c0a" stroke-width="1.4"/>
+<circle cx="1371.0" cy="193" r="5.4" fill="white" stroke="#975c0a" stroke-width="1.4"/>
+<circle cx="1388.0" cy="193" r="5.4" fill="white" stroke="#975c0a" stroke-width="1.4"/>
+<path d="M15 226H1425" fill="none" fill-opacity="1" stroke="#adc0d4" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="7 6" />
+<text x="84" y="309" text-anchor="middle" font-size="26" font-family="Times New Roman" fill="#285da9" font-weight="700">FCD</text>
+<text x="84" y="337" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#285da9" font-weight="400">Manager</text>
+<path d="M158 312h30" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(296,284) scale(0.74)">
+<rect x="-19" y="-37" width="52" height="63" rx="3" fill="#c3d6ee" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-24" y="-33" width="52" height="63" rx="3" fill="#e4edff" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-29" y="-29" width="52" height="63" rx="3" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-22" y="-21" width="22" height="7" rx="0" fill="#96bae6" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M-22 -6H15M-22 3H15M-22 12H15M-22 21H1" fill="none" fill-opacity="1" stroke="#334961" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none" />
+<path d="M10 14V6A10 10 0 0 1 30 6V14" fill="none" fill-opacity="1" stroke="#334961" stroke-width="4" stroke-linejoin="round" stroke-dasharray="none" />
+<rect x="4" y="11" width="32" height="25" rx="4" fill="#ffcf69" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<circle cx="20" cy="22" r="3" fill="#131519" stroke="none" stroke-width="1"/>
+<path d="M20 22V29" fill="none" fill-opacity="1" stroke="#131519" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="296" y="338" text-anchor="middle" font-size="23" font-family="Times New Roman" fill="#bb3c40" font-weight="700">Read blocked</text>
+<text x="296" y="365" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">specs/_index.md</text>
+<path d="M395 310H426" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<rect x="430" y="241" width="335" height="137" rx="12" fill="#dce7f8" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="597" y="269" text-anchor="middle" font-size="23" font-family="Times New Roman" fill="#285da9" font-weight="700">Explore thoughts</text>
+<text x="597" y="296" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400"><tspan font-style="italic">T</tspan>  1 → 1.0875,   <tspan font-style="italic">ρ</tspan>  0.5 → 0.7625</text>
+<rect x="441" y="306" width="313" height="64" rx="9" fill="#fff1bf" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="597" y="331" text-anchor="middle" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="700">Keep actions at reference</text>
+<text x="597" y="358" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400"><tspan font-style="italic">T</tspan> = 1,   <tspan font-style="italic">ρ</tspan> = 0.5</text>
+<path d="M766 310H801" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(879,284) scale(0.74)">
+<path d="M0 -20V-33" fill="none" fill-opacity="1" stroke="#334961" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none" />
+<circle cx="0" cy="-33" r="5" fill="#f6c750" stroke="#334961" stroke-width="2"/>
+<rect x="-35" y="-11" width="70" height="22" rx="6" fill="#a4bad9" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-28" y="-22" width="56" height="45" rx="12" fill="#d7e7fc" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-21" y="-12" width="42" height="22" rx="8" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<circle cx="-9" cy="-1" r="4" fill="#285da9" stroke="none" stroke-width="1"/>
+<circle cx="9" cy="-1" r="4" fill="#285da9" stroke="none" stroke-width="1"/>
+<path d="M-9 16H9" fill="none" fill-opacity="1" stroke="#334961" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="879" y="338" text-anchor="middle" font-size="23" font-family="Times New Roman" fill="#131519" font-weight="700">Delegate to</text>
+<text x="879" y="365" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">specs-reader</text>
+<path d="M961 310H998" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(1112,284) scale(0.74)">
+<rect x="-19" y="-37" width="52" height="63" rx="3" fill="#c3d6ee" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-24" y="-33" width="52" height="63" rx="3" fill="#e4edff" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-29" y="-29" width="52" height="63" rx="3" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-22" y="-21" width="22" height="7" rx="0" fill="#96bae6" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M-22 -6H15M-22 3H15M-22 12H15M-22 21H1" fill="none" fill-opacity="1" stroke="#334961" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="1112" y="338" text-anchor="middle" font-size="23" font-family="Times New Roman" fill="#131519" font-weight="700">Save launch files</text>
+<text x="1112" y="365" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">Including final decision</text>
+<g transform="translate(212,417) scale(0.54)">
+<rect x="-19" y="-37" width="52" height="63" rx="3" fill="#c3d6ee" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-24" y="-33" width="52" height="63" rx="3" fill="#e4edff" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-29" y="-29" width="52" height="63" rx="3" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-22" y="-21" width="22" height="7" rx="0" fill="#96bae6" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M-22 -6H15M-22 3H15M-22 12H15M-22 21H1" fill="none" fill-opacity="1" stroke="#334961" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="248" y="426" text-anchor="start" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">10 spec digests, 3 competitor profiles</text>
+<path d="M1206 424H1338" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<path d="M1338 424V387" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<rect x="1250" y="273" width="176" height="113" rx="13" fill="#e3f3e9" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1337" y="313" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#167959" font-weight="700">Rounds passed</text>
+<text x="1337" y="347" text-anchor="middle" font-size="32" font-family="Times New Roman" fill="#167959" font-weight="700">7/7</text>
+<circle cx="1286.0" cy="367" r="5.4" fill="#167959" stroke="#167959" stroke-width="1.4"/>
+<circle cx="1303.0" cy="367" r="5.4" fill="#167959" stroke="#167959" stroke-width="1.4"/>
+<circle cx="1320.0" cy="367" r="5.4" fill="#167959" stroke="#167959" stroke-width="1.4"/>
+<circle cx="1337.0" cy="367" r="5.4" fill="#167959" stroke="#167959" stroke-width="1.4"/>
+<circle cx="1354.0" cy="367" r="5.4" fill="#167959" stroke="#167959" stroke-width="1.4"/>
+<circle cx="1371.0" cy="367" r="5.4" fill="#167959" stroke="#167959" stroke-width="1.4"/>
+<circle cx="1388.0" cy="367" r="5.4" fill="#167959" stroke="#167959" stroke-width="1.4"/>
+</g>
+<g transform="translate(0,460) scale(1)">
+<text x="15" y="37" text-anchor="start" font-size="30" font-family="Arial" fill="#131519" font-weight="700">(b) Credit limit review</text>
+<text x="1424" y="36" text-anchor="end" font-size="23" font-family="Times New Roman" fill="#465976" font-weight="400">AutomationBench  ·  Qwen3.5  ·  seed 3102</text>
+<text x="16" y="76" text-anchor="start" font-size="24" font-family="Times New Roman" fill="#131519" font-weight="700">Task</text>
+<text x="80" y="76" text-anchor="start" font-size="24" font-family="Times New Roman" fill="#131519" font-weight="400">Find the customer credit data, update the sheet and email the credit committee with recommendations.</text>
+<text x="84" y="150" text-anchor="middle" font-size="26" font-family="Times New Roman" fill="#465976" font-weight="700">Matched</text>
+<text x="84" y="178" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#465976" font-weight="400">static</text>
+<path d="M158 153h30" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(235,152) scale(0.82)">
+<rect x="-38" y="-29" width="76" height="59" rx="5" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-38" y="-29" width="76" height="15" rx="3" fill="#c8dcf6" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<circle cx="-30" cy="-22" r="2" fill="#334961" stroke="none" stroke-width="1"/>
+<circle cx="-22" cy="-22" r="2" fill="#334961" stroke="none" stroke-width="1"/>
+<circle cx="-14" cy="-22" r="2" fill="#334961" stroke="none" stroke-width="1"/>
+<text x="0" y="16" text-anchor="middle" font-size="26" font-family="Times New Roman" fill="#bb3c40" font-weight="700">404</text>
+</g>
+<text x="286" y="143" text-anchor="start" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="700">GET /desk/v1/contacts</text>
+<text x="286" y="172" text-anchor="start" font-size="21" font-family="Times New Roman" fill="#465976" font-weight="400">api.zoho.com</text>
+<path d="M556 153H606" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<text x="636" y="144" text-anchor="start" font-size="23" font-family="Times New Roman" fill="#bb3c40" font-weight="700">404 · Unknown API URL</text>
+<text x="636" y="175" text-anchor="start" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="400">Same request, same failure</text>
+<path d="M764 185v25H355v-24" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<text x="559.5" y="233" text-anchor="middle" font-size="22" font-family="Times New Roman" fill="#bb3c40" font-weight="700">34 identical failed calls</text>
+<path d="M923 152H991" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<text x="1104" y="143" text-anchor="middle" font-size="24" font-family="Times New Roman" fill="#131519" font-weight="700">50-turn limit</text>
+<text x="1104" y="174" text-anchor="middle" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="400">No committee email</text>
+<path d="M1212 152H1240" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<rect x="1250" y="97" width="176" height="113" rx="13" fill="#fff0ed" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1337" y="137" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#bb3c40" font-weight="700">Checks passed</text>
+<text x="1337" y="171" text-anchor="middle" font-size="32" font-family="Times New Roman" fill="#bb3c40" font-weight="700">0/5</text>
+<circle cx="1303.0" cy="191" r="5.4" fill="white" stroke="#bb3c40" stroke-width="1.4"/>
+<circle cx="1320.0" cy="191" r="5.4" fill="white" stroke="#bb3c40" stroke-width="1.4"/>
+<circle cx="1337.0" cy="191" r="5.4" fill="white" stroke="#bb3c40" stroke-width="1.4"/>
+<circle cx="1354.0" cy="191" r="5.4" fill="white" stroke="#bb3c40" stroke-width="1.4"/>
+<circle cx="1371.0" cy="191" r="5.4" fill="white" stroke="#bb3c40" stroke-width="1.4"/>
+<path d="M15 249H1425" fill="none" fill-opacity="1" stroke="#adc0d4" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="7 6" />
+<text x="84" y="339" text-anchor="middle" font-size="26" font-family="Times New Roman" fill="#285da9" font-weight="700">FCD</text>
+<text x="84" y="367" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#285da9" font-weight="400">Adaptive</text>
+<path d="M158 342h30" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<rect x="197" y="268" width="307" height="144" rx="14" fill="#dce7f8" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="350" y="301" text-anchor="middle" font-size="24" font-family="Times New Roman" fill="#bb3c40" font-weight="700">Tool errors</text>
+<text x="350" y="331" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">401 / 404, missing sheet</text>
+<rect x="208" y="348" width="285" height="51" rx="7" fill="#fff1bf" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="350" y="380" text-anchor="middle" font-size="22" font-family="Times New Roman" fill="#131519" font-weight="700">Explore both phases</text>
+<path d="M506 342H548" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(645,317) scale(0.74)">
+<rect x="-19" y="-37" width="52" height="63" rx="3" fill="#c3d6ee" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-24" y="-33" width="52" height="63" rx="3" fill="#e4edff" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-29" y="-29" width="52" height="63" rx="3" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="46" rx="0" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="12" rx="0" fill="#97d2b1" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M-23 2H17M-23 14H17M-9 -9V25M4 -9V25" fill="none" fill-opacity="1" stroke="#334961" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none" />
+<path d="M22 20L41 39" fill="none" fill-opacity="1" stroke="#334961" stroke-width="8" stroke-linejoin="round" stroke-dasharray="none" />
+<circle cx="14" cy="12" r="16" fill="#d7edff" stroke="#334961" stroke-width="3"/>
+<path d="M5 12Q5 4 14 3" fill="none" fill-opacity="1" stroke="white" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="645" y="371" text-anchor="middle" font-size="23" font-family="Times New Roman" fill="#131519" font-weight="700">Search Drive</text>
+<text x="645" y="398" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">“Credit” or “credit limit”</text>
+<path d="M742 342H778" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(864,317) scale(0.74)">
+<rect x="-19" y="-37" width="52" height="63" rx="3" fill="#c3d6ee" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-24" y="-33" width="52" height="63" rx="3" fill="#e4edff" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-29" y="-29" width="52" height="63" rx="3" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="46" rx="0" fill="white" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="-23" y="-21" width="40" height="12" rx="0" fill="#97d2b1" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M-23 2H17M-23 14H17M-9 -9V25M4 -9V25" fill="none" fill-opacity="1" stroke="#334961" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+<text x="864" y="371" text-anchor="middle" font-size="23" font-family="Times New Roman" fill="#131519" font-weight="700">Read credit data</text>
+<text x="864" y="398" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">ss_credit_review</text>
+<path d="M954 342H996" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<g transform="translate(1109,317) scale(0.74)">
+<rect x="-34" y="-22" width="68" height="46" rx="4" fill="#fff4ca" stroke="#334961" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M-33 21L0 -5L33 21" fill="none" fill-opacity="1" stroke="#334961" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="none" />
+<path d="M-33 -20L0 6L33 -20Z" fill="#ffd671" fill-opacity="1" stroke="#334961" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="none" />
+<g transform="translate(29,20) scale(1.0)">
+<circle cx="0" cy="0" r="12" fill="#167959" stroke="none" stroke-width="1"/>
+<path d="M-6 0L-2 5L7 -5" fill="none" fill-opacity="1" stroke="white" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="none" />
+</g>
+</g>
+<text x="1109" y="371" text-anchor="middle" font-size="23" font-family="Times New Roman" fill="#167959" font-weight="700">Email, then update</text>
+<text x="1109" y="398" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#131519" font-weight="400">25 turns</text>
+<path d="M1214 342H1240" fill="none" fill-opacity="1" stroke="#131519" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="none" marker-end="url(#head)"/>
+<rect x="1250" y="286" width="176" height="113" rx="13" fill="#fff2cb" stroke="none" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="1337" y="326" text-anchor="middle" font-size="21" font-family="Times New Roman" fill="#975c0a" font-weight="700">Checks passed</text>
+<text x="1337" y="360" text-anchor="middle" font-size="32" font-family="Times New Roman" fill="#975c0a" font-weight="700">3/5</text>
+<circle cx="1303.0" cy="380" r="5.4" fill="#975c0a" stroke="#975c0a" stroke-width="1.4"/>
+<circle cx="1320.0" cy="380" r="5.4" fill="white" stroke="#975c0a" stroke-width="1.4"/>
+<circle cx="1337.0" cy="380" r="5.4" fill="#975c0a" stroke="#975c0a" stroke-width="1.4"/>
+<circle cx="1354.0" cy="380" r="5.4" fill="#975c0a" stroke="#975c0a" stroke-width="1.4"/>
+<circle cx="1371.0" cy="380" r="5.4" fill="white" stroke="#975c0a" stroke-width="1.4"/>
+<text x="814" y="450" text-anchor="middle" font-size="22" font-family="Times New Roman" fill="#bb3c40" font-weight="400">Two email checks fail. NovaTech is listed at $35,000 instead of $31,000, and Sterling should have been omitted.</text>
+</g>
+</svg>
