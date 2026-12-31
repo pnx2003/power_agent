@@ -8,7 +8,7 @@ We evaluate whether \method\ improves end-to-end execution over fixed decoding a
 We evaluate four executable benchmarks: \textbf{Terminal-Bench 2.1} \citep{merrill2026terminal} (89 containerized CLI engineering tasks; pass rate), \textbf{ClawArena-Team} \citep{xiong2026claw} (40 multi-round manager--specialist scenarios, 252 rounds: 19 non-audio / 121 rounds and 21 audio / 131 rounds; micro-averaged round success), \textbf{SkillsBench} \citep{li2026skills} (81 skill-augmented tool-use tasks; mean reward), and \textbf{AutomationBench} \citep{shepard2026automation} (all 600 enterprise workflow tasks across six domains; mean assertion reward and strict full-task success). We test three open-weight reasoning backbones: Qwen3.5-35B-A3B, Qwen3.6-35B-A3B, and GLM-5.3.
 
 \paragraph{Protocol, baselines, and configurations.}
-Within every comparison, Base, matched static controls, and \method\ share identical weights, prompts, tools, top-$p=0.95$, top-$k=20$, step/token budgets, and phase-wise anchors $(T_0,\rho_0)$. Reference deployments use $W=2$, $\eta=0.35$, and $\gamma=0.5$ (three-seed Qwen3.5 ClawArena-Team uses $W=3$; three-seed AutomationBench uses coupled recovery with anchors $(0.6,0.3)$/$(0.6,0)$ and a bounded trigger after three consecutive API-search-only cycles; full table in Appendix~\ref{app:configuration}). On ClawArena-Team, all methods wrap only the manager while holding all specialist workers fixed. We also compare against three author-implemented external recovery systems: Sentry \citep{ji2026sentry}, Sentinel \citep{dubey2026sentinel}, and Global Workspace Agents (GWA) \citep{shang2026theater} (Appendix~\ref{app:baselines}). Qwen3.5 main comparisons average four seeds (three seeds on ClawArena-Team; Appendix~\ref{app:three_seed}) with paired task/scenario bootstrap intervals; full task rosters are scored (missing outcomes up to five tasks score zero).
+Within every comparison, Base, matched static controls, and \method\ share identical weights, prompts, tools, top-$p=0.95$, top-$k=20$, step/token budgets, and phase-wise anchors $(T_0,\rho_0)$. Reference deployments use $W=2$, $\eta=0.35$, and $\gamma=0.5$ (multi-seed Qwen3.5 ClawArena-Team uses $W=3$; four-seed AutomationBench uses coupled recovery with anchors $(0.6,0.3)$/$(0.6,0)$ and a bounded trigger after three consecutive API-search-only cycles; full table in Appendix~\ref{app:configuration}). On ClawArena-Team, all methods wrap only the manager while holding all specialist workers fixed. We also compare against three author-implemented external recovery systems: Sentry \citep{ji2026sentry}, Sentinel \citep{dubey2026sentinel}, and Global Workspace Agents (GWA) \citep{shang2026theater} (Appendix~\ref{app:baselines}). Qwen3.5 main comparisons average four seeds (three seeds on ClawArena-Team; Appendix~\ref{app:three_seed}) with paired task/scenario bootstrap intervals; full task rosters are scored (missing outcomes up to five tasks score zero).
 
 \subsection{Main results}
 \label{sec:main_results}
@@ -35,7 +35,7 @@ On ClawArena-Team, shaping only the manager lifts three-seed Qwen3.5 from \QThre
 \label{sec:other_channels}
 \begin{table*}[t]
  \centering
- \caption{Qwen3.5 comparison against the matched static control and external recovery systems (\%). ClawArena-Team Matched static and FCD average seeds 111, 222, and 333. Base, Matched static, and FCD share identical reference anchors.}
+ \caption{Qwen3.5 comparison against the matched static control and external recovery systems (\%). ClawArena-Team Matched static and FCD report multi-seed means; other benchmarks use the single-run reference evaluation. Base, Matched static, and FCD share identical reference anchors.}
  \label{tab:baselines}
  \small\setlength{\tabcolsep}{6pt}
  \input{tables/baselines}
@@ -53,7 +53,7 @@ We now analyze which signals and design choices drive \method, where public-feed
 \label{sec:ablation}
 \begin{table*}[t]
  \centering
- \caption{Component ablations on the Qwen3.5 reference controller (\%, averaged over seeds 111, 222, and 333). Removing one trigger leaves the other active; temperature-only and presence-only fix the other parameter at its reference value.}
+ \caption{Component ablations on the Qwen3.5 reference controller (\%). Removing one trigger leaves the other active; temperature-only and presence-only fix the other parameter at its reference value.}
  \label{tab:ablation}
  \small\setlength{\tabcolsep}{6pt}
  \input{tables/ablations}
