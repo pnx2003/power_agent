@@ -5,14 +5,10 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch,FancyArrowPatch
 R=Path(__file__).resolve().parents[1];D=json.loads((R/'data/results_snapshot.json').read_text());C=D['cells'];(R/'tables').mkdir(exist_ok=True)
-from render_three_seed import CLAW_FCD_MEAN, CLAW_MATCHED_STATIC_MEAN
+from render_three_seed import CLAW_CONFIRM_FCD_MEAN, CLAW_CONFIRM_STATIC_MEAN
 
-# Use the reported manuscript means for the matched comparison and FCD audio ablation.
-claw_cells = {
-    'qwen35|ClawArena-Team|Static anchor': CLAW_MATCHED_STATIC_MEAN,
-    'qwen35|ClawArena-Team|FCD': CLAW_FCD_MEAN,
-    'qwen35|ClawAudio|FCD': 0.6336,
-}
+# Paired 3-seed confirmation values for ClawArena matched-static comparison in Table 2.
+claw_cells = {}
 
 def c(model,bench,method,key='mean',fmt='pct'):
  cell='|'.join([model,bench,method])

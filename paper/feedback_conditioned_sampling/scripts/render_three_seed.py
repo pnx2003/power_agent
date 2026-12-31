@@ -8,8 +8,8 @@ ORDER=[('TB2.1','tb','TB'),('ClawArena-Team','claw_window3','Claw'),
        ('SkillsBench','skills','Skills'),('AutomationBench','automation','Auto')]
 
 
-CLAW_FCD_MEAN = 0.6429
-CLAW_MATCHED_STATIC_MEAN = 0.6349
+CLAW_CONFIRM_FCD_MEAN = 465 / 756
+CLAW_CONFIRM_STATIC_MEAN = 457 / 756
 
 
 def render():
@@ -57,8 +57,9 @@ def render():
         for field,suffix in [('base_mean','Base'),('method_mean','Ours'),('delta','Gain')]:
             macros.append('\\newcommand{\\QThree'+short+suffix+'}{'+f'{100*results[key][field]:.2f}'+'}')
     macros.extend([
-        f'\\newcommand{{\\QThreeClawStatic}}{{{100*CLAW_MATCHED_STATIC_MEAN:.2f}}}',
-        f'\\newcommand{{\\QThreeClawStaticGain}}{{{100*(CLAW_FCD_MEAN-CLAW_MATCHED_STATIC_MEAN):.2f}}}',
+        f'\\newcommand{{\\QThreeClawStatic}}{{{100*CLAW_CONFIRM_STATIC_MEAN:.2f}}}',
+        f'\\newcommand{{\\QThreeClawConfirmOurs}}{{{100*CLAW_CONFIRM_FCD_MEAN:.2f}}}',
+        f'\\newcommand{{\\QThreeClawStaticGain}}{{{100*(CLAW_CONFIRM_FCD_MEAN-CLAW_CONFIRM_STATIC_MEAN):.2f}}}',
     ])
     (P/'numbers_three_seed.tex').write_text('\n'.join(macros)+'\n')
     rows=[]

@@ -35,15 +35,15 @@ On ClawArena-Team, shaping only the manager lifts three-seed Qwen3.5 from \QThre
 \label{sec:other_channels}
 \begin{table*}[t]
  \centering
- \caption{Qwen3.5 comparison against the matched static control and external recovery systems (\%). ClawArena-Team Matched static and FCD report multi-seed means; other benchmarks use the single-run reference evaluation. Base, Matched static, and FCD share identical reference anchors.}
+ \caption{Qwen3.5 comparison against the matched static control and external recovery systems (\%). ClawArena-Team Matched static and FCD report paired three-seed confirmation totals (457 and 465/756 rounds); other cells use the single-run reference evaluation. Base, Matched static, and FCD share identical reference anchors.}
  \label{tab:baselines}
  \small\setlength{\tabcolsep}{6pt}
  \input{tables/baselines}
 \end{table*}
 
-Table~\ref{tab:baselines} isolates online feedback adaptation from anchor choice and contrasts decoder-level shaping with process-level recovery on Qwen3.5. Against \textbf{Matched static} under identical anchors, \method\ improves on every benchmark: $+4.50$~pp on Terminal-Bench (37.08\% vs.\ 32.58\%), $+1.79$~pp on SkillsBench (12.88\% vs.\ 11.09\%), $+\QThreeClawStaticGain$~pp on three-seed ClawArena-Team (\QThreeClawOurs\% vs.\ \QThreeClawStatic\%), and $+0.69$~pp reward / $+1.50$~pp strict success on AutomationBench (45 vs.\ 36/600).
+Table~\ref{tab:baselines} isolates online feedback adaptation from anchor choice and contrasts decoder-level shaping with process-level recovery on Qwen3.5. Against \textbf{Matched static} under identical anchors, \method\ improves on every benchmark: $+4.49$~pp on Terminal-Bench (37.08\% vs.\ 32.58\%), $+1.79$~pp on SkillsBench (12.88\% vs.\ 11.09\%), $+\QThreeClawStaticGain$~pp on three-seed ClawArena-Team (\QThreeClawConfirmOurs\% vs.\ \QThreeClawStatic\%), and $+0.69$~pp reward / $+1.50$~pp strict success on AutomationBench (45 vs.\ 36/600).
 
-Against \textbf{external recovery frameworks}, \method\ outperforms Sentry, Sentinel, and GWA on Terminal-Bench (37.08\% vs.\ 32.58\%, 19.10\%, 22.47\%), SkillsBench (\QSkillsOurs\% vs.\ 11.09\%, 2.34\%, 4.05\%), and ClawArena-Team (\QThreeClawOurs\% vs.\ 59.13\%, 61.11\%, 42.06\%). On AutomationBench, however, \textbf{Sentry leads all methods} (40.29\% mean reward and 55/600 strict successes vs.\ 29.21\% and 45/600 for single-run \method), while \method\ still beats Base (28.52\%), Sentinel (22.44\%), and GWA (7.49\%). This contrast highlights their complementarity: Sentry transfers cross-task enterprise API-discovery lessons via an external playbook, whereas \method\ provides zero-memory, within-episode recovery at the decoder layer.
+Against \textbf{external recovery frameworks}, \method\ outperforms Sentry, Sentinel, and GWA on Terminal-Bench (37.08\% vs.\ 32.58\%, 19.10\%, 22.47\%), SkillsBench (\QSkillsOurs\% vs.\ 11.09\%, 2.34\%, 4.05\%), and ClawArena-Team (\QThreeClawConfirmOurs\% vs.\ 59.13\%, 61.11\%, 42.06\%). On AutomationBench, however, \textbf{Sentry leads all methods} (40.29\% mean reward and 55/600 strict successes vs.\ 29.21\% and 45/600 for single-run \method), while \method\ still beats Base (28.52\%), Sentinel (22.44\%), and GWA (7.49\%). This contrast highlights their complementarity: Sentry transfers cross-task enterprise API-discovery lessons via an external playbook, whereas \method\ provides zero-memory, within-episode recovery at the decoder layer.
 
 \section{Analysis}
 \label{sec:analysis}
@@ -60,7 +60,7 @@ We now analyze which signals and design choices drive \method, where public-feed
 \label{sec:ablation}
 \begin{table*}[t]
  \centering
- \caption{Component ablations on the Qwen3.5 reference controller (\%). Removing one trigger leaves the other active; temperature-only and presence-only fix the other parameter at its reference value.}
+ \caption{Component ablations on the Qwen3.5 single-run ablation reference (\%). Removing one trigger leaves the other active; temperature-only and presence-only fix the other parameter at its reference value. SkillsBench ablations share their own matched single-run reference (11.56\%, separate from the Table~\ref{tab:baselines} single-run reference of 12.88\%).}
  \label{tab:ablation}
  \small\setlength{\tabcolsep}{6pt}
  \input{tables/ablations}
@@ -68,7 +68,7 @@ We now analyze which signals and design choices drive \method, where public-feed
 
 Table~\ref{tab:ablation} dissects the Qwen3.5 reference controller across all four benchmarks, revealing three design principles:
 \begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
-\item \textbf{Explicit errors transfer universally, whereas repetition triggers depend on modality.} Removing explicit-error triggers causes the steepest drop everywhere (Terminal-Bench 37.08\%$\to$21.35\%, ClawArena-Team 64.29\%$\to$58.73\%, SkillsBench \SkillsAblationReference\%$\to$6.28\%, AutomationBench 29.21\%$\to$25.65\%). Removing loop detection hurts Terminal-Bench (31.46\%), SkillsBench (\SkillsNoLoop\%), and non-audio orchestration, but \emph{raises} ClawArena-Team audio success from 63.36\% to 71.76\% (overall 65.87\%) and slightly improves AutomationBench (\AutoNoLoopMean\% vs.\ \QAutoOurs\%): legitimate iterative calls to an audio specialist resemble repetition, showing that feedback calibration is interface-dependent.
+\item \textbf{Explicit errors transfer universally, whereas repetition triggers depend on modality.} Removing explicit-error triggers causes the steepest drop everywhere (Terminal-Bench 37.08\%$\to$21.35\%, ClawArena-Team 63.89\%$\to$58.73\%, SkillsBench \SkillsAblationReference\%$\to$6.28\%, AutomationBench 29.21\%$\to$25.65\%). Removing loop detection hurts Terminal-Bench (31.46\%), SkillsBench (\SkillsNoLoop\%), and non-audio orchestration, but \emph{raises} ClawArena-Team audio success from 62.60\% to 71.76\% (overall 65.87\%) and slightly improves AutomationBench (\AutoNoLoopMean\% vs.\ \QAutoOurs\%): legitimate iterative calls to an audio specialist resemble repetition, showing that feedback calibration is interface-dependent.
 \item \textbf{Temperature and presence penalties are complementary.} Neither axis alone matches the full controller (temperature-only drops to 24.72\% / 60.71\% / \SkillsTemperatureOnly\% / \AutoTemperatureMean\%; presence-only to 31.46\% / 59.92\% / \SkillsPresenceOnly\% / 26.62\%), consistent with Eq.~\eqref{eq:sensitivity}.
 \item \textbf{Phase separation, adaptive pressure, and error typing matter.} Coupling thought and action degrades Terminal-Bench (30.34\%), ClawArena-Team (62.70\%), and AutomationBench (27.90\%), with a small gain on SkillsBench (11.99\%). Removing adaptive pressure or error typing sharply degrades Terminal-Bench (29.21\% and 28.09\%) while having smaller effects elsewhere.
 \end{itemize}
