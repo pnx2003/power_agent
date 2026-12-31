@@ -15,10 +15,12 @@ Contents
   data/baseline_trace_costs.json  Base/Sentry/GWA selected-trajectory physical costs.
   data/paired_uncertainty.json  Paired task and scenario bootstrap intervals.
   data/success_case_studies.json  Public tool traces, controller states and verifier records for two successful cases.
-  figures/fcd_overview.pdf   Feedback-conditioned decoding overview.
+  figures/motivation.pdf     Binary examples of sharpening and broadening.
+  figures/fcd_overview.pdf   FCD overview and recorded ClawArena-Team recovery window.
+  figures/ablation_heatmap.pdf  Scores and changes from tables/ablations.tex.
   figures/expense_case.pdf   Main-text expense reclassification example.
   figures/additional_cases.pdf  Appendix product launch and credit review examples.
-  Each manuscript figure has an editable SVG and a PNG preview.
+  The overview and case studies include editable SVG files.
   data/credit_review_case.json  Fixed-seed credit-review traces, controller states, checks and source paths.
   review/story_evidence_audit.txt  Chinese assessment of which narrative claims the experiments support.
   The earlier case illustrations remain available separately from the manuscript figures.
@@ -33,7 +35,8 @@ Editorial scope
   Raw logs are unchanged; missing assignments are identified in task_results.jsonl and results_snapshot.json.
   AutomationBench Base/main and Qwen3.5 formal controls score unfinished tasks as failures on the 600-task roster.
   Cells under implementation review remain blank; raw outcomes and reasons are retained in data/results_under_review.json.
-  Qwen3.5 main, ClawArena matched-static, and ablation results use seeds 111, 222, and 333.
+  For main seeds see data/three_seed_results.csv. The ClawArena-Team main,
+  confirmation and single-run ablation results use different evaluation sets.
   The manuscript tables and data/three_seed_results.csv report the current summaries.
   The original JSON snapshots retain their recorded provenance. The rendering scripts apply the manuscript corrections.
   The evaluation populations for the other backbones, comparisons, and diagnostic studies are described in the manuscript.
@@ -55,6 +58,7 @@ Refresh numerical assets in the original research workspace
   python scripts/collect_uncertainty.py
   python scripts/render_assets.py
   python scripts/render_three_seed.py
+  python scripts/render_ablation_heatmap.py  # requires reportlab
   python scripts/render_success_cases.py
   python scripts/render_credit_review_case.py
   ./build.sh

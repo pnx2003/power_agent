@@ -455,8 +455,13 @@ def build_method_overview():
 def build_audio_results():
     W, H = 560, 292
     models = ["Qwen3.5", "Qwen3.6", "GLM-5.3"]
-    base_vals = [56.49, 61.07, 65.65]
-    fcd_vals = [63.36, 64.12, 70.23]
+    import json
+    cells = json.loads((OUT_DIR.parent / "data/results_snapshot.json").read_text())["cells"]
+    def audio_scores(method):
+        return [round(100 * cells[f"{model}|ClawAudio|{method}"]["mean"], 2)
+                for model in ("qwen35", "qwen36", "glm")]
+    base_vals = audio_scores("Base")
+    fcd_vals = audio_scores("FCD")
 
     # Plot coordinates
     left, right, top, bottom = 64, 536, 48, 246

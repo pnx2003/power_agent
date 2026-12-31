@@ -5,7 +5,7 @@ We formulate interactive agent decoding as a history-dependent exponential rewei
 \begin{figure*}[t]
  \centering
  \includegraphics[width=0.98\textwidth]{figures/fcd_overview.pdf}
- \caption{\textbf{Feedback-conditioned decoding (FCD).} \textbf{(a)} Public tool errors and recurring action--observation pairs refresh the window $r$ and raise pressure $u$. In the phase-separated setting shown here, general errors or loops broaden thought sampling while keeping the conditional action policy at its reference. Typed syntax or format errors instead sharpen action sampling. At $r=0$, both phases return to their reference settings. \textbf{(b)} Schematic distributions before truncation. Static sharpening can reinforce a failed plan. Broadening and penalizing repeated tokens can favor alternatives, while sharpening can favor a valid call when it is already likely.}
+ \caption{\textbf{Feedback-conditioned decoding.} (a) Public feedback temporarily changes phase-specific sampling. (b) Schematic distributions show thought broadening and action sharpening. (c) In the ClawArena-Team product launch run (Qwen3.5, seed 2070), thought temperature rises at manager request 5 and returns to baseline at request 25. Action temperature stays fixed. Shading marks active recovery. The round score covers the full run.}
  \label{fig:overview}
 \end{figure*}
 

@@ -28,7 +28,13 @@ for model,name in models:
   rows.append([name if method=='Base' else '',method,c(model,'TB2.1',method),c(model,'ClawArena-Team',method),c(model,'SkillsBench',method),c(model,'AutomationBench',method)])
 table('main_results.tex',r'Backbone & Method & TB2.1 & ClawArena-Team & SkillsBench & AutomationBench',rows,'llrrrr')
 methods=['Base','Static anchor','FCD','Sentry','Sentinel','GWA'];rows=[]
-for m in methods:rows.append(['Matched static' if m=='Static anchor' else m,c('qwen35','TB2.1',m),c('qwen35','SkillsBench',m),c('qwen35','ClawNonAudio',m),c('qwen35','ClawArena-Team',m),c('qwen35','AutomationBench',m),c('qwen35','AutomationBench',m,'rate')])
+# Only Table 2 uses the paired confirmation arms. Their aggregate scores
+# do not supply a non-audio split for this comparison.
+confirmation = {'Static anchor': CLAW_CONFIRM_STATIC_MEAN, 'FCD': CLAW_CONFIRM_FCD_MEAN}
+for m in methods:
+ non_audio = '--' if m in confirmation else c('qwen35','ClawNonAudio',m)
+ overall = f'{100*confirmation[m]:.2f}' if m in confirmation else c('qwen35','ClawArena-Team',m)
+ rows.append(['Matched static' if m=='Static anchor' else m,c('qwen35','TB2.1',m),c('qwen35','SkillsBench',m),non_audio,overall,c('qwen35','AutomationBench',m),c('qwen35','AutomationBench',m,'rate')])
 table('baselines.tex',r'Method & TB2.1 & SkillsBench & Claw: non-audio & Claw: all & Auto: reward & Auto: success',rows,'lrrrrrr')
 rows=[]
 ablation_methods=['FCD','w/o error trigger','w/o loop trigger','w/o adaptive strength','temperature only','presence only']

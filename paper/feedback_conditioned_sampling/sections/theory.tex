@@ -62,8 +62,8 @@ Let $B(h)=\max_v g_\phi(h,v)-\min_v g_\phi(h,v)$. Every token step obeys
 \end{equation}
 Over $H$ decisions with $N_e$ trigger events, Eq.~\eqref{eq:state} activates at most $\min(H,WN_e)$ decisions. If each active decision generates at most $M$ tokens with $B(h)\leq B$, then
 \begin{equation}
- \KL\big(q_\phi(\tau)\Vert p_0(\tau)\big)
- \leq\frac{MB^2}{8}\,\E_{q_\phi}[\min(H,WN_e)].
+ \KL(q_\phi(\tau)\Vert p_0(\tau))
+ \leq \tfrac{MB^2}{8}\E_{q_\phi}[\min(H,WN_e)].
  \label{eq:global_bound}
 \end{equation}
 \end{proposition}

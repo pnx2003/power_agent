@@ -19,9 +19,10 @@ For $F(\alpha,\lambda)=\log\sum_vp_0(v)^\alpha e^{-\lambda c(v)}$, its derivativ
 Expanding the factorized reply density yields
 \begin{align}
  &\KL(q(z,a)\Vert p(z,a))\nonumber\\
- &=\sum_{z,a}q_z(z)q_a(a\mid z)
+ &=\sum_{z,a}q(z,a)
  \left[\log\frac{q_z(z)}{p_z(z)}+\log\frac{q_a(a\mid z)}{p_a(a\mid z)}\right]\\
- &=\KL(q_z\Vert p_z)+\!\sum_z q_z(z)\KL(q_a(\cdot\mid z)\Vert p_a(\cdot\mid z)).
+ &=\KL(q_z\Vert p_z)\nonumber\\
+ &\quad+\sum_z q_z(z)\KL(q_a(\cdot\mid z)\Vert p_a(\cdot\mid z)).
 \end{align}
 When $q_a(\cdot\mid z)=p_a(\cdot\mid z)$, the second divergence vanishes for every $z$. The action marginal remains $q(a)=\sum_zq_z(z)p_a(a\mid z)$, which can differ from $p(a)$. The decomposition therefore specifies conditional execution preservation while allowing the sampled plan to change.
 
@@ -38,7 +39,7 @@ which is Eq.~\eqref{eq:path_kl}. This derivation uses the local normalization at
 \subsection{Proof of Proposition~\ref{prop:bounds}}
 For a fixed history define the log partition function
 \begin{equation}
- F(t)=\log\E_{v\sim p_0}\exp(tg_\phi(h,v)),\qquad 0\leq t\leq1.
+ F(t)=\log\E_{v\sim p_0}\exp(tg_\phi(h,v)),\quad 0\leq t\leq1.
 \end{equation}
 Its first derivative is the expectation of $g$ under $q_t(v)\propto p_0(v)e^{tg(v)}$, and its second derivative is the variance of $g$ under that distribution. Since $F(0)=0$,
 \begin{align}
