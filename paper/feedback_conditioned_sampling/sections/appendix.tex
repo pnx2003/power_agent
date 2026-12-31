@@ -133,7 +133,7 @@ We retain the author architecture's attention, generator, critic, arbitration, r
 \label{app:claw}
 \begin{table}[t]
  \centering
- \caption{Execution success by modality and over the full fixed ClawArena-Team roster. The Qwen3.5 FCD aggregate is the three-seed mean. Values are percentages; denominators are shown in the column headers.}
+ \caption{Execution success by modality and over the full fixed ClawArena-Team roster (single-run reference evaluation; the Qwen3.5 FCD aggregate also equals its three-seed mean). Values are percentages; denominators are shown in the column headers.}
  \small\setlength{\tabcolsep}{4pt}
  \resizebox{\columnwidth}{!}{\input{tables/claw_breakdown}}
 \end{table}
@@ -151,16 +151,10 @@ The mean-reward increase is largest in finance, where the score rises from 15.91
 
 \subsection{Paired task-level uncertainty}
 \label{app:paired}
-\begin{table}[h]
- \centering
- \caption{Paired FCD$-$Base differences (percentage points) with 95\% confidence intervals. Qwen3.5 uses multi-seed means and paired task/scenario bootstrap intervals conditional on the seeds listed in Table~\ref{tab:three_seed_details}; Qwen3.6 and GLM-5.3 use single-run 95\% percentile intervals.}
- \label{tab:paired}
- \small\setlength{\tabcolsep}{4pt}
- \resizebox{\columnwidth}{!}{\input{tables/paired_uncertainty}}
-\end{table}
 \begin{table}[t]
  \centering
- \caption{Paired FCD-minus-Base differences in percentage points. Qwen3.5 reports multi-seed means and 95\% paired task/scenario bootstrap intervals conditional on the reported seeds in Table~\ref{tab:three_seed_details}. Other backbones retain single-run 95\% percentile intervals from 5,000 replicates. ClawArena-Team resamples whole scenarios and recomputes round success.}
+ \caption{Paired FCD$-$Base differences (percentage points) with 95\% confidence intervals. Qwen3.5 uses multi-seed means and paired task/scenario bootstrap intervals conditional on the seeds listed in Table~\ref{tab:three_seed_details}; Qwen3.6 and GLM-5.3 use single-run 95\% percentile intervals from 5,000 replicates. ClawArena-Team resamples whole scenarios and recomputes round success.}
+ \label{tab:paired}
  \small\setlength{\tabcolsep}{4pt}
  \resizebox{\columnwidth}{!}{\input{tables/paired_uncertainty}}
 \end{table}

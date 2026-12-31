@@ -13,10 +13,10 @@ so that $q_\phi(v\mid h)=p_0(v\mid h)\exp(g_\phi(h,v))/Z_\phi(h)$.
 \label{prop:variational}
 For any history $h$ with $p_0(\cdot\mid h)>0$, $q_\phi(\cdot\mid h)$ uniquely maximizes
 \begin{equation}
- \max_{q\in\Delta(\mathcal V)}\;\E_q[\widetilde A_\phi(h,v)]-\beta\KL(q\Vert p_0),\quad \widetilde A_\phi(h,v)=\beta g_\phi(h,v),
+ \max_{q\in\Delta(\mathcal V)}\;\E_q[\widetilde A_\phi(h,v)]-\beta\KL(q\Vert p_0),
  \label{eq:surrogate}
 \end{equation}
-with optimal value $\beta\log Z_\phi(h)$. For any target preference $A$ with regularized objective $J_A$ (Eq.~\eqref{eq:kl_objective}) and optimizer $q_A^*$, the exact suboptimality gap is
+where $\widetilde A_\phi(h,v)=\beta g_\phi(h,v)$, with optimal value $\beta\log Z_\phi(h)$. For any target preference $A$ with regularized objective $J_A$ (Eq.~\eqref{eq:kl_objective}) and optimizer $q_A^*$, the exact suboptimality gap is
 \begin{equation}
  J_A(q_A^*)-J_A(q_\phi)=\beta\KL(q_\phi\Vert q_A^*).
  \label{eq:regret}
@@ -28,8 +28,10 @@ Thus public feedback selects a tractable surrogate preference $\widetilde A_\phi
 \label{prop:phase}
 For any factorized reply policies $q(z,a\mid h)=q_z(z\mid h)q_a(a\mid h,z)$ and $p_0$,
 \begin{equation}
- \KL\big(q(z,a\mid h)\Vert p_0(z,a\mid h)\big)
- =\KL(q_z\Vert p_{0,z})+\E_{z\sim q_z}\big[\KL(q_a\Vert p_{0,a})\big].
+ \begin{aligned}
+ &\KL\big(q(z,a\mid h)\Vert p_0(z,a\mid h)\big)\\[-1pt]
+ &\quad=\KL(q_z\Vert p_{0,z})+\E_{z\sim q_z}\big[\KL(q_a\Vert p_{0,a})\big].
+ \end{aligned}
  \label{eq:phase_kl}
 \end{equation}
 In particular, anchoring the action channel ($q_a=p_{0,a}$) forces the second term to vanish identically for every sampled thought $z$.
@@ -44,8 +46,10 @@ Indexing all generated tokens across an episode by $j$, the shared environment k
 \end{equation}
 giving additive trajectory divergence
 \begin{equation}
- \KL\big(q_\phi(\tau)\Vert p_0(\tau)\big)
- =\E_{\tau\sim q_\phi}\sum_j\KL\big(q_\phi(\cdot\mid h_j)\Vert p_0(\cdot\mid h_j)\big).
+ \begin{aligned}
+ &\KL\big(q_\phi(\tau)\Vert p_0(\tau)\big)\\[-1pt]
+ &\quad=\E_{\tau\sim q_\phi}\!\sum_j\KL\big(q_\phi(\cdot\mid h_j)\Vert p_0(\cdot\mid h_j)\big).
+ \end{aligned}
  \label{eq:path_kl}
 \end{equation}
 

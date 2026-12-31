@@ -12,17 +12,20 @@ We formulate interactive agent decoding as a history-dependent exponential rewei
 \subsection{Problem setup and exponential reweighting}
 An agent receives a task $x$ and interacts with an environment over $H$ decision steps. At step $t$, history $h_t$ comprises the task prompt, prior turns, and public observations. Each turn emits thought tokens $z_t$ followed by an executable action $a_t$, yielding observation $o_t$:
 \begin{equation}
- p_0(\tau\mid x)=\prod_{t=1}^{H} p_0(z_t\mid h_t)\,p_0(a_t\mid h_t,z_t)\,P(o_t\mid h_t,z_t,a_t).
+ \begin{aligned}
+ p_0(\tau\mid x)=\prod_{t=1}^{H} p_0(z_t\mid h_t)\,p_0(a_t\mid h_t,z_t)\\[-2pt]
+ \cdot\, P(o_t\mid h_t,z_t,a_t).
+ \end{aligned}
  \label{eq:trajectory}
 \end{equation}
 Here $p_0$ denotes the \emph{reference policy} induced by the frozen model under fixed phase-wise reference temperature and presence penalty $(T_0,\rho_0)$. Within every evaluation, Base, matched static controls, and \method\ share identical weights, prompts, tools, step/token budgets, and $(T_0,\rho_0)$.
 
 At a fixed token history $h$ with continuation preference $A(h,v)$ over vocabulary $\mathcal V$, the local KL-regularized policy-improvement objective
 \begin{equation}
- \max_{q\in\Delta(\mathcal V)} \E_{v\sim q}[A(h,v)] - \beta\KL\big(q(\cdot\mid h)\Vert p_0(\cdot\mid h)\big),\quad \beta>0,
+ \max_{q\in\Delta(\mathcal V)} \E_{v\sim q}[A(h,v)] - \beta\KL\big(q(\cdot\mid h)\Vert p_0(\cdot\mid h)\big),
  \label{eq:kl_objective}
 \end{equation}
-admits the unique closed-form optimizer $q^*(v\mid h)\propto p_0(v\mid h)\exp(A(h,v)/\beta)$ \citep{rafailov2023dpo}. Without a learned critic $A$, we adopt a two-parameter exponential reweighting family driven online by execution feedback:
+for $\beta>0$, admits the unique closed-form optimizer $q^*(v\mid h)\propto p_0(v\mid h)\exp(A(h,v)/\beta)$ \citep{rafailov2023dpo}. Without a learned critic $A$, we adopt a two-parameter exponential reweighting family driven online by execution feedback:
 \begin{equation}
  q_\phi(v\mid h) = \frac{p_0(v\mid h)^{\alpha(h)}\exp[-\lambda(h)c(v,h)]}{Z_\phi(h)},
  \label{eq:tilt}
@@ -47,8 +50,10 @@ Suppose a stalled agent faces two thought continuations: $z_{\mathrm{repeat}}$ (
 \label{sec:state}
 After each completed action--observation cycle, \method\ extracts two binary indicators from public outputs: an explicit error signal $e_t^{\mathrm{err}}$ (tool exceptions, nonzero exit codes, invalid arguments, or public assertion failures) and a repetition signal $e_t^{\mathrm{loop}}$ (recurring action--output pairs), alongside a coarse error type $\kappa_t$ when available. Let $e_t=e_t^{\mathrm{err}}\lor e_t^{\mathrm{loop}}$. The controller tracks a remaining window $r_t\in\{0,\dots,W\}$, a bounded pressure scalar $u_t\in[0,1]$, and active error type $\kappa_t$:
 \begin{equation}
- r_t=\begin{cases}W,&e_t=1,\\\max(0,r_{t-1}-1),&e_t=0,\end{cases}\quad
- u_t=\begin{cases}\min(1,u_{t-1}+\eta),&e_t=1,\\\gamma u_{t-1},&e_t=0.\end{cases}
+ \begin{aligned}
+ r_t&=\begin{cases}W,&e_t=1,\\\max(0,r_{t-1}-1),&e_t=0,\end{cases}\\[2pt]
+ u_t&=\begin{cases}\min(1,u_{t-1}+\eta),&e_t=1,\\\gamma u_{t-1},&e_t=0.\end{cases}
+ \end{aligned}
  \label{eq:state}
 \end{equation}
 Each new trigger refreshes $r_t$ and escalates $u_t$ by $\eta$; clean cycles decay $u_t$ geometrically by $\gamma$ and clear $\kappa_t$ once $r_t=0$. When typed feedback is available, \emph{precision errors} (malformed arguments, syntax, or format errors) route to precision repair, while general errors and repetition loops route to exploratory recovery.
@@ -57,7 +62,10 @@ Each new trigger refreshes $r_t$ and escalates $u_t$ by $\eta$; clean cycles dec
 \label{sec:channels}
 Let $(T_z^0,\rho_z^0)$ and $(T_a^0,\rho_a^0)$ denote the reference anchors for thought and action. When $r_t=0$, both channels decode at their anchors. During active exploratory recovery ($r_t>0$), phase-separated control broadens thought proportionally to $u_t$ while anchoring action:
 \begin{equation}
- T_{z,t}=T_z^0+\Delta_T u_t,\quad \rho_{z,t}=\rho_z^0+\Delta_\rho u_t,\quad (T_{a,t},\rho_{a,t})=(T_a^0,\rho_a^0).
+ \begin{aligned}
+ T_{z,t}&=T_z^0+\Delta_T u_t,\quad \rho_{z,t}=\rho_z^0+\Delta_\rho u_t,\\
+ (T_{a,t},\rho_{a,t})&=(T_a^0,\rho_a^0).
+ \end{aligned}
  \label{eq:explore}
 \end{equation}
 Under typed precision repair, thought remains anchored while action shifts to a lower temperature $(T_a^{\mathrm{prec}},\rho_a^{\mathrm{prec}})$ to concentrate mass on syntactically valid calls. In coupled deployments, exploratory or precision parameters are shared across both channels (per-benchmark settings in Section~\ref{sec:setup} and Appendix~\ref{app:configuration}).
